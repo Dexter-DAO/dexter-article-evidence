@@ -121,7 +121,7 @@ Article guides link each claim to specific records and source. Each collection g
 git clone https://github.com/Dexter-DAO/dexter-article-evidence.git
 ```
 
-The [November 19 ZIP](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-11-19/dexter-article-evidence-2026-11-19.zip) and its [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-11-19/SHA256SUMS) hold the same files: every record, source folder and check in the repository. Each release folder has its own `SHA256SUMS`.
+The [December 1 ZIP](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip) and its [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS) hold the same files: every record, source folder and check in the repository. Each release folder has its own `SHA256SUMS`.
 
 The [article catalog](https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/articles/index.json) is a machine-readable starting point. Evidence manifests and provenance files identify exact source revisions.
 
