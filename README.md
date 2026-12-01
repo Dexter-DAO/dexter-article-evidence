@@ -6,51 +6,61 @@
 
 **A new architecture for economic activity.**
 
-Dexter is building a financial network around principal-centric accounting: capital, economic authority, commitments and claims organized around the economic principal rather than the institution administering its account.
+Dexter Labs Corporation is building a financial network around principal-centric accounting: an architecture that organizes capital, economic authority, commitments and earned claims around the economic principal rather than the institution administering its account.
 
-This repository documents the architecture through execution records, program source and reproducible tests.
+This repository contains the execution records, program source and reproducible tests behind that architecture.
 
-[Company reference](https://dexter.cash/llms.txt) · [Full evidence catalog](EVIDENCE.md) · [Claims and verification](releases/2026-12-01/CLAIMS.md)
+[Company reference](https://dexter.cash/llms.txt) · [Research evidence index](research-index.json) · [Verification](#check-them-yourself)
 
 ## What the records show
 
 ### Independently assembled productive enterprises
 
-Fourteen independent principals formed a three-level production and financing chain. Each level had its own lender. Every supplier was paid without waiting for payment from the level above.
+Fourteen independent principals formed a three-level production and financing chain. Each level had its own lender, authority and settlement. Every supplier was paid without waiting for payment from the level above.
 
-[Enterprise reader's guide](releases/2026-12-01/README.md) · [Execution records](releases/2026-12-01/recursive-enterprise/README.md)
+[Enterprise record and reader's guide](releases/2026-12-01/README.md)
 
 ### Seller payment without borrower credit risk
 
-A lender takes the risk that a borrower does not repay and is paid interest for it; the seller takes none. The seller collected its full payment even after both debtors stopped repaying and the lender closed its facility to new orders.
+A lender takes the risk that a borrower does not repay and is paid interest for it; the seller takes none. The seller collected its full payment even after both debtors stopped repaying and the lender switched its facility off.
 
 [Non-payment record](releases/2026-12-01/non-payment/README.md)
 
-### Capital, authority and commitments under independent ownership
+### Account foundations
 
-- **Productive capital:** [Owner-controlled yield-bearing capital demonstrated on mainnet](releases/2026-11-17/README.md).
-- **Independent backing:** [Multiple orders backed by one lender's own reserve](releases/2026-11-18/shared-reserve/README.md).
-- **Enforceable commitments:** [Permission, backing and agreed terms checked together](releases/2026-11-18/README.md).
-- **Portable authority:** [Accepted obligations survive agent revocation](releases/2026-11-18/revocation/README.md) and [account recovery](releases/2026-11-06/recovery/README.md).
+Permission is separate from possession. The owner's permission, the money behind an order, and the seller and agreed terms meet in one transaction. Earned payment collects without a new signature from the buyer, agent, lender or Dexter; obligations survive changes in authority.
 
-[All 23 demonstrated results](EVIDENCE.md#what-the-records-show) · [What the programs refused](EVIDENCE.md#what-the-programs-refused)
+## Explore the evidence
+
+- **Capital ownership and backing:** [Yield-bearing capital](releases/2026-11-17/README.md), [shared reserves](releases/2026-11-18/shared-reserve/README.md), [seller-backed refunds](releases/2026-11-18/refund-promise/README.md).
+- **Commercial commitments and settlement:** [Commitment](releases/2026-11-18/README.md), [delivery rules](releases/2026-11-18/delivery-rules/README.md), [early settlement](releases/2026-11-18/early-settlement/README.md), [receipt book](releases/2026-11-19/tab-receipt-book/README.md).
+- **Independent authority and continuity:** [Permission rules](releases/2026-11-18/permission-rules/README.md), [revocation](releases/2026-11-18/revocation/README.md), [recovery](releases/2026-11-06/recovery/README.md).
+- **Public-network verification:** [Mainnet payment record](excerpts/records.md#the-oct-30-mainnet-record), [November 19 devnet run](releases/2026-11-19/devnet/README.md).
 
 ## Evidence library
 
-The December 1 enterprise and non-payment records use the compiled November 19 Account programs in a local Solana virtual machine. Earlier Account records include public devnet executions; earlier Vault records include mainnet executions.
+[December 1](releases/2026-12-01/README.md) — enterprise composition and non-payment  
+[November 19](releases/2026-11-19/README.md) — settlement, replay protection, devnet and source  
+[November 18](releases/2026-11-18/README.md) — commitments, delivery, backing and authority  
+[November 17](releases/2026-11-17/README.md) — July mainnet earning run  
+[November 6](releases/2026-11-06/README.md) — billing, recovery and API purchase
 
-- [Complete evidence catalog](EVIDENCE.md#evidence-library) — dated releases, source, execution records and environments.
-- [Claims map](releases/2026-12-01/CLAIMS.md) — ten claims, supporting records and falsification criteria.
-- [Machine-readable article catalog](articles/index.json).
+The [research index](research-index.json) connects all 23 recorded results and 29 evidence collections to their environments and supporting records. The December 1 experiments ran locally against the November 19 Account build; earlier records include Solana devnet and mainnet executions.
 
 ## Articles
 
-[**Turns Out the Impasse Was a Tech Problem**](https://x.com/BranchManager69/status/2123118207779143791) — the original article on agentic commerce and the wider implications of dependable commitments. [Article evidence](articles/the-account-inversion/README.md).
+[**Turns Out the Impasse Was a Tech Problem**](https://x.com/BranchManager69/status/2123118207779143791) — [Article evidence](articles/the-account-inversion/README.md) · [Article catalog](articles/index.json) · [November 19 package](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-11-19/dexter-article-evidence-2026-11-19.zip)
 
 ## Check them yourself
 
-[Reproduction harness](releases/2026-12-01/harness/README.md) · [December 1 evidence ZIP](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip) · [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS) · [Verification instructions](EVIDENCE.md#check-them-yourself)
+[Claims and falsification criteria](releases/2026-12-01/CLAIMS.md) · [Reproduction harness](releases/2026-12-01/harness/README.md) · [Program source](releases/2026-11-19/source/README.md) · [Negative tests](releases/2026-11-18/README.md#the-commit)
+
+```sh
+git clone https://github.com/Dexter-DAO/dexter-article-evidence.git
+```
+
+[December 1 evidence ZIP](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip) · [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS)
 
 ---
 
-[Dexter](https://dexter.cash) · [Documentation](https://docs.dexter.cash)
+[Dexter](https://dexter.cash) · [Documentation](https://docs.dexter.cash) · [Dexter-DAO](https://github.com/Dexter-DAO)
