@@ -1,35 +1,8 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dexter-DAO/dexter-x402-sdk/main/assets/dexter-wordmark.svg" alt="Dexter" width="360">
-</p>
+# Full evidence catalog
 
-<h1 align="center">Dexter — Research &amp; Evidence</h1>
+Every result in this repository, grouped by research area and by release, with where it ran and every supporting file. The [README](README.md) has the short overview and how to check the records.
 
-<p align="center">
-  <strong>The records, program source and checks behind Dexter's financial architecture.</strong>
-</p>
-
-<p align="center">
-  <a href="#what-the-records-show"><img src="https://img.shields.io/badge/access-public-0f766e" alt="Access: public"></a>
-  <a href="#evidence-library"><img src="https://img.shields.io/badge/source-pinned-334155" alt="Source: pinned"></a>
-  <a href="#check-them-yourself"><img src="https://img.shields.io/badge/checks-offline-7c3aed" alt="Checks: offline"></a>
-</p>
-
-<p align="center">
-  <a href="#explore-the-evidence">Research areas</a> &middot;
-  <a href="#what-the-records-show">Records</a> &middot;
-  <a href="#articles">Articles</a> &middot;
-  <a href="#evidence-library">Evidence library</a> &middot;
-  <a href="#check-them-yourself">Get the evidence</a> &middot;
-  <a href="https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/articles/index.json">Machine-readable catalog</a>
-</p>
-
----
-
-Dexter Labs Corporation is building a financial network around principal-centric accounting: a financial architecture that organizes capital, economic authority, commercial commitments and earned claims around the economic principal rather than the institution administering its account.
-
-The architecture changes how economic activity can be organized. Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. The records demonstrate the independent assembly and financing of a three-level productive enterprise involving fourteen principals, alongside the underlying capabilities that make that arrangement possible.
-
-The [company reference](https://dexter.cash/llms.txt) explains the problem and the design. This repository holds the proof.
+[Research areas](#explore-the-evidence) · [Results](#what-the-records-show) · [Refusals](#what-the-programs-refused) · [Articles](#articles) · [Evidence library](#evidence-library) · [Check them yourself](#check-them-yourself) · [Machine-readable index](research-index.json)
 
 ## Explore the evidence
 
