@@ -1,0 +1,4691 @@
+{
+ "manifest": {
+  "runs": {
+   "recursive-enterprise-base": {
+    "status": "passed",
+    "trace": "recursive-enterprise-base-trace.json.xz",
+    "trace_sha256": "8086bc352e06989f3e387fe669adcafc0f9efb6d5c3a86b4c4bfd984901943d3",
+    "transaction_count": 127,
+    "refused": 0,
+    "assertions": 777,
+    "receipts": 40,
+    "change5_ledger": {
+     "transactions": 127,
+     "events": 58,
+     "tab_checks": 18,
+     "book_checks": 112,
+     "remaining_checks": 12,
+     "closed_tabs": 6
+    },
+    "maximum_signed_packet": 2279,
+    "build_receipt_sha256": "0ca3122ea71abd8b049e839c892adae344c69f08d02fa2181ce5b464c94ec4b9",
+    "idl_receipt_sha256": "5e54c12ddf9b1146cf77d716287c6e67526ebbb35bf71169b00e431c5667ff3e",
+    "trace_xz_sha256": "90d7254f876b8565d5788bd76061c424eaa06b401cec847d4d0b5a3816b019b7",
+    "backing_audits": 144,
+    "annotated_cases": 12,
+    "annotated_refusals": 0,
+    "annotated_acceptances": 12
+   },
+   "recursive-enterprise-stress": {
+    "status": "passed",
+    "trace": "recursive-enterprise-stress-trace.json.xz",
+    "trace_sha256": "5b4c811795bf67e4ffd5f0899ed908218760df8bbf507f03a487d54186e12d1c",
+    "transaction_count": 177,
+    "refused": 25,
+    "assertions": 878,
+    "receipts": 49,
+    "change5_ledger": {
+     "transactions": 152,
+     "events": 69,
+     "tab_checks": 23,
+     "book_checks": 129,
+     "remaining_checks": 16,
+     "closed_tabs": 7
+    },
+    "maximum_signed_packet": 2810,
+    "build_receipt_sha256": "0ca3122ea71abd8b049e839c892adae344c69f08d02fa2181ce5b464c94ec4b9",
+    "idl_receipt_sha256": "5e54c12ddf9b1146cf77d716287c6e67526ebbb35bf71169b00e431c5667ff3e",
+    "trace_xz_sha256": "b739aa5518f9fd3cb02ee6faa1e12e09ea07a989bec1508bf495134349a2663e",
+    "backing_audits": 219,
+    "annotated_cases": 46,
+    "annotated_refusals": 25,
+    "annotated_acceptances": 21
+   }
+  },
+  "run_seconds": 2.23,
+  "engine": "solders 0.29.0 LiteSVM",
+  "program_sha256": {
+   "principal_registry.so": "64bbaea177e9a982f483e78b28877bb03ee94daaac1dc374c899e4b78105505e",
+   "pool_issuer.so": "97d95b58df5c6fc60f92adfb1ca6a0e31be119f50d3a5b2564b50d6a05473119",
+   "claims_core.so": "6144105bd973f843080e9eb15013cc8ab20069608e35ea46627e9ccdfcb98e0a",
+   "delivery_rules.so": "55a6792033e1e29f4d898b0a12e3a66b46eae6b8990b2eaca2853e51456c61c2"
+  },
+  "swig_sha256": "bb744d9811c392e3f343952d1a99bef9c97aa1936248a23b9d7efc1adb8939c1",
+  "build_receipt_sha256": "0ca3122ea71abd8b049e839c892adae344c69f08d02fa2181ce5b464c94ec4b9",
+  "idl_receipt_sha256": "5e54c12ddf9b1146cf77d716287c6e67526ebbb35bf71169b00e431c5667ff3e",
+  "fixture_inputs": {
+   "foundation/money/svm_common.py": "3ed2546e749dc9cf4876a205834ab690bad81a41918c9409e9ea5f2023e6d3e6",
+   "foundation/onchain/tests/commit_legs.py": "802e6291fece1b42bcda1af46f95d70734c3c2fb1d1086677d187008c71e98ab",
+   "foundation/onchain/tests/evidence_billing.py": "0e092a5a5000ec9db7c99ead3b3d1765e678d6a50479cece24ec58cfa78f036f",
+   "foundation/onchain/tests/financing_commercial.py": "2a83118bafe6277a2065cab76e4d75d7ba47ce7f52259a0b36aee8c7bdcbd545",
+   "foundation/onchain/tests/financing_fixture.py": "9882886a7f2eb2bb883a1e8ed63a364164000900d36ffe8c6c707192a355cc73",
+   "foundation/onchain/tests/financing_support.py": "d1a29fde0b9b16a19f27d4bb68755c9778debfe8ec121743d2662493dd705234",
+   "foundation/onchain/tests/recursive_enterprise.py": "e44bf7ba590529716ec10e45caaf7588e8b1f69fd8eddd1c3cfcad232c9426b1",
+   "foundation/onchain/tests/tab_closes.py": "9d2a1dce346a092c26d5bd4e8c1dccb515b48d9745c35fa8f031db527cc44088"
+  },
+  "interface_facts": {
+   "instruction_names": {
+    "principal_registry": [
+     "amend_allowance",
+     "authorize_funding_wallet",
+     "authorize_passkey_operation",
+     "bind_funding_wallet",
+     "close_approval",
+     "close_hold",
+     "configure_recovery_policy",
+     "consume",
+     "consume_repayment_permission",
+     "consume_spending_permission",
+     "create_actor",
+     "create_budget",
+     "create_mandate",
+     "create_passkey_principal",
+     "create_principal",
+     "grant_exact_repayment",
+     "grant_exact_spending",
+     "grant_repayment_permission",
+     "grant_spending_permission",
+     "initialize_authority_deployment",
+     "initialize_passkey_authority",
+     "recover_principal_owner",
+     "release",
+     "reserve",
+     "reserve_pinned",
+     "reserve_pinned_billing",
+     "return_excess_rent",
+     "revoke_actor",
+     "revoke_mandate",
+     "revoke_repayment_permission",
+     "revoke_spending_permission",
+     "rotate_actor",
+     "rotate_principal_owner",
+     "set_mandate_hold_window",
+     "set_mandate_rules"
+    ],
+    "claims_core": [
+     "accept_evidence_financed_tab",
+     "accept_financed_tab",
+     "accept_pinned_evidence_financed_tab",
+     "accept_pinned_financed_tab",
+     "accept_pinned_recoverable_financed_tab",
+     "accept_program_sourced_financed_tab",
+     "accept_recoverable_financed_tab",
+     "adopt_financier_surplus",
+     "adopt_wallet_token_surplus",
+     "approve_wallet_stock_controls",
+     "approve_wallet_trading_policy",
+     "assign_funded_run",
+     "close_approval",
+     "close_repayment_record",
+     "close_run",
+     "close_tab",
+     "collect_financier",
+     "contribute_financier_capital",
+     "correct_financed_run",
+     "create_financier_custody",
+     "credit_seller_fee",
+     "deposit_wallet_tokens",
+     "earn_financed_run",
+     "finalize_evidence_bill",
+     "initialize_finance_book",
+     "initialize_wallet_pump_context",
+     "initialize_wallet_stock_custody",
+     "initialize_wallet_token_custody",
+     "manage_funding_facility",
+     "open_customer_credit_line",
+     "open_funding_facility",
+     "open_receiving_custody",
+     "open_seller_fee_agreement",
+     "refund_funded_interest",
+     "release_financier_unused",
+     "release_settlement_hold",
+     "repay_funded_run",
+     "repay_funding_facility",
+     "repay_governed_funded_run",
+     "repay_governed_funding_facility",
+     "return_excess_rent",
+     "set_settlement_hold",
+     "submit_bill_claim",
+     "submit_bill_evidence",
+     "submit_principal_bill_claim",
+     "submit_principal_bill_evidence",
+     "submit_program_bill_evidence",
+     "wallet_send",
+     "wallet_swap_exact_input",
+     "wallet_swap_jupiter",
+     "wallet_swap_market",
+     "withdraw_financier_free",
+     "withdraw_financier_free_authorized",
+     "withdraw_receiving_tokens",
+     "withdraw_wallet_tokens"
+    ],
+    "pool_issuer": [
+     "initialize_financial_projection",
+     "project_financing_batch",
+     "return_excess_rent",
+     "sync_financial_projection"
+    ]
+   },
+   "instruction_counts": {
+    "principal_registry": 35,
+    "claims_core": 55,
+    "pool_issuer": 4
+   },
+   "release_financier_unused_signers": [
+    "payer",
+    "supplier"
+   ],
+   "instructions_named_for_default_or_security": {
+    "default": [],
+    "seiz": [],
+    "liquidat": [],
+    "lien": [],
+    "pledge": [],
+    "collateral": [],
+    "guarant": [],
+    "cancel": []
+   }
+  },
+  "scenario": {
+   "cast": [
+    {
+     "name": "customer",
+     "label": "the customer"
+    },
+    {
+     "name": "prime",
+     "label": "the prime contractor"
+    },
+    {
+     "name": "integrator",
+     "label": "the integrator"
+    },
+    {
+     "name": "supplier_a",
+     "label": "supplier A"
+    },
+    {
+     "name": "supplier_b",
+     "label": "supplier B"
+    },
+    {
+     "name": "supplier_c",
+     "label": "supplier C"
+    },
+    {
+     "name": "supplier_d",
+     "label": "supplier D"
+    },
+    {
+     "name": "lender_1",
+     "label": "lender 1"
+    },
+    {
+     "name": "lender_2",
+     "label": "lender 2"
+    },
+    {
+     "name": "lender_3",
+     "label": "lender 3"
+    },
+    {
+     "name": "issuer_1",
+     "label": "credit issuer 1"
+    },
+    {
+     "name": "issuer_2",
+     "label": "credit issuer 2"
+    },
+    {
+     "name": "issuer_3",
+     "label": "credit issuer 3"
+    },
+    {
+     "name": "protocol",
+     "label": "the protocol"
+    }
+   ],
+   "levels": {
+    "1": {
+     "buyer": "customer",
+     "lender": "lender_1",
+     "issuer": "issuer_1"
+    },
+    "2": {
+     "buyer": "prime",
+     "lender": "lender_2",
+     "issuer": "issuer_2"
+    },
+    "3": {
+     "buyer": "integrator",
+     "lender": "lender_3",
+     "issuer": "issuer_3"
+    }
+   },
+   "orders": {
+    "recursive-enterprise-base": {
+     "outcome": [
+      1,
+      "prime",
+      1000000
+     ],
+     "part-a": [
+      2,
+      "supplier_a",
+      200000
+     ],
+     "part-b": [
+      2,
+      "supplier_b",
+      150000
+     ],
+     "subsystem": [
+      2,
+      "integrator",
+      400000
+     ],
+     "part-c": [
+      3,
+      "supplier_c",
+      180000
+     ],
+     "part-d": [
+      3,
+      "supplier_d",
+      120000
+     ]
+    },
+    "recursive-enterprise-stress": {
+     "outcome": [
+      1,
+      "prime",
+      1000000
+     ],
+     "part-a": [
+      2,
+      "supplier_a",
+      200000
+     ],
+     "part-b": [
+      2,
+      "supplier_b",
+      150000
+     ],
+     "subsystem": [
+      2,
+      "integrator",
+      400000
+     ],
+     "part-c": [
+      3,
+      "supplier_c",
+      180000
+     ],
+     "part-d": [
+      3,
+      "supplier_d",
+      120000
+     ],
+     "spare-part": [
+      2,
+      "supplier_b",
+      1000
+     ]
+    }
+   },
+   "delivered": {
+    "recursive-enterprise-base": {
+     "outcome": 1000000,
+     "part-a": 200000,
+     "part-b": 150000,
+     "subsystem": 400000,
+     "part-c": 180000,
+     "part-d": 120000
+    },
+    "recursive-enterprise-stress": {
+     "outcome": 850000,
+     "part-a": 200000,
+     "part-b": 150000,
+     "spare-part": 1000,
+     "subsystem": 270000,
+     "part-c": 180000,
+     "part-d": 0
+    }
+   },
+   "terms": {
+    "buyer_rate_bps": 1200,
+    "lender_rate_bps": 800,
+    "protocol_share_bps": 1000,
+    "interest_room_bps": 200,
+    "order_term_days": 60,
+    "customer_cash": 1030000,
+    "stress_slack": {
+     "2": {
+      "cash": 50000,
+      "facility": 50000,
+      "line": 51000,
+      "budget": 0
+     },
+     "3": {
+      "cash": 0,
+      "facility": 5000,
+      "line": 5100,
+      "budget": 5100
+     }
+    }
+   }
+  }
+ },
+ "runs": {
+  "recursive-enterprise-base": {
+   "reconciliation": {
+    "opening": {
+     "customer": {
+      "owner": 1030000,
+      "custody": 0
+     },
+     "prime": {
+      "owner": 0,
+      "custody": 0
+     },
+     "integrator": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_a": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_b": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_c": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_d": {
+      "owner": 0,
+      "custody": 0
+     },
+     "lender_1": {
+      "owner": 0,
+      "custody": 1000000
+     },
+     "lender_2": {
+      "owner": 0,
+      "custody": 750000
+     },
+     "lender_3": {
+      "owner": 0,
+      "custody": 300000
+     },
+     "issuer_1": {
+      "owner": 0,
+      "custody": 0
+     },
+     "issuer_2": {
+      "owner": 0,
+      "custody": 0
+     },
+     "issuer_3": {
+      "owner": 0,
+      "custody": 0
+     },
+     "protocol": {
+      "owner": 0,
+      "custody": 0
+     },
+     "mint_reserve": {
+      "owner": 16920000,
+      "custody": 0
+     }
+    },
+    "closing": {
+     "customer": {
+      "owner": 25069,
+      "custody": 0
+     },
+     "prime": {
+      "owner": 247535,
+      "custody": 0
+     },
+     "integrator": {
+      "owner": 99015,
+      "custody": 0
+     },
+     "supplier_a": {
+      "owner": 200000,
+      "custody": 0
+     },
+     "supplier_b": {
+      "owner": 150000,
+      "custody": 0
+     },
+     "supplier_c": {
+      "owner": 180000,
+      "custody": 0
+     },
+     "supplier_d": {
+      "owner": 120000,
+      "custody": 0
+     },
+     "lender_1": {
+      "owner": 1002959,
+      "custody": 0
+     },
+     "lender_2": {
+      "owner": 751479,
+      "custody": 0
+     },
+     "lender_3": {
+      "owner": 300592,
+      "custody": 0
+     },
+     "issuer_1": {
+      "owner": 1151,
+      "custody": 0
+     },
+     "issuer_2": {
+      "owner": 577,
+      "custody": 0
+     },
+     "issuer_3": {
+      "owner": 230,
+      "custody": 0
+     },
+     "protocol": {
+      "owner": 0,
+      "custody": 1393
+     },
+     "mint_reserve": {
+      "owner": 16920000,
+      "custody": 0
+     }
+    },
+    "change": {
+     "customer": -1004931,
+     "prime": 247535,
+     "integrator": 99015,
+     "supplier_a": 200000,
+     "supplier_b": 150000,
+     "supplier_c": 180000,
+     "supplier_d": 120000,
+     "lender_1": 2959,
+     "lender_2": 1479,
+     "lender_3": 592,
+     "issuer_1": 1151,
+     "issuer_2": 577,
+     "issuer_3": 230,
+     "protocol": 1393
+    },
+    "expected": {
+     "customer": -1004931,
+     "prime": 247535,
+     "integrator": 99015,
+     "supplier_a": 200000,
+     "supplier_b": 150000,
+     "supplier_c": 180000,
+     "supplier_d": 120000,
+     "lender_1": 2959,
+     "lender_2": 1479,
+     "lender_3": 592,
+     "issuer_1": 1151,
+     "issuer_2": 577,
+     "issuer_3": 230,
+     "protocol": 1393
+    },
+    "buyer_interest": {
+     "outcome": 4931,
+     "part-a": 657,
+     "part-b": 493,
+     "subsystem": 1315,
+     "part-c": 591,
+     "part-d": 394
+    },
+    "funding_interest": {
+     "lender_1": 3287,
+     "lender_2": 1643,
+     "lender_3": 657
+    },
+    "delivered": {
+     "outcome": 1000000,
+     "part-a": 200000,
+     "part-b": 150000,
+     "subsystem": 400000,
+     "part-c": 180000,
+     "part-d": 120000
+    }
+   },
+   "moves": [
+    {
+     "case": 101,
+     "name": "day 10 ACCEPTED: an outside key collects supplier C's 180,000 straight from lender 3's wallet",
+     "amount": 180000,
+     "source": "lender_3",
+     "source_kind": "wallet",
+     "destination": "supplier_c",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 103,
+     "name": "day 10 ACCEPTED: an outside key collects supplier D's 120,000 straight from lender 3's wallet",
+     "amount": 120000,
+     "source": "lender_3",
+     "source_kind": "wallet",
+     "destination": "supplier_d",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 105,
+     "name": "day 20 ACCEPTED: an outside key collects the integrator's 400,000 straight from lender 2's wallet",
+     "amount": 400000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "integrator",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 107,
+     "name": "day 20 ACCEPTED: an outside key collects supplier A's 200,000 straight from lender 2's wallet",
+     "amount": 200000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "supplier_a",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 109,
+     "name": "day 20 ACCEPTED: an outside key collects supplier B's 150,000 straight from lender 2's wallet",
+     "amount": 150000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "supplier_b",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 110,
+     "name": "day 20: the integrator's owner repays credit issuer 3 for 'part-c' with 10 days of interest; the order's records close",
+     "amount": 180532,
+     "source": "integrator",
+     "source_kind": "owner",
+     "destination": "issuer_3",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 110,
+     "name": "day 20: the integrator's owner repays credit issuer 3 for 'part-c' with 10 days of interest; the order's records close",
+     "amount": 59,
+     "source": "integrator",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 111,
+     "name": "day 20: the integrator's owner repays credit issuer 3 for 'part-d' with 10 days of interest; the order's records close",
+     "amount": 120355,
+     "source": "integrator",
+     "source_kind": "owner",
+     "destination": "issuer_3",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 111,
+     "name": "day 20: the integrator's owner repays credit issuer 3 for 'part-d' with 10 days of interest; the order's records close",
+     "amount": 39,
+     "source": "integrator",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 112,
+     "name": "day 20: credit issuer 3's owner moves the 300,887 its buyer repaid out of its custody",
+     "amount": 300887,
+     "source": "issuer_3",
+     "source_kind": "custody",
+     "destination": "issuer_3",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 113,
+     "name": "day 20: credit issuer 3 repays lender 3 300,000 plus 657 interest for 10 days",
+     "amount": 300592,
+     "source": "issuer_3",
+     "source_kind": "owner",
+     "destination": "lender_3",
+     "destination_kind": "wallet"
+    },
+    {
+     "case": 113,
+     "name": "day 20: credit issuer 3 repays lender 3 300,000 plus 657 interest for 10 days",
+     "amount": 65,
+     "source": "issuer_3",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 114,
+     "name": "day 20: lender 3's owner withdraws everything that is free, 300,592",
+     "amount": 300592,
+     "source": "lender_3",
+     "source_kind": "wallet",
+     "destination": "lender_3",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 116,
+     "name": "day 30 ACCEPTED: an outside key collects the prime contractor's 1,000,000 straight from lender 1's wallet",
+     "amount": 1000000,
+     "source": "lender_1",
+     "source_kind": "wallet",
+     "destination": "prime",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 117,
+     "name": "day 30: the prime contractor's owner repays credit issuer 2 for 'part-a' with 10 days of interest; the order's records close",
+     "amount": 200592,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 117,
+     "name": "day 30: the prime contractor's owner repays credit issuer 2 for 'part-a' with 10 days of interest; the order's records close",
+     "amount": 65,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 118,
+     "name": "day 30: the prime contractor's owner repays credit issuer 2 for 'part-b' with 10 days of interest; the order's records close",
+     "amount": 150444,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 118,
+     "name": "day 30: the prime contractor's owner repays credit issuer 2 for 'part-b' with 10 days of interest; the order's records close",
+     "amount": 49,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 119,
+     "name": "day 30: the prime contractor's owner repays credit issuer 2 for 'subsystem' with 10 days of interest; the order's records close",
+     "amount": 401184,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 119,
+     "name": "day 30: the prime contractor's owner repays credit issuer 2 for 'subsystem' with 10 days of interest; the order's records close",
+     "amount": 131,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 120,
+     "name": "day 30: credit issuer 2's owner moves the 752,220 its buyer repaid out of its custody",
+     "amount": 752220,
+     "source": "issuer_2",
+     "source_kind": "custody",
+     "destination": "issuer_2",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 121,
+     "name": "day 30: credit issuer 2 repays lender 2 750,000 plus 1,643 interest for 10 days",
+     "amount": 751479,
+     "source": "issuer_2",
+     "source_kind": "owner",
+     "destination": "lender_2",
+     "destination_kind": "wallet"
+    },
+    {
+     "case": 121,
+     "name": "day 30: credit issuer 2 repays lender 2 750,000 plus 1,643 interest for 10 days",
+     "amount": 164,
+     "source": "issuer_2",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 122,
+     "name": "day 30: lender 2's owner withdraws everything that is free, 751,479",
+     "amount": 751479,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "lender_2",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 123,
+     "name": "day 45: the customer's owner repays credit issuer 1 for 'outcome' with 15 days of interest; the order's records close",
+     "amount": 1004438,
+     "source": "customer",
+     "source_kind": "owner",
+     "destination": "issuer_1",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 123,
+     "name": "day 45: the customer's owner repays credit issuer 1 for 'outcome' with 15 days of interest; the order's records close",
+     "amount": 493,
+     "source": "customer",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 124,
+     "name": "day 45: credit issuer 1's owner moves the 1,004,438 its buyer repaid out of its custody",
+     "amount": 1004438,
+     "source": "issuer_1",
+     "source_kind": "custody",
+     "destination": "issuer_1",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 125,
+     "name": "day 45: credit issuer 1 repays lender 1 1,000,000 plus 3,287 interest for 15 days",
+     "amount": 1002959,
+     "source": "issuer_1",
+     "source_kind": "owner",
+     "destination": "lender_1",
+     "destination_kind": "wallet"
+    },
+    {
+     "case": 125,
+     "name": "day 45: credit issuer 1 repays lender 1 1,000,000 plus 3,287 interest for 15 days",
+     "amount": 328,
+     "source": "issuer_1",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 126,
+     "name": "day 45: lender 1's owner withdraws everything that is free, 1,002,959",
+     "amount": 1002959,
+     "source": "lender_1",
+     "source_kind": "wallet",
+     "destination": "lender_1",
+     "destination_kind": "owner"
+    }
+   ],
+   "timeline": [
+    {
+     "moment": "opening: after setup, before any order",
+     "day": 0,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 750000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 1000000,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 750000,
+       "accounted": 750000,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 750000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 300000,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 0
+      }
+     }
+    },
+    {
+     "moment": "day 0: all six orders accepted",
+     "day": 0,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 750000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 750000,
+       "accounted": 750000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 300000,
+       "payable": 0,
+       "promised": 300000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 300000
+      }
+     }
+    },
+    {
+     "moment": "day 10: suppliers C and D deliver",
+     "day": 10,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 750000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 750000,
+       "accounted": 750000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 300000,
+       "payable": 0,
+       "promised": 300000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 300000
+      }
+     }
+    },
+    {
+     "moment": "day 20: the integrator and suppliers A and B deliver; the integrator settles level 3",
+     "day": 20,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 120000,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 750000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 750000,
+       "accounted": 750000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 300000
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 300000,
+       "held_for_orders": 0
+      }
+     }
+    },
+    {
+     "moment": "day 30: the prime delivers; the prime settles level 2",
+     "day": 30,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 99015,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 150000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 120000,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 300592,
+       "custody": 0
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 230,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 163
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 750000
+      },
+      "lender_3": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 750000,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 0
+      }
+     }
+    },
+    {
+     "moment": "day 45: the customer pays; level 1 settles",
+     "day": 45,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 247535,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 99015,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 150000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 120000,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_2": {
+       "owner": 751479,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 300592,
+       "custody": 0
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 577,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 230,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 572
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 1000000
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 1000000,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 0
+      }
+     }
+    },
+    {
+     "moment": "closing: every order closed, every wallet withdrawn",
+     "day": 45,
+     "balances": {
+      "customer": {
+       "owner": 25069,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 247535,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 99015,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 150000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 120000,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 1002959,
+       "custody": 0
+      },
+      "lender_2": {
+       "owner": 751479,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 300592,
+       "custody": 0
+      },
+      "issuer_1": {
+       "owner": 1151,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 577,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 230,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 1393
+      },
+      "mint_reserve": {
+       "owner": 16920000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 0
+      }
+     }
+    }
+   ],
+   "structure_day0": {
+    "principals": [
+     {
+      "name": "customer",
+      "label": "the customer",
+      "principal": "CQ7Ty9RAUEV9nvkGXiPG5qXjw6QjXMSmjKrppmFqJ1fv",
+      "owner": "9TrebetynnVZWoLS3BzZVPEgsrRGyTy6Fj7GuQY4ReRb",
+      "owner_generation": 1
+     },
+     {
+      "name": "prime",
+      "label": "the prime contractor",
+      "principal": "BRpmFqyXdgf8ptWiaXNbSPydd6gJAoCgZ4bVfonoeGfe",
+      "owner": "GC6ftgS1x6FktjrZ16Kx9wYhF76UcKKaqRbxQFL3Jec5",
+      "owner_generation": 1
+     },
+     {
+      "name": "integrator",
+      "label": "the integrator",
+      "principal": "2BVxX5xHGnDh1ByFpccDUbxdGTbo5A3o7tmUuCACgAX9",
+      "owner": "9LbZUYMRAgoCg6Qes5ELuiCEUWi18nAXAurfKXYd3itd",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_a",
+      "label": "supplier A",
+      "principal": "D39ncs2T3Jk4kHGmHcDHVXC5RAwrgWjwWj6ZT2EgqVF3",
+      "owner": "4So8kA2BCfQD4zhvfYVqhWiyrXBgRPNRuoicJdh9G36c",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_b",
+      "label": "supplier B",
+      "principal": "9PEJEetEEhMirKZKzJxQ4pyqYMtfjvugqjUB9i7zuPXc",
+      "owner": "2t2uAzmxvzM5caJZUeUd4Qg4Qcu39x978yoUzyher8fQ",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_c",
+      "label": "supplier C",
+      "principal": "AfPC76LBLvorcvD9SwfWwoyyJAioLETYS95vAsD9Z6Xy",
+      "owner": "GREN2fzMuD8toUSXpx6sxBdhir2mLxxhMQdzxxKmbw4K",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_d",
+      "label": "supplier D",
+      "principal": "DKfppooKxuy9XHcaq2jaMKMoufDKSviWSqpSQHPDGXrS",
+      "owner": "3QQQK9EU5mvv4XsKLbjP9y4bBsZ2eWjmBYw36MMAmCsH",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_1",
+      "label": "lender 1",
+      "principal": "7NUEFyvAsL7nNrCbt7xxbqoCrgcZeyrXG6ZNdaQLDSue",
+      "owner": "5MXbPi5QPs6qCS3cWTBGNTVSFU5BCPKiTnyPr7iZzXd4",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_2",
+      "label": "lender 2",
+      "principal": "4oHTcxnP2N3nq9G2keptWwNLTBRoZmt6caj9ByCTExpA",
+      "owner": "Di9iFsUYDe4Nj4Fgn1MLV3YJYMS4c9RuJTpQAMLPKMBM",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_3",
+      "label": "lender 3",
+      "principal": "38hM1QCPKD4ZWqNrsHEHjN1sGpYZ6gfHnXLmkXd4R8JS",
+      "owner": "GsJ2Z2KGBT4v7DR6CY3xsFT2qDWmb441mir4HMzuJ9wF",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_1",
+      "label": "credit issuer 1",
+      "principal": "9B2DKnK87RLcEforDHGQTqPhf4uzfSSdQudiTxR1rJKV",
+      "owner": "DCLeVsUWC6b68dUoPgewFCEHD3quwRCgPBp8V4XLDCjc",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_2",
+      "label": "credit issuer 2",
+      "principal": "AgEiYeuvRgSrd9XwLK6uXvfmWdXFfSDhtFNUgpgbSVDV",
+      "owner": "DgmxzQX61DxkAMkAubrgHVJb637fYYTdh7ouVqZGnJrp",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_3",
+      "label": "credit issuer 3",
+      "principal": "9i8amasw2CTZLKw5GH8FkZ4QMTNvMJQRDjtNwCiYJXZu",
+      "owner": "7rpDt11nvidzpRJRz8UiCndE4z58YqdktV5KYYpTMQ2P",
+      "owner_generation": 1
+     },
+     {
+      "name": "protocol",
+      "label": "the protocol",
+      "principal": "9irJN8zJR6Q7TtCUsDDPMRwEiqgJ6wSJZYxpsJgBLrA3",
+      "owner": "Ce6R5jCf97nqhG7G5QRJdzQknPGyBEVYLXwVeGTb1Brp",
+      "owner_generation": 1
+     }
+    ],
+    "permissions": [],
+    "facilities": [
+     {
+      "level": 1,
+      "lender": "lender_1",
+      "issuer": "issuer_1",
+      "limit": 1000000,
+      "reserved": 1000000,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 2,
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "limit": 750000,
+      "reserved": 750000,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 3,
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "limit": 300000,
+      "reserved": 300000,
+      "lent": 0,
+      "annual_rate_bps": 800
+     }
+    ],
+    "credit_lines": [
+     {
+      "level": 1,
+      "buyer": "customer",
+      "issuer": "issuer_1",
+      "limit": 1020000,
+      "reserved": 1000000,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 1020000,
+       "held": 1020000,
+       "consumed": 0
+      }
+     },
+     {
+      "level": 2,
+      "buyer": "prime",
+      "issuer": "issuer_2",
+      "limit": 765000,
+      "reserved": 750000,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 765000,
+       "held": 765000,
+       "consumed": 0
+      }
+     },
+     {
+      "level": 3,
+      "buyer": "integrator",
+      "issuer": "issuer_3",
+      "limit": 306000,
+      "reserved": 300000,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 306000,
+       "held": 306000,
+       "consumed": 0
+      }
+     }
+    ],
+    "orders": [
+     {
+      "order": "outcome",
+      "buyer": "customer",
+      "seller": "prime",
+      "seller_payout_key_owner": "prime",
+      "lender": "lender_1",
+      "issuer": "issuer_1",
+      "maximum": 1000000,
+      "held": 1000000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "6ZySCUmY6AVtwNwXSroAdcUAPCsbsoRYz8RQSvcusZQL",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 1020000,
+       "sellers": [
+        "prime"
+       ],
+       "facility_lender": "lender_1",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-a",
+      "buyer": "prime",
+      "seller": "supplier_a",
+      "seller_payout_key_owner": "supplier_a",
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "maximum": 200000,
+      "held": 200000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "9dwhaeJo2MCctECdZcrrpdUnnnsxPdaTkRVk35R9fhB4",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 408000,
+       "sellers": [
+        "integrator",
+        "supplier_a",
+        "supplier_b"
+       ],
+       "facility_lender": "lender_2",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-b",
+      "buyer": "prime",
+      "seller": "supplier_b",
+      "seller_payout_key_owner": "supplier_b",
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "maximum": 150000,
+      "held": 150000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "9dwhaeJo2MCctECdZcrrpdUnnnsxPdaTkRVk35R9fhB4",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 408000,
+       "sellers": [
+        "integrator",
+        "supplier_a",
+        "supplier_b"
+       ],
+       "facility_lender": "lender_2",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "subsystem",
+      "buyer": "prime",
+      "seller": "integrator",
+      "seller_payout_key_owner": "integrator",
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "maximum": 400000,
+      "held": 400000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "9dwhaeJo2MCctECdZcrrpdUnnnsxPdaTkRVk35R9fhB4",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 408000,
+       "sellers": [
+        "integrator",
+        "supplier_a",
+        "supplier_b"
+       ],
+       "facility_lender": "lender_2",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-c",
+      "buyer": "integrator",
+      "seller": "supplier_c",
+      "seller_payout_key_owner": "supplier_c",
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "maximum": 180000,
+      "held": 180000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "5n7YWeynT7waMBF4FCALBsBdTJnPUWEqN3PhXb3a58et",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 183600,
+       "sellers": [
+        "supplier_c",
+        "supplier_d"
+       ],
+       "facility_lender": "lender_3",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-d",
+      "buyer": "integrator",
+      "seller": "supplier_d",
+      "seller_payout_key_owner": "supplier_d",
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "maximum": 120000,
+      "held": 120000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "5n7YWeynT7waMBF4FCALBsBdTJnPUWEqN3PhXb3a58et",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 183600,
+       "sellers": [
+        "supplier_c",
+        "supplier_d"
+       ],
+       "facility_lender": "lender_3",
+       "expires_day": 60
+      }
+     }
+    ]
+   },
+   "structure_closing": {
+    "principals": [
+     {
+      "name": "customer",
+      "label": "the customer",
+      "principal": "CQ7Ty9RAUEV9nvkGXiPG5qXjw6QjXMSmjKrppmFqJ1fv",
+      "owner": "9TrebetynnVZWoLS3BzZVPEgsrRGyTy6Fj7GuQY4ReRb",
+      "owner_generation": 1
+     },
+     {
+      "name": "prime",
+      "label": "the prime contractor",
+      "principal": "BRpmFqyXdgf8ptWiaXNbSPydd6gJAoCgZ4bVfonoeGfe",
+      "owner": "GC6ftgS1x6FktjrZ16Kx9wYhF76UcKKaqRbxQFL3Jec5",
+      "owner_generation": 1
+     },
+     {
+      "name": "integrator",
+      "label": "the integrator",
+      "principal": "2BVxX5xHGnDh1ByFpccDUbxdGTbo5A3o7tmUuCACgAX9",
+      "owner": "9LbZUYMRAgoCg6Qes5ELuiCEUWi18nAXAurfKXYd3itd",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_a",
+      "label": "supplier A",
+      "principal": "D39ncs2T3Jk4kHGmHcDHVXC5RAwrgWjwWj6ZT2EgqVF3",
+      "owner": "4So8kA2BCfQD4zhvfYVqhWiyrXBgRPNRuoicJdh9G36c",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_b",
+      "label": "supplier B",
+      "principal": "9PEJEetEEhMirKZKzJxQ4pyqYMtfjvugqjUB9i7zuPXc",
+      "owner": "2t2uAzmxvzM5caJZUeUd4Qg4Qcu39x978yoUzyher8fQ",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_c",
+      "label": "supplier C",
+      "principal": "AfPC76LBLvorcvD9SwfWwoyyJAioLETYS95vAsD9Z6Xy",
+      "owner": "GREN2fzMuD8toUSXpx6sxBdhir2mLxxhMQdzxxKmbw4K",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_d",
+      "label": "supplier D",
+      "principal": "DKfppooKxuy9XHcaq2jaMKMoufDKSviWSqpSQHPDGXrS",
+      "owner": "3QQQK9EU5mvv4XsKLbjP9y4bBsZ2eWjmBYw36MMAmCsH",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_1",
+      "label": "lender 1",
+      "principal": "7NUEFyvAsL7nNrCbt7xxbqoCrgcZeyrXG6ZNdaQLDSue",
+      "owner": "5MXbPi5QPs6qCS3cWTBGNTVSFU5BCPKiTnyPr7iZzXd4",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_2",
+      "label": "lender 2",
+      "principal": "4oHTcxnP2N3nq9G2keptWwNLTBRoZmt6caj9ByCTExpA",
+      "owner": "Di9iFsUYDe4Nj4Fgn1MLV3YJYMS4c9RuJTpQAMLPKMBM",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_3",
+      "label": "lender 3",
+      "principal": "38hM1QCPKD4ZWqNrsHEHjN1sGpYZ6gfHnXLmkXd4R8JS",
+      "owner": "GsJ2Z2KGBT4v7DR6CY3xsFT2qDWmb441mir4HMzuJ9wF",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_1",
+      "label": "credit issuer 1",
+      "principal": "9B2DKnK87RLcEforDHGQTqPhf4uzfSSdQudiTxR1rJKV",
+      "owner": "DCLeVsUWC6b68dUoPgewFCEHD3quwRCgPBp8V4XLDCjc",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_2",
+      "label": "credit issuer 2",
+      "principal": "AgEiYeuvRgSrd9XwLK6uXvfmWdXFfSDhtFNUgpgbSVDV",
+      "owner": "DgmxzQX61DxkAMkAubrgHVJb637fYYTdh7ouVqZGnJrp",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_3",
+      "label": "credit issuer 3",
+      "principal": "9i8amasw2CTZLKw5GH8FkZ4QMTNvMJQRDjtNwCiYJXZu",
+      "owner": "7rpDt11nvidzpRJRz8UiCndE4z58YqdktV5KYYpTMQ2P",
+      "owner_generation": 1
+     },
+     {
+      "name": "protocol",
+      "label": "the protocol",
+      "principal": "9irJN8zJR6Q7TtCUsDDPMRwEiqgJ6wSJZYxpsJgBLrA3",
+      "owner": "Ce6R5jCf97nqhG7G5QRJdzQknPGyBEVYLXwVeGTb1Brp",
+      "owner_generation": 1
+     }
+    ],
+    "permissions": [],
+    "facilities": [
+     {
+      "level": 1,
+      "lender": "lender_1",
+      "issuer": "issuer_1",
+      "limit": 1000000,
+      "reserved": 0,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 2,
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "limit": 750000,
+      "reserved": 0,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 3,
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "limit": 300000,
+      "reserved": 0,
+      "lent": 0,
+      "annual_rate_bps": 800
+     }
+    ],
+    "credit_lines": [
+     {
+      "level": 1,
+      "buyer": "customer",
+      "issuer": "issuer_1",
+      "limit": 1020000,
+      "reserved": 0,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 1020000,
+       "held": 0,
+       "consumed": 1004931
+      }
+     },
+     {
+      "level": 2,
+      "buyer": "prime",
+      "issuer": "issuer_2",
+      "limit": 765000,
+      "reserved": 0,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 765000,
+       "held": 0,
+       "consumed": 752465
+      }
+     },
+     {
+      "level": 3,
+      "buyer": "integrator",
+      "issuer": "issuer_3",
+      "limit": 306000,
+      "reserved": 0,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 306000,
+       "held": 0,
+       "consumed": 300985
+      }
+     }
+    ],
+    "orders": []
+   },
+   "closed_orders": [
+    {
+     "label": "day 20: the integrator's owner repays credit issuer 3 for 'part-c' with 10 days of interest; the order's records close",
+     "tab": "7szJfjyq9TAe8U2nB6Lkz8eQrPdqjKAfZNEC2cMHDduV",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 20: the integrator's owner repays credit issuer 3 for 'part-d' with 10 days of interest; the order's records close",
+     "tab": "8kU4AhP1W9xmWAbX3LX2qrBheTLaMzoab6kJkwB974iy",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime contractor's owner repays credit issuer 2 for 'part-a' with 10 days of interest; the order's records close",
+     "tab": "ChBX2scu62Nbx9NstVKYdTL7Tt8phYQ857AirjK8TFSZ",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime contractor's owner repays credit issuer 2 for 'part-b' with 10 days of interest; the order's records close",
+     "tab": "FntH4HTXZM31od7FYCvDvKz1mT9a18vQDJggqu4sQMkZ",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime contractor's owner repays credit issuer 2 for 'subsystem' with 10 days of interest; the order's records close",
+     "tab": "CAqgXzTWvPyDpZ4Kzh2eTVCM79E5eLkzZEtwSo6z7wh7",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 45: the customer's owner repays credit issuer 1 for 'outcome' with 15 days of interest; the order's records close",
+     "tab": "6xGLqxkqZrZSBEsXKMG3AXobVJ251CTPkciUKQinnHPv",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    }
+   ]
+  },
+  "recursive-enterprise-stress": {
+   "reconciliation": {
+    "opening": {
+     "customer": {
+      "owner": 1030000,
+      "custody": 0
+     },
+     "prime": {
+      "owner": 0,
+      "custody": 0
+     },
+     "integrator": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_a": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_b": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_c": {
+      "owner": 0,
+      "custody": 0
+     },
+     "supplier_d": {
+      "owner": 0,
+      "custody": 0
+     },
+     "lender_1": {
+      "owner": 0,
+      "custody": 1000000
+     },
+     "lender_2": {
+      "owner": 0,
+      "custody": 800000
+     },
+     "lender_3": {
+      "owner": 0,
+      "custody": 300000
+     },
+     "issuer_1": {
+      "owner": 0,
+      "custody": 0
+     },
+     "issuer_2": {
+      "owner": 0,
+      "custody": 0
+     },
+     "issuer_3": {
+      "owner": 0,
+      "custody": 0
+     },
+     "protocol": {
+      "owner": 0,
+      "custody": 0
+     },
+     "mint_reserve": {
+      "owner": 16870000,
+      "custody": 0
+     }
+    },
+    "closing": {
+     "customer": {
+      "owner": 175809,
+      "custody": 0
+     },
+     "prime": {
+      "owner": 226960,
+      "custody": 0
+     },
+     "integrator": {
+      "owner": 89409,
+      "custody": 0
+     },
+     "supplier_a": {
+      "owner": 200000,
+      "custody": 0
+     },
+     "supplier_b": {
+      "owner": 151000,
+      "custody": 0
+     },
+     "supplier_c": {
+      "owner": 180000,
+      "custody": 0
+     },
+     "supplier_d": {
+      "owner": 0,
+      "custody": 0
+     },
+     "lender_1": {
+      "owner": 1002515,
+      "custody": 0
+     },
+     "lender_2": {
+      "owner": 801225,
+      "custody": 0
+     },
+     "lender_3": {
+      "owner": 300355,
+      "custody": 0
+     },
+     "issuer_1": {
+      "owner": 978,
+      "custody": 0
+     },
+     "issuer_2": {
+      "owner": 477,
+      "custody": 0
+     },
+     "issuer_3": {
+      "owner": 138,
+      "custody": 0
+     },
+     "protocol": {
+      "owner": 0,
+      "custody": 1134
+     },
+     "mint_reserve": {
+      "owner": 16870000,
+      "custody": 0
+     }
+    },
+    "change": {
+     "customer": -854191,
+     "prime": 226960,
+     "integrator": 89409,
+     "supplier_a": 200000,
+     "supplier_b": 151000,
+     "supplier_c": 180000,
+     "supplier_d": 0,
+     "lender_1": 2515,
+     "lender_2": 1225,
+     "lender_3": 355,
+     "issuer_1": 978,
+     "issuer_2": 477,
+     "issuer_3": 138,
+     "protocol": 1134
+    },
+    "expected": {
+     "customer": -854191,
+     "prime": 226960,
+     "integrator": 89409,
+     "supplier_a": 200000,
+     "supplier_b": 151000,
+     "supplier_c": 180000,
+     "supplier_d": 0,
+     "lender_1": 2515,
+     "lender_2": 1225,
+     "lender_3": 355,
+     "issuer_1": 978,
+     "issuer_2": 477,
+     "issuer_3": 138,
+     "protocol": 1134
+    },
+    "buyer_interest": {
+     "outcome": 4191,
+     "part-a": 657,
+     "part-b": 493,
+     "subsystem": 887,
+     "part-c": 591,
+     "part-d": 0,
+     "spare-part": 3
+    },
+    "funding_interest": {
+     "lender_1": 2794,
+     "lender_2": 1361,
+     "lender_3": 394
+    },
+    "delivered": {
+     "outcome": 850000,
+     "part-a": 200000,
+     "part-b": 150000,
+     "spare-part": 1000,
+     "subsystem": 270000,
+     "part-c": 180000,
+     "part-d": 0
+    }
+   },
+   "moves": [
+    {
+     "case": 122,
+     "name": "day 10 ACCEPTED: an outside key collects supplier C's 180,000 straight from lender 3's wallet",
+     "amount": 180000,
+     "source": "lender_3",
+     "source_kind": "wallet",
+     "destination": "supplier_c",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 138,
+     "name": "day 20 ACCEPTED: lender 2's owner withdraws exactly its free 49,000",
+     "amount": 49000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "lender_2",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 139,
+     "name": "day 20 ACCEPTED: an outside key collects supplier A's 200,000 straight from lender 2's wallet; the agent that placed the order is revoked",
+     "amount": 200000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "supplier_a",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 141,
+     "name": "day 20 ACCEPTED: an outside key collects supplier B's 150,000 from lender 2's wallet",
+     "amount": 150000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "supplier_b",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 143,
+     "name": "day 20 ACCEPTED: an outside key collects supplier B's 1,000 from lender 2's wallet",
+     "amount": 1000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "supplier_b",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 144,
+     "name": "day 20 ACCEPTED: an outside key collects the integrator's 270,000 from lender 2's wallet",
+     "amount": 270000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "integrator",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 148,
+     "name": "day 20 ACCEPTED: lender 2's owner withdraws the released 130,000 the same day",
+     "amount": 130000,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "lender_2",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 149,
+     "name": "day 20: the integrator's owner repays credit issuer 3 for 'part-c' with 10 days of interest; the order's records close",
+     "amount": 180532,
+     "source": "integrator",
+     "source_kind": "owner",
+     "destination": "issuer_3",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 149,
+     "name": "day 20: the integrator's owner repays credit issuer 3 for 'part-c' with 10 days of interest; the order's records close",
+     "amount": 59,
+     "source": "integrator",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 150,
+     "name": "day 20: credit issuer 3's owner moves the 180,532 its buyer repaid out of its custody",
+     "amount": 180532,
+     "source": "issuer_3",
+     "source_kind": "custody",
+     "destination": "issuer_3",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 151,
+     "name": "day 20: credit issuer 3 repays lender 3 180,000 plus 394 interest for 10 days",
+     "amount": 180355,
+     "source": "issuer_3",
+     "source_kind": "owner",
+     "destination": "lender_3",
+     "destination_kind": "wallet"
+    },
+    {
+     "case": 151,
+     "name": "day 20: credit issuer 3 repays lender 3 180,000 plus 394 interest for 10 days",
+     "amount": 39,
+     "source": "issuer_3",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 152,
+     "name": "day 20: lender 3's owner withdraws everything that is free, 180,355",
+     "amount": 180355,
+     "source": "lender_3",
+     "source_kind": "wallet",
+     "destination": "lender_3",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 159,
+     "name": "day 30 ACCEPTED: an outside key collects the prime's 850,000 straight from lender 1's wallet",
+     "amount": 850000,
+     "source": "lender_1",
+     "source_kind": "wallet",
+     "destination": "prime",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 160,
+     "name": "limit shown, ACCEPTED: the prime's owner sends 100,000 of the 850,000 it just collected to an unrelated account while it owes credit issuer 2 621,000 plus interest; no program holds a coordinator's receipts for its creditors",
+     "amount": 100000,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "unrelated_account",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 161,
+     "name": "the unrelated account sends the 100,000 back to the prime",
+     "amount": 100000,
+     "source": "unrelated_account",
+     "source_kind": "owner",
+     "destination": "prime",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 162,
+     "name": "day 30 ACCEPTED: lender 1's owner withdraws the released 150,000 the same day",
+     "amount": 150000,
+     "source": "lender_1",
+     "source_kind": "wallet",
+     "destination": "lender_1",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 163,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'part-a' with 10 days of interest; the order's records close",
+     "amount": 200592,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 163,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'part-a' with 10 days of interest; the order's records close",
+     "amount": 65,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 164,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'part-b' with 10 days of interest; the order's records close",
+     "amount": 150444,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 164,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'part-b' with 10 days of interest; the order's records close",
+     "amount": 49,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 165,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'spare-part' with 10 days of interest; the order's records close",
+     "amount": 1003,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 166,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'subsystem' with 10 days of interest; the order's records close",
+     "amount": 270799,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "issuer_2",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 166,
+     "name": "day 30: the prime's owner repays credit issuer 2 for 'subsystem' with 10 days of interest; the order's records close",
+     "amount": 88,
+     "source": "prime",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 167,
+     "name": "day 30: credit issuer 2's owner moves the 622,838 its buyer repaid out of its custody",
+     "amount": 622838,
+     "source": "issuer_2",
+     "source_kind": "custody",
+     "destination": "issuer_2",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 168,
+     "name": "day 30: credit issuer 2 repays lender 2 621,000 plus 1,361 interest for 10 days",
+     "amount": 622225,
+     "source": "issuer_2",
+     "source_kind": "owner",
+     "destination": "lender_2",
+     "destination_kind": "wallet"
+    },
+    {
+     "case": 168,
+     "name": "day 30: credit issuer 2 repays lender 2 621,000 plus 1,361 interest for 10 days",
+     "amount": 136,
+     "source": "issuer_2",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 169,
+     "name": "day 30: lender 2's owner withdraws everything that is free, 622,225",
+     "amount": 622225,
+     "source": "lender_2",
+     "source_kind": "wallet",
+     "destination": "lender_2",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 170,
+     "name": "day 45: the customer's owner repays credit issuer 1 850,000 with 15 days of interest",
+     "amount": 853772,
+     "source": "customer",
+     "source_kind": "owner",
+     "destination": "issuer_1",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 170,
+     "name": "day 45: the customer's owner repays credit issuer 1 850,000 with 15 days of interest",
+     "amount": 419,
+     "source": "customer",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 172,
+     "name": "day 45: credit issuer 1's owner moves the 853,772 its buyer repaid out of its custody",
+     "amount": 853772,
+     "source": "issuer_1",
+     "source_kind": "custody",
+     "destination": "issuer_1",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 173,
+     "name": "day 45: credit issuer 1 repays lender 1 850,000 plus 2,794 interest for 15 days",
+     "amount": 852515,
+     "source": "issuer_1",
+     "source_kind": "owner",
+     "destination": "lender_1",
+     "destination_kind": "wallet"
+    },
+    {
+     "case": 173,
+     "name": "day 45: credit issuer 1 repays lender 1 850,000 plus 2,794 interest for 15 days",
+     "amount": 279,
+     "source": "issuer_1",
+     "source_kind": "owner",
+     "destination": "protocol",
+     "destination_kind": "custody"
+    },
+    {
+     "case": 174,
+     "name": "day 45: lender 1's owner withdraws everything that is free, 852,515",
+     "amount": 852515,
+     "source": "lender_1",
+     "source_kind": "wallet",
+     "destination": "lender_1",
+     "destination_kind": "owner"
+    },
+    {
+     "case": 176,
+     "name": "day 61 ACCEPTED: lender 3's owner withdraws the 120,000 that was held for supplier D",
+     "amount": 120000,
+     "source": "lender_3",
+     "source_kind": "wallet",
+     "destination": "lender_3",
+     "destination_kind": "owner"
+    }
+   ],
+   "timeline": [
+    {
+     "moment": "opening: after setup, before any order",
+     "day": 0,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 1000000,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 800000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 300000,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 0
+      }
+     }
+    },
+    {
+     "moment": "day 0: all six orders accepted",
+     "day": 0,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 50000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 300000,
+       "payable": 0,
+       "promised": 300000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 300000
+      }
+     }
+    },
+    {
+     "moment": "day 5: the integrator replaces its agent's key",
+     "day": 5,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 50000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 300000,
+       "payable": 0,
+       "promised": 300000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 300000
+      }
+     }
+    },
+    {
+     "moment": "day 10: supplier C delivers; supplier D delivers nothing",
+     "day": 10,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 300000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 50000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 300000,
+       "accounted": 300000,
+       "unused": 300000,
+       "payable": 0,
+       "promised": 300000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 300000
+      }
+     }
+    },
+    {
+     "moment": "day 10: supplier C paid; supplier D's 120,000 still held",
+     "day": 10,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 50000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 180000
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 180000,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 15: the prime revokes its agent and enrolls a second one",
+     "day": 15,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 750000,
+       "payable": 0,
+       "promised": 750000,
+       "free": 50000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 180000
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 750000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 180000,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 20: the integrator delivers 270,000 of 400,000; suppliers A and B deliver",
+     "day": 20,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 0,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 0,
+       "custody": 800000
+      },
+      "lender_3": {
+       "owner": 0,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 0,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 0
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 800000,
+       "accounted": 800000,
+       "unused": 751000,
+       "payable": 0,
+       "promised": 751000,
+       "free": 49000,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 180000
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 751000
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 180000,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 20: level 3 settled except supplier D's order; level 2 delivered",
+     "day": 20,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 89409,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 151000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 179000,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 180355,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 138,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 98
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 621000
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 621000,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 30: the inspector reports 850,000 of 1,000,000 delivered to the customer; level 2 settles",
+     "day": 30,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 0,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 89409,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 151000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 0,
+       "custody": 1000000
+      },
+      "lender_2": {
+       "owner": 179000,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 180355,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 138,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 98
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 1000000,
+       "accounted": 1000000,
+       "unused": 1000000,
+       "payable": 0,
+       "promised": 1000000,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 621000
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 1000000
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 621000,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 30: level 2 settled; the customer owes 850,000",
+     "day": 30,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 226960,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 89409,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 151000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 150000,
+       "custody": 0
+      },
+      "lender_2": {
+       "owner": 801225,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 180355,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 477,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 138,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 436
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 850000
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 850000,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 45: the customer pays; level 1 settles",
+     "day": 45,
+     "balances": {
+      "customer": {
+       "owner": 1030000,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 226960,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 89409,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 151000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 150000,
+       "custody": 0
+      },
+      "lender_2": {
+       "owner": 801225,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 180355,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 0,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 477,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 138,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 436
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 850000
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 850000,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "day 61: supplier D's order expired on day 60",
+     "day": 61,
+     "balances": {
+      "customer": {
+       "owner": 175809,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 226960,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 89409,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 151000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 1002515,
+       "custody": 0
+      },
+      "lender_2": {
+       "owner": 801225,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 180355,
+       "custody": 120000
+      },
+      "issuer_1": {
+       "owner": 978,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 477,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 138,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 1134
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 120000,
+       "accounted": 120000,
+       "unused": 120000,
+       "payable": 0,
+       "promised": 120000,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 120000
+      }
+     }
+    },
+    {
+     "moment": "closing: every order closed, every wallet withdrawn",
+     "day": 61,
+     "balances": {
+      "customer": {
+       "owner": 175809,
+       "custody": 0
+      },
+      "prime": {
+       "owner": 226960,
+       "custody": 0
+      },
+      "integrator": {
+       "owner": 89409,
+       "custody": 0
+      },
+      "supplier_a": {
+       "owner": 200000,
+       "custody": 0
+      },
+      "supplier_b": {
+       "owner": 151000,
+       "custody": 0
+      },
+      "supplier_c": {
+       "owner": 180000,
+       "custody": 0
+      },
+      "supplier_d": {
+       "owner": 0,
+       "custody": 0
+      },
+      "lender_1": {
+       "owner": 1002515,
+       "custody": 0
+      },
+      "lender_2": {
+       "owner": 801225,
+       "custody": 0
+      },
+      "lender_3": {
+       "owner": 300355,
+       "custody": 0
+      },
+      "issuer_1": {
+       "owner": 978,
+       "custody": 0
+      },
+      "issuer_2": {
+       "owner": 477,
+       "custody": 0
+      },
+      "issuer_3": {
+       "owner": 138,
+       "custody": 0
+      },
+      "protocol": {
+       "owner": 0,
+       "custody": 1134
+      },
+      "mint_reserve": {
+       "owner": 16870000,
+       "custody": 0
+      }
+     },
+     "lenders": {
+      "lender_1": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_2": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      },
+      "lender_3": {
+       "tokens": 0,
+       "accounted": 0,
+       "unused": 0,
+       "payable": 0,
+       "promised": 0,
+       "free": 0,
+       "lent_to_issuer": 0
+      }
+     },
+     "debts": {
+      "customer": {
+       "owed_to": "issuer_1",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "prime": {
+       "owed_to": "issuer_2",
+       "principal": 0,
+       "held_for_orders": 0
+      },
+      "integrator": {
+       "owed_to": "issuer_3",
+       "principal": 0,
+       "held_for_orders": 0
+      }
+     }
+    }
+   ],
+   "structure_day0": {
+    "principals": [
+     {
+      "name": "customer",
+      "label": "the customer",
+      "principal": "CQ7Ty9RAUEV9nvkGXiPG5qXjw6QjXMSmjKrppmFqJ1fv",
+      "owner": "9TrebetynnVZWoLS3BzZVPEgsrRGyTy6Fj7GuQY4ReRb",
+      "owner_generation": 1
+     },
+     {
+      "name": "prime",
+      "label": "the prime contractor",
+      "principal": "BRpmFqyXdgf8ptWiaXNbSPydd6gJAoCgZ4bVfonoeGfe",
+      "owner": "GC6ftgS1x6FktjrZ16Kx9wYhF76UcKKaqRbxQFL3Jec5",
+      "owner_generation": 1
+     },
+     {
+      "name": "integrator",
+      "label": "the integrator",
+      "principal": "2BVxX5xHGnDh1ByFpccDUbxdGTbo5A3o7tmUuCACgAX9",
+      "owner": "9LbZUYMRAgoCg6Qes5ELuiCEUWi18nAXAurfKXYd3itd",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_a",
+      "label": "supplier A",
+      "principal": "D39ncs2T3Jk4kHGmHcDHVXC5RAwrgWjwWj6ZT2EgqVF3",
+      "owner": "4So8kA2BCfQD4zhvfYVqhWiyrXBgRPNRuoicJdh9G36c",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_b",
+      "label": "supplier B",
+      "principal": "9PEJEetEEhMirKZKzJxQ4pyqYMtfjvugqjUB9i7zuPXc",
+      "owner": "2t2uAzmxvzM5caJZUeUd4Qg4Qcu39x978yoUzyher8fQ",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_c",
+      "label": "supplier C",
+      "principal": "AfPC76LBLvorcvD9SwfWwoyyJAioLETYS95vAsD9Z6Xy",
+      "owner": "GREN2fzMuD8toUSXpx6sxBdhir2mLxxhMQdzxxKmbw4K",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_d",
+      "label": "supplier D",
+      "principal": "DKfppooKxuy9XHcaq2jaMKMoufDKSviWSqpSQHPDGXrS",
+      "owner": "3QQQK9EU5mvv4XsKLbjP9y4bBsZ2eWjmBYw36MMAmCsH",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_1",
+      "label": "lender 1",
+      "principal": "7NUEFyvAsL7nNrCbt7xxbqoCrgcZeyrXG6ZNdaQLDSue",
+      "owner": "5MXbPi5QPs6qCS3cWTBGNTVSFU5BCPKiTnyPr7iZzXd4",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_2",
+      "label": "lender 2",
+      "principal": "4oHTcxnP2N3nq9G2keptWwNLTBRoZmt6caj9ByCTExpA",
+      "owner": "Di9iFsUYDe4Nj4Fgn1MLV3YJYMS4c9RuJTpQAMLPKMBM",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_3",
+      "label": "lender 3",
+      "principal": "38hM1QCPKD4ZWqNrsHEHjN1sGpYZ6gfHnXLmkXd4R8JS",
+      "owner": "GsJ2Z2KGBT4v7DR6CY3xsFT2qDWmb441mir4HMzuJ9wF",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_1",
+      "label": "credit issuer 1",
+      "principal": "9B2DKnK87RLcEforDHGQTqPhf4uzfSSdQudiTxR1rJKV",
+      "owner": "DCLeVsUWC6b68dUoPgewFCEHD3quwRCgPBp8V4XLDCjc",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_2",
+      "label": "credit issuer 2",
+      "principal": "AgEiYeuvRgSrd9XwLK6uXvfmWdXFfSDhtFNUgpgbSVDV",
+      "owner": "DgmxzQX61DxkAMkAubrgHVJb637fYYTdh7ouVqZGnJrp",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_3",
+      "label": "credit issuer 3",
+      "principal": "9i8amasw2CTZLKw5GH8FkZ4QMTNvMJQRDjtNwCiYJXZu",
+      "owner": "7rpDt11nvidzpRJRz8UiCndE4z58YqdktV5KYYpTMQ2P",
+      "owner_generation": 1
+     },
+     {
+      "name": "protocol",
+      "label": "the protocol",
+      "principal": "9irJN8zJR6Q7TtCUsDDPMRwEiqgJ6wSJZYxpsJgBLrA3",
+      "owner": "Ce6R5jCf97nqhG7G5QRJdzQknPGyBEVYLXwVeGTb1Brp",
+      "owner_generation": 1
+     }
+    ],
+    "permissions": [],
+    "facilities": [
+     {
+      "level": 1,
+      "lender": "lender_1",
+      "issuer": "issuer_1",
+      "limit": 1000000,
+      "reserved": 1000000,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 2,
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "limit": 800000,
+      "reserved": 750000,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 3,
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "limit": 305000,
+      "reserved": 300000,
+      "lent": 0,
+      "annual_rate_bps": 800
+     }
+    ],
+    "credit_lines": [
+     {
+      "level": 1,
+      "buyer": "customer",
+      "issuer": "issuer_1",
+      "limit": 1020000,
+      "reserved": 1000000,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 1020000,
+       "held": 1020000,
+       "consumed": 0
+      }
+     },
+     {
+      "level": 2,
+      "buyer": "prime",
+      "issuer": "issuer_2",
+      "limit": 816000,
+      "reserved": 750000,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 765000,
+       "held": 765000,
+       "consumed": 0
+      }
+     },
+     {
+      "level": 3,
+      "buyer": "integrator",
+      "issuer": "issuer_3",
+      "limit": 311100,
+      "reserved": 300000,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 311100,
+       "held": 306000,
+       "consumed": 0
+      }
+     }
+    ],
+    "orders": [
+     {
+      "order": "outcome",
+      "buyer": "customer",
+      "seller": "prime",
+      "seller_payout_key_owner": "prime",
+      "lender": "lender_1",
+      "issuer": "issuer_1",
+      "maximum": 1000000,
+      "held": 1000000,
+      "expires_day": 35,
+      "evidence_order": true,
+      "agent_key": "6ZySCUmY6AVtwNwXSroAdcUAPCsbsoRYz8RQSvcusZQL",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 1020000,
+       "sellers": [
+        "prime"
+       ],
+       "facility_lender": "lender_1",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-a",
+      "buyer": "prime",
+      "seller": "supplier_a",
+      "seller_payout_key_owner": "supplier_a",
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "maximum": 200000,
+      "held": 200000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "9dwhaeJo2MCctECdZcrrpdUnnnsxPdaTkRVk35R9fhB4",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 408000,
+       "sellers": [
+        "integrator",
+        "supplier_a",
+        "supplier_b"
+       ],
+       "facility_lender": "lender_2",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-b",
+      "buyer": "prime",
+      "seller": "supplier_b",
+      "seller_payout_key_owner": "supplier_b",
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "maximum": 150000,
+      "held": 150000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "9dwhaeJo2MCctECdZcrrpdUnnnsxPdaTkRVk35R9fhB4",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 408000,
+       "sellers": [
+        "integrator",
+        "supplier_a",
+        "supplier_b"
+       ],
+       "facility_lender": "lender_2",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "subsystem",
+      "buyer": "prime",
+      "seller": "integrator",
+      "seller_payout_key_owner": "integrator",
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "maximum": 400000,
+      "held": 400000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "9dwhaeJo2MCctECdZcrrpdUnnnsxPdaTkRVk35R9fhB4",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 408000,
+       "sellers": [
+        "integrator",
+        "supplier_a",
+        "supplier_b"
+       ],
+       "facility_lender": "lender_2",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-c",
+      "buyer": "integrator",
+      "seller": "supplier_c",
+      "seller_payout_key_owner": "supplier_c",
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "maximum": 180000,
+      "held": 180000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "5n7YWeynT7waMBF4FCALBsBdTJnPUWEqN3PhXb3a58et",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 183600,
+       "sellers": [
+        "supplier_c",
+        "supplier_d"
+       ],
+       "facility_lender": "lender_3",
+       "expires_day": 60
+      }
+     },
+     {
+      "order": "part-d",
+      "buyer": "integrator",
+      "seller": "supplier_d",
+      "seller_payout_key_owner": "supplier_d",
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "maximum": 120000,
+      "held": 120000,
+      "expires_day": 60,
+      "evidence_order": false,
+      "agent_key": "5n7YWeynT7waMBF4FCALBsBdTJnPUWEqN3PhXb3a58et",
+      "agent_active": true,
+      "permission": {
+       "per_order_limit": 183600,
+       "sellers": [
+        "supplier_c",
+        "supplier_d"
+       ],
+       "facility_lender": "lender_3",
+       "expires_day": 60
+      }
+     }
+    ]
+   },
+   "structure_closing": {
+    "principals": [
+     {
+      "name": "customer",
+      "label": "the customer",
+      "principal": "CQ7Ty9RAUEV9nvkGXiPG5qXjw6QjXMSmjKrppmFqJ1fv",
+      "owner": "9TrebetynnVZWoLS3BzZVPEgsrRGyTy6Fj7GuQY4ReRb",
+      "owner_generation": 1
+     },
+     {
+      "name": "prime",
+      "label": "the prime contractor",
+      "principal": "BRpmFqyXdgf8ptWiaXNbSPydd6gJAoCgZ4bVfonoeGfe",
+      "owner": "GC6ftgS1x6FktjrZ16Kx9wYhF76UcKKaqRbxQFL3Jec5",
+      "owner_generation": 1
+     },
+     {
+      "name": "integrator",
+      "label": "the integrator",
+      "principal": "2BVxX5xHGnDh1ByFpccDUbxdGTbo5A3o7tmUuCACgAX9",
+      "owner": "9LbZUYMRAgoCg6Qes5ELuiCEUWi18nAXAurfKXYd3itd",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_a",
+      "label": "supplier A",
+      "principal": "D39ncs2T3Jk4kHGmHcDHVXC5RAwrgWjwWj6ZT2EgqVF3",
+      "owner": "4So8kA2BCfQD4zhvfYVqhWiyrXBgRPNRuoicJdh9G36c",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_b",
+      "label": "supplier B",
+      "principal": "9PEJEetEEhMirKZKzJxQ4pyqYMtfjvugqjUB9i7zuPXc",
+      "owner": "2t2uAzmxvzM5caJZUeUd4Qg4Qcu39x978yoUzyher8fQ",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_c",
+      "label": "supplier C",
+      "principal": "AfPC76LBLvorcvD9SwfWwoyyJAioLETYS95vAsD9Z6Xy",
+      "owner": "GREN2fzMuD8toUSXpx6sxBdhir2mLxxhMQdzxxKmbw4K",
+      "owner_generation": 1
+     },
+     {
+      "name": "supplier_d",
+      "label": "supplier D",
+      "principal": "DKfppooKxuy9XHcaq2jaMKMoufDKSviWSqpSQHPDGXrS",
+      "owner": "3QQQK9EU5mvv4XsKLbjP9y4bBsZ2eWjmBYw36MMAmCsH",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_1",
+      "label": "lender 1",
+      "principal": "7NUEFyvAsL7nNrCbt7xxbqoCrgcZeyrXG6ZNdaQLDSue",
+      "owner": "5MXbPi5QPs6qCS3cWTBGNTVSFU5BCPKiTnyPr7iZzXd4",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_2",
+      "label": "lender 2",
+      "principal": "4oHTcxnP2N3nq9G2keptWwNLTBRoZmt6caj9ByCTExpA",
+      "owner": "Di9iFsUYDe4Nj4Fgn1MLV3YJYMS4c9RuJTpQAMLPKMBM",
+      "owner_generation": 1
+     },
+     {
+      "name": "lender_3",
+      "label": "lender 3",
+      "principal": "38hM1QCPKD4ZWqNrsHEHjN1sGpYZ6gfHnXLmkXd4R8JS",
+      "owner": "GsJ2Z2KGBT4v7DR6CY3xsFT2qDWmb441mir4HMzuJ9wF",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_1",
+      "label": "credit issuer 1",
+      "principal": "9B2DKnK87RLcEforDHGQTqPhf4uzfSSdQudiTxR1rJKV",
+      "owner": "DCLeVsUWC6b68dUoPgewFCEHD3quwRCgPBp8V4XLDCjc",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_2",
+      "label": "credit issuer 2",
+      "principal": "AgEiYeuvRgSrd9XwLK6uXvfmWdXFfSDhtFNUgpgbSVDV",
+      "owner": "DgmxzQX61DxkAMkAubrgHVJb637fYYTdh7ouVqZGnJrp",
+      "owner_generation": 1
+     },
+     {
+      "name": "issuer_3",
+      "label": "credit issuer 3",
+      "principal": "9i8amasw2CTZLKw5GH8FkZ4QMTNvMJQRDjtNwCiYJXZu",
+      "owner": "7rpDt11nvidzpRJRz8UiCndE4z58YqdktV5KYYpTMQ2P",
+      "owner_generation": 1
+     },
+     {
+      "name": "protocol",
+      "label": "the protocol",
+      "principal": "9irJN8zJR6Q7TtCUsDDPMRwEiqgJ6wSJZYxpsJgBLrA3",
+      "owner": "Ce6R5jCf97nqhG7G5QRJdzQknPGyBEVYLXwVeGTb1Brp",
+      "owner_generation": 1
+     }
+    ],
+    "permissions": [],
+    "facilities": [
+     {
+      "level": 1,
+      "lender": "lender_1",
+      "issuer": "issuer_1",
+      "limit": 1000000,
+      "reserved": 0,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 2,
+      "lender": "lender_2",
+      "issuer": "issuer_2",
+      "limit": 800000,
+      "reserved": 0,
+      "lent": 0,
+      "annual_rate_bps": 800
+     },
+     {
+      "level": 3,
+      "lender": "lender_3",
+      "issuer": "issuer_3",
+      "limit": 305000,
+      "reserved": 0,
+      "lent": 0,
+      "annual_rate_bps": 800
+     }
+    ],
+    "credit_lines": [
+     {
+      "level": 1,
+      "buyer": "customer",
+      "issuer": "issuer_1",
+      "limit": 1020000,
+      "reserved": 0,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 1020000,
+       "held": 0,
+       "consumed": 854191
+      }
+     },
+     {
+      "level": 2,
+      "buyer": "prime",
+      "issuer": "issuer_2",
+      "limit": 816000,
+      "reserved": 0,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 766020,
+       "held": 0,
+       "consumed": 623040
+      }
+     },
+     {
+      "level": 3,
+      "buyer": "integrator",
+      "issuer": "issuer_3",
+      "limit": 311100,
+      "reserved": 0,
+      "annual_rate_bps": 1200,
+      "budget": {
+       "ceiling": 311100,
+       "held": 0,
+       "consumed": 180591
+      }
+     }
+    ],
+    "orders": []
+   },
+   "closed_orders": [
+    {
+     "label": "day 20: the integrator's owner repays credit issuer 3 for 'part-c' with 10 days of interest; the order's records close",
+     "tab": "7szJfjyq9TAe8U2nB6Lkz8eQrPdqjKAfZNEC2cMHDduV",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime's owner repays credit issuer 2 for 'part-a' with 10 days of interest; the order's records close",
+     "tab": "ChBX2scu62Nbx9NstVKYdTL7Tt8phYQ857AirjK8TFSZ",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime's owner repays credit issuer 2 for 'part-b' with 10 days of interest; the order's records close",
+     "tab": "FntH4HTXZM31od7FYCvDvKz1mT9a18vQDJggqu4sQMkZ",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime's owner repays credit issuer 2 for 'spare-part' with 10 days of interest; the order's records close",
+     "tab": "7cxKnfKkhh2eqKYwaGdjDghv49axkDT51epBi2o4gatq",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 6
+    },
+    {
+     "label": "day 30: the prime's owner repays credit issuer 2 for 'subsystem' with 10 days of interest; the order's records close",
+     "tab": "CAqgXzTWvPyDpZ4Kzh2eTVCM79E5eLkzZEtwSo6z7wh7",
+     "fee_payer": "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+     "fee": 10000,
+     "deposits": {
+      "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9": 16891920
+     },
+     "appended": true,
+     "steps": 7
+    }
+   ]
+  }
+ }
+}

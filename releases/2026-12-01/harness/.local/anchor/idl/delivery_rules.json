@@ -1,0 +1,755 @@
+{
+  "address": "DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt",
+  "metadata": {
+    "name": "delivery_rules",
+    "version": "0.1.0",
+    "spec": "0.1.0"
+  },
+  "instructions": [
+    {
+      "name": "attest",
+      "docs": [
+        "One of the rule's signers reports the units delivered, once, before signing closes."
+      ],
+      "discriminator": [
+        83,
+        148,
+        120,
+        119,
+        144,
+        139,
+        117,
+        160
+      ],
+      "accounts": [
+        {
+          "name": "signer",
+          "signer": true
+        },
+        {
+          "name": "case",
+          "writable": true
+        },
+        {
+          "name": "rule",
+          "relations": [
+            "case"
+          ]
+        },
+        {
+          "name": "bill",
+          "relations": [
+            "case"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "units",
+          "type": {
+            "array": [
+              "u64",
+              8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "close_case",
+      "docs": [
+        "Anyone closes a case once its bill is finalized, or once the bill has",
+        "closed with its Tab; the rent returns to whoever opened it."
+      ],
+      "discriminator": [
+        188,
+        7,
+        71,
+        62,
+        186,
+        245,
+        29,
+        55
+      ],
+      "accounts": [
+        {
+          "name": "case",
+          "writable": true
+        },
+        {
+          "name": "opener",
+          "writable": true,
+          "relations": [
+            "case"
+          ]
+        },
+        {
+          "name": "bill",
+          "relations": [
+            "case"
+          ]
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "create_rule",
+      "docs": [
+        "Create a rule at the address of its contents. No instruction changes or closes it."
+      ],
+      "discriminator": [
+        225,
+        163,
+        1,
+        6,
+        230,
+        91,
+        203,
+        199
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "rule",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "terms",
+          "type": {
+            "defined": {
+              "name": "RuleTerms"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "decide",
+      "docs": [
+        "The rule's decider decides the units of a disputed case, once, after signing",
+        "closes (on the signers' complete reports) and before the decision closes."
+      ],
+      "discriminator": [
+        123,
+        125,
+        184,
+        125,
+        249,
+        43,
+        113,
+        15
+      ],
+      "accounts": [
+        {
+          "name": "decider",
+          "signer": true
+        },
+        {
+          "name": "case",
+          "writable": true
+        },
+        {
+          "name": "rule",
+          "relations": [
+            "case"
+          ]
+        },
+        {
+          "name": "bill",
+          "relations": [
+            "case"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "units",
+          "type": {
+            "array": [
+              "u64",
+              8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "object",
+      "docs": [
+        "One of the rule's objectors objects, any time before objections close. The first objection opens a dispute."
+      ],
+      "discriminator": [
+        35,
+        81,
+        255,
+        174,
+        61,
+        87,
+        151,
+        134
+      ],
+      "accounts": [
+        {
+          "name": "objector",
+          "signer": true
+        },
+        {
+          "name": "case",
+          "writable": true
+        },
+        {
+          "name": "rule",
+          "relations": [
+            "case"
+          ]
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "open_case",
+      "docs": [
+        "Open the case of a bill that names this rule. Anyone may open it and pays its rent.",
+        "The order's evidence deadline must fall at least MIN_SETTLE_SECONDS after the",
+        "rule's decision deadline, so the settled report can still reach ClaimsCore."
+      ],
+      "discriminator": [
+        249,
+        236,
+        95,
+        19,
+        245,
+        178,
+        92,
+        13
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "rule"
+        },
+        {
+          "name": "bill"
+        },
+        {
+          "name": "case",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  99,
+                  97,
+                  115,
+                  101
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "bill"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "return_excess_rent",
+      "docs": [
+        "Permissionless. Returns lamports above a rule's or a case's rent minimum",
+        "(from the Rent sysvar now) to the account that paid its rent: a rule's",
+        "recorded payer, a case's opener."
+      ],
+      "discriminator": [
+        248,
+        213,
+        132,
+        17,
+        128,
+        227,
+        185,
+        187
+      ],
+      "accounts": [
+        {
+          "name": "record",
+          "writable": true
+        },
+        {
+          "name": "deposit_payer",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "settle",
+      "docs": [
+        "Anyone reports the rule's outcome into ClaimsCore, once it is fixed: after",
+        "objections close with no objection, after a decision, or after the decision",
+        "closes undecided. The case record is logged and hashed into the report."
+      ],
+      "discriminator": [
+        175,
+        42,
+        185,
+        87,
+        144,
+        131,
+        102,
+        212
+      ],
+      "accounts": [
+        {
+          "name": "case",
+          "writable": true
+        },
+        {
+          "name": "rule",
+          "relations": [
+            "case"
+          ]
+        },
+        {
+          "name": "bill",
+          "writable": true,
+          "relations": [
+            "case"
+          ]
+        },
+        {
+          "name": "delivery_source",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  100,
+                  101,
+                  108,
+                  105,
+                  118,
+                  101,
+                  114,
+                  121,
+                  45,
+                  115,
+                  111,
+                  117,
+                  114,
+                  99,
+                  101
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "rule"
+              }
+            ]
+          }
+        },
+        {
+          "name": "delivery_rules",
+          "address": "DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt"
+        },
+        {
+          "name": "claims_core",
+          "address": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+        },
+        {
+          "name": "tab",
+          "writable": true
+        },
+        {
+          "name": "rule_program_data"
+        },
+        {
+          "name": "core_program_data"
+        },
+        {
+          "name": "core_event_authority"
+        }
+      ],
+      "args": []
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Case",
+      "discriminator": [
+        24,
+        222,
+        147,
+        26,
+        60,
+        162,
+        154,
+        176
+      ]
+    },
+    {
+      "name": "Rule",
+      "discriminator": [
+        82,
+        10,
+        53,
+        40,
+        250,
+        61,
+        143,
+        130
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "InvalidRule",
+      "msg": "A rule names 1 to 5 distinct signers, a threshold from 1 to their number, up to 5 distinct objectors with a decider and at least MIN_DECIDE_SECONDS to decide, and known silence outcomes"
+    },
+    {
+      "code": 6001,
+      "name": "NotABill",
+      "msg": "The account is not a ClaimsCore evidence bill"
+    },
+    {
+      "code": 6002,
+      "name": "RuleNotNamed",
+      "msg": "The bill does not name this rule's delivery-source address as its delivery signer"
+    },
+    {
+      "code": 6003,
+      "name": "BillClosed",
+      "msg": "The bill already holds its delivery report or is finalized"
+    },
+    {
+      "code": 6004,
+      "name": "RuleOutlastsOrder",
+      "msg": "The order's evidence deadline is less than MIN_SETTLE_SECONDS after the rule's decision deadline"
+    },
+    {
+      "code": 6005,
+      "name": "NotASigner",
+      "msg": "The key is not one of the rule's delivery signers"
+    },
+    {
+      "code": 6006,
+      "name": "AlreadyAttested",
+      "msg": "This signer has already attested on this case"
+    },
+    {
+      "code": 6007,
+      "name": "SigningClosed",
+      "msg": "The rule's signing window has closed"
+    },
+    {
+      "code": 6008,
+      "name": "UnitsOutsidePolicy",
+      "msg": "The units are outside what the order's policy admits"
+    },
+    {
+      "code": 6009,
+      "name": "NotAnObjector",
+      "msg": "The key is not one of the rule's objectors"
+    },
+    {
+      "code": 6010,
+      "name": "ObjectionsClosed",
+      "msg": "The rule's objection window has closed"
+    },
+    {
+      "code": 6011,
+      "name": "AlreadyObjected",
+      "msg": "This case already has an objection"
+    },
+    {
+      "code": 6012,
+      "name": "NotTheDecider",
+      "msg": "The key is not the rule's decider"
+    },
+    {
+      "code": 6013,
+      "name": "NoObjection",
+      "msg": "Nobody has objected on this case"
+    },
+    {
+      "code": 6014,
+      "name": "DecisionClosed",
+      "msg": "The rule's decision window has closed"
+    },
+    {
+      "code": 6015,
+      "name": "AlreadyDecided",
+      "msg": "The decider has already decided this case"
+    },
+    {
+      "code": 6016,
+      "name": "ObjectionsOpen",
+      "msg": "The objection window is still open"
+    },
+    {
+      "code": 6017,
+      "name": "DecisionOpen",
+      "msg": "The decider can still decide"
+    },
+    {
+      "code": 6018,
+      "name": "AlreadySettled",
+      "msg": "This case is settled"
+    },
+    {
+      "code": 6019,
+      "name": "BillNotFinal",
+      "msg": "The bill is not finalized"
+    },
+    {
+      "code": 6020,
+      "name": "SigningOpen",
+      "msg": "The decider decides after signing closes"
+    },
+    {
+      "code": 6021,
+      "name": "DepositPayer",
+      "msg": "Account is not the record's rent payer"
+    },
+    {
+      "code": 6022,
+      "name": "NoExcessRent",
+      "msg": "Record has no lamports above its rent minimum, or is not a rule or case of this program"
+    }
+  ],
+  "types": [
+    {
+      "name": "Case",
+      "docs": [
+        "One order's facts under its rule. The deadlines are fixed when it opens."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "bill",
+            "type": "pubkey"
+          },
+          {
+            "name": "rule",
+            "type": "pubkey"
+          },
+          {
+            "name": "opener",
+            "docs": [
+              "Paid the rent; receives it back when the case closes."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "signing_closes",
+            "type": "i64"
+          },
+          {
+            "name": "objections_close",
+            "type": "i64"
+          },
+          {
+            "name": "decision_closes",
+            "type": "i64"
+          },
+          {
+            "name": "attested",
+            "docs": [
+              "Bit i is set once signer i has attested `attestations[i]`."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "attestations",
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u64",
+                    8
+                  ]
+                },
+                5
+              ]
+            }
+          },
+          {
+            "name": "objector",
+            "type": {
+              "option": "pubkey"
+            }
+          },
+          {
+            "name": "decision",
+            "type": {
+              "option": {
+                "array": [
+                  "u64",
+                  8
+                ]
+              }
+            }
+          },
+          {
+            "name": "outcome",
+            "docs": [
+              "0 until settled; then SIGNERS, DECIDED or DECIDER_SILENT."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "group",
+            "docs": [
+              "The group whose units were reported (signer i = bit i); 0 when no group decided."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "units",
+            "docs": [
+              "The units reported to ClaimsCore."
+            ],
+            "type": {
+              "array": [
+                "u64",
+                8
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Rule",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RuleTerms"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "RuleTerms",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "signers",
+            "docs": [
+              "Delivery signers; slots past `signer_count` are zero. Signer i is bit i of a group."
+            ],
+            "type": {
+              "array": [
+                "pubkey",
+                5
+              ]
+            }
+          },
+          {
+            "name": "signer_count",
+            "type": "u8"
+          },
+          {
+            "name": "threshold",
+            "docs": [
+              "The size of a group. A group supports, per metric, the smallest amount",
+              "its members support; the highest-priced group is reported."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "signers_silent",
+            "docs": [
+              "NOTHING or PAID: what a silent signer supports when fewer than `threshold` attested."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "sign_seconds",
+            "docs": [
+              "Signing closes this long after the order's work deadline."
+            ],
+            "type": "u32"
+          },
+          {
+            "name": "objectors",
+            "docs": [
+              "Keys that may object; slots past `objector_count` are zero."
+            ],
+            "type": {
+              "array": [
+                "pubkey",
+                5
+              ]
+            }
+          },
+          {
+            "name": "objector_count",
+            "type": "u8"
+          },
+          {
+            "name": "object_seconds",
+            "docs": [
+              "Objections close this long after signing closes."
+            ],
+            "type": "u32"
+          },
+          {
+            "name": "decider",
+            "docs": [
+              "Decides an objection, after signing closes; required when there are objectors."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "decide_seconds",
+            "docs": [
+              "The decision closes this long after objections close; at least MIN_DECIDE_SECONDS with objectors."
+            ],
+            "type": "u32"
+          },
+          {
+            "name": "decider_silent",
+            "docs": [
+              "NOTHING or LAPSE: the outcome when an objection is not decided in time."
+            ],
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ]
+}
