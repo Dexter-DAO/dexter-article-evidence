@@ -1,0 +1,456 @@
+{
+  "address": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+  "metadata": {
+    "name": "pool_issuer",
+    "version": "0.1.0",
+    "spec": "0.1.0"
+  },
+  "instructions": [
+    {
+      "name": "initialize_financial_projection",
+      "discriminator": [
+        148,
+        103,
+        90,
+        121,
+        7,
+        153,
+        157,
+        173
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "book"
+        },
+        {
+          "name": "projection",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  105,
+                  110,
+                  97,
+                  110,
+                  99,
+                  105,
+                  97,
+                  108,
+                  45,
+                  112,
+                  114,
+                  111,
+                  106,
+                  101,
+                  99,
+                  116,
+                  105,
+                  111,
+                  110
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "book"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "project_financing_batch",
+      "docs": [
+        "One financial step's changes, from ClaimsCore (or anyone): accepted only if",
+        "they take each projection exactly to the book's current state."
+      ],
+      "discriminator": [
+        53,
+        235,
+        39,
+        182,
+        74,
+        147,
+        143,
+        76
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "origin",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "mint",
+          "type": "pubkey"
+        },
+        {
+          "name": "changes",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "BookChange"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "return_excess_rent",
+      "docs": [
+        "Permissionless. Returns lamports above a projection's rent minimum (from",
+        "the Rent sysvar now) to the payer recorded when it was created."
+      ],
+      "discriminator": [
+        248,
+        213,
+        132,
+        17,
+        128,
+        227,
+        185,
+        187
+      ],
+      "accounts": [
+        {
+          "name": "record",
+          "writable": true
+        },
+        {
+          "name": "deposit_payer",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "sync_financial_projection",
+      "docs": [
+        "Catch a projection up to its book by copying the book's state."
+      ],
+      "discriminator": [
+        192,
+        76,
+        122,
+        24,
+        72,
+        128,
+        24,
+        233
+      ],
+      "accounts": [
+        {
+          "name": "book",
+          "relations": [
+            "projection"
+          ]
+        },
+        {
+          "name": "projection",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  105,
+                  110,
+                  97,
+                  110,
+                  99,
+                  105,
+                  97,
+                  108,
+                  45,
+                  112,
+                  114,
+                  111,
+                  106,
+                  101,
+                  99,
+                  116,
+                  105,
+                  111,
+                  110
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "book"
+              }
+            ]
+          }
+        }
+      ],
+      "args": []
+    }
+  ],
+  "accounts": [
+    {
+      "name": "FinancialProjection",
+      "discriminator": [
+        226,
+        250,
+        217,
+        255,
+        17,
+        79,
+        200,
+        250
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6005,
+      "name": "WrongSource",
+      "msg": "Projection belongs to a different book, principal or asset"
+    },
+    {
+      "code": 6006,
+      "name": "StaleBook",
+      "msg": "Pool projection must catch up to the complete Core head"
+    },
+    {
+      "code": 6007,
+      "name": "WrongEffect",
+      "msg": "Core effect has the wrong identity, transition or head"
+    },
+    {
+      "code": 6008,
+      "name": "EffectOrder",
+      "msg": "Effect is skipped, replayed or has the wrong predecessor"
+    },
+    {
+      "code": 6010,
+      "name": "ProjectionAccounts",
+      "msg": "Projection accounts must be the exact ordered book and projection pairs of the step"
+    },
+    {
+      "code": 6011,
+      "name": "DepositPayer",
+      "msg": "Account is not the record's rent payer"
+    },
+    {
+      "code": 6012,
+      "name": "NoExcessRent",
+      "msg": "Record has no lamports above its rent minimum, or is not a Pool projection"
+    }
+  ],
+  "types": [
+    {
+      "name": "BookChange",
+      "docs": [
+        "One change to one position of one principal's book."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "field",
+            "type": "u8"
+          },
+          {
+            "name": "increase",
+            "type": "bool"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FinancialPositions",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "unused_supplier",
+            "type": "u64"
+          },
+          {
+            "name": "unpaid_supplier",
+            "type": "u64"
+          },
+          {
+            "name": "customer_principal",
+            "type": "u64"
+          },
+          {
+            "name": "owned_principal",
+            "type": "u64"
+          },
+          {
+            "name": "funding_reserved",
+            "type": "u64"
+          },
+          {
+            "name": "facility_assets",
+            "type": "u64"
+          },
+          {
+            "name": "facility_debt",
+            "type": "u64"
+          },
+          {
+            "name": "interest_owed",
+            "type": "u64"
+          },
+          {
+            "name": "interest_owned",
+            "type": "u64"
+          },
+          {
+            "name": "cash_received",
+            "docs": [
+              "Cumulative authenticated cash flows, not an automatically complete NAV."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "cash_sent",
+            "type": "u64"
+          },
+          {
+            "name": "seller_fees",
+            "type": "u64"
+          },
+          {
+            "name": "protocol_interest",
+            "type": "u64"
+          },
+          {
+            "name": "lender_interest",
+            "type": "u64"
+          },
+          {
+            "name": "sponsor_reimbursement",
+            "type": "u64"
+          },
+          {
+            "name": "sponsor_margin",
+            "type": "u64"
+          },
+          {
+            "name": "customer_reserved",
+            "type": "u64"
+          },
+          {
+            "name": "credit_charge_exposure",
+            "type": "u64"
+          },
+          {
+            "name": "seller_fee_refunds",
+            "type": "u64"
+          },
+          {
+            "name": "capital_allocated",
+            "docs": [
+              "Explicit own-capital allocation, separate from income and token inflows."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "supplier_committed",
+            "docs": [
+              "Supplier assets, distinct from an issuer's unused/payable liabilities",
+              "when the same continuing principal holds more than one economic role."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "supplier_receivable",
+            "type": "u64"
+          },
+          {
+            "name": "seller_fees_paid",
+            "type": "u64"
+          },
+          {
+            "name": "seller_fee_credits_received",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FinancialProjection",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "book",
+            "type": "pubkey"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "applied_sequence",
+            "type": "u64"
+          },
+          {
+            "name": "applied_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "positions",
+            "type": {
+              "defined": {
+                "name": "FinancialPositions"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

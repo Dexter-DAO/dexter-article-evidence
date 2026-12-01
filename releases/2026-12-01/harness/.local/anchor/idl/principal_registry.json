@@ -1,0 +1,7529 @@
+{
+  "address": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+  "metadata": {
+    "name": "principal_registry",
+    "version": "0.1.0",
+    "spec": "0.1.0"
+  },
+  "instructions": [
+    {
+      "name": "amend_allowance",
+      "discriminator": [
+        41,
+        181,
+        173,
+        160,
+        220,
+        73,
+        165,
+        8
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner",
+          "docs": [
+            "Fresh effects require current native or exact-operation passkey authority."
+          ]
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "budget"
+          ]
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          }
+        },
+        {
+          "name": "amendment",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116,
+                  45,
+                  97,
+                  109,
+                  101,
+                  110,
+                  100,
+                  109,
+                  101,
+                  110,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "arg",
+                "path": "args.operation_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "AmendAllowanceArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "authorize_funding_wallet",
+      "discriminator": [
+        1,
+        38,
+        206,
+        25,
+        231,
+        241,
+        226,
+        127
+      ],
+      "accounts": [
+        {
+          "name": "config",
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "wallet",
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "binding",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "config"
+              }
+            ]
+          }
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "caller",
+          "signer": true
+        },
+        {
+          "name": "instructions",
+          "address": "Sysvar1nstructions1111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "AuthorizeFundingWalletArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "authorize_passkey_operation",
+      "discriminator": [
+        174,
+        242,
+        85,
+        42,
+        158,
+        209,
+        203,
+        201
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "writable": true
+        },
+        {
+          "name": "principal"
+        },
+        {
+          "name": "deployment",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  97,
+                  115,
+                  115,
+                  107,
+                  101,
+                  121,
+                  45,
+                  100,
+                  101,
+                  112,
+                  108,
+                  111,
+                  121,
+                  109,
+                  101,
+                  110,
+                  116
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "instructions",
+          "address": "Sysvar1nstructions1111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "AuthorizePasskeyOperationArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "bind_funding_wallet",
+      "discriminator": [
+        215,
+        18,
+        230,
+        192,
+        247,
+        148,
+        24,
+        201
+      ],
+      "accounts": [
+        {
+          "name": "config"
+        },
+        {
+          "name": "wallet"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "docs": [
+            "authority; an existing binding is recognized without changing its nonce."
+          ]
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "binding",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "config"
+              }
+            ]
+          }
+        },
+        {
+          "name": "swig_program",
+          "address": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "BindFundingWalletArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "close_approval",
+      "docs": [
+        "ClaimsCore only (its `close_approval` reports the close). Closes an exact",
+        "approval after its expiry, used or not; the deposit returns to its payer."
+      ],
+      "discriminator": [
+        134,
+        50,
+        229,
+        207,
+        67,
+        161,
+        148,
+        203
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "approval",
+          "writable": true
+        },
+        {
+          "name": "deposit_payer",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "close_hold",
+      "docs": [
+        "ClaimsCore only, from `close_tab`. Closes a spent hold, returns its",
+        "deposit to its payer and folds the closed Tab into the mandate's chain."
+      ],
+      "discriminator": [
+        78,
+        157,
+        93,
+        111,
+        95,
+        11,
+        101,
+        24
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "reservation",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  104,
+                  111,
+                  108,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "reservation.mandate",
+                "account": "Reservation"
+              },
+              {
+                "kind": "account",
+                "path": "reservation.order",
+                "account": "Reservation"
+              }
+            ]
+          }
+        },
+        {
+          "name": "mandate",
+          "writable": true
+        },
+        {
+          "name": "deposit_payer",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "tab",
+          "type": "pubkey"
+        },
+        {
+          "name": "steps",
+          "type": "u32"
+        },
+        {
+          "name": "fingerprint",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "configure_recovery_policy",
+      "discriminator": [
+        146,
+        206,
+        173,
+        110,
+        109,
+        254,
+        132,
+        6
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner",
+          "docs": [
+            "passkey owner authority;",
+            "historical replay only matches its original public identity."
+          ]
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "policy",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  99,
+                  111,
+                  118,
+                  101,
+                  114,
+                  121,
+                  45,
+                  112,
+                  111,
+                  108,
+                  105,
+                  99,
+                  121
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "receipt",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "ConfigureRecoveryPolicyArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "consume",
+      "docs": [
+        "ClaimsCore only. Moves `amount` of a Tab's hold from reserved to",
+        "consumed. ClaimsCore's Tab book makes a retried step a no-op before",
+        "this call, so the Registry keeps no per-operation record."
+      ],
+      "discriminator": [
+        65,
+        178,
+        141,
+        13,
+        95,
+        57,
+        76,
+        154
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "budget"
+          ]
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          }
+        },
+        {
+          "name": "reservation",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  104,
+                  111,
+                  108,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "reservation.mandate",
+                "account": "Reservation"
+              },
+              {
+                "kind": "account",
+                "path": "reservation.order",
+                "account": "Reservation"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "StageArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "consume_repayment_permission",
+      "discriminator": [
+        68,
+        63,
+        101,
+        18,
+        87,
+        33,
+        231,
+        191
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "binding",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "binding.config",
+                "account": "FundingWalletBinding"
+              }
+            ]
+          }
+        },
+        {
+          "name": "permission",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "RepaymentExecution"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "consume_spending_permission",
+      "discriminator": [
+        148,
+        181,
+        23,
+        123,
+        237,
+        29,
+        145,
+        93
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "binding",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "binding.config",
+                "account": "FundingWalletBinding"
+              }
+            ]
+          }
+        },
+        {
+          "name": "permission",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "SpendingExecution"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_actor",
+      "discriminator": [
+        46,
+        167,
+        99,
+        125,
+        120,
+        247,
+        217,
+        39
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "actor",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "CreateActorArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_budget",
+      "discriminator": [
+        235,
+        230,
+        179,
+        201,
+        233,
+        58,
+        158,
+        72
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "arg",
+                "path": "args.asset"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "CreateBudgetArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_mandate",
+      "docs": [
+        "A permission is never live without its sellers and term rules: they are",
+        "stored at revision 1, in the instruction that creates it."
+      ],
+      "discriminator": [
+        230,
+        170,
+        158,
+        68,
+        33,
+        169,
+        16,
+        158
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "actor",
+            "budget"
+          ]
+        },
+        {
+          "name": "actor"
+        },
+        {
+          "name": "budget",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          }
+        },
+        {
+          "name": "mandate",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "CreateMandateArgs"
+            }
+          }
+        },
+        {
+          "name": "rules",
+          "type": {
+            "defined": {
+              "name": "MandateRules"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_passkey_principal",
+      "discriminator": [
+        143,
+        155,
+        87,
+        184,
+        103,
+        77,
+        37,
+        154
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "CreatePasskeyPrincipalArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "create_principal",
+      "discriminator": [
+        168,
+        250,
+        18,
+        80,
+        185,
+        162,
+        130,
+        50
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "owner",
+          "signer": true
+        },
+        {
+          "name": "principal",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "args.principal_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "CreatePrincipalArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "grant_exact_repayment",
+      "docs": [
+        "The owner grants one exact repayment approval at the principal's next",
+        "approval number. It permits one payment and closes after its expiry."
+      ],
+      "discriminator": [
+        253,
+        181,
+        255,
+        175,
+        154,
+        176,
+        151,
+        100
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "docs": [
+            "Writable: the grant takes the principal's next approval number."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "binding",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "binding.config",
+                "account": "FundingWalletBinding"
+              }
+            ]
+          }
+        },
+        {
+          "name": "approval",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  97,
+                  112,
+                  112,
+                  114,
+                  111,
+                  118,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "arg",
+                "path": "args.number"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "GrantExactRepaymentArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "grant_exact_spending",
+      "docs": [
+        "The owner grants one exact spending approval at the principal's next",
+        "approval number. It permits one trade and closes after its expiry."
+      ],
+      "discriminator": [
+        22,
+        21,
+        198,
+        222,
+        167,
+        246,
+        223,
+        180
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "docs": [
+            "Writable: the grant takes the principal's next approval number."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "binding",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "binding.config",
+                "account": "FundingWalletBinding"
+              }
+            ]
+          }
+        },
+        {
+          "name": "approval",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  97,
+                  112,
+                  112,
+                  114,
+                  111,
+                  118,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "arg",
+                "path": "args.number"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "GrantExactSpendingArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "grant_repayment_permission",
+      "discriminator": [
+        117,
+        188,
+        116,
+        179,
+        140,
+        65,
+        137,
+        49
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "owner",
+          "docs": [
+            "Fresh effects require current native or exact-operation passkey authority."
+          ]
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "binding",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "binding.config",
+                "account": "FundingWalletBinding"
+              }
+            ]
+          }
+        },
+        {
+          "name": "permission",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "GrantRepaymentPermissionArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "grant_spending_permission",
+      "discriminator": [
+        233,
+        40,
+        197,
+        20,
+        172,
+        219,
+        113,
+        31
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "binding"
+          ]
+        },
+        {
+          "name": "owner",
+          "docs": [
+            "Fresh effects require current native or exact-operation passkey authority."
+          ]
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "binding",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  102,
+                  117,
+                  110,
+                  100,
+                  105,
+                  110,
+                  103,
+                  45,
+                  119,
+                  97,
+                  108,
+                  108,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "binding.config",
+                "account": "FundingWalletBinding"
+              }
+            ]
+          }
+        },
+        {
+          "name": "permission",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "GrantSpendingPermissionArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "initialize_authority_deployment",
+      "discriminator": [
+        180,
+        148,
+        131,
+        114,
+        245,
+        188,
+        94,
+        112
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "upgrade_authority",
+          "signer": true
+        },
+        {
+          "name": "program",
+          "address": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+        },
+        {
+          "name": "program_data"
+        },
+        {
+          "name": "deployment",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  97,
+                  115,
+                  115,
+                  107,
+                  101,
+                  121,
+                  45,
+                  100,
+                  101,
+                  112,
+                  108,
+                  111,
+                  121,
+                  109,
+                  101,
+                  110,
+                  116
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "genesis_hash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "initialize_passkey_authority",
+      "discriminator": [
+        67,
+        195,
+        91,
+        126,
+        96,
+        101,
+        100,
+        6
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "principal"
+        },
+        {
+          "name": "authority",
+          "writable": true
+        },
+        {
+          "name": "deployment",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  97,
+                  115,
+                  115,
+                  107,
+                  101,
+                  121,
+                  45,
+                  100,
+                  101,
+                  112,
+                  108,
+                  111,
+                  121,
+                  109,
+                  101,
+                  110,
+                  116
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "InitializePasskeyAuthorityArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "recover_principal_owner",
+      "discriminator": [
+        82,
+        47,
+        64,
+        102,
+        26,
+        54,
+        48,
+        149
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "principal",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "policy"
+          ]
+        },
+        {
+          "name": "policy",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  99,
+                  111,
+                  118,
+                  101,
+                  114,
+                  121,
+                  45,
+                  112,
+                  111,
+                  108,
+                  105,
+                  99,
+                  121
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "new_owner",
+          "docs": [
+            "for fresh recovery, so a completed result needs no lost signer again."
+          ]
+        },
+        {
+          "name": "receipt",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "RecoverPrincipalOwnerArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "release",
+      "docs": [
+        "ClaimsCore only. Returns `amount` of a Tab's hold to the budget."
+      ],
+      "discriminator": [
+        253,
+        249,
+        15,
+        206,
+        28,
+        127,
+        193,
+        241
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "budget"
+          ]
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          }
+        },
+        {
+          "name": "reservation",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  104,
+                  111,
+                  108,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "reservation.mandate",
+                "account": "Reservation"
+              },
+              {
+                "kind": "account",
+                "path": "reservation.order",
+                "account": "Reservation"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "StageArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "reserve",
+      "discriminator": [
+        92,
+        99,
+        244,
+        209,
+        28,
+        65,
+        213,
+        157
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "actor",
+            "mandate",
+            "budget"
+          ]
+        },
+        {
+          "name": "actor",
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "credential",
+          "signer": true
+        },
+        {
+          "name": "mandate",
+          "docs": [
+            "Writable: the commit admits its order number through the mandate's window."
+          ],
+          "writable": true
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          },
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "reservation",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  104,
+                  111,
+                  108,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "mandate"
+              },
+              {
+                "kind": "arg",
+                "path": "args.terms.order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "AcceptArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "reserve_pinned",
+      "docs": [
+        "`reserve` for an order that shows its terms: `order_terms` is the full",
+        "list the order's external contract hash commits to, ascending by name."
+      ],
+      "discriminator": [
+        219,
+        5,
+        51,
+        233,
+        211,
+        184,
+        20,
+        10
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "actor",
+            "mandate",
+            "budget"
+          ]
+        },
+        {
+          "name": "actor",
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "credential",
+          "signer": true
+        },
+        {
+          "name": "mandate",
+          "docs": [
+            "Writable: the commit admits its order number through the mandate's window."
+          ],
+          "writable": true
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          },
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "reservation",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  104,
+                  111,
+                  108,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "mandate"
+              },
+              {
+                "kind": "arg",
+                "path": "args.terms.order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "AcceptArgs"
+            }
+          }
+        },
+        {
+          "name": "namespace",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "unit",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "unit_price",
+          "type": "u64"
+        },
+        {
+          "name": "order_terms",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "Term"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "reserve_pinned_billing",
+      "docs": [
+        "`reserve_pinned` for an order whose signed terms commit to a billing policy",
+        "(`bill` and `claim` are the policy's context): `order_terms` hashes to `policy.request_hash`."
+      ],
+      "discriminator": [
+        187,
+        82,
+        144,
+        48,
+        114,
+        217,
+        194,
+        49
+      ],
+      "accounts": [
+        {
+          "name": "core_authority",
+          "signer": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121,
+                  45,
+                  99,
+                  111,
+                  110,
+                  115,
+                  117,
+                  109,
+                  101,
+                  114
+                ]
+              }
+            ],
+            "program": {
+              "kind": "const",
+              "value": [
+                181,
+                195,
+                105,
+                173,
+                231,
+                84,
+                85,
+                49,
+                168,
+                20,
+                106,
+                45,
+                55,
+                176,
+                234,
+                180,
+                26,
+                4,
+                23,
+                65,
+                68,
+                180,
+                96,
+                248,
+                125,
+                248,
+                173,
+                241,
+                159,
+                20,
+                248,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "actor",
+            "mandate",
+            "budget"
+          ]
+        },
+        {
+          "name": "actor",
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "credential",
+          "signer": true
+        },
+        {
+          "name": "mandate",
+          "docs": [
+            "Writable: the commit admits its order number through the mandate's window."
+          ],
+          "writable": true
+        },
+        {
+          "name": "budget",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  117,
+                  100,
+                  103,
+                  101,
+                  116
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              },
+              {
+                "kind": "account",
+                "path": "budget.asset",
+                "account": "Budget"
+              }
+            ]
+          },
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "reservation",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  104,
+                  111,
+                  108,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "mandate"
+              },
+              {
+                "kind": "arg",
+                "path": "args.terms.order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "AcceptArgs"
+            }
+          }
+        },
+        {
+          "name": "bill",
+          "type": "pubkey"
+        },
+        {
+          "name": "claim",
+          "type": "pubkey"
+        },
+        {
+          "name": "policy",
+          "type": {
+            "defined": {
+              "name": "BillingPolicy"
+            }
+          }
+        },
+        {
+          "name": "order_terms",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "Term"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "return_excess_rent",
+      "docs": [
+        "Permissionless. Returns lamports above a Registry record's rent minimum",
+        "(from the Rent sysvar now) to the payer recorded when it was created."
+      ],
+      "discriminator": [
+        248,
+        213,
+        132,
+        17,
+        128,
+        227,
+        185,
+        187
+      ],
+      "accounts": [
+        {
+          "name": "record",
+          "writable": true
+        },
+        {
+          "name": "deposit_payer",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "revoke_actor",
+      "discriminator": [
+        79,
+        112,
+        28,
+        147,
+        211,
+        196,
+        204,
+        161
+      ],
+      "accounts": [
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "actor"
+          ]
+        },
+        {
+          "name": "actor",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "expected_generation",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "revoke_mandate",
+      "discriminator": [
+        252,
+        97,
+        140,
+        119,
+        67,
+        43,
+        177,
+        108
+      ],
+      "accounts": [
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "mandate",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "expected_revision",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "revoke_repayment_permission",
+      "discriminator": [
+        42,
+        142,
+        114,
+        26,
+        78,
+        88,
+        206,
+        45
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "permission",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "RevokeRepaymentPermissionArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "revoke_spending_permission",
+      "discriminator": [
+        245,
+        50,
+        161,
+        201,
+        192,
+        75,
+        109,
+        234
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner"
+        },
+        {
+          "name": "permission",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "RevokeSpendingPermissionArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "rotate_actor",
+      "discriminator": [
+        210,
+        234,
+        120,
+        88,
+        114,
+        94,
+        161,
+        189
+      ],
+      "accounts": [
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "actor"
+          ]
+        },
+        {
+          "name": "actor",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "RotateActorArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "rotate_principal_owner",
+      "discriminator": [
+        224,
+        78,
+        177,
+        82,
+        56,
+        82,
+        116,
+        15
+      ],
+      "accounts": [
+        {
+          "name": "principal",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "current_owner",
+          "docs": [
+            "authority. Historical replay matches the recorded public identity only."
+          ]
+        },
+        {
+          "name": "new_owner",
+          "docs": [
+            "possession of this exact replacement; the request also binds its address."
+          ]
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "receipt",
+          "writable": true
+        },
+        {
+          "name": "recovery_policy",
+          "docs": [
+            "replay. An enrolled guardian may not become the operational owner."
+          ],
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  114,
+                  101,
+                  99,
+                  111,
+                  118,
+                  101,
+                  114,
+                  121,
+                  45,
+                  112,
+                  111,
+                  108,
+                  105,
+                  99,
+                  121
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "args",
+          "type": {
+            "defined": {
+              "name": "RotatePrincipalOwnerArgs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "set_mandate_hold_window",
+      "docs": [
+        "The owner sets the longest settlement hold window an order under this",
+        "permission may agree (0: orders are final at settlement). Like a rules",
+        "change it is a new revision, so commits signed against the old one are",
+        "refused."
+      ],
+      "discriminator": [
+        201,
+        203,
+        97,
+        133,
+        201,
+        90,
+        36,
+        65
+      ],
+      "accounts": [
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "mandate",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "expected_revision",
+          "type": "u64"
+        },
+        {
+          "name": "max_hold_window_seconds",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "name": "set_mandate_rules",
+      "docs": [
+        "The owner replaces the sellers and term rules of this permission; no",
+        "term rules leaves the terms unrestricted. Every change advances the",
+        "revision, so an order prepared against the earlier permission is refused."
+      ],
+      "discriminator": [
+        253,
+        20,
+        78,
+        10,
+        15,
+        86,
+        196,
+        247
+      ],
+      "accounts": [
+        {
+          "name": "owner"
+        },
+        {
+          "name": "principal",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  110,
+                  99,
+                  105,
+                  112,
+                  97,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "principal.seed_owner",
+                "account": "Principal"
+              },
+              {
+                "kind": "account",
+                "path": "principal.principal_id",
+                "account": "Principal"
+              }
+            ]
+          },
+          "relations": [
+            "mandate"
+          ]
+        },
+        {
+          "name": "mandate",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "expected_revision",
+          "type": "u64"
+        },
+        {
+          "name": "rules",
+          "type": {
+            "defined": {
+              "name": "MandateRules"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Actor",
+      "discriminator": [
+        46,
+        77,
+        47,
+        204,
+        204,
+        54,
+        34,
+        88
+      ]
+    },
+    {
+      "name": "AllowanceAmendment",
+      "discriminator": [
+        195,
+        120,
+        96,
+        184,
+        252,
+        205,
+        30,
+        83
+      ]
+    },
+    {
+      "name": "AuthorityDeployment",
+      "discriminator": [
+        220,
+        25,
+        38,
+        91,
+        59,
+        2,
+        197,
+        75
+      ]
+    },
+    {
+      "name": "Budget",
+      "discriminator": [
+        35,
+        151,
+        58,
+        65,
+        187,
+        148,
+        119,
+        218
+      ]
+    },
+    {
+      "name": "ExactRepaymentApproval",
+      "discriminator": [
+        3,
+        56,
+        132,
+        88,
+        105,
+        62,
+        35,
+        199
+      ]
+    },
+    {
+      "name": "ExactSpendingApproval",
+      "discriminator": [
+        87,
+        62,
+        61,
+        197,
+        213,
+        44,
+        52,
+        218
+      ]
+    },
+    {
+      "name": "FundingWalletBinding",
+      "discriminator": [
+        231,
+        23,
+        18,
+        146,
+        17,
+        208,
+        80,
+        64
+      ]
+    },
+    {
+      "name": "Mandate",
+      "discriminator": [
+        113,
+        216,
+        98,
+        159,
+        185,
+        63,
+        55,
+        18
+      ]
+    },
+    {
+      "name": "OwnerRecoveryReceipt",
+      "discriminator": [
+        85,
+        209,
+        89,
+        40,
+        40,
+        15,
+        37,
+        53
+      ]
+    },
+    {
+      "name": "OwnerRotationReceipt",
+      "discriminator": [
+        100,
+        51,
+        203,
+        132,
+        240,
+        223,
+        153,
+        200
+      ]
+    },
+    {
+      "name": "PasskeyAuthority",
+      "discriminator": [
+        100,
+        7,
+        152,
+        203,
+        31,
+        221,
+        131,
+        163
+      ]
+    },
+    {
+      "name": "Principal",
+      "discriminator": [
+        0,
+        19,
+        239,
+        113,
+        115,
+        34,
+        165,
+        148
+      ]
+    },
+    {
+      "name": "RecoveryPolicy",
+      "discriminator": [
+        211,
+        66,
+        33,
+        54,
+        141,
+        98,
+        18,
+        201
+      ]
+    },
+    {
+      "name": "RecoveryPolicyChangeReceipt",
+      "discriminator": [
+        30,
+        39,
+        115,
+        89,
+        141,
+        141,
+        180,
+        211
+      ]
+    },
+    {
+      "name": "RepaymentPermission",
+      "discriminator": [
+        212,
+        233,
+        5,
+        8,
+        99,
+        33,
+        139,
+        55
+      ]
+    },
+    {
+      "name": "Reservation",
+      "discriminator": [
+        188,
+        235,
+        0,
+        111,
+        208,
+        253,
+        247,
+        212
+      ]
+    },
+    {
+      "name": "SpendingPermission",
+      "discriminator": [
+        142,
+        69,
+        87,
+        29,
+        120,
+        43,
+        119,
+        140
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "PasskeyOperationAuthorized",
+      "discriminator": [
+        182,
+        189,
+        3,
+        88,
+        255,
+        24,
+        39,
+        86
+      ]
+    },
+    {
+      "name": "PrincipalOwnerRecovered",
+      "discriminator": [
+        223,
+        142,
+        90,
+        171,
+        197,
+        81,
+        171,
+        13
+      ]
+    },
+    {
+      "name": "PrincipalOwnerRotated",
+      "discriminator": [
+        190,
+        210,
+        115,
+        212,
+        94,
+        238,
+        99,
+        126
+      ]
+    },
+    {
+      "name": "RecoveryPolicyConfigured",
+      "discriminator": [
+        60,
+        86,
+        49,
+        242,
+        0,
+        181,
+        29,
+        253
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "SchemaVersion",
+      "msg": "Unsupported Registry schema version"
+    },
+    {
+      "code": 6001,
+      "name": "OwnerAuthority",
+      "msg": "Owner authority is required"
+    },
+    {
+      "code": 6002,
+      "name": "ConfigurationConflict",
+      "msg": "Configuration retry changes existing authority or policy"
+    },
+    {
+      "code": 6003,
+      "name": "InvalidPolicy",
+      "msg": "Policy is invalid for the supported authority profile"
+    },
+    {
+      "code": 6004,
+      "name": "CredentialInactive",
+      "msg": "Credential is inactive"
+    },
+    {
+      "code": 6005,
+      "name": "CredentialKey",
+      "msg": "Credential signer does not match the current actor credential"
+    },
+    {
+      "code": 6006,
+      "name": "CredentialGeneration",
+      "msg": "Credential generation has changed"
+    },
+    {
+      "code": 6007,
+      "name": "MandateRevoked",
+      "msg": "Mandate is revoked"
+    },
+    {
+      "code": 6008,
+      "name": "MandateRevision",
+      "msg": "Mandate revision has changed"
+    },
+    {
+      "code": 6009,
+      "name": "Expired",
+      "msg": "Credential, mandate or exact authorization has expired or is not yet valid"
+    },
+    {
+      "code": 6010,
+      "name": "IntentMismatch",
+      "msg": "Exact intent differs from principal, mandate or accepted terms"
+    },
+    {
+      "code": 6011,
+      "name": "PerOperationLimit",
+      "msg": "Operation exceeds the per-operation ceiling"
+    },
+    {
+      "code": 6012,
+      "name": "BudgetExhausted",
+      "msg": "Shared lifetime expenditure budget is exhausted"
+    },
+    {
+      "code": 6013,
+      "name": "ZeroAmount",
+      "msg": "Amount must be positive"
+    },
+    {
+      "code": 6014,
+      "name": "ReservationExists",
+      "msg": "This Tab already has an accepted reservation"
+    },
+    {
+      "code": 6015,
+      "name": "OperationConflict",
+      "msg": "Operation ID was already used for different terms or a different stage"
+    },
+    {
+      "code": 6016,
+      "name": "ReservationInvariant",
+      "msg": "Accepted reservation no longer conserves its finite original capacity"
+    },
+    {
+      "code": 6017,
+      "name": "WalletOwner",
+      "msg": "Current principal owner signature is required"
+    },
+    {
+      "code": 6018,
+      "name": "WalletBinding",
+      "msg": "Wallet binding identity or schema mismatch"
+    },
+    {
+      "code": 6019,
+      "name": "WalletGraph",
+      "msg": "Wallet graph differs from the admitted single Registry root"
+    },
+    {
+      "code": 6020,
+      "name": "WalletGeneration",
+      "msg": "Wallet or owner authority generation is stale"
+    },
+    {
+      "code": 6021,
+      "name": "WalletNonce",
+      "msg": "Wallet authorization nonce was already consumed or is out of order"
+    },
+    {
+      "code": 6022,
+      "name": "WalletExpired",
+      "msg": "Wallet authorization is expired or has no positive amount"
+    },
+    {
+      "code": 6023,
+      "name": "WalletEnvelope",
+      "msg": "Wallet operation must be an exact top-level admitted envelope"
+    },
+    {
+      "code": 6025,
+      "name": "WalletBundleHash",
+      "msg": "Wallet operation bytes or effective privileges changed"
+    },
+    {
+      "code": 6026,
+      "name": "AllowanceGeneration",
+      "msg": "Allowance amendment uses a stale owner authority generation"
+    },
+    {
+      "code": 6027,
+      "name": "AllowanceRevision",
+      "msg": "Allowance policy revision is invalid or has changed"
+    },
+    {
+      "code": 6028,
+      "name": "AllowanceFloor",
+      "msg": "Allowance ceiling cannot be below consumed plus reserved authority"
+    },
+    {
+      "code": 6029,
+      "name": "AllowanceConflict",
+      "msg": "Allowance operation ID was already used for a different amendment"
+    },
+    {
+      "code": 6030,
+      "name": "FundingAction",
+      "msg": "Wallet operation is not an admitted collection, free withdrawal, repayment, send or swap"
+    },
+    {
+      "code": 6031,
+      "name": "OwnerRotationConflict",
+      "msg": "Owner rotation ID conflicts with its original immutable request"
+    },
+    {
+      "code": 6032,
+      "name": "RepaymentPermission",
+      "msg": "Repayment permission is absent, revoked, expired, exhausted or does not cover this exact obligation and route"
+    },
+    {
+      "code": 6033,
+      "name": "SpendingPermission",
+      "msg": "Spending permission is absent, revoked, expired, exhausted or does not cover this action, asset, route and outcome"
+    },
+    {
+      "code": 6034,
+      "name": "AuthorityEpoch",
+      "msg": "Actor or mandate belongs to a previous principal authority generation"
+    },
+    {
+      "code": 6035,
+      "name": "RecoveryPolicy",
+      "msg": "Recovery policy identity, guardian set or canonical digest is invalid"
+    },
+    {
+      "code": 6036,
+      "name": "RecoveryQuorum",
+      "msg": "The required distinct enrolled guardian quorum did not sign"
+    },
+    {
+      "code": 6037,
+      "name": "RecoveryOwner",
+      "msg": "Recovery and operational owner keys must be distinct and the replacement owner must sign"
+    },
+    {
+      "code": 6038,
+      "name": "RecoveryRevision",
+      "msg": "Recovery policy revision or digest has changed"
+    },
+    {
+      "code": 6039,
+      "name": "RecoverySequence",
+      "msg": "Recovery sequence has changed"
+    },
+    {
+      "code": 6040,
+      "name": "RecoveryExpired",
+      "msg": "Recovery request has no valid request identity or has expired"
+    },
+    {
+      "code": 6041,
+      "name": "RecoveryReplay",
+      "msg": "Recovery request ID conflicts with its immutable completed receipt"
+    },
+    {
+      "code": 6042,
+      "name": "PasskeyDeployment",
+      "msg": "Passkey deployment attestation or canonical loader authority is invalid"
+    },
+    {
+      "code": 6043,
+      "name": "PasskeyAuthority",
+      "msg": "Passkey authority alias, immutable key or profile is invalid"
+    },
+    {
+      "code": 6044,
+      "name": "PasskeyPrincipal",
+      "msg": "Passkey proof does not bind the exact continuing or prospective Principal"
+    },
+    {
+      "code": 6045,
+      "name": "PasskeyNonce",
+      "msg": "Passkey proof nonce was consumed or is out of order"
+    },
+    {
+      "code": 6046,
+      "name": "PasskeyRole",
+      "msg": "Passkey authorization role does not authorize this action"
+    },
+    {
+      "code": 6047,
+      "name": "PasskeyGeneration",
+      "msg": "Passkey current-owner generation is stale or invalid for its role"
+    },
+    {
+      "code": 6048,
+      "name": "PasskeyExpired",
+      "msg": "Passkey exact-operation proof has expired or lacks ceremony entropy"
+    },
+    {
+      "code": 6049,
+      "name": "PasskeyEnvelope",
+      "msg": "Passkey proof/target is not the exact admitted top-level envelope"
+    },
+    {
+      "code": 6050,
+      "name": "PasskeyReplayPrefix",
+      "msg": "Reconcile a completed control operation without a passkey prefix; do not consume backup proof nonces on historical no-ops"
+    },
+    {
+      "code": 6051,
+      "name": "TermsRequired",
+      "msg": "This permission has term rules; the order must show its terms"
+    },
+    {
+      "code": 6052,
+      "name": "TermsMismatch",
+      "msg": "Order terms shown are not the terms the order commits to"
+    },
+    {
+      "code": 6053,
+      "name": "TermsNotPermitted",
+      "msg": "Order terms do not meet a rule the owner set"
+    },
+    {
+      "code": 6054,
+      "name": "DeliverySignerMismatch",
+      "msg": "The order's delivery_signer term is not the key the order names to sign for delivery"
+    },
+    {
+      "code": 6055,
+      "name": "PriceMismatch",
+      "msg": "The order's billing_tariff or unit_price term is not the order's own price"
+    },
+    {
+      "code": 6056,
+      "name": "NumberMismatch",
+      "msg": "A number shown with an order term is not the number its value fingerprints"
+    },
+    {
+      "code": 6057,
+      "name": "NumberOutOfRange",
+      "msg": "A number or price in the order is outside the range the owner allows"
+    },
+    {
+      "code": 6058,
+      "name": "OrderZero",
+      "msg": "Order number zero is not an order"
+    },
+    {
+      "code": 6059,
+      "name": "OrderTooFar",
+      "msg": "Order number is more than 65,536 above the mandate's highest"
+    },
+    {
+      "code": 6060,
+      "name": "OrderBelowWindow",
+      "msg": "Order number is 1,024 or more below the mandate's highest and can never be committed"
+    },
+    {
+      "code": 6061,
+      "name": "OrderUsed",
+      "msg": "Order number was already committed under this mandate"
+    },
+    {
+      "code": 6062,
+      "name": "HoldOpen",
+      "msg": "The hold still has unused capacity"
+    },
+    {
+      "code": 6063,
+      "name": "DepositPayer",
+      "msg": "Account is not the record's rent payer"
+    },
+    {
+      "code": 6064,
+      "name": "NoExcessRent",
+      "msg": "Record has no lamports above its rent minimum, or is not a Registry record with a rent payer"
+    },
+    {
+      "code": 6065,
+      "name": "ApprovalNumber",
+      "msg": "Exact approval number is not the principal's next number"
+    },
+    {
+      "code": 6066,
+      "name": "ApprovalOpen",
+      "msg": "Exact approval has not expired"
+    },
+    {
+      "code": 6067,
+      "name": "HoldWindow",
+      "msg": "The order's settlement hold window is longer than its permission allows"
+    }
+  ],
+  "types": [
+    {
+      "name": "AcceptArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "operation_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "TabTerms"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Actor",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "actor_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "current_key",
+            "type": "pubkey"
+          },
+          {
+            "name": "generation",
+            "type": "u64"
+          },
+          {
+            "name": "valid_from",
+            "type": "i64"
+          },
+          {
+            "name": "valid_until",
+            "type": "i64"
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AllowanceAmendment",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "budget",
+            "type": "pubkey"
+          },
+          {
+            "name": "asset",
+            "type": "pubkey"
+          },
+          {
+            "name": "operation_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "authorizing_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "expected_revision",
+            "type": "u64"
+          },
+          {
+            "name": "applied_revision",
+            "type": "u64"
+          },
+          {
+            "name": "before_ceiling",
+            "type": "u64"
+          },
+          {
+            "name": "ceiling",
+            "type": "u64"
+          },
+          {
+            "name": "reserved",
+            "type": "u64"
+          },
+          {
+            "name": "consumed",
+            "type": "u64"
+          },
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "AmendAllowanceArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "operation_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "expected_revision",
+            "type": "u64"
+          },
+          {
+            "name": "ceiling",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AuthorityDeployment",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "genesis_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "attesting_upgrade_authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "configured_at",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AuthorizeFundingWalletArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "binding",
+            "type": "pubkey"
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "action",
+            "type": "u8"
+          },
+          {
+            "name": "bundle_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "AuthorizePasskeyOperationArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "nonce",
+            "type": "u64"
+          },
+          {
+            "name": "role",
+            "type": "u8"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "target_index",
+            "type": "u16"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "ceremony_nonce",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "client_data_json",
+            "type": "bytes"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BillingPolicy",
+      "docs": [
+        "All fields are immutable once accepted. Metric order is part of the tariff.",
+        "Rates are in settlement-asset base units per metric unit. Each component",
+        "rounds up separately; the resulting u128 sum is bounded by cap and claim",
+        "before conversion to a token amount."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "schema_version",
+            "type": "u8"
+          },
+          {
+            "name": "source",
+            "type": "pubkey"
+          },
+          {
+            "name": "source_identity",
+            "docs": [
+              "Accepted source identity, control relationships and assurance disclosure.",
+              "A disclosure hash is not native proof of organizational independence."
+            ],
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "work_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "request_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "work_until",
+            "type": "i64"
+          },
+          {
+            "name": "evidence_deadline",
+            "type": "i64"
+          },
+          {
+            "name": "claim_deadline",
+            "type": "i64"
+          },
+          {
+            "name": "metric_count",
+            "type": "u8"
+          },
+          {
+            "name": "metric_ids",
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                8
+              ]
+            }
+          },
+          {
+            "name": "price_numerators",
+            "type": {
+              "array": [
+                "u64",
+                8
+              ]
+            }
+          },
+          {
+            "name": "price_denominators",
+            "type": {
+              "array": [
+                "u64",
+                8
+              ]
+            }
+          },
+          {
+            "name": "max_units",
+            "type": {
+              "array": [
+                "u64",
+                8
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "BindFundingWalletArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "wallet_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Budget",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "asset",
+            "type": "pubkey"
+          },
+          {
+            "name": "ceiling",
+            "type": "u64"
+          },
+          {
+            "name": "reserved",
+            "type": "u64"
+          },
+          {
+            "name": "consumed",
+            "docs": [
+              "Lifetime expenditure; repayment has no Registry entrypoint."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "revision",
+            "docs": [
+              "Positive revision of the owner-approved allowance policy."
+            ],
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ConfigureRecoveryPolicyArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "request_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "expected_revision",
+            "docs": [
+              "Zero only for initial enrollment; changes require the current revision."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RecoveryPolicyTerms"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "CreateActorArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "actor_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "current_key",
+            "type": "pubkey"
+          },
+          {
+            "name": "valid_from",
+            "type": "i64"
+          },
+          {
+            "name": "valid_until",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CreateBudgetArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "asset",
+            "type": "pubkey"
+          },
+          {
+            "name": "ceiling",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CreateMandateArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "mandate_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "source",
+            "type": "pubkey"
+          },
+          {
+            "name": "per_operation_limit",
+            "type": "u64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CreatePasskeyPrincipalArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "governing_policy",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "public_key",
+            "type": {
+              "array": [
+                "u8",
+                33
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "CreatePrincipalArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "governing_policy",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ExactRepaymentApproval",
+      "docs": [
+        "An exact repayment approval: one payment, for one request digest and amount,",
+        "at `[\"approval\", principal, number]`; closes only after `expires_at`."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "number",
+            "type": "u64"
+          },
+          {
+            "name": "grant_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "terms_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RepaymentPermissionTerms"
+              }
+            }
+          },
+          {
+            "name": "exact",
+            "type": {
+              "defined": {
+                "name": "ExactRequest"
+              }
+            }
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "consumed",
+            "type": {
+              "defined": {
+                "name": "RepaymentConsumption"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ExactRequest",
+      "docs": [
+        "The one request an exact approval permits: its digest and amount. An exact",
+        "approval also requires `maximum_operations == 1`."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ExactSpendingApproval",
+      "docs": [
+        "An exact spending approval: one trade, for one request digest and amount.",
+        "It lives at `[\"approval\", principal, number]`, `number` taken from the",
+        "principal's approval counter, so its address is never granted twice; it",
+        "closes only after `expires_at` (`close_approval`)."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "number",
+            "type": "u64"
+          },
+          {
+            "name": "grant_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "terms_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "SpendingPermissionTerms"
+              }
+            }
+          },
+          {
+            "name": "exact",
+            "type": {
+              "defined": {
+                "name": "ExactRequest"
+              }
+            }
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "consumed",
+            "type": {
+              "defined": {
+                "name": "SpendingConsumption"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "FundingWalletBinding",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "docs": [
+              "Paid this record's rent deposit; `return_excess_rent` returns excess here."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "config",
+            "type": "pubkey"
+          },
+          {
+            "name": "wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "wallet_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "graph_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GrantExactRepaymentArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "number",
+            "docs": [
+              "Must be the principal's next approval number (`principal.approvals + 1`)."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RepaymentPermissionTerms"
+              }
+            }
+          },
+          {
+            "name": "exact",
+            "type": {
+              "defined": {
+                "name": "ExactRequest"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "GrantExactSpendingArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "number",
+            "docs": [
+              "Must be the principal's next approval number (`principal.approvals + 1`)."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "SpendingPermissionTerms"
+              }
+            }
+          },
+          {
+            "name": "exact",
+            "type": {
+              "defined": {
+                "name": "ExactRequest"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "GrantRepaymentPermissionArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "permission_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RepaymentPermissionTerms"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "GrantSpendingPermissionArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "permission_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "SpendingPermissionTerms"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "InitializePasskeyAuthorityArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "principal_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "public_key",
+            "type": {
+              "array": [
+                "u8",
+                33
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mandate",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "actor",
+            "type": "pubkey"
+          },
+          {
+            "name": "budget",
+            "type": "pubkey"
+          },
+          {
+            "name": "mandate_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "asset",
+            "type": "pubkey"
+          },
+          {
+            "name": "seller_count",
+            "docs": [
+              "Sellers an order may name, ascending; the first `seller_count` are in force."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "sellers",
+            "type": {
+              "array": [
+                "pubkey",
+                4
+              ]
+            }
+          },
+          {
+            "name": "source",
+            "docs": [
+              "Exact admitted funding source for this first issuer-backed profile."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "per_operation_limit",
+            "type": "u64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "revision",
+            "type": "u64"
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "rule_count",
+            "docs": [
+              "Rules on the order's terms, ascending by name; the first `rule_count`",
+              "are in force. Zero means the terms are not restricted."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "rules",
+            "type": {
+              "array": [
+                {
+                  "defined": {
+                    "name": "TermRule"
+                  }
+                },
+                4
+              ]
+            }
+          },
+          {
+            "name": "window",
+            "docs": [
+              "Order numbers this mandate has committed (`window.rs`). A Tab lives at",
+              "`[\"tab\", mandate, order]`; the window, not account existence, keeps a",
+              "closed Tab's number from being used again."
+            ],
+            "type": {
+              "defined": {
+                "name": "OrderWindow"
+              }
+            }
+          },
+          {
+            "name": "closed_tabs",
+            "docs": [
+              "Tabs closed under this mandate, and the chain of their final fingerprints:",
+              "`head = sha256(\"DEXTER:CLOSED-TAB:1\" || head || tab || steps || fingerprint)`."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "closed_tabs_head",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "max_hold_window_seconds",
+            "docs": [
+              "The longest settlement hold window, in seconds, an order under this",
+              "permission may agree; 0 (the default) keeps every order final at",
+              "settlement. The owner sets it with `set_mandate_hold_window`."
+            ],
+            "type": "u32"
+          }
+        ]
+      }
+    },
+    {
+      "name": "MandateRules",
+      "docs": [
+        "The sellers an order may name and the rules its terms must meet, as the owner sets them."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "sellers",
+            "type": {
+              "vec": "pubkey"
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "vec": {
+                "defined": {
+                  "name": "TermRule"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "OrderWindow",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "highest",
+            "type": "u64"
+          },
+          {
+            "name": "bits",
+            "type": {
+              "array": [
+                "u8",
+                128
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "OwnerRecoveryReceipt",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "request_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "policy_revision",
+            "type": "u64"
+          },
+          {
+            "name": "policy_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "recovery_sequence",
+            "type": "u64"
+          },
+          {
+            "name": "next_recovery_sequence",
+            "type": "u64"
+          },
+          {
+            "name": "old_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "previous_generation",
+            "type": "u64"
+          },
+          {
+            "name": "next_generation",
+            "type": "u64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "recovered_at",
+            "type": "i64"
+          },
+          {
+            "name": "guardian_bitmap",
+            "type": "u8"
+          },
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "OwnerRotationReceipt",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "operation_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "old_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "previous_generation",
+            "type": "u64"
+          },
+          {
+            "name": "next_generation",
+            "type": "u64"
+          },
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "PasskeyAuthority",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "genesis_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "public_key",
+            "type": {
+              "array": [
+                "u8",
+                33
+              ]
+            }
+          },
+          {
+            "name": "nonce",
+            "docs": [
+              "Monotonic; neither credential reappointment nor recovery resets it."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "last_authorization_index",
+            "type": "u16"
+          },
+          {
+            "name": "last_target_index",
+            "type": "u16"
+          },
+          {
+            "name": "last_target_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "last_role",
+            "type": "u8"
+          },
+          {
+            "name": "last_generation",
+            "type": "u64"
+          },
+          {
+            "name": "last_expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "last_ceremony_nonce",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "last_client_data_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "last_sign_count",
+            "type": "u32"
+          },
+          {
+            "name": "last_flags",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PasskeyOperationAuthorized",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          },
+          {
+            "name": "role",
+            "type": "u8"
+          },
+          {
+            "name": "generation",
+            "type": "u64"
+          },
+          {
+            "name": "target_index",
+            "type": "u16"
+          },
+          {
+            "name": "target_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "client_data_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "sign_count",
+            "type": "u32"
+          },
+          {
+            "name": "flags",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Principal",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "docs": [
+              "Paid this record's rent deposit; `return_excess_rent` returns excess here."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "kind",
+            "docs": [
+              "1: person, 2: company, 3: other recognized principal."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "governing_policy",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "seed_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "owner",
+            "docs": [
+              "Operational native key or immutable Registry passkey-authority alias.",
+              "A separately enrolled quorum may replace it without changing identity."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "approvals",
+            "docs": [
+              "Exact approvals granted so far. Each grant takes the next number, so an",
+              "approval's address (`[\"approval\", principal, number]`) is never reused."
+            ],
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PrincipalOwnerRecovered",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "old_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "recovery_sequence",
+            "type": "u64"
+          },
+          {
+            "name": "receipt",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PrincipalOwnerRotated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "old_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "receipt",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecoverPrincipalOwnerArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "request_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "policy_revision",
+            "type": "u64"
+          },
+          {
+            "name": "recovery_sequence",
+            "type": "u64"
+          },
+          {
+            "name": "policy_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecoveryPolicy",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "docs": [
+              "Paid this record's rent deposit at enrollment; later changes keep it."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "revision",
+            "type": "u64"
+          },
+          {
+            "name": "recovery_sequence",
+            "docs": [
+              "Independent of ordinary owner rotations, which cannot veto recovery."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RecoveryPolicyTerms"
+              }
+            }
+          },
+          {
+            "name": "terms_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecoveryPolicyChangeReceipt",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "request_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "authorizing_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "previous_revision",
+            "type": "u64"
+          },
+          {
+            "name": "revision",
+            "type": "u64"
+          },
+          {
+            "name": "recovery_sequence",
+            "type": "u64"
+          },
+          {
+            "name": "previous_policy_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "policy_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RecoveryPolicyTerms"
+              }
+            }
+          },
+          {
+            "name": "configured_at",
+            "type": "i64"
+          },
+          {
+            "name": "previous_guardian_bitmap",
+            "type": "u8"
+          },
+          {
+            "name": "new_guardian_bitmap",
+            "type": "u8"
+          },
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecoveryPolicyConfigured",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "revision",
+            "type": "u64"
+          },
+          {
+            "name": "policy_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "receipt",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecoveryPolicyTerms",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "guardian_count",
+            "type": "u8"
+          },
+          {
+            "name": "threshold",
+            "type": "u8"
+          },
+          {
+            "name": "guardians",
+            "type": {
+              "array": [
+                "pubkey",
+                5
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "RepaymentConsumption",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "principal",
+            "type": "u64"
+          },
+          {
+            "name": "interest",
+            "type": "u64"
+          },
+          {
+            "name": "payments",
+            "type": "u64"
+          },
+          {
+            "name": "last_executed_at",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RepaymentExecution",
+      "docs": [
+        "Core supplies authenticated live obligation/title/route facts and the actual",
+        "allocation after accrual. Only Core's fixed consumer PDA can consume a grant."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "binding",
+            "type": "pubkey"
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "obligation",
+            "type": "pubkey"
+          },
+          {
+            "name": "obligor",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "debit_from",
+            "type": "pubkey"
+          },
+          {
+            "name": "creditor",
+            "type": "pubkey"
+          },
+          {
+            "name": "creditor_custody",
+            "type": "pubkey"
+          },
+          {
+            "name": "creditor_destination",
+            "type": "pubkey"
+          },
+          {
+            "name": "protocol_beneficiary",
+            "type": "pubkey"
+          },
+          {
+            "name": "protocol_destination",
+            "type": "pubkey"
+          },
+          {
+            "name": "executor",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "number",
+            "docs": [
+              "The payment's number: a standing grant admits each number once through",
+              "its window; under an exact approval it is the approval's number."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "principal_paid",
+            "type": "u64"
+          },
+          {
+            "name": "interest_paid",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RepaymentPermission",
+      "docs": [
+        "A standing repayment grant. Each governed payment under it names a number",
+        "from the grant's allocator; the window admits each number once."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "permission_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "grant_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "terms_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "RepaymentPermissionTerms"
+              }
+            }
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "consumed",
+            "type": {
+              "defined": {
+                "name": "RepaymentConsumption"
+              }
+            }
+          },
+          {
+            "name": "window",
+            "type": {
+              "defined": {
+                "name": "OrderWindow"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "RepaymentPermissionTerms",
+      "docs": [
+        "Immutable owner-granted scope, shared by standing grants and exact approvals.",
+        "An exact approval adds its one request (`ExactRequest`) and permits one",
+        "payment. A fresh grant is required to change any route, limit, executor or",
+        "authority generation."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "binding",
+            "type": "pubkey"
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "obligation",
+            "type": "pubkey"
+          },
+          {
+            "name": "obligor",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "debit_from",
+            "type": "pubkey"
+          },
+          {
+            "name": "creditor",
+            "type": "pubkey"
+          },
+          {
+            "name": "creditor_custody",
+            "type": "pubkey"
+          },
+          {
+            "name": "creditor_destination",
+            "type": "pubkey"
+          },
+          {
+            "name": "protocol_beneficiary",
+            "type": "pubkey"
+          },
+          {
+            "name": "protocol_destination",
+            "type": "pubkey"
+          },
+          {
+            "name": "executor",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "not_before",
+            "type": "i64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "minimum_interval",
+            "type": "u64"
+          },
+          {
+            "name": "per_payment_amount",
+            "type": "u64"
+          },
+          {
+            "name": "per_payment_principal",
+            "type": "u64"
+          },
+          {
+            "name": "per_payment_interest",
+            "type": "u64"
+          },
+          {
+            "name": "total_amount",
+            "type": "u64"
+          },
+          {
+            "name": "total_principal",
+            "type": "u64"
+          },
+          {
+            "name": "total_interest",
+            "type": "u64"
+          },
+          {
+            "name": "maximum_payments",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reservation",
+      "docs": [
+        "The budget hold of one Tab, at `[\"hold\", mandate, order]`. It keeps the",
+        "authorized terms by digest, and the budget, mandate and order, so the",
+        "Registry checks its own budget, mandate and conservation without relying on",
+        "ClaimsCore's inputs. It closes with its Tab (`close_hold`)."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "budget",
+            "type": "pubkey"
+          },
+          {
+            "name": "mandate",
+            "type": "pubkey"
+          },
+          {
+            "name": "order",
+            "type": "u64"
+          },
+          {
+            "name": "terms_digest",
+            "docs": [
+              "`terms_digest` of the authorized terms (cap including the fee cap)."
+            ],
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "cap",
+            "type": "u64"
+          },
+          {
+            "name": "remaining",
+            "type": "u64"
+          },
+          {
+            "name": "consumed",
+            "type": "u64"
+          },
+          {
+            "name": "released",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RevokeRepaymentPermissionArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RevokeSpendingPermissionArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RotateActorArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "expected_generation",
+            "type": "u64"
+          },
+          {
+            "name": "new_key",
+            "type": "pubkey"
+          },
+          {
+            "name": "valid_from",
+            "type": "i64"
+          },
+          {
+            "name": "valid_until",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RotatePrincipalOwnerArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "operation_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "expected_authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "new_owner",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RuleKind",
+      "docs": [
+        "How a rule bounds one name of an order's terms."
+      ],
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "List"
+          },
+          {
+            "name": "Range"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SpendingConsumption",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "operations",
+            "type": "u64"
+          },
+          {
+            "name": "last_executed_at",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SpendingExecution",
+      "docs": [
+        "Only Core's Registry-consumer PDA may supply these authenticated effects.",
+        "The request commits the quoted minimum; amount_out is the observed result."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "binding",
+            "type": "pubkey"
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "route_profile",
+            "type": "u8"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "input_token_program",
+            "type": "pubkey"
+          },
+          {
+            "name": "debit_from",
+            "type": "pubkey"
+          },
+          {
+            "name": "output_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "output_token_program",
+            "type": "pubkey"
+          },
+          {
+            "name": "destination",
+            "type": "pubkey"
+          },
+          {
+            "name": "destination_authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "adapter_program",
+            "type": "pubkey"
+          },
+          {
+            "name": "adapter_pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "executor",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "request_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "number",
+            "docs": [
+              "The trade's number: a standing grant admits each number once through its",
+              "window; under an exact approval it is the approval's number."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "minimum_output",
+            "type": "u64"
+          },
+          {
+            "name": "amount_out",
+            "type": "u64"
+          },
+          {
+            "name": "input_fee",
+            "type": "u64"
+          },
+          {
+            "name": "output_fee",
+            "type": "u64"
+          },
+          {
+            "name": "gross_output",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SpendingPermission",
+      "docs": [
+        "A standing spending grant. Each trade under it names a number from the",
+        "grant's allocator; the window admits each number once."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "deposit_payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "version",
+            "type": "u16"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "permission_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "grant_owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "terms_digest",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "terms",
+            "type": {
+              "defined": {
+                "name": "SpendingPermissionTerms"
+              }
+            }
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "consumed",
+            "type": {
+              "defined": {
+                "name": "SpendingConsumption"
+              }
+            }
+          },
+          {
+            "name": "window",
+            "type": {
+              "defined": {
+                "name": "OrderWindow"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "SpendingPermissionTerms",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "binding",
+            "type": "pubkey"
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "route_profile",
+            "type": "u8"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "input_token_program",
+            "type": "pubkey"
+          },
+          {
+            "name": "debit_from",
+            "type": "pubkey"
+          },
+          {
+            "name": "output_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "output_token_program",
+            "type": "pubkey"
+          },
+          {
+            "name": "destination",
+            "type": "pubkey"
+          },
+          {
+            "name": "destination_authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "adapter_program",
+            "type": "pubkey"
+          },
+          {
+            "name": "adapter_pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "executor",
+            "type": "pubkey"
+          },
+          {
+            "name": "authority_generation",
+            "type": "u64"
+          },
+          {
+            "name": "not_before",
+            "type": "i64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "minimum_interval",
+            "type": "u64"
+          },
+          {
+            "name": "per_operation_amount",
+            "type": "u64"
+          },
+          {
+            "name": "total_amount",
+            "type": "u64"
+          },
+          {
+            "name": "maximum_operations",
+            "type": "u64"
+          },
+          {
+            "name": "minimum_output_numerator",
+            "docs": [
+              "Smallest accepted output/input rate, in the respective token atoms.",
+              "Every swap must request and receive at least ceil(input * n / d)."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "minimum_output_denominator",
+            "type": "u64"
+          },
+          {
+            "name": "maximum_input_fee",
+            "docs": [
+              "Absolute per-operation ceilings, in each endpoint mint's token atoms."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "maximum_output_fee",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StageArgs",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "operation_id",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "expected_revision",
+            "docs": [
+              "Optimistic concurrency guard, excluded from the stable business identity.",
+              "Exact retries retrieve the prior result even after the claim advances."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "service_without_pool",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TabTerms",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "domain",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "order",
+            "docs": [
+              "The mandate's order number for this commit. Each mandate admits each",
+              "number once, through the window in `window.rs`."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "principal",
+            "type": "pubkey"
+          },
+          {
+            "name": "actor",
+            "type": "pubkey"
+          },
+          {
+            "name": "mandate",
+            "type": "pubkey"
+          },
+          {
+            "name": "asset",
+            "type": "pubkey"
+          },
+          {
+            "name": "supplier",
+            "type": "pubkey"
+          },
+          {
+            "name": "source",
+            "type": "pubkey"
+          },
+          {
+            "name": "cap",
+            "type": "u64"
+          },
+          {
+            "name": "expires_at",
+            "type": "i64"
+          },
+          {
+            "name": "credential_generation",
+            "type": "u64"
+          },
+          {
+            "name": "mandate_revision",
+            "type": "u64"
+          },
+          {
+            "name": "external_terms_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "hold_window_seconds",
+            "docs": [
+              "Settlement hold window (design section 9). Zero: the Tab is final at",
+              "settlement and no hold can be set. Otherwise the buyer and the seller",
+              "may each set one hold, lasting this many seconds, before the Tab closes;",
+              "while a hold is in force every close of the Tab is a no-op."
+            ],
+            "type": "u32"
+          },
+          {
+            "name": "arbiter",
+            "docs": [
+              "The Registry principal whose owner may also release a hold; the default",
+              "(all-zero) key names no arbiter. Fixed width, so every later Tab field",
+              "keeps its offset."
+            ],
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Term",
+      "docs": [
+        "One term of an order: the fingerprint of a field's name and the fingerprint",
+        "of its value. The programs compare both; they never interpret either.",
+        "`number` is the whole number the value fingerprints (`number_value`), shown",
+        "in the clear so a range can be checked. The order terms hash covers the",
+        "name and the value; the value commits to the number."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "name",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "value",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "number",
+            "type": {
+              "option": "i64"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "TermRule",
+      "docs": [
+        "What a permission allows under one name. A list holds 1 to 4 values in",
+        "ascending order and zero bounds; a range holds `min <= max` and no values,",
+        "except a `unit_price` range, which also holds 1 to 4 services in ascending",
+        "order. Unused value slots are zero, so a rule has one stored form."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "name",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "kind",
+            "type": {
+              "defined": {
+                "name": "RuleKind"
+              }
+            }
+          },
+          {
+            "name": "value_count",
+            "type": "u8"
+          },
+          {
+            "name": "values",
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                4
+              ]
+            }
+          },
+          {
+            "name": "min",
+            "type": "i64"
+          },
+          {
+            "name": "max",
+            "type": "i64"
+          }
+        ]
+      }
+    }
+  ]
+}
