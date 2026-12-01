@@ -1,3 +1,5 @@
+<a id="full-evidence-catalog"></a>
+
 # Research areas
 
 [Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](releases/2026-12-01/CLAIMS.md)
