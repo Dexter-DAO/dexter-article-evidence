@@ -1,6 +1,6 @@
 # Claims and the records that test them
 
-This page is for a reader who wants to challenge the architecture, not take it on trust. Each entry gives one claim in a form that can fail, the record that tests it, the conventional way to get the same result, and what would show the claim to be false. Every record names its source revision and carries the script that produced it, each signed transaction, the program's log and the account state before and after. The three-level record can be run again with the [test harness](harness/README.md).
+This page is for a reader who wants to challenge the architecture, not take it on trust. Each entry gives one claim in a form that can fail, the record that tests it, the conventional way to get the same result, and what would show the claim to be false. Every record names its source revision and carries the script that produced it, each signed transaction, the program's log and the account state before and after. The three-level record and the non-payment record can be run again with the [test harness](harness/README.md).
 
 Environments are stated per record. "Local" means the compiled programs in a local Solana virtual machine with a synthetic token and transactions sent one after another. "Devnet" means Solana's public test network. "Mainnet" means Solana mainnet. The two mainnet records are the Vault program.
 
@@ -63,7 +63,15 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 - It would be false if: a coordinator could redirect a supplier's payment, count money promised to it as cash, or use one level's lender for another level's order.
 - What the record also shows: every level is backed in full from acceptance, so capital stacks level on level; no order knows about another order; the record lists these in its own section.
 
-## 9. Capital stays productive in its owner's hands
+## 9. The seller is paid when the buyer does not pay
+
+- Claim: a seller's payment does not depend on the buyer repaying anyone. The lender carries the risk of non-payment, and cannot take back money promised to a seller even when its own debtor has stopped paying.
+- Record: [non-payment](non-payment/README.md), local: 105 transactions, 11 refused. The seller collected its last 600,000 after both debtors stopped paying and the lender switched its facility off.
+- Conventional alternative: trade credit, where the seller is the one left unpaid; or a bank guarantee the bank can dispute.
+- It would be false if: the lender's withdrawal of promised money were accepted, or the seller's collection were refused after the debtors stopped paying.
+- What the record also shows: a creditor's own claim is paid by its debtor. A creditor can take payments under a standing permission until the debtor revokes it, and can refuse the debtor's next order. Every attempt by a creditor to take the money directly was refused.
+
+## 10. Capital stays productive in its owner's hands
 
 - Claim: an owner's dollars can move into a yield-bearing token and back inside the owner's own wallet under the owner's signature.
 - Record: [mainnet earning run, July 18, 2026](../2026-11-17/README.md), the earlier Vault program.
