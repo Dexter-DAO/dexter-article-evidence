@@ -2,10 +2,10 @@
   <img src="https://raw.githubusercontent.com/Dexter-DAO/dexter-x402-sdk/main/assets/dexter-wordmark.svg" alt="Dexter" width="360">
 </p>
 
-<h1 align="center">Dexter Article Evidence</h1>
+<h1 align="center">Dexter — Research &amp; Evidence</h1>
 
 <p align="center">
-  <strong>The records, program source and checks behind Dexter's accounts.</strong>
+  <strong>The records, program source and checks behind Dexter's financial architecture.</strong>
 </p>
 
 <p align="center">
@@ -15,6 +15,7 @@
 </p>
 
 <p align="center">
+  <a href="#explore-the-evidence">Research areas</a> &middot;
   <a href="#what-the-records-show">Records</a> &middot;
   <a href="#articles">Articles</a> &middot;
   <a href="#evidence-library">Evidence library</a> &middot;
@@ -24,9 +25,24 @@
 
 ---
 
-Dexter Labs Corporation builds accounts that separate permission from possession. An agent holds a key inside limits the owner approved, and the money stays in the wallet. Three checks meet at the program in one transaction: the owner's permission, the money behind the order, and the seller and terms. Earned payment collects with no new signature from the buyer, the agent, the lender or Dexter. Obligations stay with the account when an agent or operator changes. The earlier Account records, from November 1 and 5, call the seller the supplier and the lender the financier.
+Dexter Labs Corporation is building a financial architecture organized around the economic principal rather than the institution administering its account. Independently controlled accounts bring capital, economic authority, commercial commitments and earned claims together without requiring their owners to place them under a common operator.
+
+The records in this repository demonstrate how those accounts support not only individual transactions but the independent assembly and financing of productive enterprises. They document the progression from owner-controlled capital and delegated authority to enforceable commitments, independent collection, and multi-level commercial organization.
 
 The [company reference](https://dexter.cash/llms.txt) explains the problem and the design. This repository holds the proof.
+
+## Explore the evidence
+
+| Research area | Demonstrated capabilities |
+|---|---|
+| Economic organization | [A three-level enterprise of fourteen independent principals](releases/2026-12-01/recursive-enterprise/README.md), [supplier payment despite borrower non-payment](releases/2026-12-01/non-payment/README.md), [one account buying and selling](releases/2026-11-18/both-sides/README.md) |
+| Capital and backing | [Shared reserves](releases/2026-11-18/shared-reserve/README.md), [owner-controlled yield-bearing capital](releases/2026-11-17/README.md), [seller-backed refunds](releases/2026-11-18/refund-promise/README.md) |
+| Commercial commitments and settlement | [Three-way commitment](releases/2026-11-18/README.md), [delivery rules](releases/2026-11-18/delivery-rules/README.md), [early settlement](releases/2026-11-18/early-settlement/README.md), [receipt book and replay protection](releases/2026-11-19/tab-receipt-book/README.md) |
+| Independent authority and continuity | [Bounded permissions](releases/2026-11-18/permission-rules/README.md), [revocation without extinguishing obligations](releases/2026-11-18/revocation/README.md), [guardian recovery](releases/2026-11-06/recovery/README.md) |
+
+## Account foundations
+
+Dexter Labs Corporation builds accounts that separate permission from possession. An agent holds a key inside limits the owner approved, and the money stays in the wallet. Three checks meet at the program in one transaction: the owner's permission, the money behind the order, and the seller and terms. Earned payment collects with no new signature from the buyer, the agent, the lender or Dexter. Obligations stay with the account when an agent or operator changes. The earlier Account records, from November 1 and 5, call the seller the supplier and the lender the financier.
 
 ## What the records show
 
