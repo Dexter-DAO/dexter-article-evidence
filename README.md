@@ -25,9 +25,9 @@
 
 ---
 
-Dexter Labs Corporation is building a financial architecture organized around the economic principal rather than the institution administering its account. Independently controlled accounts bring capital, economic authority, commercial commitments and earned claims together without requiring their owners to place them under a common operator.
+Dexter Labs Corporation is building a financial network around principal-centric accounting: a financial architecture that organizes capital, economic authority, commercial commitments and earned claims around the economic principal rather than the institution administering its account.
 
-The records in this repository demonstrate how those accounts support not only individual transactions but the independent assembly and financing of productive enterprises. They document the progression from owner-controlled capital and delegated authority to enforceable commitments, independent collection, and multi-level commercial organization.
+The architecture changes how economic activity can be organized. Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. The records demonstrate the independent assembly and financing of a three-level productive enterprise involving fourteen principals, alongside the underlying capabilities that make that arrangement possible.
 
 The [company reference](https://dexter.cash/llms.txt) explains the problem and the design. This repository holds the proof.
 
@@ -40,12 +40,14 @@ The [company reference](https://dexter.cash/llms.txt) explains the problem and t
 | Commercial commitments and settlement | [Three-way commitment](releases/2026-11-18/README.md), [delivery rules](releases/2026-11-18/delivery-rules/README.md), [early settlement](releases/2026-11-18/early-settlement/README.md), [receipt book and replay protection](releases/2026-11-19/tab-receipt-book/README.md) |
 | Independent authority and continuity | [Bounded permissions](releases/2026-11-18/permission-rules/README.md), [revocation without extinguishing obligations](releases/2026-11-18/revocation/README.md), [guardian recovery](releases/2026-11-06/recovery/README.md) |
 
-## Start with the December 1 release
+## Featured evidence — December 1, 2026
 
 - [Enterprise reader's guide](releases/2026-12-01/README.md) — the three-level enterprise and its execution records.
 - [Non-payment record](releases/2026-12-01/non-payment/README.md) — seller collection after borrower non-payment.
 - [Claims and evidence map](releases/2026-12-01/CLAIMS.md) — ten claims and their corresponding records.
 - [Reproduction harness](releases/2026-12-01/harness/README.md) — compiled programs, test modules and verification commands.
+
+The enterprise and non-payment records bring together independently controlled capital, bounded authority, enforceable commitments and independent settlement. They show how suppliers can be paid without waiting for payment to flow down a production chain, and how earned supplier claims survive borrower non-payment.
 
 For the original published article and its dedicated evidence package, see [Articles](#articles). For dated releases and source collections, see the [Evidence library](#evidence-library).
 
@@ -60,7 +62,7 @@ Dexter Labs Corporation builds accounts that separate permission from possession
 | Result | Where | Read it |
 |---|---|---|
 | Independently owned principals compose into a chain three levels deep. A customer bought an outcome worth 1,000,000 from a prime contractor, the prime bought from two suppliers and an integrator, the integrator bought from two more suppliers, and a separate lender backed each level from its own wallet. Every supplier was paid from the lender's wallet behind its order without waiting for the level above, and every balance reconciled to the unit. In a second run with a failed supplier, a partial delivery, an inspector's bill of 850,000, a replaced agent and a revoked agent, the programs refused 25 attempts to break the arrangement. The record also states what the arrangement costs on this build: 2,050,000 of lender money set aside for the 1,000,000 sale. The run used the compiled Account programs of November 19 and a synthetic token, and anyone can run it again with the published harness. | Local&nbsp;SVM<br>Nov&nbsp;30,&nbsp;2026 | [Reader's guide](releases/2026-12-01/README.md), [record](releases/2026-12-01/recursive-enterprise/README.md), [claims](releases/2026-12-01/CLAIMS.md) |
-| A seller is paid in full when the buyer does not pay. A lender takes the risk that a borrower does not repay and is paid interest for it; the seller takes none. A customer ordered 1,000,000 from a seller, backed by a lender, then stopped repaying, and so did the credit issuer above it. The seller collected its last 600,000 after both had stopped and the lender had switched its facility off. The lender's attempt to take back money promised to the seller was refused, and so was every attempt by a creditor to take money from its debtor's account. This build records the debts with interest and does not collect them. The run used the compiled Account programs of November 19 and a synthetic token. | Local&nbsp;SVM<br>Dec&nbsp;1,&nbsp;2026 | [Record](releases/2026-12-01/non-payment/README.md) |
+| A seller is paid in full when the buyer does not pay. A lender takes the risk that a borrower does not repay and is paid interest for it; the seller's reserved payment does not depend on that repayment. A customer ordered 1,000,000 from a seller, backed by a lender, then stopped repaying, and so did the credit issuer above it. The seller collected its last 600,000 after both had stopped and the lender had switched its facility off. The lender's attempt to take back money promised to the seller was refused, and so was every attempt by a creditor to take money from its debtor's account. This build records the debts with interest and does not collect them. The run used the compiled Account programs of November 19 and a synthetic token. | Local&nbsp;SVM<br>Dec&nbsp;1,&nbsp;2026 | [Record](releases/2026-12-01/non-payment/README.md) |
 | One account buys on one order and sells on another. A company's single book showed what it owed on one order and what it was owed on another at the same time. A lender's money went straight to the seller that earned it, and the company changed its agent and its owner key without either order changing. The run used the compiled Account programs and a synthetic token. | Local&nbsp;SVM<br>Nov&nbsp;18,&nbsp;2026 | [Guide and tables](releases/2026-11-18/both-sides/README.md), [case index](releases/2026-11-18/both-sides/case-index.json), [trace](releases/2026-11-18/both-sides/both-sides-trace.json.xz) |
 
 ### Capital ownership and backing
@@ -187,7 +189,7 @@ Article guides link each claim to specific records and source. Each collection g
 git clone https://github.com/Dexter-DAO/dexter-article-evidence.git
 ```
 
-The [December 1 ZIP](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip) and its [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS) hold the same files: every record, source folder and check in the repository. Each release folder has its own `SHA256SUMS`.
+The [December 1 ZIP](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip) is the dated evidence package; its [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS) verifies the download. Each release folder has its own `SHA256SUMS`.
 
 The [article catalog](https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/articles/index.json) is a machine-readable starting point. Evidence manifests and provenance files identify exact source revisions.
 
