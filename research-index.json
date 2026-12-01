@@ -1,0 +1,919 @@
+{
+  "schema": "dexter-research-evidence-catalog/v1",
+  "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
+  "latest_release": {
+    "date": "2026-12-01",
+    "guide": "releases/2026-12-01/README.md",
+    "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip",
+    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS"
+  },
+  "article_catalog": "articles/index.json",
+  "research_areas": [
+    "Economic organization and independent financing",
+    "Capital ownership and backing",
+    "Commercial commitments, delivery and settlement",
+    "Independent authority and account continuity",
+    "Public-network Account verification"
+  ],
+  "results": [
+    {
+      "topic": "Economic organization and independent financing",
+      "result": "Independently owned principals compose into a chain three levels deep. A customer bought an outcome worth 1,000,000 from a prime contractor, the prime bought from two suppliers and an integrator, the integrator bought from two more suppliers, and a separate lender backed each level from its own wallet. Every supplier was paid from the lender's wallet behind its order without waiting for the level above, and every balance reconciled to the unit. In a second run with a failed supplier, a partial delivery, an inspector's bill of 850,000, a replaced agent and a revoked agent, the programs refused 25 attempts to break the arrangement. The record also states what the arrangement costs on this build: 2,050,000 of lender money set aside for the 1,000,000 sale. The run used the compiled Account programs of November 19 and a synthetic token, and anyone can run it again with the published harness.",
+      "execution": "Local SVM; Nov 30, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-01/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-01/recursive-enterprise/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-01/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Economic organization and independent financing",
+      "result": "A seller is paid in full when the buyer does not pay. A lender takes the risk that a borrower does not repay and is paid interest for it; the seller takes none. A customer ordered 1,000,000 from a seller, backed by a lender, then stopped repaying, and so did the credit issuer above it. The seller collected its last 600,000 after both had stopped and the lender had switched its facility off. The lender's attempt to take back money promised to the seller was refused, and so was every attempt by a creditor to take money from its debtor's account. This build records the debts with interest and does not collect them. The run used the compiled Account programs of November 19 and a synthetic token.",
+      "execution": "Local SVM; Dec 1, 2026",
+      "references": [
+        {
+          "label": "Record",
+          "path": "releases/2026-12-01/non-payment/README.md"
+        }
+      ]
+    },
+    {
+      "topic": "Economic organization and independent financing",
+      "result": "One account buys on one order and sells on another. A company's single book showed what it owed on one order and what it was owed on another at the same time. A lender's money went straight to the seller that earned it, and the company changed its agent and its owner key without either order changing. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/both-sides/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/both-sides/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/both-sides/both-sides-trace.json.xz"
+        }
+      ]
+    },
+    {
+      "topic": "Capital ownership and backing",
+      "result": "An owner's dollars moved into a yield-bearing token and back, twice, without leaving the owner's wallet. Each trade carried the owner's passkey signature and the Vault program checked the balances in the same transaction. The program refuses a purchase that would leave less stablecoin than the wallet owes.",
+      "execution": "Solana mainnet; July 18, 2026",
+      "references": [
+        {
+          "label": "Guide and transactions",
+          "path": "releases/2026-11-17/README.md"
+        },
+        {
+          "label": "on-chain readback",
+          "path": "releases/2026-11-17/mainnet-transactions.json"
+        }
+      ]
+    },
+    {
+      "topic": "Capital ownership and backing",
+      "result": "One reserve backs many orders. Two agents drew on one budget of 150,000 and two sellers were backed from one lender wallet holding 150,000. The second order was refused when it would overdraw the budget or the wallet, and accepted at the amount that fit. Each seller was then paid by an outside key from the shared wallet while the other's share stayed untouched, and the lender could withdraw unused backing only after the seller released it. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/shared-reserve/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/shared-reserve/case-index.json"
+        },
+        {
+          "label": "budget trace",
+          "path": "releases/2026-11-18/shared-reserve/shared-reserve-budget-trace.json.xz"
+        },
+        {
+          "label": "wallet trace",
+          "path": "releases/2026-11-18/shared-reserve/shared-reserve-wallet-trace.json.xz"
+        }
+      ]
+    },
+    {
+      "topic": "Capital ownership and backing",
+      "result": "A seller can hold its own money for a refund and let a named decider release it. The seller's 200,000 stayed in its own wallet and could not be withdrawn while two refund promises were open. The decider signed for 30,000 on one, which was paid to the buyer, and never signed on the other, which paid nothing. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/refund-promise/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/refund-promise/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/refund-promise/refund-promise-trace.json.xz"
+        }
+      ]
+    },
+    {
+      "topic": "Commercial commitments, delivery and settlement",
+      "result": "One transaction checks the owner's permission, the money behind the order, and the seller and the exact terms, and it refuses the order when any one is missing. The commit accepted an order with a maximum of 100,000 units and all three present, and it refused 23 attempts that each lacked one. A key with no role in the order then collected the seller's earned 60,000, and eight altered versions of that collection were refused. The run used the compiled Account programs and a synthetic token. On Solana devnet the same programs accepted the order of 100,000 after refusing one attempt for each missing check. A key with no role collected the 60,000 after two altered collections were refused, a lender withdrawal one unit over its free cash was refused, and the seller released the unused 40,000.",
+      "execution": "Local SVM; Nov 18, 2026; Solana devnet; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Solana devnet",
+          "path": "releases/2026-11-18/devnet/README.md#the-commit"
+        },
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/commit-legs-trace.json.xz"
+        },
+        {
+          "label": "devnet transactions",
+          "path": "releases/2026-11-18/devnet/README.md#the-commit"
+        }
+      ]
+    },
+    {
+      "topic": "Commercial commitments, delivery and settlement",
+      "result": "An order can name who signs for delivery. The seller was paid 900 when the named signer signed for 900 against a claim of 1,400, and nothing when the named signer never signed. The seller's own report of delivery was refused on that order, and so was a report signed by any key the order did not name. One order named the buyer as the signer. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/named-signer/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/named-signer/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/named-signer/named-signer-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/named-signer/README.md#the-rule-in-the-source"
+        }
+      ]
+    },
+    {
+      "topic": "Commercial commitments, delivery and settlement",
+      "result": "A delivery-billed order settles as soon as the delivery report and the seller's claim are both in, and an order can name a program as its delivery signer. The carrier signed for 900 against the seller's claim of 1,400, the bill of 900 was finalized before the windows for the report and the claim closed, and the seller was paid 900 in the next transaction. With only one of the two in, finalization was refused until both windows closed. An order naming a program with no upgrade authority as the delivery signer was accepted, and only that program's signature admitted its report. The same order naming that program with an upgrade authority was refused. The runs used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/early-settlement/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/early-settlement/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/early-settlement/early-settlement-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/early-settlement/README.md#the-rule-in-the-source"
+        }
+      ]
+    },
+    {
+      "topic": "Commercial commitments, delivery and settlement",
+      "result": "An order can name a rule as its delivery signer, and a program signs the delivery report under that rule. Under a shoe store's rule the carrier signed for 900, nobody objected, a key with no role settled, and the seller was paid 900. When the buyer objected, the inspector decided 600 and the bill was 600. Where two of three carriers must agree, reports of 900, 700 and 800 billed 800, and under a rule that pays the seller unless someone objects, a report of 2,000 with another of 500 and the third carrier silent billed 500. The run used the compiled Account programs, the delivery-rules program with no upgrade authority and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/delivery-rules/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/delivery-rules/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/delivery-rules/delivery-rules-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/delivery-rules/README.md#the-rule-in-the-source"
+        }
+      ]
+    },
+    {
+      "topic": "Commercial commitments, delivery and settlement",
+      "result": "A settled Tab closes and returns every deposit to the account that paid it, and nothing the Tab signed can be used twice. The programs no longer store a receipt for each step. Each Tab keeps a step count and a running fingerprint of its events, and every payment of a chosen amount carries a number that can be used once. One order, from the commit to its close, created 3 accounts on 0.0169 SOL of deposits and left nothing locked. The same order on the earlier programs created 10 accounts and left 0.1733 SOL locked for good. A wallet send, a trade, a deposit and a withdrawal under a standing permission each created no account. Two orders were settled and closed, and then every step they had signed was sent again: of 124 transactions, 41 were refused, and no closed Tab reopened. Each kind of numbered payment was sent twice, and the second was refused every time, across 143 transactions with 26 refusals. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 19, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-19/tab-receipt-book/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-19/tab-receipt-book/case-index.json"
+        },
+        {
+          "label": "replay trace",
+          "path": "releases/2026-11-19/tab-receipt-book/traces/branch/tab-book-replay-trace.json.xz"
+        },
+        {
+          "label": "numbered-payment trace",
+          "path": "releases/2026-11-19/tab-receipt-book/traces/branch/double-charge-trace.json.xz"
+        },
+        {
+          "label": "flow table",
+          "path": "releases/2026-11-19/tab-receipt-book/flow-rent.md"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-19/tab-receipt-book/README.md#where-it-ran"
+        }
+      ]
+    },
+    {
+      "topic": "Commercial commitments, delivery and settlement",
+      "result": "The API, PostgreSQL, SDK and native programs carried a purchase from admission through claim, finalization and supplier payment. Twenty-six fresh processes recovered the recorded outcomes without a new payment or funding authorization. This run used Agave and controlled provider identities.",
+      "execution": "Local validator; Nov 5, 2026",
+      "references": [
+        {
+          "label": "Purchase record",
+          "path": "excerpts/records.md#one-purchase-from-admission-to-collection"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "An owner's permission can name up to four sellers and hold rules on the order's terms: lists of allowed values, whole-number ranges and a price ceiling for named services. One standing permission allowed sellers 1, 2 or 3, size 10 or 10.5, black or white, 1 to 3 pairs and at most 185 per unit of one service, and the commit accepted the agent's 17 orders inside it. Orders for size 11, in red, for 0 or 4 pairs, at 186 per unit, at 185 per thousandth of the service's unit, for another service or from a seller the permission did not name were refused, and nothing was held or recorded. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/permission-rules/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/permission-rules/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/permission-rules/permission-rules-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/permission-rules/README.md#the-rule-in-the-source"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "An owner can pin terms of the deal, and an order that breaks them never commits. The owner created the agent's permission already pinned to size 10. The agent's order for size 11 was refused and nothing was held or recorded, and the same order for size 10 was accepted. An agent whose permission was not pinned could choose. The runs used the compiled Account programs and a synthetic token. On Solana devnet a permission created pinned to size 10 and 1 per unit, in one instruction, refused the order for size 11, also when the order showed no terms, and the order for size 10 was accepted and paid 50,000.",
+      "execution": "Local SVM; Nov 18, 2026; Solana devnet; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Solana devnet",
+          "path": "releases/2026-11-18/devnet/README.md#terms-and-price-the-owner-pins"
+        },
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/pinned-terms/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/pinned-terms/case-index.json"
+        },
+        {
+          "label": "created-pinned trace",
+          "path": "releases/2026-11-18/pinned-terms/pinned-terms-created-pinned-trace.json.xz"
+        },
+        {
+          "label": "main trace",
+          "path": "releases/2026-11-18/pinned-terms/pinned-terms-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/pinned-terms/README.md#the-rule-in-the-source"
+        },
+        {
+          "label": "devnet transactions",
+          "path": "releases/2026-11-18/devnet/README.md#terms-and-price-the-owner-pins"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "An owner can pin who signs for delivery as well as the terms of the deal. With the size pinned to 10 and the carrier pinned as the delivery signer, an order for size 11, or one naming the seller or an inspector as the signer, was refused. The carrier signed for 900 against the seller's claim of 1,400, and the seller was paid 900. The runs used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/pinned-delivery/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/pinned-delivery/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/pinned-delivery/pinned-delivery-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/pinned-delivery/README.md#the-rule-in-the-source"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "An owner can pin the price as well. With size 10, the carrier and a price of 1 per unit pinned, an evidence order at 2 per unit was refused and the order at 1 per unit was accepted. With 1 per completed-run unit of one service pinned, an order at 2 per unit, or at the same price for another service or unit, was refused. The runs used the compiled Account programs and a synthetic token. On Solana devnet, with size 10 and 1 per unit pinned, the order at 2 per unit was refused and the order at 1 per unit was accepted and paid 50,000.",
+      "execution": "Local SVM; Nov 18, 2026; Solana devnet; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Solana devnet",
+          "path": "releases/2026-11-18/devnet/README.md#terms-and-price-the-owner-pins"
+        },
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/pinned-price/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/pinned-price/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/pinned-price/pinned-price-trace.json.xz"
+        },
+        {
+          "label": "source",
+          "path": "releases/2026-11-18/pinned-price/README.md#the-rule-in-the-source"
+        },
+        {
+          "label": "devnet transactions",
+          "path": "releases/2026-11-18/devnet/README.md#terms-and-price-the-owner-pins"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "Revoking an agent stops its next order and nothing else. Three orders were accepted, the owner revoked the agent, and the agent's fourth order was refused. The seller was then paid 160,000 on the first two orders by an outside key, and a new agent placed a fifth order. The run used the compiled Account programs and a synthetic token.",
+      "execution": "Local SVM; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and tables",
+          "path": "releases/2026-11-18/revocation/README.md"
+        },
+        {
+          "label": "case index",
+          "path": "releases/2026-11-18/revocation/case-index.json"
+        },
+        {
+          "label": "trace",
+          "path": "releases/2026-11-18/revocation/revocation-trace.json.xz"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "Dexter signed a payout to the wrong recipient with its own payment key. The program refused it, and the approved store collected the same claim. The case also records refusals of a copycat charge, an amount above the remaining limit and a charge after expiry. Dexter operated the demonstration stores.",
+      "execution": "Solana mainnet; Oct 30, 2026",
+      "references": [
+        {
+          "label": "Case record",
+          "path": "https://dexter.cash/mandate?case=b0ee0521-898e-828b-9c14-265bfb59216c"
+        },
+        {
+          "label": "transactions",
+          "path": "excerpts/records.md#the-oct-30-mainnet-record"
+        },
+        {
+          "label": "signed record",
+          "path": "evidence/historical-evidence/record.json"
+        },
+        {
+          "label": "current verifier",
+          "path": "releases/2026-11-18/verifier/README.md"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "A separate signer collected the supplier's earned payment after the owner revoked the agent and the financier cooperatively rotated its owner key. The payable fell from 100,000 token atoms to zero. Unused backing stayed at 200,000 and buyer debt stayed at 100,000. The run used the compiled Account programs and synthetic assets.",
+      "execution": "Local SVM; Nov 1, 2026",
+      "references": [
+        {
+          "label": "Decoded sequence",
+          "path": "excerpts/records.md#the-decoded-account-sequence"
+        },
+        {
+          "label": "15 recorded scenarios",
+          "path": "excerpts/records.md#fifteen-recorded-scenarios"
+        },
+        {
+          "label": "case index",
+          "path": "evidence/account-evidence/account/docs/evidence/wallet-spending-20261101/case-index.json"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "After the initiating actor's revocation, a supplier claimed 1,400 units. The work record supported 900. A separate signer collected 900 for the supplier, and the buyer's debt remained 900. The SDK/RPC run used synthetic work records.",
+      "execution": "Local validator; Nov 5, 2026",
+      "references": [
+        {
+          "label": "Billing record",
+          "path": "excerpts/records.md#billing-after-revocation"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
+      "result": "The supplier recovered its account between two collections. The first 400 units and the remaining 500 reached the same custody. Two of three enrolled guardians authorized the new key on compiled Account programs.",
+      "execution": "Local SVM; Nov 5, 2026",
+      "references": [
+        {
+          "label": "Recovery record",
+          "path": "excerpts/records.md#guardian-recovery-between-collections"
+        },
+        {
+          "label": "guardian policy and original trace",
+          "path": "releases/2026-11-06/recovery/README.md"
+        }
+      ]
+    },
+    {
+      "topic": "Public-network Account verification",
+      "result": "The Account programs with the Tab receipt book ran on Solana devnet, a public network, and matched their builds byte for byte on chain. In 74 transactions the programs accepted 62 and refused 12. The commit accepted an order of 100,000 after refusing one attempt for each missing check. A key with no role collected the seller's 60,000 after two altered collections were refused. A repayment of 30,000 sent again with the number it had already used was refused, and the order's last repayment closed its run, its repayment record and its Tab in the same transaction. A permission pinned to size 10 and 1 per unit refused orders for size 11 and at 2 per unit, then accepted the pinned order, which was paid 50,000 and was closed by a key with no role that paid only the fee. An order named a rule as its delivery signer: the seller's own attestation was refused, the carrier signed for 900, settlement was refused while objections were open, and the bill was 900 against the seller's claim of 1,400. The run used the compiled Account programs of Dexter Account main and a synthetic token.",
+      "execution": "Solana devnet; Nov 19, 2026",
+      "references": [
+        {
+          "label": "Guide and transactions",
+          "path": "releases/2026-11-19/devnet/README.md"
+        },
+        {
+          "label": "run record",
+          "path": "releases/2026-11-19/devnet/devnet-record.json"
+        },
+        {
+          "label": "ClaimsCore on devnet",
+          "path": "https://explorer.solana.com/address/DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu?cluster=devnet"
+        }
+      ]
+    },
+    {
+      "topic": "Public-network Account verification",
+      "result": "The Account programs ran on Solana devnet, a public network, and matched their builds byte for byte on chain. In 52 transactions the commit accepted an order of 100,000 after refusing one attempt for each missing check, a key with no role collected the seller's 60,000 after two altered collections were refused, and a permission pinned to size 10 and 1 per unit refused orders for size 11 and at 2 per unit, then accepted the pinned order, which was paid 50,000. The programs refused 9 transactions on chain and accepted 43. The run used the compiled Account programs of Dexter Account main and a synthetic token.",
+      "execution": "Solana devnet; Nov 18, 2026",
+      "references": [
+        {
+          "label": "Guide and transactions",
+          "path": "releases/2026-11-18/devnet/README.md"
+        },
+        {
+          "label": "run record",
+          "path": "releases/2026-11-18/devnet/devnet-record.json"
+        },
+        {
+          "label": "ClaimsCore on devnet",
+          "path": "releases/2026-11-18/devnet/README.md"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "group": "December 1 — enterprise and credit",
+      "title": "December 1 three-level enterprise record",
+      "description": "Fourteen principals in a three-level chain of buyers, sellers, credit issuers and lenders: 127 transactions in the base run, 177 in the stress run with 25 refused, both traces, the case index and the reconciliation. The reader's guide walks through it.",
+      "references": [
+        {
+          "label": "December 1 three-level enterprise record",
+          "path": "releases/2026-12-01/recursive-enterprise/README.md"
+        },
+        {
+          "label": "reader's guide",
+          "path": "releases/2026-12-01/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 1 — enterprise and credit",
+      "title": "December 1 non-payment record",
+      "description": "A buyer and its credit issuer stop repaying. The seller is paid in full from the lender's wallet, and every step each creditor then tries is sent: 105 transactions, 11 refused.",
+      "references": [
+        {
+          "label": "December 1 non-payment record",
+          "path": "releases/2026-12-01/non-payment/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 1 — enterprise and credit",
+      "title": "Claims and the records that test them",
+      "description": "Ten claims, each with its record, the conventional way to get the same result and what would show the claim to be false.",
+      "references": [
+        {
+          "label": "Claims and the records that test them",
+          "path": "releases/2026-12-01/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "group": "December 1 — enterprise and credit",
+      "title": "Test harness for the November 19 build",
+      "description": "The test modules, compiled programs and interface files that run the three-level record again, with the command and the hashes it reproduces.",
+      "references": [
+        {
+          "label": "Test harness for the November 19 build",
+          "path": "releases/2026-12-01/harness/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 19 — settlement and public-network verification",
+      "title": "November 19 Tab receipt book record",
+      "description": "Orders that close at settlement and payments numbered to land once: what each of 18 flows creates and leaves locked on this build and on the earlier programs, one order's 3 accounts against 10, two settled orders with every signed step sent again and 41 refusals, and 17 cases of a numbered payment sent twice and 26 refusals in two runs, with six traces, the case index, the runs' result files, the flow table and its script, the two test modules and the nine source files that differ from the devnet build.",
+      "references": [
+        {
+          "label": "November 19 Tab receipt book record",
+          "path": "releases/2026-11-19/tab-receipt-book/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 19 — settlement and public-network verification",
+      "title": "November 19 devnet run",
+      "description": "The four Account programs with the Tab receipt book on Solana devnet: their on-chain hashes and sizes, and 24 of the run's 74 transactions with explorer links, among them the commit and its three refusals, the collection and its two refusals, the repayment refused for a number already used, three orders settled and closed, the pinned order and its three refusals, and an order under a delivery rule, with the run record of all 74, the log and the driver.",
+      "references": [
+        {
+          "label": "November 19 devnet run",
+          "path": "releases/2026-11-19/devnet/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 19 — settlement and public-network verification",
+      "title": "Account program source, November 19",
+      "description": "The complete source of ClaimsCore, PrincipalRegistry, PoolIssuer, DeliveryRules and their shared types at the commit of the November 19 devnet build: 76 files whose combined hash equals the devnet record's build-input hash, with a table of where the Tab receipt book is.",
+      "references": [
+        {
+          "label": "Account program source, November 19",
+          "path": "releases/2026-11-19/source/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 commit record",
+      "description": "One order sent to the three-way commit with one fact changed in each case: the acceptance and 23 refusals, then collection and the lender's withdrawal, with the trace, the case index and the test module.",
+      "references": [
+        {
+          "label": "November 18 commit record",
+          "path": "releases/2026-11-18/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 devnet run",
+      "description": "The Account programs of Dexter Account main on Solana devnet: the two deploy transactions, the on-chain hashes of the four programs the run uses, and all 52 transactions of the run with explorer links, among them the commit and its three refusals, the collection and its two refusals, the refused withdrawal, the release, a permission created pinned, three refused pinned orders and the pinned order paid, with the run record and the driver.",
+      "references": [
+        {
+          "label": "November 18 devnet run",
+          "path": "releases/2026-11-18/devnet/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 pinned-terms record",
+      "description": "An owner pinning terms of the deal on an agent's permission: a permission created already pinned, the refused order for size 11, the accepted order for size 10, an unpinned agent's order, who can pin and 42 refusals in five runs, with the traces, the case index, the test module, the test vectors and the six program source files that changed.",
+      "references": [
+        {
+          "label": "November 18 pinned-terms record",
+          "path": "releases/2026-11-18/pinned-terms/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 pinned-delivery record",
+      "description": "An owner pinning size 10 and the carrier as the delivery signer on an agent's permission: the refused orders for size 11 and for other signers, the accepted order, the carrier's report of 900, the bill of 900 and its collection, the buyer's own key as the signer, a recoverable order, passkey owners and 17 refusals in three runs, with the traces, the case index, the test module, the test vectors and the seven program source files that changed.",
+      "references": [
+        {
+          "label": "November 18 pinned-delivery record",
+          "path": "releases/2026-11-18/pinned-delivery/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 pinned-price record",
+      "description": "An owner pinning the price on an agent's permission, as a tariff on evidence orders and a unit price on ordinary orders: the refused orders at another price, denominator, unit cap, metric, service or unit, the accepted orders at the pinned price, retries that must show the order's own list, a recoverable order paid after its source rotated its key, and 24 refusals in two runs, with the traces, the case index, the test module, the test vectors and the four program source files that changed.",
+      "references": [
+        {
+          "label": "November 18 pinned-price record",
+          "path": "releases/2026-11-18/pinned-price/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 shared-reserve record",
+      "description": "Two agents and two sellers on one budget and one lender wallet, in two runs: the accepted and refused orders, each seller's collection and the lender's withdrawals, with both traces, the case index and the test module.",
+      "references": [
+        {
+          "label": "November 18 shared-reserve record",
+          "path": "releases/2026-11-18/shared-reserve/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 named-signer record",
+      "description": "Six orders that each name who signs for delivery: the bills, the collection and ten refusals, with the trace, the case index, the test module and the two program source files that implement the rule.",
+      "references": [
+        {
+          "label": "November 18 named-signer record",
+          "path": "releases/2026-11-18/named-signer/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 early-settlement record",
+      "description": "Delivery-billed orders settled as soon as both signed records were in, and a program named as the delivery signer: the bill of 900 finalized and paid at 0 seconds, finalization refused while one record was missing, orders naming a program with an upgrade authority, a wallet, a loader buffer or another program's ProgramData refused, the program's report admitted and other signatures refused, an owner pinning the program's address, a recoverable order and 23 refusals in two runs, with the traces, the case index, the test module, the three program source files that changed and the rule program's source.",
+      "references": [
+        {
+          "label": "November 18 early-settlement record",
+          "path": "releases/2026-11-18/early-settlement/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 delivery-rules record",
+      "description": "Orders that name a rule as their delivery signer, settled by the delivery-rules program: the shoe store's bills of 900 and 600, groups of carriers, silent carriers and a silent inspector, objections and decisions in the last second of their windows, the hour to settle and 44 refusals in one run, with the trace, the case index, the test module, a 60-order group sweep, the program's source and retained binary and the five other source files that changed.",
+      "references": [
+        {
+          "label": "November 18 delivery-rules record",
+          "path": "releases/2026-11-18/delivery-rules/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 permission-rules record",
+      "description": "One standing permission with lists, ranges, a price ceiling and up to four sellers: the 17 orders accepted inside it, the refused orders for size 11, red, 0 or 4 pairs, 186 per unit, another unit or service and an unnamed seller, two carriers allowed as delivery signers, the owner's change of rules, the 17 sets of rules the Registry refused to store and 42 refusals in one run, with the trace, the case index, the test module, the test vectors, the comparison with every earlier test module and the three program source files that changed.",
+      "references": [
+        {
+          "label": "November 18 permission-rules record",
+          "path": "releases/2026-11-18/permission-rules/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 revocation record",
+      "description": "An agent's three accepted orders, its revocation, the refused fourth order, the seller's collection of 160,000 afterwards and a new agent's fifth order, with the trace, the case index and the test module.",
+      "references": [
+        {
+          "label": "November 18 revocation record",
+          "path": "releases/2026-11-18/revocation/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 both-sides record",
+      "description": "One company buying on one order and selling on another: its book at each step, the two collections from two lenders' wallets and its changes of agent and owner key, with the trace, the case index and the test module.",
+      "references": [
+        {
+          "label": "November 18 both-sides record",
+          "path": "releases/2026-11-18/both-sides/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "November 18 refund-promise record",
+      "description": "A seller's own 200,000 held behind two refund promises that name a decider: the refused withdrawal, the 30,000 refund the decider signed for, the promise that paid nothing and six refusals, with the trace, the case index and the test module.",
+      "references": [
+        {
+          "label": "November 18 refund-promise record",
+          "path": "releases/2026-11-18/refund-promise/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "Account program source, November 18",
+      "description": "The complete source of ClaimsCore, PrincipalRegistry, PoolIssuer and their shared types at the commit every November 18 record but the pinned-terms, pinned-delivery, pinned-price, early-settlement, delivery-rules and permission-rules records ran: 69 files whose hashes equal the traces' build inputs, with a table of where each mechanism is.",
+      "references": [
+        {
+          "label": "Account program source, November 18",
+          "path": "releases/2026-11-18/source/README.md"
+        }
+      ]
+    },
+    {
+      "group": "November 18 — commitments, authority and backing",
+      "title": "Current verifier for the Oct 30 record",
+      "description": "The verifier that rereads the Oct 30 transactions from a Solana mainnet RPC and checks the archived store file, with the output of its November 18 run: 54 PASS lines and no FAIL line.",
+      "references": [
+        {
+          "label": "Current verifier for the Oct 30 record",
+          "path": "releases/2026-11-18/verifier/README.md"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "July 18 earning run",
+      "description": "Nine mainnet transactions that kept an owner's balance in a yield-bearing token inside the owner's wallet, the program rule that protects what the wallet owes, the test logs and the four Vault source files that implement the rule.",
+      "references": [
+        {
+          "label": "July 18 earning run",
+          "path": "releases/2026-11-17/README.md"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "World Chain bridge",
+      "description": "A separate public repository: Solana verified World ID's registry on World Chain through Ethereum finality and a resolved OP Stack dispute game, with Rust source excerpts, the July 2026 mainnet transactions and two mainnet proofs to verify offline.",
+      "references": [
+        {
+          "label": "World Chain bridge",
+          "path": "https://github.com/Dexter-DAO/world-chain-bridge"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "November 6 release",
+      "description": "Billing through collection after revocation, guardian recovery and one purchase through the API, each with its records and standalone checks.",
+      "references": [
+        {
+          "label": "November 6 release",
+          "path": "releases/2026-11-06/README.md"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "Oct 30 mainnet record",
+      "description": "Passkey approval, signed seller and purchase records, the refused diversion, collection transactions, disclosure examples and a standalone verifier.",
+      "references": [
+        {
+          "label": "Oct 30 mainnet record",
+          "path": "excerpts/records.md#the-oct-30-mainnet-record"
+        },
+        {
+          "label": "standalone verifier",
+          "path": "releases/2026-11-18/verifier/README.md"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "Account commitments and collection",
+      "description": "Pinned program source, retained execution records, shared-backing and authority-change scenarios, financial receipts and offline checks.",
+      "references": [
+        {
+          "label": "Account commitments and collection",
+          "path": "excerpts/records.md#the-decoded-account-sequence"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "Account program excerpts",
+      "description": "The exact source lines and recorded rows for order acceptance, the network fee and corrections.",
+      "references": [
+        {
+          "label": "Account program excerpts",
+          "path": "excerpts/account-programs.md"
+        }
+      ]
+    },
+    {
+      "group": "Earlier records and related research",
+      "title": "Record excerpts",
+      "description": "The quoted lines of the Oct 30 record, the Nov 1 sequence and refused wallet rows, the Nov 4 checks and the Nov 6 release.",
+      "references": [
+        {
+          "label": "Record excerpts",
+          "path": "excerpts/records.md"
+        }
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title_and_description": "**Turns Out the Impasse Was a Tech Problem**; Agentic commerce is at an impasse because banks won’t stand behind an agent’s promise to pay, and stores won’t take that promise on its own. That problem is now solved — and the implications could reach far beyond both agents and commerce.",
+      "references": [
+        {
+          "label": "Turns Out the Impasse Was a Tech Problem",
+          "path": "https://x.com/BranchManager69/status/2123118207779143791"
+        },
+        {
+          "label": "Claims, records and checks",
+          "path": "articles/the-account-inversion/README.md"
+        },
+        {
+          "label": "November 19 ZIP",
+          "path": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-11-19/dexter-article-evidence-2026-11-19.zip"
+        }
+      ]
+    }
+  ],
+  "negative_tests": {
+    "examples": [
+      "commit-legs 67, \"Q1 refused: order of 100,001 against a per-order limit of 100,000\", PrincipalRegistry `PerOperationLimit`, error 6011.",
+      "commit-legs 70, \"Q1 refused: order 1 (100,000) against a remaining budget of 99,999\", PrincipalRegistry `BudgetExhausted`, error 6012.",
+      "commit-legs 110, \"Q1 refused: the revoked agent signs order 4 (100,000)\", PrincipalRegistry `CredentialInactive`, error 6004.",
+      "commit-legs 73, \"Q2 refused: order 1 (100,000) against a lender facility limit of 99,999\", ClaimsCore `FundingFacility`, error 6025.",
+      "commit-legs 81, \"Q2 refused: order 1 (100,000) against lender free cash of 99,999\", ClaimsCore `FundingCashShortfall`, error 6033.",
+      "commit-legs 57, \"Q3 refused: a key that is not the seller signs order 1 in the seller's place\", ClaimsCore `FundingOwner`, error 6023.",
+      "commit-legs 60, \"Q3 refused: order 1 says 100,000 but the seller-side terms say 99,999\", ClaimsCore `FundingTerms`, error 6031.",
+      "commit-legs 65, \"Q1+Q3 refused: a different registered seller signs order 1; the owner's permission names the first seller\", PrincipalRegistry `IntentMismatch`, error 6010."
+    ],
+    "context": [
+      "The November 18 commit record sends one order to the commit, ClaimsCore `accept_financed_tab`, with one fact changed in each case. Its case index names all 117 transactions by index. These rows are refusals of the commit:",
+      "Row 85 is order 1 with nothing changed, and the commit accepts it. The release lists all 23 refusals in three tables: permission (Q1), money (Q2) and the deal (Q3).",
+      "Across the 15 Account scenarios recorded on November 1, the checks covered 1,406 signed packets, 272 financial receipts, 115 refusals with rollback and 5,113 recorded-state assertions. Twelve of those refusals are listed by row: eight sends that PrincipalRegistry refused while authorizing the wallet, and a withdrawal, two sends and a swap that ClaimsCore refused because each would leave the wallet below its committed backing.",
+      "The rules behind the November 1 refusals are in the program source, at the execution pin of those records. The excerpts page quotes the lines for order acceptance, the network fee and corrections. Then read the reserve and collection. The November 18 records ran later commits of the same programs, and each guide names its commit and the hash of each binary. The complete source of the commit all but the pinned-terms, pinned-delivery, pinned-price, early-settlement, delivery-rules and permission-rules records ran is published with them, with a table of where each mechanism is."
+    ],
+    "references": [
+      {
+        "label": "November 18 commit record",
+        "path": "releases/2026-11-18/README.md"
+      },
+      {
+        "label": "case index",
+        "path": "https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/releases/2026-11-18/case-index.json"
+      },
+      {
+        "label": "listed by row",
+        "path": "excerpts/records.md#twelve-refused-wallet-operations"
+      },
+      {
+        "label": "program source",
+        "path": "https://github.com/Dexter-DAO/dexter-article-evidence/tree/main/evidence/account-evidence/execution/foundation/onchain/programs"
+      },
+      {
+        "label": "excerpts page",
+        "path": "excerpts/account-programs.md"
+      },
+      {
+        "label": "the reserve",
+        "path": "https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/evidence/account-evidence/execution/foundation/onchain/programs/claims-core/src/funding_state.rs"
+      },
+      {
+        "label": "collection",
+        "path": "https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/evidence/account-evidence/execution/foundation/onchain/programs/claims-core/src/funding_collection.rs"
+      },
+      {
+        "label": "complete source",
+        "path": "releases/2026-11-18/source/README.md"
+      }
+    ]
+  },
+  "additional_references": [
+    {
+      "label": "company reference",
+      "path": "https://dexter.cash/llms.txt"
+    },
+    {
+      "label": "December 1 ZIP",
+      "path": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip"
+    },
+    {
+      "label": "SHA-256 checksum",
+      "path": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS"
+    },
+    {
+      "label": "article catalog",
+      "path": "https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/articles/index.json"
+    }
+  ]
+}
