@@ -14,7 +14,7 @@ Dexter builds accounts in which an owner, the agents acting for it, a lender and
 
 1. **An order binds only when all three checks pass.** With one fact wrong in each attempt, the program refused 23 orders: 8 for permission, 5 for money and 10 for the seller or the terms. A key with no role in the accepted order then collected the seller's earned 60,000. [Commit record](releases/2026-11-18/README.md)
 
-2. **The seller is paid even when the buyer is not.** A buyer and the credit issuer above it both stopped repaying. The seller still collected its last 600,000 from the money set aside for it, and the lender's attempt to take that money back was refused. [Non-payment record](releases/2026-12-01/non-payment/README.md)
+2. **The seller is paid even when the buyer stops paying.** A buyer and the credit issuer above it both stopped repaying. The seller still collected its last 600,000 from the money set aside for it, and the lender's attempt to take that money back was refused. [Non-payment record](releases/2026-12-01/non-payment/README.md)
 
 3. **Money promised once cannot be promised again.** One lender wallet of 150,000 backed two sellers. The order that would have overdrawn it was refused, and the lender could withdraw unused backing only after the seller released it. [Shared-reserve record](releases/2026-11-18/shared-reserve/README.md)
 
@@ -57,7 +57,7 @@ To run the three-level enterprise record again and reproduce its published hashe
 
 ## Where the records ran
 
-Most records ran the compiled Account programs in a local Solana virtual machine with a synthetic token. Two ran on Solana devnet, a public network. The mainnet records ran Dexter's earlier Vault program, which the Account programs replace. On devnet the Account programs can be upgraded by the key that deployed them, which Dexter holds. No transaction in any record needed Dexter's signature.
+Most records ran the compiled Account programs in a local Solana virtual machine with a synthetic token. Two ran on Solana devnet, a public network. Amounts in those records, such as 60,000 or 1,000,000, are units of the synthetic token. The mainnet records ran Dexter's earlier Vault program, which the Account programs replace. On devnet the Account programs can be upgraded by the key that deployed them, which Dexter holds. No transaction in any record needed Dexter's signature.
 
 ---
 
