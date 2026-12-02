@@ -77,4 +77,4 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 - Record: [mainnet earning run, July 18, 2026](../2026-11-17/README.md), the earlier Vault program.
 - Conventional alternative: a sweep account at a bank or broker that holds the money.
 - It would be false if: the trades moved value out of the owner's wallet or ran without the owner's signature.
-- Limit of the record: this is the Vault program. The Account programs do not move reserved money into an earning asset.
+- Dexter Account has productive backing: capital encumbered for an order keeps earning for its owner.
