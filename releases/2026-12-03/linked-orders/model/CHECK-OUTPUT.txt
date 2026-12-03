@@ -1,0 +1,505 @@
+LINKED-ORDER BACKING: CHECKER OUTPUT
+depth limit in the model: 6 purchases under a top order; state limit for eager and free runs: 15,000
+
+== 1. The reserve the rule holds against the true worst case ==
+
+test chain: customer 1,000,000; prime buys 200,000 + 150,000 + 400,000; integrator buys 180,000 + 120,000
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,300,000   TIGHT
+      lazy  grid 1/2:   262,144 states,  1,572,864 transitions,    4,096 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (338.1s)
+      eager grid 1/1:     5,276 states,     21,606 transitions,      142 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (17.8s)
+      random walks: 600 walks, 31,595 events, 3,400 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3515, 'refresh_all': 2455, 'earn': 3438, 'refresh': 10300, 'repay_outside': 2985, 'correct_unpaid': 2177, 'collect': 3955, 'detach': 925, 'apply': 694, 'release_withheld': 595, 'write_off': 55, 'undo_repayment': 342, 'undo_apply': 159}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,180,000   TIGHT
+      lazy  grid 1/2:   262,144 states,  1,572,864 transitions,    4,096 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (344.2s)
+      random walks: 600 walks, 31,848 events, 3,436 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3473, 'refresh_all': 2441, 'earn': 3487, 'refresh': 10385, 'repay_outside': 2995, 'correct_unpaid': 2191, 'collect': 3998, 'detach': 934, 'apply': 746, 'release_withheld': 621, 'write_off': 61, 'undo_repayment': 343, 'undo_apply': 173}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   most ever paid out on any path  1,300,000   TIGHT
+      lazy  grid 1/1:    31,104 states,    178,848 transitions,       64 end states, worst paid out    979,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (38.4s)
+      eager grid 1/1:    15,000 states,     66,543 transitions,      278 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (57.8s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 33,570 events, 3,434 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3472, 'refresh_all': 2501, 'earn': 3463, 'refresh': 10295, 'collect': 3984, 'accrue': 1866, 'repay_outside': 2999, 'correct_unpaid': 2109, 'detach': 948, 'release_withheld': 603, 'undo_repayment': 375, 'apply': 712, 'pay_owed_share': 46, 'undo_apply': 146, 'write_off': 51}
+
+deep chain: five levels, one purchase per level: 1,000,000; 700,000; 400,000; 300,000; 200,000
+  no fee          sum of ceilings today  2,600,000   rule reserves  1,600,000   saving 1,000,000   closed form worst  1,600,000   most ever paid out on any path  1,600,000   TIGHT
+      lazy  grid 1/1:     1,024 states,      3,840 transitions,       32 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,600,000  (0.8s)
+      eager grid 1/1:     1,024 states,      3,840 transitions,       32 end states, worst paid out  1,600,000, wallet short 0, held idle at an end before any refresh at most         0  (3.3s)
+      random walks: 600 walks, 26,434 events, 3,521 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 2876, 'earn': 2851, 'refresh': 9938, 'repay_outside': 2364, 'undo_repayment': 287, 'refresh_all': 2258, 'correct_unpaid': 1019, 'collect': 3262, 'release_withheld': 561, 'apply': 556, 'undo_apply': 107, 'detach': 331, 'write_off': 24}
+  1% fee          sum of ceilings today  2,600,000   rule reserves  1,600,000   saving 1,000,000   closed form worst  1,600,000   most ever paid out on any path  1,350,000   TIGHT
+      lazy  grid 1/1:     1,024 states,      3,840 transitions,       32 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,600,000  (1.2s)
+      random walks: 600 walks, 26,853 events, 3,589 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 2867, 'earn': 2831, 'refresh': 10154, 'repay_outside': 2410, 'undo_repayment': 304, 'refresh_all': 2317, 'correct_unpaid': 1056, 'collect': 3312, 'release_withheld': 585, 'apply': 547, 'undo_apply': 106, 'detach': 349, 'write_off': 15}
+  fee + interest  sum of ceilings today  2,600,000   rule reserves  1,600,000   saving 1,000,000   most ever paid out on any path  1,600,000   TIGHT
+      lazy  grid 1/1:     5,184 states,     24,624 transitions,       32 end states, worst paid out    968,000, wallet short 0, held idle at an end before any refresh at most 1,600,000  (4.7s)
+      eager grid 1/1:     5,184 states,     22,464 transitions,       89 end states, worst paid out  1,600,000, wallet short 0, held idle at an end before any refresh at most         0  (27.0s)
+      random walks: 600 walks, 28,870 events, 3,568 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 2857, 'earn': 2849, 'refresh': 10297, 'refresh_all': 2404, 'accrue': 1524, 'repay_outside': 2497, 'collect': 3349, 'undo_repayment': 319, 'apply': 542, 'release_withheld': 614, 'correct_unpaid': 1124, 'detach': 339, 'write_off': 22, 'pay_owed_share': 31, 'undo_apply': 102}
+
+wide tree: sale 1,000,000; purchases 600,000 + 600,000 + a 500,000 middle business buying 300,000 + 400,000
+  no fee          sum of ceilings today  3,400,000   rule reserves  1,900,000   saving 1,500,000   closed form worst  1,900,000   most ever paid out on any path  1,900,000   TIGHT
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,900,000, wallet short 0, held idle at an end before any refresh at most 1,900,000  (3.7s)
+      eager grid 1/1:     5,960 states,     23,854 transitions,      156 end states, worst paid out  1,900,000, wallet short 0, held idle at an end before any refresh at most         0  (25.6s)
+      random walks: 600 walks, 32,136 events, 3,726 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3412, 'refresh_all': 2628, 'earn': 3450, 'refresh': 10621, 'repay_outside': 3079, 'correct_unpaid': 2192, 'collect': 4028, 'detach': 940, 'apply': 751, 'release_withheld': 485, 'undo_repayment': 347, 'undo_apply': 153, 'write_off': 50}
+  1% fee          sum of ceilings today  3,400,000   rule reserves  1,915,000   saving 1,485,000   closed form worst  1,915,000   most ever paid out on any path  1,915,000   TIGHT
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,915,000, wallet short 0, held idle at an end before any refresh at most 1,915,000  (5.8s)
+      random walks: 600 walks, 31,465 events, 3,395 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3405, 'refresh_all': 2543, 'earn': 3477, 'refresh': 10216, 'repay_outside': 3097, 'correct_unpaid': 2172, 'collect': 4016, 'detach': 914, 'apply': 682, 'release_withheld': 435, 'undo_repayment': 335, 'undo_apply': 121, 'write_off': 52}
+  fee + interest  sum of ceilings today  3,400,000   rule reserves  1,919,800   saving 1,480,200   most ever paid out on any path  1,919,800   TIGHT
+      scripted corner: pays out 1,919,800
+      lazy  grid 1/1:    31,104 states,    178,848 transitions,       64 end states, worst paid out  1,915,000, wallet short 0, held idle at an end before any refresh at most 1,919,800  (44.2s)
+      eager grid 1/1:    15,000 states,     60,392 transitions,      163 end states, worst paid out  1,916,400, wallet short 0, held idle at an end before any refresh at most         0  (50.7s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 33,991 events, 3,579 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3504, 'refresh_all': 2557, 'earn': 3417, 'refresh': 10529, 'collect': 3972, 'accrue': 1914, 'repay_outside': 3166, 'correct_unpaid': 2228, 'detach': 897, 'release_withheld': 472, 'undo_repayment': 390, 'apply': 717, 'write_off': 55, 'undo_apply': 149, 'pay_owed_share': 24}
+
+mixed tree: seven orders, four levels
+  no fee          sum of ceilings today  3,200,000   rule reserves  1,750,000   saving 1,450,000   closed form worst  1,750,000   most ever paid out on any path  1,750,000   TIGHT
+      lazy  grid 1/1:    16,384 states,     86,016 transitions,      128 end states, worst paid out  1,050,000, wallet short 0, held idle at an end before any refresh at most 1,750,000  (21.6s)
+      eager grid 1/1:    15,000 states,     65,716 transitions,      275 end states, worst paid out  1,750,000, wallet short 0, held idle at an end before any refresh at most         0  (77.4s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 37,801 events, 4,573 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'earn': 3994, 'lapse': 4037, 'collect': 4625, 'refresh': 13507, 'repay_outside': 3681, 'apply': 779, 'refresh_all': 2700, 'release_withheld': 698, 'correct_unpaid': 2138, 'undo_apply': 168, 'undo_repayment': 433, 'detach': 980, 'write_off': 61}
+  1% fee          sum of ceilings today  3,200,000   rule reserves  1,755,000   saving 1,445,000   closed form worst  1,755,000   most ever paid out on any path  1,125,000   TIGHT
+      lazy  grid 1/1:    16,384 states,     86,016 transitions,      128 end states, worst paid out  1,055,000, wallet short 0, held idle at an end before any refresh at most 1,755,000  (21.4s)
+      random walks: 600 walks, 37,621 events, 4,778 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'earn': 3998, 'lapse': 3975, 'collect': 4681, 'refresh': 13290, 'repay_outside': 3708, 'apply': 883, 'refresh_all': 2521, 'release_withheld': 734, 'correct_unpaid': 2093, 'undo_apply': 195, 'undo_repayment': 464, 'detach': 1036, 'write_off': 43}
+  fee + interest  sum of ceilings today  3,200,000   rule reserves  1,756,100   saving 1,443,900   most ever paid out on any path  1,756,100   TIGHT
+      scripted corner: pays out 1,756,100
+      lazy  grid 1/1:   186,624 states,  1,259,712 transitions,      128 end states, worst paid out  1,022,000, wallet short 0, held idle at an end before any refresh at most 1,756,100  (325.0s)
+      eager grid 1/1:    15,000 states,     65,695 transitions,      234 end states, worst paid out  1,755,000, wallet short 0, held idle at an end before any refresh at most         0  (78.1s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 40,822 events, 4,724 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'earn': 4065, 'refresh': 13316, 'lapse': 4035, 'accrue': 2306, 'correct_unpaid': 2215, 'collect': 4754, 'apply': 934, 'release_withheld': 819, 'detach': 958, 'repay_outside': 3801, 'undo_repayment': 490, 'refresh_all': 2785, 'undo_apply': 220, 'pay_owed_share': 60, 'write_off': 64}
+
+small tree: four orders, three levels: 1,000,000; purchases 300,000 + 600,000; the 600,000 one buys 500,000
+  no fee          sum of ceilings today  2,400,000   rule reserves  1,500,000   saving   900,000   closed form worst  1,500,000   most ever paid out on any path  1,500,000   TIGHT
+      lazy  grid 1/2:     4,096 states,     16,384 transitions,      256 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,500,000  (2.6s)
+      eager grid 1/1:       272 states,        788 transitions,       20 end states, worst paid out  1,500,000, wallet short 0, held idle at an end before any refresh at most         0  (0.4s)
+      free  grid 1/1:     2,636 states,      8,191 transitions,      530 end states, worst paid out  1,500,000, wallet short 0, held idle at an end before any refresh at most 1,500,000  (2.0s)
+      random walks: 600 walks, 20,899 events, 2,045 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'refresh': 7023, 'lapse': 2332, 'earn': 2181, 'repay_outside': 1752, 'refresh_all': 2263, 'collect': 2614, 'correct_unpaid': 1382, 'apply': 361, 'release_withheld': 295, 'detach': 406, 'undo_repayment': 208, 'write_off': 26, 'undo_apply': 56}
+  1% fee          sum of ceilings today  2,400,000   rule reserves  1,500,000   saving   900,000   closed form worst  1,500,000   most ever paid out on any path  1,375,000   TIGHT
+      lazy  grid 1/2:     4,096 states,     16,384 transitions,      256 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,500,000  (2.4s)
+      random walks: 600 walks, 20,969 events, 2,074 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'refresh': 7029, 'lapse': 2356, 'earn': 2197, 'repay_outside': 1754, 'refresh_all': 2276, 'collect': 2630, 'correct_unpaid': 1367, 'apply': 365, 'release_withheld': 299, 'detach': 405, 'undo_repayment': 202, 'write_off': 28, 'undo_apply': 61}
+  fee + interest  sum of ceilings today  2,400,000   rule reserves  1,500,000   saving   900,000   most ever paid out on any path  1,500,000   TIGHT
+      lazy  grid 1/1:       864 states,      3,240 transitions,       16 end states, worst paid out    972,000, wallet short 0, held idle at an end before any refresh at most 1,500,000  (0.5s)
+      eager grid 1/1:       888 states,      3,034 transitions,       39 end states, worst paid out  1,500,000, wallet short 0, held idle at an end before any refresh at most         0  (1.5s)
+      free  grid 1/1:    15,000 states,     55,686 transitions,    2,297 end states, worst paid out  1,500,000, wallet short 0, held idle at an end before any refresh at most 1,500,000  (10.8s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 22,013 events, 2,190 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'refresh': 6871, 'lapse': 2296, 'earn': 2278, 'detach': 449, 'collect': 2639, 'refresh_all': 2162, 'repay_outside': 1715, 'accrue': 1044, 'undo_repayment': 224, 'correct_unpaid': 1463, 'apply': 400, 'release_withheld': 339, 'write_off': 26, 'undo_apply': 92, 'pay_owed_share': 15}
+
+late link: a 1,000,000 order has already paid its seller 400,000 when 500,000 + 400,000 of purchases are linked under it; the 400,000 one buys 250,000
+  no fee          sum of ceilings today  1,750,000   rule reserves    900,000   saving   850,000   closed form worst    900,000   most ever paid out on any path    900,000   TIGHT
+      lazy  grid 1/2:     4,096 states,     16,384 transitions,      256 end states, worst paid out    900,000, wallet short 0, held idle at an end before any refresh at most   900,000  (2.7s)
+      eager grid 1/1:       288 states,        816 transitions,       22 end states, worst paid out    900,000, wallet short 0, held idle at an end before any refresh at most         0  (0.4s)
+      free  grid 1/1:     2,791 states,      8,557 transitions,      566 end states, worst paid out    900,000, wallet short 0, held idle at an end before any refresh at most   900,000  (1.8s)
+      random walks: 600 walks, 20,661 events, 2,100 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'refresh': 6746, 'lapse': 2257, 'earn': 2272, 'repay_outside': 1755, 'refresh_all': 2192, 'collect': 2641, 'correct_unpaid': 1492, 'apply': 366, 'release_withheld': 274, 'detach': 392, 'undo_repayment': 199, 'write_off': 17, 'undo_apply': 58}
+  1% fee          sum of ceilings today  1,750,000   rule reserves    906,000   saving   844,000   closed form worst    906,000   most ever paid out on any path    906,000   TIGHT
+      lazy  grid 1/2:     4,096 states,     16,384 transitions,      256 end states, worst paid out    906,000, wallet short 0, held idle at an end before any refresh at most   906,000  (2.4s)
+      random walks: 600 walks, 20,576 events, 2,031 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'refresh': 6756, 'lapse': 2305, 'earn': 2255, 'repay_outside': 1673, 'refresh_all': 2194, 'collect': 2597, 'correct_unpaid': 1445, 'apply': 398, 'release_withheld': 283, 'detach': 405, 'undo_repayment': 179, 'write_off': 23, 'undo_apply': 63}
+  fee + interest  sum of ceilings today  1,750,000   rule reserves    907,800   saving   842,200   most ever paid out on any path    907,800   TIGHT
+      lazy  grid 1/1:       864 states,      3,240 transitions,       16 end states, worst paid out    901,000, wallet short 0, held idle at an end before any refresh at most   907,800  (0.4s)
+      eager grid 1/1:     1,032 states,      3,394 transitions,       45 end states, worst paid out    907,800, wallet short 0, held idle at an end before any refresh at most         0  (1.8s)
+      free  grid 1/1:    15,000 states,     54,743 transitions,    1,809 end states, worst paid out    907,800, wallet short 0, held idle at an end before any refresh at most   907,800  (12.2s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 22,232 events, 2,219 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'refresh': 6937, 'lapse': 2367, 'earn': 2276, 'detach': 425, 'collect': 2631, 'refresh_all': 2165, 'repay_outside': 1804, 'accrue': 1083, 'undo_repayment': 212, 'correct_unpaid': 1503, 'apply': 391, 'release_withheld': 316, 'write_off': 21, 'undo_apply': 77, 'pay_owed_share': 24}
+
+two lenders: the test chain with the integrator's two purchases backed by another wallet: that link saves nothing, the prime's link saves everything
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,300,000   TIGHT
+      by wallet: {'W': 1000000, 'W3': 300000}
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (2.9s)
+      eager grid 1/1:     4,960 states,     20,832 transitions,      112 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (11.3s)
+      random walks: 600 walks, 27,658 events, 1,902 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3424, 'earn': 3496, 'refresh': 7098, 'correct_unpaid': 3335, 'collect': 4050, 'detach': 672, 'repay_outside': 1837, 'undo_repayment': 227, 'refresh_all': 2603, 'release_withheld': 323, 'apply': 461, 'undo_apply': 101, 'write_off': 31}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,300,000   TIGHT
+      by wallet: {'W': 1000000, 'W3': 300000}
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (3.1s)
+      random walks: 600 walks, 27,644 events, 1,954 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3410, 'earn': 3539, 'refresh': 7096, 'correct_unpaid': 3282, 'collect': 4043, 'detach': 668, 'repay_outside': 1843, 'undo_repayment': 228, 'refresh_all': 2610, 'release_withheld': 321, 'apply': 472, 'undo_apply': 104, 'write_off': 28}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   most ever paid out on any path  1,300,000   TIGHT
+      by wallet: {'W': 1000000, 'W3': 300000}
+      lazy  grid 1/1:    31,104 states,    178,848 transitions,       64 end states, worst paid out  1,285,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (27.7s)
+      eager grid 1/1:    15,000 states,     71,262 transitions,      132 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (36.9s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 29,828 events, 1,943 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3549, 'earn': 3448, 'refresh': 6949, 'correct_unpaid': 3130, 'collect': 4084, 'accrue': 2471, 'repay_outside': 1893, 'detach': 663, 'refresh_all': 2542, 'apply': 424, 'undo_repayment': 227, 'release_withheld': 313, 'write_off': 36, 'undo_apply': 89, 'pay_owed_share': 10}
+
+one supplier out: the test chain where supplier A has not opted in: its 200,000 is set aside for it alone
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,500,000   saving   550,000   closed form worst  1,500,000   most ever paid out on any path  1,500,000   TIGHT
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,200,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (3.3s)
+      eager grid 1/1:     4,624 states,     19,860 transitions,      100 end states, worst paid out  1,500,000, wallet short 0, held idle at an end before any refresh at most         0  (14.9s)
+      random walks: 600 walks, 29,827 events, 2,969 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3490, 'earn': 3448, 'refresh': 9003, 'correct_unpaid': 2592, 'refresh_all': 2514, 'repay_outside': 2476, 'undo_repayment': 322, 'collect': 3973, 'write_off': 52, 'detach': 721, 'apply': 591, 'release_withheld': 534, 'undo_apply': 111}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,500,000   saving   550,000   closed form worst  1,500,000   most ever paid out on any path  1,232,915   TIGHT
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,200,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (3.3s)
+      random walks: 600 walks, 29,848 events, 2,929 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3482, 'earn': 3447, 'refresh': 9060, 'correct_unpaid': 2584, 'refresh_all': 2582, 'repay_outside': 2419, 'undo_repayment': 300, 'collect': 3985, 'write_off': 55, 'detach': 707, 'apply': 569, 'release_withheld': 541, 'undo_apply': 117}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,500,000   saving   550,000   most ever paid out on any path  1,500,000   TIGHT
+      lazy  grid 1/1:    31,104 states,    178,848 transitions,       64 end states, worst paid out  1,183,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (31.7s)
+      eager grid 1/1:    15,000 states,     69,336 transitions,      186 end states, worst paid out  1,500,000, wallet short 0, held idle at an end before any refresh at most         0  (50.6s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 31,408 events, 2,821 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3379, 'earn': 3442, 'collect': 4024, 'repay_outside': 2396, 'refresh': 8793, 'detach': 699, 'accrue': 2133, 'correct_unpaid': 2377, 'refresh_all': 2575, 'undo_repayment': 291, 'apply': 561, 'release_withheld': 546, 'pay_owed_share': 33, 'undo_apply': 118, 'write_off': 41}
+
+bound chain: the test chain with every link bound: a purchase's earning is earned on the order above
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,000,000   saving 1,050,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    78,448 states,    412,480 transitions,       76 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (89.3s)
+      eager grid 1/1:    15,000 states,     55,852 transitions,      353 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most         0  (53.9s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 35,601 events, 5,183 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3475, 'refresh_all': 2719, 'earn': 3780, 'repay_outside': 2997, 'refresh': 11068, 'detach': 966, 'collect': 5183, 'correct_unpaid': 1880, 'release_withheld': 1122, 'apply': 1572, 'undo_repayment': 426, 'undo_apply': 410, 'write_off': 3}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,000,000   saving 1,050,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    78,448 states,    412,480 transitions,       76 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most   989,395  (92.0s)
+      random walks: 600 walks, 35,613 events, 5,185 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3488, 'refresh_all': 2778, 'earn': 3763, 'repay_outside': 2954, 'refresh': 11168, 'detach': 987, 'collect': 5125, 'correct_unpaid': 1804, 'release_withheld': 1078, 'apply': 1594, 'undo_apply': 438, 'undo_repayment': 433, 'write_off': 3}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,000,600   saving 1,049,400   most ever paid out on any path  1,000,600   TIGHT
+      lazy  grid 1/1:   300,000 states,  1,892,990 transitions,       84 end states, worst paid out    979,000, wallet short 0, held idle at an end before any refresh at most   989,995  (427.2s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      eager grid 1/1:    15,000 states,     55,738 transitions,      432 end states, worst paid out  1,000,600, wallet short 0, held idle at an end before any refresh at most         0  (55.7s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 37,979 events, 5,295 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3428, 'refresh_all': 2704, 'earn': 3785, 'collect': 5174, 'refresh': 11404, 'accrue': 1989, 'repay_outside': 3016, 'apply': 1656, 'release_withheld': 1175, 'detach': 918, 'undo_repayment': 421, 'correct_unpaid': 1720, 'undo_apply': 500, 'pay_owed_share': 85, 'write_off': 4}
+
+bound lower link: the test chain with only the integrator's link bound (C and D)
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,000,000   saving 1,050,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    11,008 states,     52,672 transitions,       72 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (11.3s)
+      eager grid 1/1:    15,000 states,     55,794 transitions,      363 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most         0  (51.2s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 33,395 events, 4,188 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3419, 'refresh_all': 2469, 'earn': 3578, 'refresh': 10804, 'repay_outside': 3263, 'correct_unpaid': 1991, 'collect': 4556, 'detach': 943, 'apply': 986, 'release_withheld': 736, 'undo_repayment': 376, 'undo_apply': 235, 'write_off': 39}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,000,000   saving 1,050,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    11,008 states,     52,672 transitions,       72 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most   996,970  (11.4s)
+      random walks: 600 walks, 33,674 events, 4,172 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3372, 'refresh_all': 2554, 'earn': 3668, 'refresh': 10699, 'repay_outside': 3240, 'correct_unpaid': 2151, 'collect': 4530, 'detach': 996, 'apply': 1055, 'release_withheld': 704, 'undo_repayment': 411, 'undo_apply': 262, 'write_off': 32}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,000,600   saving 1,049,400   most ever paid out on any path  1,000,600   TIGHT
+      lazy  grid 1/1:   247,680 states,  1,615,968 transitions,       80 end states, worst paid out    979,000, wallet short 0, held idle at an end before any refresh at most   997,570  (358.3s)
+      eager grid 1/1:    15,000 states,     55,738 transitions,      432 end states, worst paid out  1,000,600, wallet short 0, held idle at an end before any refresh at most         0  (53.9s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 36,585 events, 4,240 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3420, 'refresh_all': 2588, 'earn': 3725, 'refresh': 10926, 'collect': 4584, 'accrue': 2138, 'repay_outside': 3333, 'correct_unpaid': 2179, 'detach': 969, 'release_withheld': 794, 'undo_repayment': 421, 'apply': 1112, 'undo_apply': 288, 'pay_owed_share': 74, 'write_off': 34}
+
+bound upper link: the test chain with only the prime's link bound (A, B and the integrator): the 300,000 stays
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,300,000   TIGHT
+      lazy  grid 1/1:    15,744 states,     76,672 transitions,       68 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,300,000  (15.4s)
+      eager grid 1/1:    15,000 states,     59,367 transitions,      322 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (52.2s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 33,183 events, 4,375 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3427, 'refresh_all': 2662, 'earn': 3548, 'repay_outside': 2708, 'refresh': 10931, 'detach': 954, 'collect': 4549, 'correct_unpaid': 1913, 'release_withheld': 819, 'apply': 1020, 'undo_repayment': 351, 'undo_apply': 270, 'write_off': 31}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    15,744 states,     76,672 transitions,       68 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,292,425  (15.4s)
+      random walks: 600 walks, 33,218 events, 4,345 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3448, 'refresh_all': 2617, 'earn': 3613, 'repay_outside': 2679, 'refresh': 10849, 'detach': 927, 'collect': 4653, 'correct_unpaid': 1896, 'release_withheld': 841, 'apply': 1076, 'undo_repayment': 351, 'undo_apply': 235, 'write_off': 33}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   most ever paid out on any path  1,300,000   TIGHT
+      lazy  grid 1/1:   157,248 states,  1,001,952 transitions,       68 end states, worst paid out    979,000, wallet short 0, held idle at an end before any refresh at most 1,292,425  (228.3s)
+      eager grid 1/1:    15,000 states,     66,543 transitions,      278 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (75.2s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 34,487 events, 4,210 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3423, 'refresh_all': 2548, 'earn': 3625, 'collect': 4573, 'refresh': 10477, 'accrue': 1692, 'repay_outside': 2752, 'apply': 1073, 'release_withheld': 857, 'detach': 960, 'undo_repayment': 345, 'correct_unpaid': 1837, 'undo_apply': 251, 'write_off': 31, 'pay_owed_share': 43}
+
+bound late: the integrator had already earned and been paid 100,000 before C and D were bound under its order
+  no fee          sum of ceilings today  1,950,000   rule reserves  1,000,000   saving   950,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    11,008 states,     52,672 transitions,       72 end states, worst paid out    900,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (14.4s)
+      eager grid 1/1:    15,000 states,     57,303 transitions,      333 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most         0  (57.9s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 33,823 events, 4,353 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'earn': 3635, 'repay_outside': 3622, 'refresh': 10815, 'lapse': 3522, 'refresh_all': 2557, 'correct_unpaid': 2037, 'collect': 4418, 'release_withheld': 652, 'apply': 968, 'undo_repayment': 449, 'detach': 907, 'write_off': 36, 'undo_apply': 205}
+  1% fee          sum of ceilings today  1,950,000   rule reserves    999,000   saving   951,000   closed form worst    999,000   most ever paid out on any path    903,000   TIGHT
+      lazy  grid 1/1:    11,008 states,     52,672 transitions,       72 end states, worst paid out    903,000, wallet short 0, held idle at an end before any refresh at most   996,970  (10.8s)
+      random walks: 600 walks, 34,482 events, 4,468 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'earn': 3553, 'repay_outside': 3576, 'refresh': 11158, 'lapse': 3557, 'refresh_all': 2742, 'correct_unpaid': 2162, 'collect': 4397, 'release_withheld': 667, 'apply': 985, 'undo_repayment': 478, 'detach': 922, 'write_off': 43, 'undo_apply': 242}
+  fee + interest  sum of ceilings today  1,950,000   rule reserves    999,600   saving   950,400   most ever paid out on any path    999,600   TIGHT
+      lazy  grid 1/1:   300,000 states,  1,948,300 transitions,       80 end states, worst paid out    888,000, wallet short 0, held idle at an end before any refresh at most   997,570  (419.3s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      eager grid 1/1:    15,000 states,     60,477 transitions,      275 end states, worst paid out    999,600, wallet short 0, held idle at an end before any refresh at most         0  (65.3s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 36,968 events, 4,469 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'earn': 3717, 'accrue': 2253, 'refresh': 11031, 'lapse': 3395, 'repay_outside': 3691, 'undo_repayment': 468, 'collect': 4515, 'refresh_all': 2648, 'correct_unpaid': 2095, 'apply': 1088, 'undo_apply': 298, 'release_withheld': 751, 'detach': 925, 'write_off': 35, 'pay_owed_share': 58}
+
+bound deep: the five-level chain with every link bound
+  no fee          sum of ceilings today  2,600,000   rule reserves  1,000,000   saving 1,600,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    55,000 states,    277,012 transitions,       70 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (68.5s)
+      eager grid 1/1:    15,000 states,     53,137 transitions,      272 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most         0  (60.2s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 33,015 events, 6,561 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 2692, 'earn': 3158, 'refresh': 11337, 'repay_outside': 3276, 'undo_repayment': 507, 'refresh_all': 2522, 'collect': 5223, 'release_withheld': 1211, 'correct_unpaid': 755, 'apply': 1619, 'undo_apply': 373, 'detach': 339, 'write_off': 3}
+  1% fee          sum of ceilings today  2,600,000   rule reserves  1,000,000   saving 1,600,000   closed form worst  1,000,000   most ever paid out on any path  1,000,000   TIGHT
+      lazy  grid 1/1:    55,000 states,    277,012 transitions,       70 end states, worst paid out  1,000,000, wallet short 0, held idle at an end before any refresh at most   983,840  (68.0s)
+      random walks: 600 walks, 33,322 events, 6,946 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 2707, 'earn': 3172, 'refresh': 11534, 'repay_outside': 3232, 'undo_repayment': 499, 'refresh_all': 2624, 'collect': 5179, 'release_withheld': 1286, 'correct_unpaid': 701, 'apply': 1632, 'undo_apply': 387, 'detach': 367, 'write_off': 2}
+  fee + interest  sum of ceilings today  2,600,000   rule reserves  1,001,800   saving 1,598,200   most ever paid out on any path  1,001,212   over-reserves by 588
+      scripted corner: pays out 1,001,212
+      lazy  grid 1/1:   300,000 states,  1,816,588 transitions,       44 end states, worst paid out    968,000, wallet short 0, held idle at an end before any refresh at most   706,710  (382.3s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      eager grid 1/1:    15,000 states,     50,029 transitions,      595 end states, worst paid out  1,001,200, wallet short 0, held idle at an end before any refresh at most         0  (51.1s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 35,517 events, 6,720 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 2623, 'earn': 3167, 'refresh': 11273, 'refresh_all': 2632, 'accrue': 2186, 'collect': 5182, 'apply': 1595, 'undo_apply': 400, 'repay_outside': 3338, 'release_withheld': 1492, 'undo_repayment': 470, 'correct_unpaid': 742, 'detach': 333, 'pay_owed_share': 81, 'write_off': 3}
+
+underwriter: the test chain with an underwriter's wallet U standing behind the integrator's two purchases
+  no fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,300,000   TIGHT
+      by wallet: {'U': 300000, 'W': 1000000}
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (3.2s)
+      eager grid 1/1:     4,960 states,     20,832 transitions,      112 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (11.3s)
+      random walks: 600 walks, 27,658 events, 1,902 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3424, 'earn': 3496, 'refresh': 7098, 'correct_unpaid': 3335, 'collect': 4050, 'detach': 672, 'repay_outside': 1837, 'undo_repayment': 227, 'refresh_all': 2603, 'release_withheld': 323, 'apply': 461, 'undo_apply': 101, 'write_off': 31}
+  1% fee          sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   closed form worst  1,300,000   most ever paid out on any path  1,300,000   TIGHT
+      by wallet: {'U': 300000, 'W': 1000000}
+      lazy  grid 1/1:     4,096 states,     18,432 transitions,       64 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (3.2s)
+      random walks: 600 walks, 27,644 events, 1,954 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3410, 'earn': 3539, 'refresh': 7096, 'correct_unpaid': 3282, 'collect': 4043, 'detach': 668, 'repay_outside': 1843, 'undo_repayment': 228, 'refresh_all': 2610, 'release_withheld': 321, 'apply': 472, 'undo_apply': 104, 'write_off': 28}
+  fee + interest  sum of ceilings today  2,050,000   rule reserves  1,300,000   saving   750,000   most ever paid out on any path  1,300,000   TIGHT
+      by wallet: {'U': 300000, 'W': 1000000}
+      lazy  grid 1/1:    31,104 states,    178,848 transitions,       64 end states, worst paid out  1,285,000, wallet short 0, held idle at an end before any refresh at most 1,000,000  (34.9s)
+      eager grid 1/1:    15,000 states,     71,262 transitions,      132 end states, worst paid out  1,300,000, wallet short 0, held idle at an end before any refresh at most         0  (51.3s)  STOPPED AT THE STATE LIMIT: not exhaustive
+      random walks: 600 walks, 29,828 events, 1,943 consented steps refused for lack of free cash, wallet short 0, optional steps refused 0; steps taken {'lapse': 3549, 'earn': 3448, 'refresh': 6949, 'correct_unpaid': 3130, 'collect': 4084, 'accrue': 2471, 'repay_outside': 1893, 'detach': 663, 'refresh_all': 2542, 'apply': 424, 'undo_repayment': 227, 'release_withheld': 313, 'write_off': 36, 'undo_apply': 89, 'pay_owed_share': 10}
+
+== 2. The worst corner (from the eager runs: every optional step sent after every event) ==
+  test chain, no fee: paid out 1,300,000 of 1,300,000 reserved; earned {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 0, 'C': 180000, 'D': 120000}; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 0, 'C': 180000, 'D': 120000}; debt left with the lender {'C': 180000, 'D': 120000}
+     events: [['earn', 'prime', 1000000], ['collect', 'prime'], ['earn', 'A', 200000], ['collect', 'A'], ['earn', 'B', 150000], ['collect', 'B'], ['lapse', 'integrator'], ['earn', 'C', 180000], ['collect', 'C'], ['earn', 'D', 120000], ['collect', 'D']]
+  test chain, fee + interest: paid out 1,300,000 of 1,300,000 reserved; earned {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 0, 'C': 180000, 'D': 120000}; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 0, 'C': 180000, 'D': 120000}; debt left with the lender {'C': 180000, 'D': 120000}
+     events: [['earn', 'prime', 1000000], ['collect', 'prime'], ['earn', 'A', 200000], ['collect', 'A'], ['earn', 'B', 150000], ['collect', 'B'], ['lapse', 'integrator'], ['earn', 'C', 180000], ['collect', 'C'], ['accrue', 'C'], ['earn', 'D', 120000], ['collect', 'D']]
+  bound chain, no fee: paid out 1,000,000 of 1,000,000 reserved; earned {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; debt left with the lender {}
+     events: [['earn', 'prime', 1000000], ['collect', 'prime'], ['earn', 'A', 200000], ['collect', 'A'], ['earn', 'B', 150000], ['collect', 'B'], ['earn', 'integrator', 400000], ['collect', 'integrator'], ['earn', 'C', 180000], ['collect', 'C'], ['earn', 'D', 120000], ['collect', 'D']]
+  bound chain, fee + interest: paid out 1,000,600 of 1,000,600 reserved; earned {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 303030, 'C': 180000, 'D': 120000}; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 303030, 'C': 180000, 'D': 120000}; debt left with the lender {'D': 6000}
+     events: [['earn', 'prime', 1000000], ['collect', 'prime'], ['earn', 'A', 200000], ['collect', 'A'], ['earn', 'B', 150000], ['collect', 'B'], ['lapse', 'integrator'], ['earn', 'integrator', 303030], ['earn', 'C', 180000], ['collect', 'C'], ['accrue', 'C'], ['earn', 'D', 120000], ['collect', 'D'], ['accrue', 'D'], ['collect', 'integrator']]
+  bound lower link, no fee: paid out 1,000,000 of 1,000,000 reserved; earned {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; debt left with the lender {}
+     events: [['earn', 'prime', 1000000], ['collect', 'prime'], ['earn', 'A', 200000], ['collect', 'A'], ['earn', 'B', 150000], ['collect', 'B'], ['earn', 'integrator', 400000], ['collect', 'integrator'], ['earn', 'C', 180000], ['collect', 'C'], ['earn', 'D', 120000], ['collect', 'D']]
+  bound lower link, fee + interest: paid out 1,000,600 of 1,000,600 reserved; earned {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 303030, 'C': 180000, 'D': 120000}; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 303030, 'C': 180000, 'D': 120000}; debt left with the lender {'D': 6000}
+     events: [['earn', 'prime', 1000000], ['collect', 'prime'], ['earn', 'A', 200000], ['collect', 'A'], ['earn', 'B', 150000], ['collect', 'B'], ['lapse', 'integrator'], ['earn', 'integrator', 303030], ['earn', 'C', 180000], ['collect', 'C'], ['accrue', 'C'], ['earn', 'D', 120000], ['collect', 'D'], ['accrue', 'D'], ['collect', 'integrator']]
+
+== 2b. A repayment undone after its interest cap was released ==
+  repaid, cap released, repayment undone on the wide tree: no interest bookable again, every supplier paid, paid out 1,917,600 of 1,919,800 reserved, wallet short 0
+
+== 3. Recorded runs on the test chain (the program must reproduce these amounts) ==
+
+--- recorded run: test chain, no fee, worst corner ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0      0         0   200,000  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0      0         0   350,000  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+purchase C refused without more cash: FundingCashShortfall                  1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+lender adds 180,000; purchase C admitted under integrator's order           1,180,000  1,930,000         0         0      0         0   750,000  1,180,000          0
+lender withdraws what is free                                               1,180,000  1,930,000         0         0      0         0   750,000  1,180,000          0
+purchase D refused without more cash: FundingCashShortfall                  1,180,000  1,930,000         0         0      0         0   750,000  1,180,000          0
+lender adds 120,000; purchase D admitted under integrator's order           1,300,000  2,050,000         0         0      0         0   750,000  1,300,000          0
+lender withdraws what is free                                               1,300,000  2,050,000         0         0      0         0   750,000  1,300,000          0
+C earns all of its ceiling                                                  1,300,000  1,870,000   180,000         0      0         0   750,000  1,300,000          0
+D earns all of its ceiling                                                  1,300,000  1,750,000   300,000         0      0         0   750,000  1,300,000          0
+C collects                                                                  1,120,000  1,750,000   120,000         0      0         0   750,000  1,120,000    180,000
+D collects                                                                  1,000,000  1,750,000         0         0      0         0   750,000  1,000,000    300,000
+A earns all of its ceiling                                                  1,000,000  1,550,000   200,000         0      0         0   750,000  1,000,000    300,000
+B earns all of its ceiling                                                  1,000,000  1,400,000   350,000         0      0         0   750,000  1,000,000    300,000
+A collects                                                                    800,000  1,400,000   150,000         0      0         0   750,000    800,000    500,000
+B collects                                                                    650,000  1,400,000         0         0      0         0   750,000    650,000    650,000
+the integrator earns nothing more of its own; the rest of its ceiling lap     650,000  1,000,000         0         0      0   400,000   750,000    650,000    650,000
+the prime earns the rest of its ceiling                                       650,000          0 1,000,000         0      0   400,000   750,000    650,000    650,000
+the prime collects: the part its purchases can still owe stays                400,000          0         0   750,000      0   400,000   750,000    400,000    900,000
+apply: withheld money pays A's loan                                           400,000          0         0   550,000      0   600,000   750,000    400,000    900,000
+apply: withheld money pays B's loan                                           400,000          0         0   400,000      0   750,000   750,000    400,000    900,000
+refresh from the integrator's order                                           400,000          0         0   400,000      0         0         0    400,000    900,000
+the rest of the withheld money is released to the prime                             0          0         0         0      0         0         0          0  1,300,000
+every remaining optional step sent (release, detach, refresh)                       0          0         0         0      0         0         0          0  1,300,000
+paid out in all 1,300,000; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 0, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000, 'C': 180000, 'D': 120000}
+
+--- recorded run: test chain, no fee, every level earns ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0      0         0   200,000  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0      0         0   350,000  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+purchase C refused without more cash: FundingCashShortfall                  1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+lender adds 180,000; purchase C admitted under integrator's order           1,180,000  1,930,000         0         0      0         0   750,000  1,180,000          0
+lender withdraws what is free                                               1,180,000  1,930,000         0         0      0         0   750,000  1,180,000          0
+purchase D refused without more cash: FundingCashShortfall                  1,180,000  1,930,000         0         0      0         0   750,000  1,180,000          0
+lender adds 120,000; purchase D admitted under integrator's order           1,300,000  2,050,000         0         0      0         0   750,000  1,300,000          0
+lender withdraws what is free                                               1,300,000  2,050,000         0         0      0         0   750,000  1,300,000          0
+C earns all of its ceiling                                                  1,300,000  1,870,000   180,000         0      0         0   750,000  1,300,000          0
+D earns all of its ceiling                                                  1,300,000  1,750,000   300,000         0      0         0   750,000  1,300,000          0
+C collects                                                                  1,120,000  1,750,000   120,000         0      0         0   750,000  1,120,000    180,000
+D collects                                                                  1,000,000  1,750,000         0         0      0         0   750,000  1,000,000    300,000
+the integrator earns the rest of its ceiling                                1,000,000  1,350,000   400,000         0      0         0   750,000  1,000,000    300,000
+the integrator collects: what its purchases can owe stays                     900,000  1,350,000         0   300,000      0         0   750,000    900,000    400,000
+apply: withheld money pays C's loan                                           900,000  1,350,000         0   120,000      0   180,000   750,000    900,000    400,000
+apply: withheld money pays D's loan                                           900,000  1,350,000         0         0      0   300,000   750,000    900,000    400,000
+A earns all of its ceiling                                                    900,000  1,150,000   200,000         0      0   300,000   750,000    900,000    400,000
+B earns all of its ceiling                                                    900,000  1,000,000   350,000         0      0   300,000   750,000    900,000    400,000
+A collects                                                                    700,000  1,000,000   150,000         0      0   300,000   750,000    700,000    600,000
+B collects                                                                    550,000  1,000,000         0         0      0   300,000   750,000    550,000    750,000
+the prime earns the rest of its ceiling                                       550,000          0 1,000,000         0      0   300,000   750,000    550,000    750,000
+the prime collects                                                            300,000          0         0   750,000      0   300,000   750,000    300,000  1,000,000
+apply: withheld money pays A's loan                                           300,000          0         0   550,000      0   500,000   750,000    300,000  1,000,000
+apply: withheld money pays B's loan                                           300,000          0         0   400,000      0   650,000   750,000    300,000  1,000,000
+apply: withheld money pays integrator's loan                                  300,000          0         0         0      0 1,050,000   750,000    300,000  1,000,000
+every remaining optional step sent (release, detach, refresh)                 300,000          0         0         0      0         0         0          0  1,000,000
+paid out in all 1,000,000; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000}
+
+--- recorded run: test chain, fee + interest, worst corner ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0    400         0   200,400  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0    700         0   350,700  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+purchase C refused without more cash: FundingCashShortfall                  1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+lender adds 180,000; purchase C admitted under integrator's order           1,180,000  1,930,000         0         0  1,860         0   751,860  1,180,000          0
+lender withdraws what is free                                               1,180,000  1,930,000         0         0  1,860         0   751,860  1,180,000          0
+purchase D refused without more cash: FundingCashShortfall                  1,180,000  1,930,000         0         0  1,860         0   751,860  1,180,000          0
+lender adds 120,000; purchase D admitted under integrator's order           1,300,000  2,050,000         0         0  2,100         0   752,100  1,300,000          0
+lender withdraws what is free                                               1,300,000  2,050,000         0         0  2,100         0   752,100  1,300,000          0
+C earns all of its ceiling                                                  1,300,000  1,870,000   180,000         0  2,100         0   752,100  1,300,000          0
+D earns all of its ceiling                                                  1,300,000  1,750,000   300,000         0  2,100         0   752,100  1,300,000          0
+C collects                                                                  1,120,000  1,750,000   120,000         0  2,100         0   752,100  1,120,000    180,000
+D collects                                                                  1,000,000  1,750,000         0         0  2,100         0   752,100  1,000,000    300,000
+interest on C's loan reaches its cap                                        1,000,000  1,750,000         0         0  2,100         0   752,100  1,000,000    300,000
+interest on D's loan reaches its cap                                        1,000,000  1,750,000         0         0  2,100         0   752,100  1,000,000    300,000
+A earns all of its ceiling                                                  1,000,000  1,550,000   200,000         0  2,100         0   752,100  1,000,000    300,000
+B earns all of its ceiling                                                  1,000,000  1,400,000   350,000         0  2,100         0   752,100  1,000,000    300,000
+A collects                                                                    800,000  1,400,000   150,000         0  2,100         0   752,100    800,000    500,000
+B collects                                                                    650,000  1,400,000         0         0  2,100         0   752,100    650,000    650,000
+the integrator earns nothing more of its own; the rest of its ceiling lap     650,000  1,000,000         0         0  2,100   400,000   752,100    650,000    650,000
+interest on A's loan reaches its cap                                          650,000  1,000,000         0         0  2,100   400,000   752,100    650,000    650,000
+interest on B's loan reaches its cap                                          650,000  1,000,000         0         0  2,100   400,000   752,100    650,000    650,000
+the prime earns the rest of its ceiling                                       650,000          0 1,000,000         0  2,100   400,000   752,100    650,000    650,000
+the prime collects: the part its purchases can still owe stays                415,000          0         0   765,000  2,100   400,000   752,100    415,000    885,000
+apply: withheld money pays A's loan                                           414,600          0         0   561,000  1,700   604,000   752,100    414,600    885,400
+apply: withheld money pays B's loan                                           414,300          0         0   408,000  1,400   757,000   752,100    414,300    885,700
+refresh from the integrator's order                                           414,300          0         0   408,000    600         0       600    408,000    885,700
+the rest of the withheld money is released to the prime                         6,300          0         0         0    600         0       600          0  1,293,700
+every remaining optional step sent (release, detach, refresh)                   6,300          0         0         0      0         0         0          0  1,293,700
+paid out in all 1,293,700; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 0, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000, 'C': 180000, 'D': 120000}
+
+--- recorded run: test chain, fee + interest, every level earns ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0    400         0   200,400  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0    700         0   350,700  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+purchase C refused without more cash: FundingCashShortfall                  1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+lender adds 180,000; purchase C admitted under integrator's order           1,180,000  1,930,000         0         0  1,860         0   751,860  1,180,000          0
+lender withdraws what is free                                               1,180,000  1,930,000         0         0  1,860         0   751,860  1,180,000          0
+purchase D refused without more cash: FundingCashShortfall                  1,180,000  1,930,000         0         0  1,860         0   751,860  1,180,000          0
+lender adds 120,000; purchase D admitted under integrator's order           1,300,000  2,050,000         0         0  2,100         0   752,100  1,300,000          0
+lender withdraws what is free                                               1,300,000  2,050,000         0         0  2,100         0   752,100  1,300,000          0
+C earns all of its ceiling                                                  1,300,000  1,870,000   180,000         0  2,100         0   752,100  1,300,000          0
+D earns all of its ceiling                                                  1,300,000  1,750,000   300,000         0  2,100         0   752,100  1,300,000          0
+C collects                                                                  1,120,000  1,750,000   120,000         0  2,100         0   752,100  1,120,000    180,000
+D collects                                                                  1,000,000  1,750,000         0         0  2,100         0   752,100  1,000,000    300,000
+interest on C's loan reaches its cap                                        1,000,000  1,750,000         0         0  2,100         0   752,100  1,000,000    300,000
+interest on D's loan reaches its cap                                        1,000,000  1,750,000         0         0  2,100         0   752,100  1,000,000    300,000
+the integrator earns the rest of its ceiling                                1,000,000  1,350,000   400,000         0  2,100         0   752,100  1,000,000    300,000
+the integrator collects: what its purchases can owe stays                     906,000  1,350,000         0   306,000  2,100         0   752,100    906,000    394,000
+apply: withheld money pays C's loan                                           905,640  1,350,000         0   122,400  1,740   183,600   752,100    905,640    394,360
+apply: withheld money pays D's loan                                           905,400  1,350,000         0         0  1,500   306,000   752,100    905,400    394,600
+A earns all of its ceiling                                                    905,400  1,150,000   200,000         0  1,500   306,000   752,100    905,400    394,600
+B earns all of its ceiling                                                    905,400  1,000,000   350,000         0  1,500   306,000   752,100    905,400    394,600
+A collects                                                                    705,400  1,000,000   150,000         0  1,500   306,000   752,100    705,400    594,600
+B collects                                                                    555,400  1,000,000         0         0  1,500   306,000   752,100    555,400    744,600
+interest on A's loan reaches its cap                                          555,400  1,000,000         0         0  1,500   306,000   752,100    555,400    744,600
+interest on B's loan reaches its cap                                          555,400  1,000,000         0         0  1,500   306,000   752,100    555,400    744,600
+interest on integrator's loan reaches its cap                                 555,400  1,000,000         0         0  1,500   306,000   752,100    555,400    744,600
+the prime earns the rest of its ceiling                                       555,400          0 1,000,000         0  1,500   306,000   752,100    555,400    744,600
+the prime collects                                                            320,400          0         0   765,000  1,500   306,000   752,100    320,400    979,600
+apply: withheld money pays A's loan                                           320,000          0         0   561,000  1,100   510,000   752,100    320,000    980,000
+apply: withheld money pays B's loan                                           319,700          0         0   408,000    800   663,000   752,100    319,700    980,300
+apply: withheld money pays integrator's loan                                  318,900          0         0         0      0 1,071,000   752,100    318,900    981,100
+every remaining optional step sent (release, detach, refresh)                 318,900          0         0         0      0         0         0          0    981,100
+paid out in all 981,100; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000}
+
+--- recorded run: test chain, every link bound, no fee, worst corner ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0      0         0   200,000  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0      0         0   350,000  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+purchase C admitted under integrator's order, 180,000                       1,000,000  1,930,000         0         0      0         0   930,000  1,000,000          0
+purchase D admitted under integrator's order, 120,000                       1,000,000  2,050,000         0         0      0         0 1,050,000  1,000,000          0
+C earns all of its ceiling                                                  1,000,000  1,510,000   540,000         0      0         0 1,050,000  1,000,000          0
+D earns all of its ceiling                                                  1,000,000  1,150,000   900,000         0      0         0 1,050,000  1,000,000          0
+C collects                                                                    820,000  1,150,000   720,000         0      0         0 1,050,000    820,000    180,000
+D collects                                                                    700,000  1,150,000   600,000         0      0         0 1,050,000    700,000    300,000
+A earns all of its ceiling                                                    700,000    750,000 1,000,000         0      0         0 1,050,000    700,000    300,000
+B earns all of its ceiling                                                    700,000    450,000 1,300,000         0      0         0 1,050,000    700,000    300,000
+A collects                                                                    500,000    450,000 1,100,000         0      0         0 1,050,000    500,000    500,000
+B collects                                                                    350,000    450,000   950,000         0      0         0 1,050,000    350,000    650,000
+the integrator earns nothing more of its own; the rest of its ceiling lap     350,000    350,000   950,000         0      0   100,000 1,050,000    350,000    650,000
+the integrator collects what passed up to its order                           350,000    350,000   650,000   300,000      0   100,000 1,050,000    350,000    650,000
+apply: withheld money pays C's loan                                           350,000    350,000   650,000   120,000      0   280,000 1,050,000    350,000    650,000
+apply: withheld money pays D's loan                                           350,000    350,000   650,000         0      0   400,000 1,050,000    350,000    650,000
+the prime earns the rest of its ceiling                                       350,000          0 1,000,000         0      0   400,000 1,050,000    350,000    650,000
+the prime collects: the part its purchases can still owe stays                100,000          0         0   750,000      0   400,000 1,050,000    100,000    900,000
+apply: withheld money pays A's loan                                           100,000          0         0   550,000      0   600,000 1,050,000    100,000    900,000
+apply: withheld money pays B's loan                                           100,000          0         0   400,000      0   750,000 1,050,000    100,000    900,000
+apply: withheld money pays integrator's loan                                  100,000          0         0   100,000      0 1,050,000 1,050,000    100,000    900,000
+refresh from the integrator's order                                           100,000          0         0   100,000      0         0         0    100,000    900,000
+the rest of the withheld money is released to the prime                             0          0         0         0      0         0         0          0  1,000,000
+every remaining optional step sent (release, detach, refresh)                       0          0         0         0      0         0         0          0  1,000,000
+paid out in all 1,000,000; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 300000, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000}
+
+--- recorded run: test chain, every link bound, no fee, every level earns ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0      0         0   200,000  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0      0         0   350,000  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0      0         0   750,000  1,000,000          0
+purchase C admitted under integrator's order, 180,000                       1,000,000  1,930,000         0         0      0         0   930,000  1,000,000          0
+purchase D admitted under integrator's order, 120,000                       1,000,000  2,050,000         0         0      0         0 1,050,000  1,000,000          0
+C earns all of its ceiling                                                  1,000,000  1,510,000   540,000         0      0         0 1,050,000  1,000,000          0
+D earns all of its ceiling                                                  1,000,000  1,150,000   900,000         0      0         0 1,050,000  1,000,000          0
+C collects                                                                    820,000  1,150,000   720,000         0      0         0 1,050,000    820,000    180,000
+D collects                                                                    700,000  1,150,000   600,000         0      0         0 1,050,000    700,000    300,000
+the integrator earns the rest of its ceiling                                  700,000    950,000   800,000         0      0         0 1,050,000    700,000    300,000
+the integrator collects: what its purchases can owe stays                     600,000    950,000   400,000   300,000      0         0 1,050,000    600,000    400,000
+apply: withheld money pays C's loan                                           600,000    950,000   400,000   120,000      0   180,000 1,050,000    600,000    400,000
+apply: withheld money pays D's loan                                           600,000    950,000   400,000         0      0   300,000 1,050,000    600,000    400,000
+A earns all of its ceiling                                                    600,000    550,000   800,000         0      0   300,000 1,050,000    600,000    400,000
+B earns all of its ceiling                                                    600,000    250,000 1,100,000         0      0   300,000 1,050,000    600,000    400,000
+A collects                                                                    400,000    250,000   900,000         0      0   300,000 1,050,000    400,000    600,000
+B collects                                                                    250,000    250,000   750,000         0      0   300,000 1,050,000    250,000    750,000
+the prime earns the rest of its ceiling                                       250,000          0 1,000,000         0      0   300,000 1,050,000    250,000    750,000
+the prime collects                                                                  0          0         0   750,000      0   300,000 1,050,000          0  1,000,000
+apply: withheld money pays A's loan                                                 0          0         0   550,000      0   500,000 1,050,000          0  1,000,000
+apply: withheld money pays B's loan                                                 0          0         0   400,000      0   650,000 1,050,000          0  1,000,000
+apply: withheld money pays integrator's loan                                        0          0         0         0      0 1,050,000 1,050,000          0  1,000,000
+every remaining optional step sent (release, detach, refresh)                       0          0         0         0      0         0         0          0  1,000,000
+paid out in all 1,000,000; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000}
+
+--- recorded run: test chain, every link bound, fee + interest, worst corner ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0    400         0   200,400  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0    700         0   350,700  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+purchase C refused without more cash: FundingCashShortfall                  1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+lender adds 180,000; purchase C admitted under integrator's order           1,180,000  1,930,000         0         0  1,860         0   931,500  1,000,360          0
+lender withdraws what is free                                               1,000,360  1,930,000         0         0  1,860         0   931,500  1,000,360          0
+purchase D refused without more cash: FundingCashShortfall                  1,000,360  1,930,000         0         0  1,860         0   931,500  1,000,360          0
+lender adds 120,000; purchase D admitted under integrator's order           1,120,360  2,050,000         0         0  2,100         0 1,051,500  1,000,600          0
+lender withdraws what is free                                               1,000,600  2,050,000         0         0  2,100         0 1,051,500  1,000,600          0
+C earns all of its ceiling                                                  1,000,600  1,504,528   545,472         0  2,100         0 1,051,500  1,000,600          0
+D earns all of its ceiling                                                  1,000,600  1,140,880   909,120         0  2,100         0 1,051,500  1,000,600          0
+C collects                                                                    820,600  1,140,880   729,120         0  2,100         0 1,051,500    820,600    180,000
+D collects                                                                    700,600  1,140,880   609,120         0  2,100         0 1,051,500    700,600    300,000
+interest on C's loan reaches its cap                                          700,600  1,140,880   609,120         0  2,100         0 1,051,500    700,600    300,000
+interest on D's loan reaches its cap                                          700,600  1,140,880   609,120         0  2,100         0 1,051,500    700,600    300,000
+A earns all of its ceiling                                                    700,600    738,859 1,011,141         0  2,100         0 1,051,500    700,600    300,000
+B earns all of its ceiling                                                    700,600    437,344 1,312,656         0  2,100         0 1,051,500    700,600    300,000
+A collects                                                                    500,600    437,344 1,112,656         0  2,100         0 1,051,500    500,600    500,000
+B collects                                                                    350,600    437,344   962,656         0  2,100         0 1,051,500    350,600    650,000
+the integrator earns nothing more of its own; the rest of its ceiling lap     350,600    340,374   962,656         0  2,100    96,970 1,051,500    350,600    650,000
+the integrator collects what passed up to its order                           347,570    340,374   659,626   300,000  2,100    96,970 1,051,500    347,570    653,030
+apply: withheld money pays C's loan                                           347,210    340,374   659,626   116,400  1,740   280,570 1,051,500    347,210    653,390
+apply: withheld money pays D's loan                                           346,970    340,374   659,626         0  1,500   396,970 1,051,500    346,970    653,630
+interest on A's loan reaches its cap                                          346,970    340,374   659,626         0  1,500   396,970 1,051,500    346,970    653,630
+interest on B's loan reaches its cap                                          346,970    340,374   659,626         0  1,500   396,970 1,051,500    346,970    653,630
+the prime earns the rest of its ceiling                                       346,970          0 1,000,000         0  1,500   396,970 1,051,500    346,970    653,630
+the prime collects: the part its purchases can still owe stays                111,970          0         0   765,000  1,500   396,970 1,051,500    111,970    888,630
+apply: withheld money pays A's loan                                           111,570          0         0   561,000  1,100   600,970 1,051,500    111,570    889,030
+apply: withheld money pays B's loan                                           111,270          0         0   408,000    800   753,970 1,051,500    111,270    889,330
+apply: withheld money pays integrator's loan                                  111,270          0         0   104,970    800 1,057,000 1,051,500    111,270    889,330
+refresh from the integrator's order                                           111,270          0         0   104,970      0         0         0    104,970    889,330
+the rest of the withheld money is released to the prime                         6,300          0         0         0      0         0         0          0    994,300
+every remaining optional step sent (release, detach, refresh)                   6,300          0         0         0      0         0         0          0    994,300
+paid out in all 994,300; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 303030, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000, 'D': 6000}
+
+--- recorded run: test chain, every link bound, fee + interest, every level earns ---
+step                                                                             cash     unused   payable  withheld  share    parked    relief  protected   paid out
+customer's order to the prime accepted, 1,000,000                           1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+the prime's owner marks the order: held in the paying wallet                1,000,000  1,000,000         0         0      0         0         0  1,000,000          0
+purchase A admitted under prime's order, 200,000                            1,000,000  1,200,000         0         0    400         0   200,400  1,000,000          0
+purchase B admitted under prime's order, 150,000                            1,000,000  1,350,000         0         0    700         0   350,700  1,000,000          0
+purchase integrator admitted under prime's order, 400,000                   1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+the integrator's owner marks its order                                      1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+purchase C refused without more cash: FundingCashShortfall                  1,000,000  1,750,000         0         0  1,500         0   751,500  1,000,000          0
+lender adds 180,000; purchase C admitted under integrator's order           1,180,000  1,930,000         0         0  1,860         0   931,500  1,000,360          0
+lender withdraws what is free                                               1,000,360  1,930,000         0         0  1,860         0   931,500  1,000,360          0
+purchase D refused without more cash: FundingCashShortfall                  1,000,360  1,930,000         0         0  1,860         0   931,500  1,000,360          0
+lender adds 120,000; purchase D admitted under integrator's order           1,120,360  2,050,000         0         0  2,100         0 1,051,500  1,000,600          0
+lender withdraws what is free                                               1,000,600  2,050,000         0         0  2,100         0 1,051,500  1,000,600          0
+C earns all of its ceiling                                                  1,000,600  1,504,528   545,472         0  2,100         0 1,051,500  1,000,600          0
+D earns all of its ceiling                                                  1,000,600  1,140,880   909,120         0  2,100         0 1,051,500  1,000,600          0
+C collects                                                                    820,600  1,140,880   729,120         0  2,100         0 1,051,500    820,600    180,000
+D collects                                                                    700,600  1,140,880   609,120         0  2,100         0 1,051,500    700,600    300,000
+interest on C's loan reaches its cap                                          700,600  1,140,880   609,120         0  2,100         0 1,051,500    700,600    300,000
+interest on D's loan reaches its cap                                          700,600  1,140,880   609,120         0  2,100         0 1,051,500    700,600    300,000
+the integrator earns the rest of its ceiling                                  700,600    945,960   804,040         0  2,100         0 1,051,500    700,600    300,000
+the integrator collects: what its purchases can owe stays                     606,600    945,960   404,040   306,000  2,100         0 1,051,500    606,600    394,000
+apply: withheld money pays C's loan                                           606,240    945,960   404,040   122,400  1,740   183,600 1,051,500    606,240    394,360
+apply: withheld money pays D's loan                                           606,000    945,960   404,040         0  1,500   306,000 1,051,500    606,000    394,600
+A earns all of its ceiling                                                    606,000    543,940   806,060         0  1,500   306,000 1,051,500    606,000    394,600
+B earns all of its ceiling                                                    606,000    242,425 1,107,575         0  1,500   306,000 1,051,500    606,000    394,600
+A collects                                                                    406,000    242,425   907,575         0  1,500   306,000 1,051,500    406,000    594,600
+B collects                                                                    256,000    242,425   757,575         0  1,500   306,000 1,051,500    256,000    744,600
+interest on A's loan reaches its cap                                          256,000    242,425   757,575         0  1,500   306,000 1,051,500    256,000    744,600
+interest on B's loan reaches its cap                                          256,000    242,425   757,575         0  1,500   306,000 1,051,500    256,000    744,600
+interest on integrator's loan reaches its cap                                 256,000    242,425   757,575         0  1,500   306,000 1,051,500    256,000    744,600
+the prime earns the rest of its ceiling                                       256,000          0 1,000,000         0  1,500   306,000 1,051,500    256,000    744,600
+the prime collects                                                             21,000          0         0   765,000  1,500   306,000 1,051,500     21,000    979,600
+apply: withheld money pays A's loan                                            20,600          0         0   561,000  1,100   510,000 1,051,500     20,600    980,000
+apply: withheld money pays B's loan                                            20,300          0         0   408,000    800   663,000 1,051,500     20,300    980,300
+apply: withheld money pays integrator's loan                                   19,500          0         0         0      0 1,071,000 1,051,500     19,500    981,100
+every remaining optional step sent (release, detach, refresh)                  19,500          0         0         0      0         0         0          0    981,100
+paid out in all 981,100; collected {'prime': 1000000, 'A': 200000, 'B': 150000, 'integrator': 400000, 'C': 180000, 'D': 120000}; debt left unpaid {'prime': 1000000}
+
+wrote cases.json
+
+totals: 2,929,551 states, 17,050,983 transitions, 25,200 random walks
+RESULT: no state found where a wallet was short; every identity held on every explored state.

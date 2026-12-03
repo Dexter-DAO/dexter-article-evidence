@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "results": {
+    "pledged-default": {
+      "loan_1": {
+        "declared_interest": 1216,
+        "collection_1": 51000,
+        "applied": 39600,
+        "collection_2": 5700,
+        "store_paid": 4933,
+        "interest_total": 1233,
+        "dexter_total": 123
+      },
+      "loan_2": {
+        "order_net": 59400,
+        "held": 40800,
+        "applied": 40500,
+        "collected_after": 0,
+        "order_left_to_store": 18900
+      }
+    },
+    "write-off": {
+      "held_before": 102000,
+      "written_off": {
+        "principal": 60000,
+        "interest": 750,
+        "cap_released": 450
+      },
+      "held_after": 40800,
+      "freed": 61200,
+      "run_2_applied": 40513,
+      "run_2_interest": 513
+    },
+    "both-holds": {
+      "rows": [
+        {
+          "day": 1,
+          "applied": 29700,
+          "interest": 32,
+          "debt_hold_before": 51000,
+          "debt_hold_after": 36150,
+          "earmark_hold_before": 29700,
+          "earmark_hold_after": 0
+        },
+        {
+          "day": 2,
+          "applied": 29700,
+          "interest": 23,
+          "debt_hold_before": 36150,
+          "debt_hold_after": 21300,
+          "earmark_hold_before": 29700,
+          "earmark_hold_after": 0
+        }
+      ],
+      "store_paid": 40655,
+      "interest_total": 55
+    },
+    "refund-walk": {
+      "apply_paid": 49500,
+      "owner_paid": 5000,
+      "owed_back": 10000,
+      "paid_to_owner_key": 5000,
+      "parked_for_receiving": {
+        "principal": 5000,
+        "lender_interest": 29
+      },
+      "parked_paid_to": "pZQ3qDdXgJ2bHDhJGurFTc4FYfPiqaRNDLYUC6xCcgv",
+      "entries": 2
+    }
+  },
+  "failed": []
+}

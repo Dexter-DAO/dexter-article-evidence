@@ -1,0 +1,2327 @@
+{
+ "schema": "owner-kinds-case-index/v1",
+ "source": "each trace's own transactions list: name, expected, passed, result.err and the result's logs",
+ "traces": {
+  "owner-kinds-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "unrelated signer cannot attest deployment genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 2,
+    "label": "actual local loader authority attests immutable deployment genesis",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialized deployment cannot change genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 4,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "an outsider creates the other kind's authority record for company's new key first",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "register a raw P-256 software key's alias for company",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "a raw P-256 owner creates an operator with one secp256r1 signature and no WebAuthn data",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "a raw P-256 owner's alias without a proof is refused",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6049
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6049,
+     "name": "PasskeyEnvelope",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 67,
+    "label": "a WebAuthn-shaped proof for a raw P-256 key is refused",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6049
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6049,
+     "name": "PasskeyEnvelope",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 68,
+    "label": "a raw signature over another challenge is refused",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8003
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8003,
+     "name": "Challenge",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 69,
+    "label": "an outsider creates the other kind's authority record for supplier's new key first",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "a raw proof for a WebAuthn passkey is refused",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8005
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8005,
+     "name": "Bounds",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 73,
+    "label": "a passkey owner creates an operator with one WebAuthn assertion",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 74,
+    "label": "the raw P-256 owner approves again after the refusals",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ],
+  "passkey-authority-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "unrelated signer cannot attest deployment genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 2,
+    "label": "actual local loader authority attests immutable deployment genesis",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialized deployment cannot change genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 4,
+    "label": "initialize public alias for canonical first financial Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "public alias without possession cannot establish first financial ownership",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6049
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6049,
+     "name": "PasskeyEnvelope",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 6,
+    "label": "customer passkey creates first financial Principal with no replacement owner key",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "completed first-Principal creation cannot consume a fresh possession nonce",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       2,
+       {
+        "Custom": 6050
+       }
+      ]
+     },
+     "instruction": 2,
+     "number": 6050,
+     "name": "PasskeyReplayPrefix",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 8,
+    "label": "historical first-Principal initialization retries without replacement authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "configure accepted recovery policy protocol same-request-completed-by-independent-native-quorum",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "old operating key cannot burn backup nonce through completed policy request",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       2,
+       {
+        "Custom": 6050
+       }
+      ]
+     },
+     "instruction": 2,
+     "number": 6050,
+     "name": "PasskeyReplayPrefix",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 71,
+    "label": "unchanged prepared P-256 quorum recovery survives hostile operating-key rotation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "completed recovery cannot consume fresh guardian or candidate proof nonces",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       4,
+       {
+        "Custom": 6050
+       }
+      ]
+     },
+     "instruction": 4,
+     "number": 6050,
+     "name": "PasskeyReplayPrefix",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 73,
+    "label": "enrolled quorum recovers to exact candidate passkey without displaced credential",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 74,
+    "label": "configure accepted recovery policy protocol historical-policy-remains-proof-free",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 75,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 76,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 77,
+    "label": "completed rotation cannot consume a fresh candidate possession nonce",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       2,
+       {
+        "Custom": 6050
+       }
+      ]
+     },
+     "instruction": 2,
+     "number": 6050,
+     "name": "PasskeyReplayPrefix",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 78,
+    "label": "completed rotation reconciles without fresh proof or lost signatures",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 79,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 80,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 81,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 82,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 83,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 84,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 85,
+    "label": "alias initialization rejects unrelated Principal context",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6044
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6044,
+     "name": "PasskeyPrincipal",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 86,
+    "label": "native P-256 rejects signature corruption",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 2
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 2,
+     "name": null,
+     "program": null
+    }
+   },
+   {
+    "index": 87,
+    "label": "native P-256 rejects noncanonical high-S signature",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 2
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 2,
+     "name": null,
+     "program": null
+    }
+   },
+   {
+    "index": 88,
+    "label": "signed assertion refuses wrong website origin",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8002
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8002,
+     "name": "ClientData",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 89,
+    "label": "signed assertion refuses credential-creation ceremony",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8002
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8002,
+     "name": "ClientData",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 90,
+    "label": "signed assertion refuses cross-origin ceremony",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8002
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8002,
+     "name": "ClientData",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 91,
+    "label": "signed assertion refuses wrong relying-party hash",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8004
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8004,
+     "name": "Authenticator",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 92,
+    "label": "signed assertion refuses missing user verification",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8004
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8004,
+     "name": "Authenticator",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 93,
+    "label": "signed assertion refuses missing user presence",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8004
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8004,
+     "name": "Authenticator",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 94,
+    "label": "signed assertion refuses unrelated website-login challenge",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8003
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8003,
+     "name": "Challenge",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 95,
+    "label": "signed duplicate security field is rejected",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8002
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8002,
+     "name": "ClientData",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 96,
+    "label": "future nonce cannot skip the sequence",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6045
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6045,
+     "name": "PasskeyNonce",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 97,
+    "label": "owner proof binds current generation",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6047
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6047,
+     "name": "PasskeyGeneration",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 98,
+    "label": "expired ceremony cannot authorize",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6048
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6048,
+     "name": "PasskeyExpired",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 99,
+    "label": "replacement possession alone cannot perform owner operation",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6046
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6046,
+     "name": "PasskeyRole",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 100,
+    "label": "hashing nominal flags misses prefix-promoted alias writability",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8003
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8003,
+     "name": "Challenge",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 101,
+    "label": "target instruction bytes cannot change after consent",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8003
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8003,
+     "name": "Challenge",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 102,
+    "label": "target writable privilege cannot change after consent",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8003
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8003,
+     "name": "Challenge",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 103,
+    "label": "target must carry the actual immutable instructions sysvar",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6049
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6049,
+     "name": "PasskeyEnvelope",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 104,
+    "label": "target account substitution cannot change after consent",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 8003
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 8003,
+     "name": "Challenge",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 105,
+    "label": "exact passkey owner creates current-epoch actor",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 106,
+    "label": "committed assertion cannot replay",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6045
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6045,
+     "name": "PasskeyNonce",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 107,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 108,
+    "label": "stored authorization is never a reusable bearer permission",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6049
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6049,
+     "name": "PasskeyEnvelope",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 109,
+    "label": "initialize isolated disposable real Swig CPI test wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 110,
+    "label": "real Swig CPI cannot consume exact-operation passkey authorization",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6049
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6049,
+     "name": "PasskeyEnvelope",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 111,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 112,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 113,
+    "label": "configure accepted recovery policy company explicitly-selected-passkey-backups",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 114,
+    "label": "configure accepted recovery policy supplier explicitly-selected-native-backups",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 115,
+    "label": "configure accepted recovery policy assignee explicitly-selected-native-backups",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 116,
+    "label": "policy refuses hostile-operating-key-cannot-disable-backups",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       2,
+       {
+        "Custom": 6036
+       }
+      ]
+     },
+     "instruction": 2,
+     "number": 6036,
+     "name": "RecoveryQuorum",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 117,
+    "label": "open continuing receiving custody supplier",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 118,
+    "label": "recovered buyer appoints current epoch actor",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 119,
+    "label": "buyer approves exact continuing supplier custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 120,
+    "label": "accept bounded backed work with continuing custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 121,
+    "label": "accept bounded backed work with continuing custody (the source's successor reports)",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 122,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 123,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 124,
+    "label": "configure accepted recovery policy financier explicit-backups-preserve-existing-reservations",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 125,
+    "label": "prepare external cash destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 126,
+    "label": "authorized passkey free withdrawal cannot debit accepted backing",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       3,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 3,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 127,
+    "label": "passkey owner withdraws only unencumbered cash through continuing Swig custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 128,
+    "label": "independent payer submits exact passkey-authorized bill record",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 129,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 130,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 131,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 132,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 133,
+    "label": "passkey recovery rejects unauthorized attempt",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       4,
+       {
+        "Custom": 6036
+       }
+      ]
+     },
+     "instruction": 4,
+     "number": 6036,
+     "name": "RecoveryQuorum",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 134,
+    "label": "hostile owner rotates before prepared recovery",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 135,
+    "label": "unchanged prepared P-256 quorum recovery survives hostile operating-key rotation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 136,
+    "label": "enrolled quorum recovers to exact candidate passkey without displaced credential",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 137,
+    "label": "enrolled quorum recovers to exact candidate passkey without displaced credential",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 138,
+    "label": "enrolled quorum recovers to exact candidate passkey without displaced credential",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 139,
+    "label": "independent receipt reconciliation recognizes historical withdrawal after owner recovery",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6092
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6092,
+     "name": "NumberUsed",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 140,
+    "label": "passkey owner withdraws only unencumbered cash through continuing Swig custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 141,
+    "label": "old native credential cannot regain continuing Principal",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6001
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6001,
+     "name": "OwnerAuthority",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 142,
+    "label": "old P-256 operating credential cannot regain control",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6047
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6047,
+     "name": "PasskeyGeneration",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 143,
+    "label": "compromised old supplier cannot establish a fresh claim",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6047
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6047,
+     "name": "PasskeyGeneration",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 144,
+    "label": "the source's admitted report sent again by its former passkey is refused: that passkey's generation is past",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6047
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6047,
+     "name": "PasskeyGeneration",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 145,
+    "label": "independent payer submits exact passkey-authorized bill record",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 146,
+    "label": "independent payer submits exact passkey-authorized bill record",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 147,
+    "label": "independent payer submits exact passkey-authorized bill record",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 148,
+    "label": "the seller's admitted claim sent again is refused: it is not the next one",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       2,
+       {
+        "Custom": 6401
+       }
+      ]
+     },
+     "instruction": 2,
+     "number": 6401,
+     "name": "EvidenceSequence",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 149,
+    "label": "enrolled quorum recovers to exact candidate passkey without displaced credential",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 150,
+    "label": "independent biller establishes supported bill before release",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 151,
+    "label": "independent biller establishes the successor order's bill",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 152,
+    "label": "replacement collector pays the recorded accepted supplier",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 153,
+    "label": "prepare external cash destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 154,
+    "label": "exact current passkey authorizes receiving-custody withdrawal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 155,
+    "label": "permissionless public alias record grants no financial control",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 156,
+    "label": "enrolled quorum recovers to exact candidate passkey without displaced credential",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 157,
+    "label": "the seller's admitted claim sent again after a later passkey recovery is refused: its deadline has passed",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       2,
+       {
+        "Custom": 6065
+       }
+      ]
+     },
+     "instruction": 2,
+     "number": 6065,
+     "name": "BillingDeadline",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 158,
+    "label": "replacement collector pays the recorded accepted supplier",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6031
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6031,
+     "name": "FundingTerms",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 159,
+    "label": "replacement collector pays the recorded accepted supplier",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 160,
+    "label": "exact current passkey authorizes receiving-custody withdrawal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 161,
+    "label": "exact current passkey authorizes receiving-custody withdrawal",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6092
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6092,
+     "name": "NumberUsed",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 162,
+    "label": "replacement collector pays the recorded accepted supplier",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 163,
+    "label": "exact current passkey authorizes receiving-custody withdrawal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 164,
+    "label": "independent biller cannot bill the finished order again",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6064
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6064,
+     "name": "BillingReplay",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "results": {
+    "store-order": {
+      "collected": [
+        50000,
+        90000
+      ],
+      "held": [
+        25000,
+        35000
+      ],
+      "withdrawn": [
+        25000,
+        55000
+      ],
+      "applied": [
+        25000,
+        35000
+      ],
+      "lender_received": 60000,
+      "store_kept": 80000,
+      "loan_debt_after": 40000
+    },
+    "worker-pay": {
+      "periods": [
+        {
+          "period": 1,
+          "collected": 50000,
+          "landed": 50000,
+          "held": 10000,
+          "withdrawn": 40000,
+          "applied": 10000,
+          "debt_after": 10000
+        },
+        {
+          "period": 2,
+          "collected": 50000,
+          "landed": 50000,
+          "held": 10000,
+          "withdrawn": 40000,
+          "applied": 10000,
+          "debt_after": 0
+        },
+        {
+          "period": 3,
+          "collected": 50000,
+          "landed": 50000,
+          "held": 0,
+          "withdrawn": 50000
+        }
+      ],
+      "lender_received": 20000,
+      "worker_received": 130000
+    },
+    "sold-pay": {
+      "face": 30000,
+      "price": 28500,
+      "worker_withdrew": [
+        28500,
+        5000
+      ],
+      "financier_paid": 29850,
+      "dexter": 150,
+      "revenue_share_bps": 1000,
+      "financier_gain_net": 1350
+    },
+    "segment-cursor": {
+      "applied": [
+        20000,
+        15000,
+        10000
+      ],
+      "refused": [
+        "EarmarkApplyRuns",
+        "EarmarkNothingOwed",
+        "EarmarkNothingOwed"
+      ],
+      "cursor_after": [
+        1,
+        2
+      ],
+      "held_after": 5000
+    },
+    "final-bill": {
+      "pledged": 80000,
+      "paid": 35000,
+      "cut_without_consent": 45000,
+      "sale": {
+        "price": 28500,
+        "face": 30000,
+        "billed": 10000,
+        "financier_received": 10000,
+        "financier_short_of_price": 18500
+      }
+    }
+  },
+  "failed": []
+}

@@ -2,7 +2,7 @@
 
 # Research areas
 
-[Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](releases/2026-12-01/CLAIMS.md)
+[Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](releases/2026-12-03/CLAIMS.md)
 
 The release guides contain the detailed records. The research index connects all demonstrated results and evidence collections to their execution environments and source files.
 
@@ -13,11 +13,11 @@ The release guides contain the detailed records. The research index connects all
 
 <a id="featured-evidence--december-1-2026"></a>
 
-[Three-level enterprise](releases/2026-12-01/README.md) · [Non-payment](releases/2026-12-01/non-payment/README.md) · [One account buying and selling](releases/2026-11-18/both-sides/README.md)
+[A chain backed with less capital](releases/2026-12-03/linked-orders/README.md) · [Credit repaid from income](releases/2026-12-03/repayment-from-income/README.md) · [Three-level enterprise](releases/2026-12-01/README.md) · [Non-payment](releases/2026-12-01/non-payment/README.md) · [One account buying and selling](releases/2026-11-18/both-sides/README.md)
 
 ## Capital ownership and backing
 
-[Owner-controlled yield-bearing capital](releases/2026-11-17/README.md) · [Shared reserves](releases/2026-11-18/shared-reserve/README.md) · [Seller-backed refunds](releases/2026-11-18/refund-promise/README.md)
+[Capital that earns while committed](releases/2026-12-03/productive-backing/README.md) · [Owner-controlled yield-bearing capital](releases/2026-11-17/README.md) · [Shared reserves](releases/2026-11-18/shared-reserve/README.md) · [Seller-backed refunds](releases/2026-11-18/refund-promise/README.md)
 
 ## Commercial commitments, delivery and settlement
 
@@ -27,7 +27,7 @@ The release guides contain the detailed records. The research index connects all
 
 ## Independent authority and account continuity
 
-[Permission rules](releases/2026-11-18/permission-rules/README.md) · [Pinned terms](releases/2026-11-18/pinned-terms/README.md) · [Pinned delivery](releases/2026-11-18/pinned-delivery/README.md) · [Pinned price](releases/2026-11-18/pinned-price/README.md) · [Revocation](releases/2026-11-18/revocation/README.md) · [Guardian recovery](releases/2026-11-06/recovery/README.md) · [Collection after revocation](excerpts/records.md#billing-after-revocation)
+[An owner changes its kind of key](releases/2026-12-03/owner-kinds/README.md) · [Permission rules](releases/2026-11-18/permission-rules/README.md) · [Pinned terms](releases/2026-11-18/pinned-terms/README.md) · [Pinned delivery](releases/2026-11-18/pinned-delivery/README.md) · [Pinned price](releases/2026-11-18/pinned-price/README.md) · [Revocation](releases/2026-11-18/revocation/README.md) · [Guardian recovery](releases/2026-11-06/recovery/README.md) · [Collection after revocation](excerpts/records.md#billing-after-revocation)
 
 ## Public-network Account verification
 

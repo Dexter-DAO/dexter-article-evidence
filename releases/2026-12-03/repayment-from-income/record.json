@@ -1,0 +1,240 @@
+{
+ "source": {
+  "codebase": "Dexter Account",
+  "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c"
+ },
+ "engine": "solders 0.29.0 LiteSVM",
+ "platform_profile": "mainnet",
+ "public_transactions_sent": 0,
+ "token": "synthetic SPL token",
+ "program_sha256": {
+  "principal_registry.so": "8972490e6b7bae69e4ddfcbb929fbb664aec1dc0d5a4a2c94c6660613ba8bcdb",
+  "pool_issuer.so": "c1f19e8bf1ed8894decaa36af8f7a323bfbd96cf0aa1feedd406c976ab879607",
+  "claims_core.so": "07a4624e7fa807eca77f73ab60daa7162cde94dee3193a71bddb6067aaadaf3d",
+  "delivery_rules.so": "a72e4fecc7bfdd03e8c33dfdcd6fcbc6712ba0877c28aad714f04b093045751d"
+ },
+ "idl_sha256": {
+  "principal_registry.json": "95a63f5c546fe699f04af65f35c272e9aec5a49ec04c06c01296052f7f4fd90d",
+  "pool_issuer.json": "3bbca718ee05e1484d26f4be8ca3acc3e36d5189f797f0be5aa549639127cbfa",
+  "claims_core.json": "3bff610ead80ee5f16d1e70b39eb6e314045fc49a265f16b011c5d6b5233e300",
+  "delivery_rules.json": "9e78fcdd60854f0aea392993149fdf9961d4c654d8a4bdf1d9d386d8c7c6ebdb"
+ },
+ "swig_sha256": "bb744d9811c392e3f343952d1a99bef9c97aa1936248a23b9d7efc1adb8939c1",
+ "runs": [
+  {
+   "status": "passed",
+   "trace_sha256": "30e293bb1193dcac172d51c75fe93dff96a9280a9573af2889c9ac8b9d785b8e",
+   "transaction_count": 101,
+   "refused": 5,
+   "assertions": 136,
+   "receipts": 8,
+   "change5_ledger": {
+    "transactions": 96,
+    "events": 31,
+    "tab_checks": 13,
+    "book_checks": 40,
+    "remaining_checks": 17,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2599,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-running-together-store-order-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "915fd1a9e3620c834249f7fbe1d0a60dc2712d9c8659549692b6c510915dac4b",
+   "transaction_count": 103,
+   "refused": 5,
+   "assertions": 153,
+   "receipts": 9,
+   "change5_ledger": {
+    "transactions": 98,
+    "events": 35,
+    "tab_checks": 15,
+    "book_checks": 48,
+    "remaining_checks": 21,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2663,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-running-together-worker-pay-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "7f382faff8f8429a6f787c86071e602c2cb6a4d2ff730a946ace8138ac3fbab1",
+   "transaction_count": 99,
+   "refused": 5,
+   "assertions": 134,
+   "receipts": 8,
+   "change5_ledger": {
+    "transactions": 94,
+    "events": 26,
+    "tab_checks": 7,
+    "book_checks": 26,
+    "remaining_checks": 11,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2663,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-running-together-sold-pay-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "0a7bc110cf43bab72c84787ebb2bd1a722c2dff0bfa147e25e4c5c4abb4e5647",
+   "transaction_count": 106,
+   "refused": 7,
+   "assertions": 129,
+   "receipts": 7,
+   "change5_ledger": {
+    "transactions": 99,
+    "events": 35,
+    "tab_checks": 14,
+    "book_checks": 43,
+    "remaining_checks": 17,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2663,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-running-together-segment-cursor-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "4809457ccf013e02ba42e9b48f260fba8bbfddcb43d31a6a9b5f1c4fe14b893d",
+   "transaction_count": 105,
+   "refused": 4,
+   "assertions": 153,
+   "receipts": 9,
+   "change5_ledger": {
+    "transactions": 101,
+    "events": 37,
+    "tab_checks": 17,
+    "book_checks": 49,
+    "remaining_checks": 18,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2663,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-running-together-final-bill-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "c6cea2cb404310314cef4b3bc2f6590380bbffed17891cfb90a28671b8e7ea7a",
+   "transaction_count": 123,
+   "refused": 7,
+   "assertions": 289,
+   "receipts": 12,
+   "change5_ledger": {
+    "transactions": 116,
+    "events": 55,
+    "tab_checks": 31,
+    "book_checks": 78,
+    "remaining_checks": 35,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2725,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-default-pledged-default-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "66892d29dad51d5821bfc5ddbd53b3b48d8cebfcf878085c563d3365e4947049",
+   "transaction_count": 108,
+   "refused": 5,
+   "assertions": 251,
+   "receipts": 10,
+   "change5_ledger": {
+    "transactions": 103,
+    "events": 42,
+    "tab_checks": 26,
+    "book_checks": 59,
+    "remaining_checks": 34,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2725,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-default-write-off-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "e29539223e0e4c9addde667e8e395b5da60eb2ace0d66951491cc67b1b7856ad",
+   "transaction_count": 111,
+   "refused": 11,
+   "assertions": 225,
+   "receipts": 14,
+   "change5_ledger": {
+    "transactions": 100,
+    "events": 35,
+    "tab_checks": 16,
+    "book_checks": 51,
+    "remaining_checks": 16,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2725,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-default-both-holds-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "trace_sha256": "3a74d78d0de01f08714dd808addf2aae940209e0dd366467383b25770a955027",
+   "transaction_count": 98,
+   "refused": 4,
+   "assertions": 180,
+   "receipts": 10,
+   "change5_ledger": {
+    "transactions": 94,
+    "events": 29,
+    "tab_checks": 16,
+    "book_checks": 45,
+    "remaining_checks": 15,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2725,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-default-refund-walk-trace.json.xz"
+  },
+  {
+   "status": "passed",
+   "transaction_count": 380,
+   "refused": 15,
+   "assertions": 1977,
+   "receipts": 49,
+   "change5_ledger": {
+    "transactions": 365,
+    "events": 362,
+    "tab_checks": 272,
+    "book_checks": 505,
+    "remaining_checks": 311,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2725,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-hold-locked-pledge-trace.json.xz",
+   "trace_sha256": "0b27505088a9a2ec0b11ef77e6d5cf59dc1f66442aefda7343fafb4d7b30c2c7"
+  },
+  {
+   "status": "passed",
+   "transaction_count": 554,
+   "refused": 43,
+   "assertions": 2940,
+   "receipts": 60,
+   "change5_ledger": {
+    "transactions": 511,
+    "events": 561,
+    "tab_checks": 435,
+    "book_checks": 1045,
+    "remaining_checks": 950,
+    "closed_tabs": 0
+   },
+   "maximum_signed_packet": 2725,
+   "platform_profile": "mainnet",
+   "trace": "proceeds-hold-holder-consent-trace.json.xz",
+   "trace_sha256": "92c67ee5e888dcf32746865a747eb1283f6f3f24dd65b8b125f50e41132fd6ef"
+  }
+ ],
+ "totals": {
+  "traces": 11,
+  "transactions": 1888,
+  "refused": 111,
+  "assertions": 6567
+ }
+}

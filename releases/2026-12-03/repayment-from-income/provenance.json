@@ -1,0 +1,443 @@
+{
+  "schema": "dexter-selected-public-provenance/v1",
+  "release": "2026-12-03",
+  "program_source": {
+    "codebase": "Dexter Account",
+    "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c"
+  },
+  "note": "Each trace's source_sha256 is a rerun at this commit from a self-contained copy of the test harness. For the nine traces of the two combined suites this equals the original run byte for byte once the program-path fields carry that run's workspace prefix; the two further traces are one rerun's record. Exports change only names (and a receipt's trace path): each replaced string is shown by its replacement, the sha256 and length of the string it replaced, and its count. Undoing the replacements gives the source bytes (checked before publication).",
+  "sources": [
+    {
+      "file": "proceeds-running-together-store-order-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "3cefb851d695739b25ea49eae55079bd025e4b2b4d8369752cb068cf8be23aaa",
+      "source_sha256": "30e293bb1193dcac172d51c75fe93dff96a9280a9573af2889c9ac8b9d785b8e",
+      "export_sha256": "30e293bb1193dcac172d51c75fe93dff96a9280a9573af2889c9ac8b9d785b8e",
+      "packed_sha256": "e8e3884eb78ecdd7d09e5e79b2abe8952b47a68a074f1579082ff72c0705a364",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-running-together-worker-pay-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "e3bc1f41cbe17cbb6f53498e5c276f18bc9dc5f49bfbb88f10a482fd5ff09765",
+      "source_sha256": "915fd1a9e3620c834249f7fbe1d0a60dc2712d9c8659549692b6c510915dac4b",
+      "export_sha256": "915fd1a9e3620c834249f7fbe1d0a60dc2712d9c8659549692b6c510915dac4b",
+      "packed_sha256": "58e292523d1c4a91b1cf0901c3b73f088a91ea564c909c98b398217f235e9eef",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-running-together-sold-pay-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "a350db8f69ccffd1f9df599d83925a5d359b4dfba39a4c3c97c26b8f02e79fc6",
+      "source_sha256": "7f382faff8f8429a6f787c86071e602c2cb6a4d2ff730a946ace8138ac3fbab1",
+      "export_sha256": "7f382faff8f8429a6f787c86071e602c2cb6a4d2ff730a946ace8138ac3fbab1",
+      "packed_sha256": "6b74549da49a7e95e6056f280f0813b4979a9fb224a0115a187913a2f843b1e6",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-running-together-segment-cursor-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "08c84e0416e2129301aed82b9d55cefa5738186bc2e91d207abfe57d513070e5",
+      "source_sha256": "5ca76cf6b2491d0fd95e2aa328b114affe1fdf450fc392516908b625159c1e4d",
+      "export_sha256": "0a7bc110cf43bab72c84787ebb2bd1a722c2dff0bfa147e25e4c5c4abb4e5647",
+      "packed_sha256": "3f964eac9626cf14e2bf08929ec1c8eaac00053001427f25e8e8b7e8ffa12b71",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 5,
+      "replacements": [
+        {
+          "new": "(a run passes only when it owes nothing and can earn no more)",
+          "old_sha256": "74c8899bbdf75514d882d14ed0f3ec807e8b926ae4c605c856dfccff30bb862b",
+          "old_length": 13,
+          "occurrences": 1
+        },
+        {
+          "new": "segment-pledge",
+          "old_sha256": "98a7b5a096987aea2f8ed842240db094f62a23f0341c9a8649a8e0249dbfe64c",
+          "old_length": 11,
+          "occurrences": 4
+        }
+      ],
+      "file_renamed": true,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-running-together-final-bill-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "382e5de9197398a8208d2f2e023a3c2ab7a715c14f8f15138c9b95b2c41b18d7",
+      "source_sha256": "4809457ccf013e02ba42e9b48f260fba8bbfddcb43d31a6a9b5f1c4fe14b893d",
+      "export_sha256": "4809457ccf013e02ba42e9b48f260fba8bbfddcb43d31a6a9b5f1c4fe14b893d",
+      "packed_sha256": "a4b4e86415cb936a8fb3365ee608c0c277e61c51411791b765ecf64c267eafce",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-default-pledged-default-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "d3aed85ed994b1ae29c8d249f720e8d4f2034e791d5b3371ad00913d575b6bcd",
+      "source_sha256": "c6cea2cb404310314cef4b3bc2f6590380bbffed17891cfb90a28671b8e7ea7a",
+      "export_sha256": "c6cea2cb404310314cef4b3bc2f6590380bbffed17891cfb90a28671b8e7ea7a",
+      "packed_sha256": "0ce817b631fd291ffdbc2af21e44df9341e4f65d9df35dd9697917887deaca22",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-default-write-off-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "5f5acdb3908058cefce6460a6281d0fa11186c058aaf1bb08370f831e4f3a694",
+      "source_sha256": "66892d29dad51d5821bfc5ddbd53b3b48d8cebfcf878085c563d3365e4947049",
+      "export_sha256": "66892d29dad51d5821bfc5ddbd53b3b48d8cebfcf878085c563d3365e4947049",
+      "packed_sha256": "912e1bc8c6a7627ace1cd953d87cd71008072715f11884b67cf8dca881871b25",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-default-both-holds-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "3153de10c282852b931c50faa685fb72366859462953b9a3dca69f0c98889d07",
+      "source_sha256": "e29539223e0e4c9addde667e8e395b5da60eb2ace0d66951491cc67b1b7856ad",
+      "export_sha256": "e29539223e0e4c9addde667e8e395b5da60eb2ace0d66951491cc67b1b7856ad",
+      "packed_sha256": "503abf1898e558a2facbcdc50ba717dd26f93b0447c002ce490f8f06dbed6054",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-default-refund-walk-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "39dde68e29140b7a9595216a05af0410da0c0b335471bd5645d31e7d69671b72",
+      "source_sha256": "3a74d78d0de01f08714dd808addf2aae940209e0dd366467383b25770a955027",
+      "export_sha256": "3a74d78d0de01f08714dd808addf2aae940209e0dd366467383b25770a955027",
+      "packed_sha256": "03960349f3278456d98a182ab5e0f8fcf6090bf82469c37f44244d094728d68f",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-running-together-results.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "02cb38b4f79859aba503f523d999d2aac6ff389453e2c3597217048a98d3abd6",
+      "source_sha256": "0c5e6e6c5ff42a6ee041e5d7a6c9d6252d76fff4667437ae5382efb43ebcb54b",
+      "export_sha256": "3215edd39de78384b30ed6c2e75bbb3944e978f3542b15a7b6faaa7b6a5c76c1",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 1,
+      "replacements": [
+        {
+          "new": "\"segment-cursor\":",
+          "old_sha256": "7665a0da605752d30c67738af75585cc742ade134ffaa187b0c88f9810805d9f",
+          "old_length": 7,
+          "occurrences": 1
+        }
+      ],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-default-together-scenarios.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "01a8b8f6224737af4a404858879e75981b09b1e8bad1dfa22099ce61b2896878",
+      "source_sha256": "894c10267afddade2f70df884d7b8705467af7b4a53c554ce5a29c75c31744af",
+      "export_sha256": "894c10267afddade2f70df884d7b8705467af7b4a53c554ce5a29c75c31744af",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": false,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-hold-locked-pledge-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "0684ddcde23817045c8de2ba2e18b3c98aae85389b25cf37cb4e8e33a8cd9c2a",
+      "source_sha256": "07c0ba356762c23184bf59613a7d896372be4737cbb555304bda4889f53b7af6",
+      "export_sha256": "0b27505088a9a2ec0b11ef77e6d5cf59dc1f66442aefda7343fafb4d7b30c2c7",
+      "packed_sha256": "4a74f9f2c81a944cea009b4ff27332d65e6f19de209605d63824645f475ace4e",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 944,
+      "replacements": [
+        {
+          "new": "U1",
+          "old_sha256": "32d833f348ce377c8cc3291cc520213770d5d519d7970540c1c36c4261c140cc",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U2",
+          "old_sha256": "8845886be6cbcf285d18a66a83d622fdcf265ba4451ea2b2f4189ebf04eba915",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U3",
+          "old_sha256": "9fc58f1abf0d4f134609c7572d4475fd5b6469591323164a998d435099198294",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U4",
+          "old_sha256": "6866b00707ab48540b44bc72fdf9135e7d6e730895161c2d5aaea4bd22e5dd97",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U5",
+          "old_sha256": "a08c925fed8ffd1710d3a4606109fcc3cf10d05a59c0ec9b52a6f81da4ed6d3b",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U6",
+          "old_sha256": "f8bdff3fb98849eac918743b4f18ec5d8bc343e2db664a92be4cefcc747c0c8f",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U7",
+          "old_sha256": "0f27e1c3e3fbf06a3a4cd444c904212bfb4b16fc0999a7d48316421826d337e1",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U8",
+          "old_sha256": "6fbba5df964b7049f1f52252c60c8e1e810979f3167a43ff874917f0f0af3cf6",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U9",
+          "old_sha256": "c7c58bd6007672362da2106fdbfaf9f50629e4bdf8598169c598027394ef9791",
+          "old_length": 2,
+          "occurrences": 72
+        },
+        {
+          "new": "U10",
+          "old_sha256": "805487266d4de2f9df144e4ee285f56eaf10ae62b61b61227ac1d231b819394d",
+          "old_length": 3,
+          "occurrences": 72
+        },
+        {
+          "new": "U11",
+          "old_sha256": "b804d0b78b82ddd4d45a746f24abf240808c35a25290111158e61ef17bbb2d90",
+          "old_length": 3,
+          "occurrences": 72
+        },
+        {
+          "new": "U12",
+          "old_sha256": "57ab8071a34591af34bda88b47d18ca1c87bd62ca71d2bd9b571444defd172d6",
+          "old_length": 3,
+          "occurrences": 72
+        },
+        {
+          "new": "covered-claim",
+          "old_sha256": "c92a7515ab2d035b07b96af08011f9fc4910bfade132c32cb74bd5ff462272f6",
+          "old_length": 9,
+          "occurrences": 2
+        },
+        {
+          "new": "consented-cut",
+          "old_sha256": "760a0b2f31fd492d408c4536b696ca2ffb28385aaac992cca1632250cab93c5f",
+          "old_length": 9,
+          "occurrences": 2
+        },
+        {
+          "new": "mixed-cuts",
+          "old_sha256": "793c6c6716ff0996f708ac4bfb1e3d607725ab601438c26522012a3858d09c38",
+          "old_length": 12,
+          "occurrences": 2
+        },
+        {
+          "new": "lender-a-loan",
+          "old_sha256": "f0b8743d3f78c91c22410d040cb5241b31a162d3191156caa4d6ff2fe138279c",
+          "old_length": 15,
+          "occurrences": 2
+        },
+        {
+          "new": "lender-b-loan",
+          "old_sha256": "728b12748738847fbd3800b91b6d7abc927081261f121605a4c31bc103cfcbe0",
+          "old_length": 15,
+          "occurrences": 2
+        },
+        {
+          "new": "earned-line-cuts",
+          "old_sha256": "87e3a8a6774651f4aacba7841c0150dcbb4820c6cbcfd9ab184c1ba798e26d97",
+          "old_length": 11,
+          "occurrences": 2
+        },
+        {
+          "new": "withdrawal-loan",
+          "old_sha256": "b14a91b1d351c15ff101f56f1142956fd957ed174a9402cec9cac192e1ce2c27",
+          "old_length": 17,
+          "occurrences": 2
+        },
+        {
+          "new": "widest-apply-loan",
+          "old_sha256": "fcff0d67e01325ac0a0ec7af9de4a42526f33151dccc76576bcf8690abfd2dab",
+          "old_length": 19,
+          "occurrences": 2
+        },
+        {
+          "new": "covered-claim case",
+          "old_sha256": "07e9a9696557f5c8f882be06e799bc096a740341e798ddd7337614f5ffc1a070",
+          "old_length": 3,
+          "occurrences": 32
+        },
+        {
+          "new": "consented-cut case",
+          "old_sha256": "8f1687a73b9df1b34a28be59091c3741d8f162e33428a593b568d43771310553",
+          "old_length": 3,
+          "occurrences": 32
+        }
+      ],
+      "file_renamed": true,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-hold-locked-pledge-receipt.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "b0296e1e534e62b699f310e2c5125f359fa9551c12648d8f5cfd97f7d62c76e0",
+      "source_sha256": "f7d536003b633dfaa9c9fec5cceac7d7b36339ae6bd9c8bfc65e3469c48da3f0",
+      "export_sha256": "53d7c8fc372775513fcb667f0d6776f3ff41f92cff2d823dbfee9e80ea75eb20",
+      "path_fields_replaced": 1,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": true,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-hold-holder-consent-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "1af4c9d7f624eecad849390cdc53e9faaea1381e70e849712e80274f7318bf89",
+      "source_sha256": "b55141ae21ed035753a536beb827f66d8420d2b773d72686911f1bfd382c4127",
+      "export_sha256": "92c67ee5e888dcf32746865a747eb1283f6f3f24dd65b8b125f50e41132fd6ef",
+      "packed_sha256": "b25fa27a529cc73dd8b2af0203a4aaf7cec9942907c5d5d5ab5c38c19386de14",
+      "path_fields_replaced": 0,
+      "label_fields_replaced": 1,
+      "replacements": [
+        {
+          "new": " (the sale rule)",
+          "old_sha256": "b0b374aa9c72570300acc9ee6e3090e54fae0b4d2f3dc3644e718fa698b0252d",
+          "old_length": 20,
+          "occurrences": 1
+        }
+      ],
+      "file_renamed": true,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "proceeds-hold-holder-consent-receipt.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "commit": "61b7ec1e1f5a5c03ef250c3f9cb81bf819fd8b1c",
+        "path": "run output, not committed"
+      },
+      "source_file_name_sha256": "b62c4981dbe8a27f2e29e0695ce43fa29946d8a4bf48a6e749a7b256edbcb4a2",
+      "source_sha256": "6a6dd1e893c2e16f034723339443795b882995d267e170e69be63fb278cd12ea",
+      "export_sha256": "12aca6d19ff1902cb7bcbe1caf1cd125ee576cd074170527b888c9bec49410f3",
+      "path_fields_replaced": 1,
+      "label_fields_replaced": 0,
+      "replacements": [],
+      "file_renamed": true,
+      "only_names_and_paths_changed": true
+    },
+    {
+      "file": "case-index.json",
+      "source": {
+        "path": "derived from the published traces: index, name, outcome, error"
+      },
+      "export_sha256": "341106ff9c89c6f123082072bea242ca93c762178a3d19c5567745c1b554363c"
+    },
+    {
+      "file": "record.json",
+      "source": {
+        "path": "assembled from the run receipts and the build receipts"
+      },
+      "export_sha256": "8c7882b9fd2c13061bade3c419bf1ec78f86f60a9d499d6de4283c2456691b23"
+    },
+    {
+      "file": "check_repayment.py",
+      "source": {
+        "path": "written for this release"
+      },
+      "export_sha256": "ea561829d6531bf23103f5c324bc0b19e9813b1ce3b9dd3483bc938bf22eb451"
+    }
+  ]
+}
