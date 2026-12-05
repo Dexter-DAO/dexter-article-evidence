@@ -66,13 +66,13 @@ Both models are in this folder and run in plain Python.
 
 ## What this record covers
 
-On the compiled programs this record covers admission, the chain accepted at the lower reserve and refused under it, and the first payments above. Paying a whole chain through to its end and closing it are being built; the models cover them now.
+On the compiled programs this record covers admission, the chain accepted at the lower reserve and refused under it, and the first payments above.
 
 One lender's wallet backs a linked set, and that lender finances every linked order in it. Lenders at separate levels use the two-wallet form shown above.
 
 ## The next step, designed and model-checked
 
-When a supplier's delivery also counts as earned on the order above it, the 300,000 for C and D is no longer needed on top, and the chain is backed at 1,000,000: the size of the sale itself. With fee and interest the figure is 1,000,600. Both models check this form. It is not built.
+When a supplier's delivery also counts as earned on the order above it, the 300,000 for C and D is no longer needed on top, and the chain is backed at 1,000,000: the size of the sale itself. With fee and interest the figure is 1,000,600. Both models check this form.
 
 ## Environment and source
 
