@@ -87,7 +87,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 
 ## 12. A supply chain is backed with less capital than its orders add up to
 
-- Claim: when a business's purchases are linked to the sale that pays for them, the lender's wallet sets aside 1,300,000 for the chain of claim 8, where the same orders unlinked need 2,050,000; and in two separately written models of the rule every seller is paid in full on every path.
+- Claim: when a business's purchases are linked to the sale that pays for them, the lender's wallet sets aside 1,300,000 for the chain of claim 8, where the same orders unlinked need 2,050,000, and no seller's claim is weaker for it: in two separately written models of the rule every seller is paid in full on every path.
 - Record: [linked orders](linked-orders/README.md), local: the six orders admitted on the compiled programs at 1,300,000 and refused one unit under it at both places it can fail; unlinked, refused at 2,049,999 and admitted at 2,050,000; the first payments through the chain; fourteen traces, 1,731 transactions, 63 refused. Two separately written models of the rule find the most that can leave the wallet is exactly 1,300,000.
 - Conventional alternative: each level borrows against its own balance sheet, or one firm owns every level and finances the whole.
 - It would be false if: the chain were admitted with less than 1,300,000 held, or either model found a sequence of deliveries and payments that leaves the wallet short.
