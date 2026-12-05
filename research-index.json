@@ -106,6 +106,25 @@
     },
     {
       "topic": "Capital ownership and backing",
+      "result": "Across a supply chain, the money held in reserve keeps earning while it waits. Six orders across a three-level chain, $20,500 in all, were each backed in full by the buyer's own earning tokens bought at $1.10. The 19,412.90 tokens locked behind the six open orders gained $970.65 when the published value rose to $1.15. Every seller was paid exactly its order in dollars. $909.50 of the gain was on the 18,189.92 tokens sold to pay the sellers, of which Dexter took 79.11 tokens worth $90.98 and the owners kept $818.52; $61.15 was on the 1,222.98 tokens returned to their owners. One trace, 206 transactions, 11 refused. The run used the compiled Account programs, test tokens and a value published into the local ledger.",
+      "execution": "Local SVM; Dec 5, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-05/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-05/earning-supply-chain/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-05/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Capital ownership and backing",
       "result": "Money committed to an order keeps earning for its owner, and the seller is paid in full. A $1,000 order was backed with $400 in dollars and $600 in an earning token bought at $1.10, locked at a published value of $1.15. Paid with the token at $1.20, $1.15, $1.12, $1.113464 and $1.05, the seller received exactly $1,000 every time. At $1.20 the owner got back 33.27 tokens and $10.24 and Dexter took $5.10, 10% of the gain; the same order paid at $1.15 returned 11.14 tokens, so the committed money earned its owner 20.25 tokens while it waited. At $1.05 the whole lock sold for $571.26 and the program took $28.74 from the owner's other dollars. Eight traces, 2,176 transactions, 207 refused. The run used the compiled Account programs, test tokens and a value published into the local ledger.",
       "execution": "Local SVM; Dec 3, 2026",
       "references": [
@@ -603,6 +622,17 @@
         {
           "label": "record",
           "path": "releases/2026-12-05/fail-small/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 5 — fail-small on Solana devnet",
+      "title": "December 5 earning supply chain record",
+      "description": "Six token-backed orders across a three-level chain, the reserve earning while the orders wait and every seller paid in full. The trace, the case index and a checker that traces the gain to the tokens sold and the tokens returned.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-05/earning-supply-chain/README.md"
         }
       ]
     },
