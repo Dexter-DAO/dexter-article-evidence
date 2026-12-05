@@ -2,10 +2,11 @@
   "schema": "dexter-research-evidence-catalog/v1",
   "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
   "latest_release": {
-    "date": "2026-12-01",
-    "guide": "releases/2026-12-01/README.md",
+    "date": "2026-12-03",
+    "guide": "releases/2026-12-03/README.md",
     "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip",
-    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS"
+    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS",
+    "archive_covers": "2026-12-01"
   },
   "article_catalog": "articles/index.json",
   "research_areas": [
@@ -16,6 +17,44 @@
     "Public-network Account verification"
   ],
   "results": [
+    {
+      "topic": "Economic organization and independent financing",
+      "result": "A lender is repaid from the borrower's income as it arrives, without the borrower's further signature. A worker pledged 20% of its pay to a $200 purchase: $100 of each $500 pay period was held and moved to the lender by an outside key, the debt was zero after two periods and the third arrived whole. A worker sold $300 of coming pay for $285; the financier received $298.50 and Dexter $1.50. A store pledged half of a customer's order to a $1,000 restock loan and the lender was paid $600 from it. A secured loan past due was declared in default, $963.00 was collected with no signature from the borrower, and the loan was paid $1,012.33 in all and cured. The borrower's attempts to withdraw held income, cancel a locked pledge or release it were refused. Eleven traces, 1,888 transactions, 111 refused.",
+      "execution": "Local SVM; Dec 3, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-03/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/repayment-from-income/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-03/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Economic organization and independent financing",
+      "result": "A 1,000,000 supply chain is backed with 1,300,000 where the same orders unlinked need 2,050,000. With each business's purchases linked to the sale that pays for them, the compiled Account programs admitted the December 1 chain's six orders with 1,300,000 set aside in the lender's wallet and refused them with one unit less at both places it can fail; unlinked, the same orders were refused at 2,049,999 and admitted at 2,050,000. The first payments through the linked chain ran too: a supplier paid 200,000, and the prime's 1,000,000 collected with 500,000 kept back in the wallet for its remaining purchases. Two separately written models of the rule find that 1,300,000 is exactly the most that can leave the wallet on any sequence of deliveries, collections and repayments. The record covers admission and the first payments on the compiled programs; the models cover payment through to the end. A further step, designed and checked by both models, backs the chain at 1,000,000. Fourteen traces, 1,731 transactions, 63 refused.",
+      "execution": "Local SVM; Dec 3, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-03/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/linked-orders/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-03/CLAIMS.md"
+        }
+      ]
+    },
     {
       "topic": "Economic organization and independent financing",
       "result": "Independently owned principals compose into a chain three levels deep. A customer bought an outcome worth 1,000,000 from a prime contractor, the prime bought from two suppliers and an integrator, the integrator bought from two more suppliers, and a separate lender backed each level from its own wallet. Every supplier was paid from the lender's wallet behind its order without waiting for the level above, and every balance reconciled to the unit. In a second run with a failed supplier, a partial delivery, an inspector's bill of 850,000, a replaced agent and a revoked agent, the programs refused 25 attempts to break the arrangement. The record also states what the arrangement costs on this build: 2,050,000 of lender money set aside for the 1,000,000 sale. The run used the compiled Account programs of November 19 and a synthetic token, and anyone can run it again with the published harness.",
@@ -62,6 +101,25 @@
         {
           "label": "trace",
           "path": "releases/2026-11-18/both-sides/both-sides-trace.json.xz"
+        }
+      ]
+    },
+    {
+      "topic": "Capital ownership and backing",
+      "result": "Money committed to an order keeps earning for its owner, and the seller is paid in full. A $1,000 order was backed with $400 in dollars and $600 in an earning token bought at $1.10, locked at a published value of $1.15. Paid with the token at $1.20, $1.15, $1.12, $1.113464 and $1.05, the seller received exactly $1,000 every time. At $1.20 the owner got back 33.27 tokens and $10.24 and Dexter took $5.10, 10% of the gain; the same order paid at $1.15 returned 11.14 tokens, so the committed money earned its owner 20.25 tokens while it waited. At $1.05 the whole lock sold for $571.26 and the program took $28.74 from the owner's other dollars. Eight traces, 2,176 transactions, 207 refused. The run used the compiled Account programs, test tokens and a value published into the local ledger.",
+      "execution": "Local SVM; Dec 3, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-03/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/productive-backing/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-03/CLAIMS.md"
         }
       ]
     },
@@ -460,6 +518,25 @@
       ]
     },
     {
+      "topic": "Independent authority and account continuity",
+      "result": "An Account's owner changes to a different kind of key. A signing key was replaced by a P-256 key, a signing key by a passkey, and a passkey by a signing key. The Account's address and identity bytes did not change. Across the changes up to 106 other accounts were byte for byte identical, among them token accounts, the credit line, the books and two open orders, which were billed and paid afterwards. The replaced key's attempt to take the Account back was refused. Two traces, 240 transactions, 49 refused.",
+      "execution": "Local SVM; Dec 3, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-03/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/owner-kinds/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-03/CLAIMS.md"
+        }
+      ]
+    },
+    {
       "topic": "Public-network Account verification",
       "result": "The Account programs with the Tab receipt book ran on Solana devnet, a public network, and matched their builds byte for byte on chain. In 74 transactions the programs accepted 62 and refused 12. The commit accepted an order of 100,000 after refusing one attempt for each missing check. A key with no role collected the seller's 60,000 after two altered collections were refused. A repayment of 30,000 sent again with the number it had already used was refused, and the order's last repayment closed its run, its repayment record and its Tab in the same transaction. A permission pinned to size 10 and 1 per unit refused orders for size 11 and at 2 per unit, then accepted the pinned order, which was paid 50,000 and was closed by a key with no role that paid only the fee. An order named a rule as its delivery signer: the seller's own attestation was refused, the carrier signed for 900, settlement was refused while objections were open, and the bill was 900 against the seller's claim of 1,400. The run used the compiled Account programs of Dexter Account main and a synthetic token.",
       "execution": "Solana devnet; Nov 19, 2026",
@@ -499,6 +576,61 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 3 — productive capital, credit and capital efficiency",
+      "title": "December 3 productive backing record",
+      "description": "A $1,000 order backed partly with an earning token, paid in full at five token values; the owner keeps the gain and Dexter takes 10% of it. Eight traces, the case index and a checker that recomputes the worked case.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/productive-backing/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 3 — productive capital, credit and capital efficiency",
+      "title": "December 3 repayment-from-income record",
+      "description": "Income pledged or sold by a borrower is held as it arrives and moved to the lender by anyone: pay pledged to a purchase, pay sold for cash, an order pledged to a loan, a default collected and cured, a write-off. Eleven traces, the case index and a checker.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/repayment-from-income/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 3 — productive capital, credit and capital efficiency",
+      "title": "December 3 linked-orders record",
+      "description": "The December 1 chain admitted at 1,300,000 of reserve against 2,050,000 with separate orders, refused one unit under, the unlinked chain refused under 2,050,000, the first payments through the chain, and two independent models of the rule. Fourteen traces, the case index, a checker and both models.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/linked-orders/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 3 — productive capital, credit and capital efficiency",
+      "title": "December 3 owner-kinds record",
+      "description": "An owner replaces its key with a different kind of key while the Account's address, balances and open orders stay in place. Two traces, the case index and a checker.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-03/owner-kinds/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 3 — productive capital, credit and capital efficiency",
+      "title": "Claims and the records that test them",
+      "description": "Thirteen claims, each with its record, the conventional way to get the same result and what would show the claim to be false.",
+      "references": [
+        {
+          "label": "claims",
+          "path": "releases/2026-12-03/CLAIMS.md"
+        }
+      ]
+    },
     {
       "group": "December 1 — enterprise and credit",
       "title": "December 1 three-level enterprise record",

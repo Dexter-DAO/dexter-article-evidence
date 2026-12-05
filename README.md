@@ -17,6 +17,12 @@ Capital providers, coordinators and producers can operate through independently 
 <a id="featured-evidence--december-1-2026"></a>
 <a id="economic-organization-and-independent-financing"></a>
 
+**Capital that earns while it is committed.** A $1,000 order was backed with $400 in dollars and $600 in an earning token its owner bought at $1.10. The order was paid with the token at $1.20, $1.15, $1.12, $1.113464 and $1.05, and the seller received exactly $1,000 every time. The gain while the order waited went to the owner, Dexter took 10% of it, and at $1.05 the program made up $28.74 from the owner's other dollars. [Productive backing record](releases/2026-12-03/productive-backing/README.md)
+
+**Credit repaid from income.** A worker pledged 20% of its pay to a $200 purchase: $100 of each $500 pay period was held and moved to the lender with no signature from the worker, and the debt was gone after two periods. Another worker sold $300 of coming pay for $285 today. A loan that went past due was declared in default, collected against and cured. A borrower cannot withdraw pledged income or cancel a locked pledge. [Repayment-from-income record](releases/2026-12-03/repayment-from-income/README.md)
+
+**A supply chain backed with less capital.** The three-level chain below needed 2,050,000 of lender money behind a 1,000,000 sale when every order was backed separately. With each business's purchases linked to the sale that pays for them, the compiled programs admitted the same six orders with 1,300,000 set aside and refused them with one unit less; unlinked, they refused the six at 2,049,999. Two separately written models of the rule find 1,300,000 is exactly the most that can leave the wallet. [Linked-orders record](releases/2026-12-03/linked-orders/README.md)
+
 **Independently assembled productive enterprises.** Fourteen independent economic principals formed a three-level production and financing chain. A customer bought an outcome worth 1,000,000, with separate lenders and credit issuers at each level. Every supplier was paid directly from its order's backing without waiting for payment from the level above. Every balance reconciled to the unit. In a second run with failed and partial deliveries, an inspector's decision and changes of agent, the programs refused all 25 attempted violations. [Enterprise record](releases/2026-12-01/README.md)
 
 **Seller payment without borrower credit risk.** A lender takes the risk that a borrower does not repay and is paid interest for it; the seller takes none. The seller collected its last 600,000 after both debtors stopped repaying and the lender switched its facility off. The lender's attempt to reclaim the promised funds was refused. [Non-payment record](releases/2026-12-01/non-payment/README.md)
@@ -39,20 +45,24 @@ Capital providers, coordinators and producers can operate through independently 
 
 **Payment cannot be redirected by the operator.** On Solana mainnet, Dexter signed a payout to the wrong recipient with its own payment key. The program refused it, and the approved store collected the claim. [Mainnet record](excerpts/records.md#the-oct-30-mainnet-record)
 
+**An owner changes to a different kind of key.** A signing key was replaced by a P-256 key, a signing key by a passkey, and a passkey by a signing key. The Account's address did not change, up to 106 other accounts were byte for byte identical across the change with two open orders among them, and the replaced key was refused afterwards. [Owner-kinds record](releases/2026-12-03/owner-kinds/README.md)
+
 <a id="public-network-account-verification"></a>
 
 **Public-network verification.** On Solana devnet the Account programs matched their builds byte for byte, accepted 62 of 74 transactions and refused the 12 that broke a rule. [Devnet run](releases/2026-11-19/devnet/README.md)
 
-The [claims map](releases/2026-12-01/CLAIMS.md) connects ten claims to their supporting records, conventional alternatives and falsification criteria.
+The [claims map](releases/2026-12-03/CLAIMS.md) connects thirteen claims to their supporting records, conventional alternatives and falsification criteria.
 
 ## Evidence library
 
 <a id="explore-the-evidence"></a>
+<a id="december-3--productive-capital-credit-and-capital-efficiency"></a>
 <a id="december-1--enterprise-and-credit"></a>
 <a id="november-19--settlement-and-public-network-verification"></a>
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
+- [December 3](releases/2026-12-03/README.md) — capital that earns while committed, credit repaid from income, a chain backed with less, and an owner changing its kind of key.
 - [December 1](releases/2026-12-01/README.md) — enterprise and credit.
 - [November 19](releases/2026-11-19/README.md) — settlement, public-network verification and [Account program source](releases/2026-11-19/source/README.md).
 - [November 18](releases/2026-11-18/README.md) — commitments, delivery, authority and backing.

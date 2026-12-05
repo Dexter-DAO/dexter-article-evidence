@@ -1,0 +1,10 @@
+test chain   no fee          wallet 0  today 2,050,000  reserve 1,300,000  worst case 1,300,000  TIGHT
+test chain   1% fee          wallet 0  today 2,050,000  reserve 1,300,000  worst case 1,300,000  TIGHT
+test chain   fee + interest  wallet 0  today 2,050,000  reserve 1,300,000  worst case 1,300,000  with tiny earns: too big  TIGHT
+two lenders  no fee          wallet 0  today 1,750,000  reserve 1,000,000  worst case 1,000,000  TIGHT
+two lenders  no fee          wallet 1  today   300,000  reserve   300,000  worst case   300,000  TIGHT
+two lenders  1% fee          wallet 0  today 1,750,000  reserve 1,000,000  worst case 1,000,000  TIGHT
+two lenders  1% fee          wallet 1  today   300,000  reserve   300,000  worst case   300,000  TIGHT
+two lenders  fee + interest  wallet 0  today 1,750,000  reserve 1,000,000  worst case 1,000,000  with tiny earns 1,000,000  TIGHT
+two lenders  fee + interest  wallet 1  today   300,000  reserve   300,000  worst case   300,000  with tiny earns   300,000  TIGHT
+RESULT: no wallet short at admission
