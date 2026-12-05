@@ -33,10 +33,6 @@ All four are local executions of the compiled programs in LiteSVM, with test tok
 - Linked orders: commit `fb1286b9`. The suite was run twice from clean copies and produced the same traces.
 - Owner kinds: commit `5d479733`.
 
-In progress: a loss sale that takes more than one piece is being extended to three further cases (the value falling again between pieces; tokens paid in kind or unused ceiling released during the sale; the market sitting between 98% and 98.59% of the published value). In each, the seller's claim stays recorded against the owner's later money.
-
-In progress: opening the sale and write-off of a chain's top order (refused at this commit on every linked order); the mark checking the paying wallet's setting; a cancelled mark returning its order to ordinary size.
-
 These commits are on branches of the Account repository that have not yet been joined into one build. The programs on Solana devnet are still the November 19 build, whose [source](../2026-11-19/source/README.md) is public.
 
 ## Check them
