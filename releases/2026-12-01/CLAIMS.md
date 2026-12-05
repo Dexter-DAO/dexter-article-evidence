@@ -1,5 +1,7 @@
 # Claims and the records that test them
 
+> This page is the record as of December 1, 2026. The current claims map is [December 5](../2026-12-05/CLAIMS.md), and the [December 3 release](../2026-12-03/README.md) holds the records on money that earns while committed, credit repaid from income, and the same chain backed with 1,300,000.
+
 This page is for a reader who wants to challenge the architecture, not take it on trust. Each entry gives one claim in a form that can fail, the record that tests it, the conventional way to get the same result, and what would show the claim to be false. Every record names its source revision and carries the script that produced it, each signed transaction, the program's log and the account state before and after. The three-level record and the non-payment record can be run again with the [test harness](harness/README.md).
 
 Environments are stated per record. "Local" means the compiled programs in a local Solana virtual machine with a synthetic token and transactions sent one after another. "Devnet" means Solana's public test network. "Mainnet" means Solana mainnet. The two mainnet records are the Vault program.
