@@ -1,5 +1,7 @@
 # December 1, 2026: independent principals composed into an enterprise
 
+> This page is the record as of December 1, 2026. The current claims map is [December 5](../2026-12-05/CLAIMS.md), and the [December 3 release](../2026-12-03/README.md) holds the records on money that earns while committed, credit repaid from income, and the same chain backed with 1,300,000.
+
 This release adds two records, a reader's guide, a claim map and the test harness that lets anyone run the records again. The first record runs the Account programs that are already public and on Solana devnet, the build of November 19, in an arrangement the earlier records did not show: a chain of independently owned principals, three levels deep, each with its own authority, its own lender and its own settlement. The second record runs one level of that chain with debtors that stop paying.
 
 ## Why this arrangement matters

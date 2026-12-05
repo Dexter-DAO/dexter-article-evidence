@@ -1,5 +1,7 @@
 # Money that keeps earning while orders are open
 
+> This record shows an owner's own dollars moved into a yield-bearing token and back under the owner's passkey, on Solana mainnet. The record for money committed to an order earning for its owner is [productive backing, December 3](../2026-12-03/productive-backing/README.md).
+
 On July 18, 2026, on Solana mainnet, Dexter's Vault program moved an owner's dollars into a yield-bearing token and back, twice. The token stayed in the owner's wallet the whole time. Each trade carried the owner's passkey signature, and the program checked the wallet's balances before and after the trade inside the same transaction.
 
 The same day's test run covers a wallet with obligations outstanding. The program allowed a purchase that left enough stablecoin in the wallet to cover them, and it refused the purchase that did not.
