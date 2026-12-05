@@ -1,0 +1,1593 @@
+{
+ "schema": "supply-chain-case-index/v1",
+ "source": "the trace's own transactions list: name, expected, passed, result.err and the result's logs",
+ "traces": {
+  "backing-join-supply-chain-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "unrelated signer cannot attest deployment genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 2,
+    "label": "actual local loader authority attests immutable deployment genesis",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialized deployment cannot change genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 4,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "register prime continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "initialize prime canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "initialize prime zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "create prime owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "register integrator continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "initialize integrator canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "initialize integrator zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create integrator owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "register supplier_a continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "initialize supplier_a canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "initialize supplier_a zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "create supplier_a owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "register supplier_b continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "initialize supplier_b canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "initialize supplier_b zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "create supplier_b owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "register supplier_c continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "initialize supplier_c canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "initialize supplier_c zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "create supplier_c owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "register supplier_d continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "initialize supplier_d canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "initialize supplier_d zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "create supplier_d owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "protocol's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "fee's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 73,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 74,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 75,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 76,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 77,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 78,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 79,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 80,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 81,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 82,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 83,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 84,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 85,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms: the payer funds the signing key, which pays the record's deposit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 86,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 87,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 88,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 89,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 90,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 91,
+    "label": "mint cash liquidity outside any Account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 92,
+    "label": "initialize actual mixed-program Whirlpool and token vaults",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 93,
+    "label": "initialize actual Whirlpool tick arrays",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 94,
+    "label": "open actual Whirlpool liquidity position",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 95,
+    "label": "fund actual Whirlpool liquidity including Token-2022 withheld fees",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 96,
+    "label": "initialize actual mixed-program Whirlpool and token vaults",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 97,
+    "label": "initialize actual Whirlpool tick arrays",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 98,
+    "label": "open actual Whirlpool liquidity position",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 99,
+    "label": "fund actual Whirlpool liquidity including Token-2022 withheld fees",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 100,
+    "label": "Dexter's upgrade authority lists 1 cash mints at a 75 bps swap fee",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 101,
+    "label": "the test writes the published value $1.00 (1000000 at six decimals) at unix time 1790000000 into the feed account and the second account beside it (write 1)",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 102,
+    "label": "ClaimsCore's upgrade authority lists the earning asset",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 103,
+    "label": "initialize the earning token's book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 104,
+    "label": "initialize the earning token's projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 105,
+    "label": "the dollar mint issues 5,000,000.00 to the fee payer, for the pool's depth and the trades that move the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 106,
+    "label": "the earning mint issues 5,000,000.00 to the fee payer, for the pool's depth and the trades that move the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 107,
+    "label": "open another actual Whirlpool liquidity position",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 108,
+    "label": "fund the other actual Whirlpool liquidity position",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 109,
+    "label": "Dexter opens its revenue token account for the earning mint",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 110,
+    "label": "the customer's owner turns carry on, which sets up its wallet's earning custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 111,
+    "label": "the test writes the published value $1.10 (1100000 at six decimals) at unix time 1790000000 into the feed account and the second account beside it (write 2)",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 112,
+    "label": "10,000.00 earning tokens arrive at the customer's wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 113,
+    "label": "anyone counts them, each at the published value $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 114,
+    "label": "the customer's owner's outside wallet opens its earning token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 115,
+    "label": "the customer's owner and the credit issuer open the customer's own facility, the customer its financier, $20,000 limit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 116,
+    "label": "the customer's owner and the credit issuer open the customer's own credit line, $20,000 limit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 117,
+    "label": "register a WebAuthn passkey's alias for company",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 118,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 119,
+    "label": "the customer's passkey owner re-approves its facility for new orders at its new authority generation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 120,
+    "label": "the customer's passkey owner appoints its buying agent",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 121,
+    "label": "the customer's passkey owner lets its agent order from the prime on the customer's own line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 122,
+    "label": "the prime's owner opens its allowance for buying",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 123,
+    "label": "the prime's owner appoints its buying agent",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 124,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 125,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 126,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 127,
+    "label": "the prime's owner and the credit issuer open the prime's own facility, the prime its financier, $20,000 limit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 128,
+    "label": "the prime's owner and the credit issuer open the prime's own credit line, $20,000 limit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 129,
+    "label": "the prime's owner lets its agent order from supplier A, supplier B, the integrator on its own line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 130,
+    "label": "initialize the earning token's book for the prime",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 131,
+    "label": "initialize the earning token's projection for the prime",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 132,
+    "label": "the prime's owner turns carry on, which sets up its wallet's earning custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 133,
+    "label": "7,500.00 earning tokens arrive at the prime's wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 134,
+    "label": "anyone counts them, each at the published value $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 135,
+    "label": "the prime's owner's outside wallet opens its earning token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 136,
+    "label": "the integrator's owner opens its allowance for buying",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 137,
+    "label": "the integrator's owner appoints its buying agent",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 138,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 139,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 140,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 141,
+    "label": "the integrator's owner and the credit issuer open the integrator's own facility, the integrator its financier, $20,000 limit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 142,
+    "label": "the integrator's owner and the credit issuer open the integrator's own credit line, $20,000 limit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 143,
+    "label": "the integrator's owner lets its agent order from supplier C, supplier D on its own line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 144,
+    "label": "initialize the earning token's book for the integrator",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 145,
+    "label": "initialize the earning token's projection for the integrator",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 146,
+    "label": "the integrator's owner turns carry on, which sets up its wallet's earning custody",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 147,
+    "label": "3,000.00 earning tokens arrive at the integrator's wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 148,
+    "label": "anyone counts them, each at the published value $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 149,
+    "label": "the integrator's owner's outside wallet opens its earning token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 150,
+    "label": "the published value is $1.10 and a trader outside the case moves the pool there",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 151,
+    "label": "Dexter's upgrade authority sets the default seller rate to 0 bps for the Tabs that follow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 152,
+    "label": "ACCEPTED: the customer's agent orders $10,000.00 from the prime on the customer's own line, the whole order backed by the customer's earning tokens at 4%, at $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 153,
+    "label": "ACCEPTED: the prime's agent orders $2,000.00 from supplier A on the prime's own line, the whole order backed by the prime's earning tokens at 4%, at $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 154,
+    "label": "ACCEPTED: the prime's agent orders $1,500.00 from supplier B on the prime's own line, the whole order backed by the prime's earning tokens at 4%, at $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 155,
+    "label": "ACCEPTED: the prime's agent orders $4,000.00 from the integrator on the prime's own line, the whole order backed by the prime's earning tokens at 4%, at $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 156,
+    "label": "ACCEPTED: the integrator's agent orders $1,800.00 from supplier C on the integrator's own line, the whole order backed by the integrator's earning tokens at 4%, at $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 157,
+    "label": "ACCEPTED: the integrator's agent orders $1,200.00 from supplier D on the integrator's own line, the whole order backed by the integrator's earning tokens at 4%, at $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 158,
+    "label": "refused: the customer's WebAuthn passkey owner withdraws 530.31 earning tokens, one unit more than its free tokens, while its orders' locks stand",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       3,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 3,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 159,
+    "label": "ACCEPTED: the customer's WebAuthn passkey owner withdraws exactly its free tokens, 530.30, while its orders' locks stand",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 160,
+    "label": "refused: the prime's native key owner withdraws 397.73 earning tokens, one unit more than its free tokens, while its orders' locks stand",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 161,
+    "label": "ACCEPTED: the prime's native key owner withdraws exactly its free tokens, 397.72, while its orders' locks stand",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 162,
+    "label": "refused: the integrator's native key owner withdraws 159.09 earning tokens, one unit more than its free tokens, while its orders' locks stand",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 163,
+    "label": "ACCEPTED: the integrator's native key owner withdraws exactly its free tokens, 159.08, while its orders' locks stand",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 164,
+    "label": "100.00 more earning tokens the customer deposits arrive at its wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 165,
+    "label": "anyone counts them, each at the published value $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 166,
+    "label": "100.00 more earning tokens the prime deposits arrive at its wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 167,
+    "label": "anyone counts them, each at the published value $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 168,
+    "label": "100.00 more earning tokens the integrator deposits arrive at its wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 169,
+    "label": "anyone counts them, each at the published value $1.10",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 170,
+    "label": "the test writes the published value $1.15 (1150000 at six decimals) at unix time 1790000000 into the feed account and the second account beside it (write 3)",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 171,
+    "label": "the published value rises to $1.15 while all six orders wait; a trader outside the case moves the pool there",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 172,
+    "label": "the published value rises to $1.15 while all six orders wait; a trader outside the case moves the pool there",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 173,
+    "label": "ACCEPTED: the prime reports the whole $10,000.00 of work on its order",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 174,
+    "label": "ACCEPTED: supplier A reports the whole $2,000.00 of work on its order",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 175,
+    "label": "ACCEPTED: supplier B reports the whole $1,500.00 of work on its order",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 176,
+    "label": "ACCEPTED: the integrator reports the whole $4,000.00 of work on its order",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 177,
+    "label": "ACCEPTED: supplier C reports the whole $1,800.00 of work on its order",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 178,
+    "label": "ACCEPTED: supplier D reports the whole $1,200.00 of work on its order",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 179,
+    "label": "refused: a collection of $0.01 of customer-to-prime before the convert reaches its token part",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 7370
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 7370,
+     "name": "BackingTokenPart",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 180,
+    "label": "ACCEPTED: anyone converts the earned $10,000.00 on the token part of customer-to-prime, in one trade through the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 181,
+    "label": "ACCEPTED: a second convert of customer-to-prime lands and leaves the order and both custodies as they were",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 182,
+    "label": "ACCEPTED: anyone collects for the prime: the whole $10,000.00 in dollars",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 183,
+    "label": "a trader outside the case brings the pool back to the published $1.15 before the convert of prime-to-supplier-a",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 184,
+    "label": "refused: a collection of $0.01 of prime-to-supplier-a before the convert reaches its token part",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 7370
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 7370,
+     "name": "BackingTokenPart",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 185,
+    "label": "ACCEPTED: anyone converts the earned $2,000.00 on the token part of prime-to-supplier-a, in one trade through the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 186,
+    "label": "ACCEPTED: a second convert of prime-to-supplier-a lands and leaves the order and both custodies as they were",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 187,
+    "label": "ACCEPTED: anyone collects for supplier A: the whole $2,000.00 in dollars",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 188,
+    "label": "refused: a collection of $0.01 of prime-to-supplier-b before the convert reaches its token part",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 7370
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 7370,
+     "name": "BackingTokenPart",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 189,
+    "label": "ACCEPTED: anyone converts the earned $1,500.00 on the token part of prime-to-supplier-b, in one trade through the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 190,
+    "label": "ACCEPTED: a second convert of prime-to-supplier-b lands and leaves the order and both custodies as they were",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 191,
+    "label": "ACCEPTED: anyone collects for supplier B: the whole $1,500.00 in dollars",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 192,
+    "label": "a trader outside the case brings the pool back to the published $1.15 before the convert of prime-to-integrator",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 193,
+    "label": "refused: a collection of $0.01 of prime-to-integrator before the convert reaches its token part",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 7370
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 7370,
+     "name": "BackingTokenPart",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 194,
+    "label": "ACCEPTED: anyone converts the earned $4,000.00 on the token part of prime-to-integrator, in one trade through the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 195,
+    "label": "ACCEPTED: a second convert of prime-to-integrator lands and leaves the order and both custodies as they were",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 196,
+    "label": "ACCEPTED: anyone collects for the integrator: the whole $4,000.00 in dollars",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 197,
+    "label": "a trader outside the case brings the pool back to the published $1.15 before the convert of integrator-to-supplier-c",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 198,
+    "label": "refused: a collection of $0.01 of integrator-to-supplier-c before the convert reaches its token part",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 7370
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 7370,
+     "name": "BackingTokenPart",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 199,
+    "label": "ACCEPTED: anyone converts the earned $1,800.00 on the token part of integrator-to-supplier-c, in one trade through the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 200,
+    "label": "ACCEPTED: a second convert of integrator-to-supplier-c lands and leaves the order and both custodies as they were",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 201,
+    "label": "ACCEPTED: anyone collects for supplier C: the whole $1,800.00 in dollars",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 202,
+    "label": "refused: a collection of $0.01 of integrator-to-supplier-d before the convert reaches its token part",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 7370
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 7370,
+     "name": "BackingTokenPart",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 203,
+    "label": "ACCEPTED: anyone converts the earned $1,200.00 on the token part of integrator-to-supplier-d, in one trade through the pool",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 204,
+    "label": "ACCEPTED: a second convert of integrator-to-supplier-d lands and leaves the order and both custodies as they were",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 205,
+    "label": "ACCEPTED: anyone collects for supplier D: the whole $1,200.00 in dollars",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ]
+ }
+}

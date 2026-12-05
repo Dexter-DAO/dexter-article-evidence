@@ -1,0 +1,1408 @@
+{
+  "group": "supply-chain",
+  "status": "passed",
+  "error": null,
+  "result": "Six orders across a three-level supply chain, $20,500.00 in all, each backed in full by its buyer's earning tokens: 19,412.90 tokens ($21,354.19 at $1.10) locked behind them gain $970.65 as the published value rises to $1.15; every seller is paid exactly its order in dollars by one convert (one trade through the pool) and a collection; Dexter takes 7,911 units ($90.98 at $1.15), 10% of the gain on the tokens sold rounded up once per lock; the owners keep $818.52 of the gain on the tokens sold and the $61.15 gain on the tokens returned to them.",
+  "setup": "Test mints for the dollar and the earning token (six-decimal mints whose base units this case counts as hundredths: 100 units are $1.00, or 1.00 token); the token's published value written by the test into an account in Chainlink's layout at a test address owned by a test key, with the same bytes in a second such account beside it, three writes in all, each declared in the trace; the Orca Whirlpool the token's listing names, on the local ledger, holding its starting position of 100,000,000 of liquidity over prices 0.88 to 1.14 and one deep position of 2,000,000,000 over prices 1.00 to 1.29, traded through Jupiter's route; the Jupiter and Orca Whirlpool program binaries recorded from their public deployments and the compiled Registry, ClaimsCore, Pool and Swig programs, on LiteSVM.",
+  "values": {
+    "entry": 1100000,
+    "risen": 1150000,
+    "listed_at": 1000000,
+    "cushion_bps": 400,
+    "floor_bps": 200,
+    "share_bps": 1000
+  },
+  "pool": {
+    "starting_position": {
+      "liquidity": 100000000,
+      "ticks": [
+        -1280,
+        1280
+      ],
+      "prices": "0.88 to 1.14"
+    },
+    "deep_position": {
+      "liquidity": 2000000000,
+      "ticks": [
+        0,
+        2560
+      ],
+      "prices": "1.00 to 1.29"
+    },
+    "fee_millionths": 3000,
+    "impact_allowance_bps": 15,
+    "largest_sale_at_exactly_1_15": 1400332,
+    "least_depth_for_887312_in_one_trade": 1267288517
+  },
+  "wallets": {
+    "customer": {
+      "tokens_in": 1000000,
+      "owner_kind": "WebAuthn passkey"
+    },
+    "prime": {
+      "tokens_in": 750000,
+      "owner_kind": "native key"
+    },
+    "integrator": {
+      "tokens_in": 300000,
+      "owner_kind": "native key"
+    }
+  },
+  "orders": [
+    {
+      "name": "customer-to-prime",
+      "buyer": "customer",
+      "seller": "prime",
+      "order": {
+        "base_units": 1000000,
+        "dollars": "$10,000.00"
+      }
+    },
+    {
+      "name": "prime-to-supplier-a",
+      "buyer": "prime",
+      "seller": "supplier_a",
+      "order": {
+        "base_units": 200000,
+        "dollars": "$2,000.00"
+      }
+    },
+    {
+      "name": "prime-to-supplier-b",
+      "buyer": "prime",
+      "seller": "supplier_b",
+      "order": {
+        "base_units": 150000,
+        "dollars": "$1,500.00"
+      }
+    },
+    {
+      "name": "prime-to-integrator",
+      "buyer": "prime",
+      "seller": "integrator",
+      "order": {
+        "base_units": 400000,
+        "dollars": "$4,000.00"
+      }
+    },
+    {
+      "name": "integrator-to-supplier-c",
+      "buyer": "integrator",
+      "seller": "supplier_c",
+      "order": {
+        "base_units": 180000,
+        "dollars": "$1,800.00"
+      }
+    },
+    {
+      "name": "integrator-to-supplier-d",
+      "buyer": "integrator",
+      "seller": "supplier_d",
+      "order": {
+        "base_units": 120000,
+        "dollars": "$1,200.00"
+      }
+    }
+  ],
+  "hand": {
+    "orders": {
+      "customer-to-prime": {
+        "lock": 946970,
+        "sold": 887312,
+        "least": 1000001,
+        "share": 3858,
+        "released": 59658
+      },
+      "prime-to-supplier-a": {
+        "lock": 189394,
+        "sold": 177463,
+        "least": 200002,
+        "share": 772,
+        "released": 11931
+      },
+      "prime-to-supplier-b": {
+        "lock": 142046,
+        "sold": 133097,
+        "least": 150001,
+        "share": 579,
+        "released": 8949
+      },
+      "prime-to-integrator": {
+        "lock": 378788,
+        "sold": 354925,
+        "least": 400001,
+        "share": 1544,
+        "released": 23863
+      },
+      "integrator-to-supplier-c": {
+        "lock": 170455,
+        "sold": 159717,
+        "least": 180002,
+        "share": 695,
+        "released": 10738
+      },
+      "integrator-to-supplier-d": {
+        "lock": 113637,
+        "sold": 106478,
+        "least": 120001,
+        "share": 463,
+        "released": 7159
+      }
+    },
+    "free": {
+      "customer": 53030,
+      "prime": 39772,
+      "integrator": 15908
+    },
+    "left": {
+      "customer": 65800,
+      "prime": 51848,
+      "integrator": 26739
+    },
+    "earned_total_cents": "97064.50",
+    "dexter_total": 7911
+  },
+  "principals": {
+    "customer": "B6QFLw5RcBZdonR6dnGafuZpdyphW6HvAUG2bZc9qY1H",
+    "prime": "3MmRQYpGaN8UCW21jM46c3LXYTG1oaAMrUktp5vRqWRH",
+    "integrator": "EcvRv8BorTTJLJ7j7xqTvMyEHh2r7Q87ZLvQzbwXeRwk",
+    "supplier_a": "55W9LzZvULi9rbpDLB3QqKUZYsSx8biekfN4LhSc2swy",
+    "supplier_b": "AQ4v95sHMCiiRMGNBax3ciEHaxwr79Tefr7zSagVxo2F",
+    "supplier_c": "4gqdjBjizSReERwjaQiV1bPxgHoiSRonpVZG4Z7aeTcL",
+    "supplier_d": "FcpHczmQPXF6KyVUaorp4vd9zQ5S1dcNdVjF32Hjzz8r"
+  },
+  "figures": {
+    "locks": {
+      "customer-to-prime": {
+        "buyer": "customer",
+        "seller": "prime",
+        "order": {
+          "base_units": 1000000,
+          "dollars": "$10,000.00"
+        },
+        "committed_at_value": 1100000,
+        "cushion_bps": 400,
+        "floor_bps": 200,
+        "seller_tokens": {
+          "base_units": 946970,
+          "tokens": "9,469.70",
+          "at_value": 1100000,
+          "worth_cents": "1041667.00",
+          "worth_dollars": "$10,416.67"
+        },
+        "reserve_tokens": 0,
+        "custody_locked_total_after": 946970,
+        "seller_part_covers_cents_at_cushion": "1000000.32",
+        "transaction": 152,
+        "label": "ACCEPTED: the customer's agent orders $10,000.00 from the prime on the customer's own line, the whole order backed by the customer's earning tokens at 4%, at $1.10"
+      },
+      "prime-to-supplier-a": {
+        "buyer": "prime",
+        "seller": "supplier_a",
+        "order": {
+          "base_units": 200000,
+          "dollars": "$2,000.00"
+        },
+        "committed_at_value": 1100000,
+        "cushion_bps": 400,
+        "floor_bps": 200,
+        "seller_tokens": {
+          "base_units": 189394,
+          "tokens": "1,893.94",
+          "at_value": 1100000,
+          "worth_cents": "208333.40",
+          "worth_dollars": "$2,083.33"
+        },
+        "reserve_tokens": 0,
+        "custody_locked_total_after": 189394,
+        "seller_part_covers_cents_at_cushion": "200000.064",
+        "transaction": 153,
+        "label": "ACCEPTED: the prime's agent orders $2,000.00 from supplier A on the prime's own line, the whole order backed by the prime's earning tokens at 4%, at $1.10"
+      },
+      "prime-to-supplier-b": {
+        "buyer": "prime",
+        "seller": "supplier_b",
+        "order": {
+          "base_units": 150000,
+          "dollars": "$1,500.00"
+        },
+        "committed_at_value": 1100000,
+        "cushion_bps": 400,
+        "floor_bps": 200,
+        "seller_tokens": {
+          "base_units": 142046,
+          "tokens": "1,420.46",
+          "at_value": 1100000,
+          "worth_cents": "156250.60",
+          "worth_dollars": "$1,562.51"
+        },
+        "reserve_tokens": 0,
+        "custody_locked_total_after": 331440,
+        "seller_part_covers_cents_at_cushion": "150000.576",
+        "transaction": 154,
+        "label": "ACCEPTED: the prime's agent orders $1,500.00 from supplier B on the prime's own line, the whole order backed by the prime's earning tokens at 4%, at $1.10"
+      },
+      "prime-to-integrator": {
+        "buyer": "prime",
+        "seller": "integrator",
+        "order": {
+          "base_units": 400000,
+          "dollars": "$4,000.00"
+        },
+        "committed_at_value": 1100000,
+        "cushion_bps": 400,
+        "floor_bps": 200,
+        "seller_tokens": {
+          "base_units": 378788,
+          "tokens": "3,787.88",
+          "at_value": 1100000,
+          "worth_cents": "416666.80",
+          "worth_dollars": "$4,166.67"
+        },
+        "reserve_tokens": 0,
+        "custody_locked_total_after": 710228,
+        "seller_part_covers_cents_at_cushion": "400000.128",
+        "transaction": 155,
+        "label": "ACCEPTED: the prime's agent orders $4,000.00 from the integrator on the prime's own line, the whole order backed by the prime's earning tokens at 4%, at $1.10"
+      },
+      "integrator-to-supplier-c": {
+        "buyer": "integrator",
+        "seller": "supplier_c",
+        "order": {
+          "base_units": 180000,
+          "dollars": "$1,800.00"
+        },
+        "committed_at_value": 1100000,
+        "cushion_bps": 400,
+        "floor_bps": 200,
+        "seller_tokens": {
+          "base_units": 170455,
+          "tokens": "1,704.55",
+          "at_value": 1100000,
+          "worth_cents": "187500.50",
+          "worth_dollars": "$1,875.01"
+        },
+        "reserve_tokens": 0,
+        "custody_locked_total_after": 170455,
+        "seller_part_covers_cents_at_cushion": "180000.48",
+        "transaction": 156,
+        "label": "ACCEPTED: the integrator's agent orders $1,800.00 from supplier C on the integrator's own line, the whole order backed by the integrator's earning tokens at 4%, at $1.10"
+      },
+      "integrator-to-supplier-d": {
+        "buyer": "integrator",
+        "seller": "supplier_d",
+        "order": {
+          "base_units": 120000,
+          "dollars": "$1,200.00"
+        },
+        "committed_at_value": 1100000,
+        "cushion_bps": 400,
+        "floor_bps": 200,
+        "seller_tokens": {
+          "base_units": 113637,
+          "tokens": "1,136.37",
+          "at_value": 1100000,
+          "worth_cents": "125000.70",
+          "worth_dollars": "$1,250.01"
+        },
+        "reserve_tokens": 0,
+        "custody_locked_total_after": 284092,
+        "seller_part_covers_cents_at_cushion": "120000.672",
+        "transaction": 157,
+        "label": "ACCEPTED: the integrator's agent orders $1,200.00 from supplier D on the integrator's own line, the whole order backed by the integrator's earning tokens at 4%, at $1.10"
+      }
+    },
+    "withdrawals_while_locked": {
+      "customer": {
+        "owner_kind": "WebAuthn passkey",
+        "at_value": 1100000,
+        "refused": {
+          "tokens": 53031,
+          "error": "FundingCashShortfall",
+          "transaction": 158
+        },
+        "landed": {
+          "base_units": 53030,
+          "tokens": "530.30",
+          "at_value": 1100000,
+          "worth_cents": "58333.00",
+          "worth_dollars": "$583.33",
+          "transaction": 159
+        }
+      },
+      "prime": {
+        "owner_kind": "native key",
+        "at_value": 1100000,
+        "refused": {
+          "tokens": 39773,
+          "error": "FundingCashShortfall",
+          "transaction": 160
+        },
+        "landed": {
+          "base_units": 39772,
+          "tokens": "397.72",
+          "at_value": 1100000,
+          "worth_cents": "43749.20",
+          "worth_dollars": "$437.49",
+          "transaction": 161
+        }
+      },
+      "integrator": {
+        "owner_kind": "native key",
+        "at_value": 1100000,
+        "refused": {
+          "tokens": 15909,
+          "error": "FundingCashShortfall",
+          "transaction": 162
+        },
+        "landed": {
+          "base_units": 15908,
+          "tokens": "159.08",
+          "at_value": 1100000,
+          "worth_cents": "17498.80",
+          "worth_dollars": "$174.99",
+          "transaction": 163
+        }
+      }
+    },
+    "earned_while_waiting": {
+      "customer-to-prime": {
+        "buyer": "customer",
+        "lock_tokens": 946970,
+        "rise": "$1.10 to $1.15",
+        "earned": {
+          "cents": "47348.50",
+          "dollars": "$473.49"
+        },
+        "lock_worth_at_entry": {
+          "cents": "1041667.00",
+          "dollars": "$10,416.67"
+        },
+        "lock_worth_risen": {
+          "cents": "1089015.50",
+          "dollars": "$10,890.16"
+        }
+      },
+      "prime-to-supplier-a": {
+        "buyer": "prime",
+        "lock_tokens": 189394,
+        "rise": "$1.10 to $1.15",
+        "earned": {
+          "cents": "9469.70",
+          "dollars": "$94.70"
+        },
+        "lock_worth_at_entry": {
+          "cents": "208333.40",
+          "dollars": "$2,083.33"
+        },
+        "lock_worth_risen": {
+          "cents": "217803.10",
+          "dollars": "$2,178.03"
+        }
+      },
+      "prime-to-supplier-b": {
+        "buyer": "prime",
+        "lock_tokens": 142046,
+        "rise": "$1.10 to $1.15",
+        "earned": {
+          "cents": "7102.30",
+          "dollars": "$71.02"
+        },
+        "lock_worth_at_entry": {
+          "cents": "156250.60",
+          "dollars": "$1,562.51"
+        },
+        "lock_worth_risen": {
+          "cents": "163352.90",
+          "dollars": "$1,633.53"
+        }
+      },
+      "prime-to-integrator": {
+        "buyer": "prime",
+        "lock_tokens": 378788,
+        "rise": "$1.10 to $1.15",
+        "earned": {
+          "cents": "18939.40",
+          "dollars": "$189.39"
+        },
+        "lock_worth_at_entry": {
+          "cents": "416666.80",
+          "dollars": "$4,166.67"
+        },
+        "lock_worth_risen": {
+          "cents": "435606.20",
+          "dollars": "$4,356.06"
+        }
+      },
+      "integrator-to-supplier-c": {
+        "buyer": "integrator",
+        "lock_tokens": 170455,
+        "rise": "$1.10 to $1.15",
+        "earned": {
+          "cents": "8522.75",
+          "dollars": "$85.23"
+        },
+        "lock_worth_at_entry": {
+          "cents": "187500.50",
+          "dollars": "$1,875.01"
+        },
+        "lock_worth_risen": {
+          "cents": "196023.25",
+          "dollars": "$1,960.23"
+        }
+      },
+      "integrator-to-supplier-d": {
+        "buyer": "integrator",
+        "lock_tokens": 113637,
+        "rise": "$1.10 to $1.15",
+        "earned": {
+          "cents": "5681.85",
+          "dollars": "$56.82"
+        },
+        "lock_worth_at_entry": {
+          "cents": "125000.70",
+          "dollars": "$1,250.01"
+        },
+        "lock_worth_risen": {
+          "cents": "130682.55",
+          "dollars": "$1,306.83"
+        }
+      }
+    },
+    "earned_while_waiting_total": {
+      "locked_tokens": 1941290,
+      "earned": {
+        "cents": "97064.50",
+        "dollars": "$970.65"
+      }
+    },
+    "converts": {
+      "customer-to-prime": {
+        "buyer": "customer",
+        "published_value": 1150000,
+        "floor_bps": 200,
+        "regime": "at the owner's floor",
+        "one_trade": true,
+        "pool_before_the_trade": {
+          "liquidity": 2000000000,
+          "sqrt_price_q64_64": "19781929178636265383",
+          "price_six_decimals": 1150000,
+          "fee_millionths": 3000,
+          "largest_sale_within_impact": 1400332
+        },
+        "tokens_sold": {
+          "base_units": 887312,
+          "tokens": "8,873.12",
+          "at_value": 1150000,
+          "worth_cents": "1020408.80",
+          "worth_dollars": "$10,204.09"
+        },
+        "least_it_may_bring": {
+          "base_units": 1000001,
+          "dollars": "$10,000.01"
+        },
+        "what_the_pool_paid": {
+          "base_units": 1016865,
+          "dollars": "$10,168.65"
+        },
+        "beyond_the_order_to_the_buyers_free_cash": {
+          "base_units": 16865,
+          "dollars": "$168.65"
+        },
+        "dollars_landing_as_the_orders_own": {
+          "base_units": 1000000,
+          "dollars": "$10,000.00"
+        },
+        "dexter_share": {
+          "tokens": {
+            "base_units": 3858,
+            "tokens": "38.58",
+            "at_value": 1150000,
+            "worth_cents": "4436.70",
+            "worth_dollars": "$44.37"
+          },
+          "from_reserve": 0,
+          "from_owners_free_tokens": 3858,
+          "owed": 0,
+          "gain_on_tokens_sold_cents": "44365.60",
+          "exact_ten_percent_of_that_gain_cents": "4436.56",
+          "exact_ten_percent_in_units": "443656/115",
+          "rounded_up_by_units": "14/115"
+        },
+        "back_to_owner": {
+          "base_units": 59658,
+          "tokens": "596.58",
+          "at_value": 1150000,
+          "worth_cents": "68606.70",
+          "worth_dollars": "$686.07"
+        },
+        "transaction": 180,
+        "label": "ACCEPTED: anyone converts the earned $10,000.00 on the token part of customer-to-prime, in one trade through the pool"
+      },
+      "prime-to-supplier-a": {
+        "buyer": "prime",
+        "published_value": 1150000,
+        "floor_bps": 200,
+        "regime": "at the owner's floor",
+        "one_trade": true,
+        "pool_before_the_trade": {
+          "liquidity": 2000000000,
+          "sqrt_price_q64_64": "19781929167940557059",
+          "price_six_decimals": 1149999,
+          "fee_millionths": 3000,
+          "largest_sale_within_impact": 1400332
+        },
+        "tokens_sold": {
+          "base_units": 177463,
+          "tokens": "1,774.63",
+          "at_value": 1150000,
+          "worth_cents": "204082.45",
+          "worth_dollars": "$2,040.82"
+        },
+        "least_it_may_bring": {
+          "base_units": 200002,
+          "dollars": "$2,000.02"
+        },
+        "what_the_pool_paid": {
+          "base_units": 203450,
+          "dollars": "$2,034.50"
+        },
+        "beyond_the_order_to_the_buyers_free_cash": {
+          "base_units": 3450,
+          "dollars": "$34.50"
+        },
+        "dollars_landing_as_the_orders_own": {
+          "base_units": 200000,
+          "dollars": "$2,000.00"
+        },
+        "dexter_share": {
+          "tokens": {
+            "base_units": 772,
+            "tokens": "7.72",
+            "at_value": 1150000,
+            "worth_cents": "887.80",
+            "worth_dollars": "$8.88"
+          },
+          "from_reserve": 0,
+          "from_owners_free_tokens": 772,
+          "owed": 0,
+          "gain_on_tokens_sold_cents": "8873.15",
+          "exact_ten_percent_of_that_gain_cents": "887.315",
+          "exact_ten_percent_in_units": "177463/230",
+          "rounded_up_by_units": "97/230"
+        },
+        "back_to_owner": {
+          "base_units": 11931,
+          "tokens": "119.31",
+          "at_value": 1150000,
+          "worth_cents": "13720.65",
+          "worth_dollars": "$137.21"
+        },
+        "transaction": 185,
+        "label": "ACCEPTED: anyone converts the earned $2,000.00 on the token part of prime-to-supplier-a, in one trade through the pool"
+      },
+      "prime-to-supplier-b": {
+        "buyer": "prime",
+        "published_value": 1150000,
+        "floor_bps": 200,
+        "regime": "at the owner's floor",
+        "one_trade": true,
+        "pool_before_the_trade": {
+          "liquidity": 2000000000,
+          "sqrt_price_q64_64": "19780052671065375119",
+          "price_six_decimals": 1149781,
+          "fee_millionths": 3000,
+          "largest_sale_within_impact": 1400465
+        },
+        "tokens_sold": {
+          "base_units": 133097,
+          "tokens": "1,330.97",
+          "at_value": 1150000,
+          "worth_cents": "153061.55",
+          "worth_dollars": "$1,530.62"
+        },
+        "least_it_may_bring": {
+          "base_units": 150001,
+          "dollars": "$1,500.01"
+        },
+        "what_the_pool_paid": {
+          "base_units": 152561,
+          "dollars": "$1,525.61"
+        },
+        "beyond_the_order_to_the_buyers_free_cash": {
+          "base_units": 2561,
+          "dollars": "$25.61"
+        },
+        "dollars_landing_as_the_orders_own": {
+          "base_units": 150000,
+          "dollars": "$1,500.00"
+        },
+        "dexter_share": {
+          "tokens": {
+            "base_units": 579,
+            "tokens": "5.79",
+            "at_value": 1150000,
+            "worth_cents": "665.85",
+            "worth_dollars": "$6.66"
+          },
+          "from_reserve": 0,
+          "from_owners_free_tokens": 579,
+          "owed": 0,
+          "gain_on_tokens_sold_cents": "6654.85",
+          "exact_ten_percent_of_that_gain_cents": "665.485",
+          "exact_ten_percent_in_units": "133097/230",
+          "rounded_up_by_units": "73/230"
+        },
+        "back_to_owner": {
+          "base_units": 8949,
+          "tokens": "89.49",
+          "at_value": 1150000,
+          "worth_cents": "10291.35",
+          "worth_dollars": "$102.91"
+        },
+        "transaction": 189,
+        "label": "ACCEPTED: anyone converts the earned $1,500.00 on the token part of prime-to-supplier-b, in one trade through the pool"
+      },
+      "prime-to-integrator": {
+        "buyer": "prime",
+        "published_value": 1150000,
+        "floor_bps": 200,
+        "regime": "at the owner's floor",
+        "one_trade": true,
+        "pool_before_the_trade": {
+          "liquidity": 2000000000,
+          "sqrt_price_q64_64": "19781929168448422159",
+          "price_six_decimals": 1149999,
+          "fee_millionths": 3000,
+          "largest_sale_within_impact": 1400332
+        },
+        "tokens_sold": {
+          "base_units": 354925,
+          "tokens": "3,549.25",
+          "at_value": 1150000,
+          "worth_cents": "408163.75",
+          "worth_dollars": "$4,081.64"
+        },
+        "least_it_may_bring": {
+          "base_units": 400001,
+          "dollars": "$4,000.01"
+        },
+        "what_the_pool_paid": {
+          "base_units": 406861,
+          "dollars": "$4,068.61"
+        },
+        "beyond_the_order_to_the_buyers_free_cash": {
+          "base_units": 6861,
+          "dollars": "$68.61"
+        },
+        "dollars_landing_as_the_orders_own": {
+          "base_units": 400000,
+          "dollars": "$4,000.00"
+        },
+        "dexter_share": {
+          "tokens": {
+            "base_units": 1544,
+            "tokens": "15.44",
+            "at_value": 1150000,
+            "worth_cents": "1775.60",
+            "worth_dollars": "$17.76"
+          },
+          "from_reserve": 0,
+          "from_owners_free_tokens": 1544,
+          "owed": 0,
+          "gain_on_tokens_sold_cents": "17746.25",
+          "exact_ten_percent_of_that_gain_cents": "1774.625",
+          "exact_ten_percent_in_units": "70985/46",
+          "rounded_up_by_units": "39/46"
+        },
+        "back_to_owner": {
+          "base_units": 23863,
+          "tokens": "238.63",
+          "at_value": 1150000,
+          "worth_cents": "27442.45",
+          "worth_dollars": "$274.42"
+        },
+        "transaction": 194,
+        "label": "ACCEPTED: anyone converts the earned $4,000.00 on the token part of prime-to-integrator, in one trade through the pool"
+      },
+      "integrator-to-supplier-c": {
+        "buyer": "integrator",
+        "published_value": 1150000,
+        "floor_bps": 200,
+        "regime": "at the owner's floor",
+        "one_trade": true,
+        "pool_before_the_trade": {
+          "liquidity": 2000000000,
+          "sqrt_price_q64_64": "19781929170263533266",
+          "price_six_decimals": 1149999,
+          "fee_millionths": 3000,
+          "largest_sale_within_impact": 1400332
+        },
+        "tokens_sold": {
+          "base_units": 159717,
+          "tokens": "1,597.17",
+          "at_value": 1150000,
+          "worth_cents": "183674.55",
+          "worth_dollars": "$1,836.75"
+        },
+        "least_it_may_bring": {
+          "base_units": 180002,
+          "dollars": "$1,800.02"
+        },
+        "what_the_pool_paid": {
+          "base_units": 183106,
+          "dollars": "$1,831.06"
+        },
+        "beyond_the_order_to_the_buyers_free_cash": {
+          "base_units": 3106,
+          "dollars": "$31.06"
+        },
+        "dollars_landing_as_the_orders_own": {
+          "base_units": 180000,
+          "dollars": "$1,800.00"
+        },
+        "dexter_share": {
+          "tokens": {
+            "base_units": 695,
+            "tokens": "6.95",
+            "at_value": 1150000,
+            "worth_cents": "799.25",
+            "worth_dollars": "$7.99"
+          },
+          "from_reserve": 0,
+          "from_owners_free_tokens": 695,
+          "owed": 0,
+          "gain_on_tokens_sold_cents": "7985.85",
+          "exact_ten_percent_of_that_gain_cents": "798.585",
+          "exact_ten_percent_in_units": "159717/230",
+          "rounded_up_by_units": "133/230"
+        },
+        "back_to_owner": {
+          "base_units": 10738,
+          "tokens": "107.38",
+          "at_value": 1150000,
+          "worth_cents": "12348.70",
+          "worth_dollars": "$123.49"
+        },
+        "transaction": 199,
+        "label": "ACCEPTED: anyone converts the earned $1,800.00 on the token part of integrator-to-supplier-c, in one trade through the pool"
+      },
+      "integrator-to-supplier-d": {
+        "buyer": "integrator",
+        "published_value": 1150000,
+        "floor_bps": 200,
+        "regime": "at the owner's floor",
+        "one_trade": true,
+        "pool_before_the_trade": {
+          "liquidity": 2000000000,
+          "sqrt_price_q64_64": "19780240307055061003",
+          "price_six_decimals": 1149803,
+          "fee_millionths": 3000,
+          "largest_sale_within_impact": 1400451
+        },
+        "tokens_sold": {
+          "base_units": 106478,
+          "tokens": "1,064.78",
+          "at_value": 1150000,
+          "worth_cents": "122449.70",
+          "worth_dollars": "$1,224.50"
+        },
+        "least_it_may_bring": {
+          "base_units": 120001,
+          "dollars": "$1,200.01"
+        },
+        "what_the_pool_paid": {
+          "base_units": 122053,
+          "dollars": "$1,220.53"
+        },
+        "beyond_the_order_to_the_buyers_free_cash": {
+          "base_units": 2053,
+          "dollars": "$20.53"
+        },
+        "dollars_landing_as_the_orders_own": {
+          "base_units": 120000,
+          "dollars": "$1,200.00"
+        },
+        "dexter_share": {
+          "tokens": {
+            "base_units": 463,
+            "tokens": "4.63",
+            "at_value": 1150000,
+            "worth_cents": "532.45",
+            "worth_dollars": "$5.32"
+          },
+          "from_reserve": 0,
+          "from_owners_free_tokens": 463,
+          "owed": 0,
+          "gain_on_tokens_sold_cents": "5323.90",
+          "exact_ten_percent_of_that_gain_cents": "532.39",
+          "exact_ten_percent_in_units": "53239/115",
+          "rounded_up_by_units": "6/115"
+        },
+        "back_to_owner": {
+          "base_units": 7159,
+          "tokens": "71.59",
+          "at_value": 1150000,
+          "worth_cents": "8232.85",
+          "worth_dollars": "$82.33"
+        },
+        "transaction": 203,
+        "label": "ACCEPTED: anyone converts the earned $1,200.00 on the token part of integrator-to-supplier-d, in one trade through the pool"
+      }
+    },
+    "sellers": {
+      "customer-to-prime": {
+        "seller": "prime",
+        "seller_principal": "3MmRQYpGaN8UCW21jM46c3LXYTG1oaAMrUktp5vRqWRH",
+        "payee_token_account": "5RveoRE4Uf8KwLW65PPMjXiJztJLwNQgrMUoN7CKnQ8g",
+        "received": {
+          "base_units": 1000000,
+          "dollars": "$10,000.00"
+        },
+        "transaction": 182,
+        "label": "ACCEPTED: anyone collects for the prime: the whole $10,000.00 in dollars"
+      },
+      "prime-to-supplier-a": {
+        "seller": "supplier_a",
+        "seller_principal": "55W9LzZvULi9rbpDLB3QqKUZYsSx8biekfN4LhSc2swy",
+        "payee_token_account": "FeTQ3ZpTVMnW8tM2dpLySsDxnxDKgXdmXLWiaAo4zJrV",
+        "received": {
+          "base_units": 200000,
+          "dollars": "$2,000.00"
+        },
+        "transaction": 187,
+        "label": "ACCEPTED: anyone collects for supplier A: the whole $2,000.00 in dollars"
+      },
+      "prime-to-supplier-b": {
+        "seller": "supplier_b",
+        "seller_principal": "AQ4v95sHMCiiRMGNBax3ciEHaxwr79Tefr7zSagVxo2F",
+        "payee_token_account": "85zbby1mTSnLwa6Qom2s4fkYfNNdpsYVU5o37PaGAtj1",
+        "received": {
+          "base_units": 150000,
+          "dollars": "$1,500.00"
+        },
+        "transaction": 191,
+        "label": "ACCEPTED: anyone collects for supplier B: the whole $1,500.00 in dollars"
+      },
+      "prime-to-integrator": {
+        "seller": "integrator",
+        "seller_principal": "EcvRv8BorTTJLJ7j7xqTvMyEHh2r7Q87ZLvQzbwXeRwk",
+        "payee_token_account": "6GaMFjNyjPEujsY5be9uRkWnq8meZeiWNTAhsQqY6Gdy",
+        "received": {
+          "base_units": 400000,
+          "dollars": "$4,000.00"
+        },
+        "transaction": 196,
+        "label": "ACCEPTED: anyone collects for the integrator: the whole $4,000.00 in dollars"
+      },
+      "integrator-to-supplier-c": {
+        "seller": "supplier_c",
+        "seller_principal": "4gqdjBjizSReERwjaQiV1bPxgHoiSRonpVZG4Z7aeTcL",
+        "payee_token_account": "DPrc5UdkSUfGxkbyVM7j2ksGXsG7o3MxkBGT4Wtb77zc",
+        "received": {
+          "base_units": 180000,
+          "dollars": "$1,800.00"
+        },
+        "transaction": 201,
+        "label": "ACCEPTED: anyone collects for supplier C: the whole $1,800.00 in dollars"
+      },
+      "integrator-to-supplier-d": {
+        "seller": "supplier_d",
+        "seller_principal": "FcpHczmQPXF6KyVUaorp4vd9zQ5S1dcNdVjF32Hjzz8r",
+        "payee_token_account": "2MVx2LAtbaZZcW33RuiBgbqrBQr9PdrpuXTDUxdJRVNE",
+        "received": {
+          "base_units": 120000,
+          "dollars": "$1,200.00"
+        },
+        "transaction": 205,
+        "label": "ACCEPTED: anyone collects for supplier D: the whole $1,200.00 in dollars"
+      }
+    },
+    "dexter_total": {
+      "base_units": 7911,
+      "tokens": "79.11",
+      "at_value": 1150000,
+      "worth_cents": "9097.65",
+      "worth_dollars": "$90.98"
+    },
+    "where_the_gain_went": {
+      "read_from": "each owner's earning token account and custody count, lock and free tokens before and after its converts; the pool's two vaults; Dexter's earning token account",
+      "rise": {
+        "published_value_at_the_converts": 1150000,
+        "entry": 1100000,
+        "per_token_cents": "5.00"
+      },
+      "whole": {
+        "units": 1941290,
+        "tokens": "19,412.90",
+        "cents": "97064.50",
+        "dollars": "$970.65"
+      },
+      "a_gain_on_tokens_sold": {
+        "units": 1818992,
+        "tokens": "18,189.92",
+        "cents": "90949.60",
+        "dollars": "$909.50"
+      },
+      "b_gain_on_tokens_back_to_owners": {
+        "units": 122298,
+        "tokens": "1,222.98",
+        "cents": "6114.90",
+        "dollars": "$61.15"
+      },
+      "a_dexters_take": {
+        "units": 7911,
+        "read_from_dexters_account": 7911,
+        "at_value": 1150000,
+        "cents": "9097.65",
+        "dollars": "$90.98"
+      },
+      "a_owners_part": {
+        "cents": "81851.95",
+        "dollars": "$818.52"
+      },
+      "dexters_take_against_an_exact_ten_percent": {
+        "exact_ten_percent_of_a": {
+          "cents": "9094.96",
+          "dollars": "$90.95"
+        },
+        "above_it": {
+          "cents": "2.69",
+          "dollars": "$0.03"
+        },
+        "units_above_it": "269/115",
+        "how": "Dexter's share is worked out per lock: 10% of the gain on the units each convert sells, in units at $1.15, rounded up to a whole unit; six locks, six round-ups, each under one unit, 2.339 units in all, 2.69 cents at $1.15",
+        "per_lock_round_up_units": {
+          "customer-to-prime": "14/115",
+          "prime-to-supplier-a": "97/230",
+          "prime-to-supplier-b": "73/230",
+          "prime-to-integrator": "39/46",
+          "integrator-to-supplier-c": "133/230",
+          "integrator-to-supplier-d": "6/115"
+        }
+      },
+      "checks": [
+        "(a) + (b) = the whole",
+        "Dexter's + the owners' part of (a) + (b) = the whole"
+      ]
+    },
+    "per_order": {
+      "columns": [
+        "order",
+        "units locked",
+        "earned while waiting",
+        "units sold",
+        "least",
+        "pool paid",
+        "Dexter's take (units, $ at 1.15)",
+        "units back to the owner",
+        "seller received"
+      ],
+      "rows": [
+        {
+          "order": "customer-to-prime",
+          "buyer": "customer",
+          "seller": "prime",
+          "order_dollars": "$10,000.00",
+          "units_locked": 946970,
+          "earned_while_waiting": {
+            "cents": "47348.50",
+            "dollars": "$473.49"
+          },
+          "units_sold": 887312,
+          "least": {
+            "base_units": 1000001,
+            "dollars": "$10,000.01"
+          },
+          "pool_paid": {
+            "base_units": 1016865,
+            "dollars": "$10,168.65"
+          },
+          "dexters_take": {
+            "units": 3858,
+            "cents": "4436.70",
+            "dollars": "$44.37"
+          },
+          "units_back_to_owner": 59658,
+          "seller_received": {
+            "base_units": 1000000,
+            "dollars": "$10,000.00"
+          }
+        },
+        {
+          "order": "prime-to-supplier-a",
+          "buyer": "prime",
+          "seller": "supplier_a",
+          "order_dollars": "$2,000.00",
+          "units_locked": 189394,
+          "earned_while_waiting": {
+            "cents": "9469.70",
+            "dollars": "$94.70"
+          },
+          "units_sold": 177463,
+          "least": {
+            "base_units": 200002,
+            "dollars": "$2,000.02"
+          },
+          "pool_paid": {
+            "base_units": 203450,
+            "dollars": "$2,034.50"
+          },
+          "dexters_take": {
+            "units": 772,
+            "cents": "887.80",
+            "dollars": "$8.88"
+          },
+          "units_back_to_owner": 11931,
+          "seller_received": {
+            "base_units": 200000,
+            "dollars": "$2,000.00"
+          }
+        },
+        {
+          "order": "prime-to-supplier-b",
+          "buyer": "prime",
+          "seller": "supplier_b",
+          "order_dollars": "$1,500.00",
+          "units_locked": 142046,
+          "earned_while_waiting": {
+            "cents": "7102.30",
+            "dollars": "$71.02"
+          },
+          "units_sold": 133097,
+          "least": {
+            "base_units": 150001,
+            "dollars": "$1,500.01"
+          },
+          "pool_paid": {
+            "base_units": 152561,
+            "dollars": "$1,525.61"
+          },
+          "dexters_take": {
+            "units": 579,
+            "cents": "665.85",
+            "dollars": "$6.66"
+          },
+          "units_back_to_owner": 8949,
+          "seller_received": {
+            "base_units": 150000,
+            "dollars": "$1,500.00"
+          }
+        },
+        {
+          "order": "prime-to-integrator",
+          "buyer": "prime",
+          "seller": "integrator",
+          "order_dollars": "$4,000.00",
+          "units_locked": 378788,
+          "earned_while_waiting": {
+            "cents": "18939.40",
+            "dollars": "$189.39"
+          },
+          "units_sold": 354925,
+          "least": {
+            "base_units": 400001,
+            "dollars": "$4,000.01"
+          },
+          "pool_paid": {
+            "base_units": 406861,
+            "dollars": "$4,068.61"
+          },
+          "dexters_take": {
+            "units": 1544,
+            "cents": "1775.60",
+            "dollars": "$17.76"
+          },
+          "units_back_to_owner": 23863,
+          "seller_received": {
+            "base_units": 400000,
+            "dollars": "$4,000.00"
+          }
+        },
+        {
+          "order": "integrator-to-supplier-c",
+          "buyer": "integrator",
+          "seller": "supplier_c",
+          "order_dollars": "$1,800.00",
+          "units_locked": 170455,
+          "earned_while_waiting": {
+            "cents": "8522.75",
+            "dollars": "$85.23"
+          },
+          "units_sold": 159717,
+          "least": {
+            "base_units": 180002,
+            "dollars": "$1,800.02"
+          },
+          "pool_paid": {
+            "base_units": 183106,
+            "dollars": "$1,831.06"
+          },
+          "dexters_take": {
+            "units": 695,
+            "cents": "799.25",
+            "dollars": "$7.99"
+          },
+          "units_back_to_owner": 10738,
+          "seller_received": {
+            "base_units": 180000,
+            "dollars": "$1,800.00"
+          }
+        },
+        {
+          "order": "integrator-to-supplier-d",
+          "buyer": "integrator",
+          "seller": "supplier_d",
+          "order_dollars": "$1,200.00",
+          "units_locked": 113637,
+          "earned_while_waiting": {
+            "cents": "5681.85",
+            "dollars": "$56.82"
+          },
+          "units_sold": 106478,
+          "least": {
+            "base_units": 120001,
+            "dollars": "$1,200.01"
+          },
+          "pool_paid": {
+            "base_units": 122053,
+            "dollars": "$1,220.53"
+          },
+          "dexters_take": {
+            "units": 463,
+            "cents": "532.45",
+            "dollars": "$5.32"
+          },
+          "units_back_to_owner": 7159,
+          "seller_received": {
+            "base_units": 120000,
+            "dollars": "$1,200.00"
+          }
+        }
+      ],
+      "totals": {
+        "order_dollars": "$20,500.00",
+        "units_locked": 1941290,
+        "earned_while_waiting": {
+          "cents": "97064.50",
+          "dollars": "$970.65"
+        },
+        "units_sold": 1818992,
+        "least": {
+          "base_units": 2050008,
+          "dollars": "$20,500.08"
+        },
+        "pool_paid": {
+          "base_units": 2084896,
+          "dollars": "$20,848.96"
+        },
+        "dexters_take": {
+          "units": 7911,
+          "cents": "9097.65",
+          "dollars": "$90.98"
+        },
+        "units_back_to_owner": 122298,
+        "seller_received": {
+          "base_units": 2050000,
+          "dollars": "$20,500.00"
+        }
+      }
+    },
+    "owners_back": {
+      "customer": {
+        "owner_kind": "WebAuthn passkey",
+        "tokens_in": {
+          "base_units": 1000000,
+          "tokens": "10,000.00",
+          "at_value": 1100000,
+          "worth_cents": "1100000.00",
+          "worth_dollars": "$11,000.00"
+        },
+        "withdrawn_while_locked": {
+          "base_units": 53030,
+          "tokens": "530.30",
+          "at_value": 1100000,
+          "worth_cents": "58333.00",
+          "worth_dollars": "$583.33"
+        },
+        "deposited": {
+          "base_units": 10000,
+          "tokens": "100.00",
+          "at_value": 1100000,
+          "worth_cents": "11000.00",
+          "worth_dollars": "$110.00"
+        },
+        "unlocked_to_free": {
+          "base_units": 59658,
+          "tokens": "596.58",
+          "at_value": 1150000,
+          "worth_cents": "68606.70",
+          "worth_dollars": "$686.07"
+        },
+        "dexter_shares": {
+          "base_units": 3858,
+          "tokens": "38.58",
+          "at_value": 1150000,
+          "worth_cents": "4436.70",
+          "worth_dollars": "$44.37"
+        },
+        "tokens_after": {
+          "base_units": 65800,
+          "tokens": "658.00",
+          "at_value": 1150000,
+          "worth_cents": "75670.00",
+          "worth_dollars": "$756.70"
+        },
+        "lock_after": 0,
+        "cash_custody_after": {
+          "base_units": 1016865,
+          "dollars": "$10,168.65"
+        }
+      },
+      "prime": {
+        "owner_kind": "native key",
+        "tokens_in": {
+          "base_units": 750000,
+          "tokens": "7,500.00",
+          "at_value": 1100000,
+          "worth_cents": "825000.00",
+          "worth_dollars": "$8,250.00"
+        },
+        "withdrawn_while_locked": {
+          "base_units": 39772,
+          "tokens": "397.72",
+          "at_value": 1100000,
+          "worth_cents": "43749.20",
+          "worth_dollars": "$437.49"
+        },
+        "deposited": {
+          "base_units": 10000,
+          "tokens": "100.00",
+          "at_value": 1100000,
+          "worth_cents": "11000.00",
+          "worth_dollars": "$110.00"
+        },
+        "unlocked_to_free": {
+          "base_units": 44743,
+          "tokens": "447.43",
+          "at_value": 1150000,
+          "worth_cents": "51454.45",
+          "worth_dollars": "$514.54"
+        },
+        "dexter_shares": {
+          "base_units": 2895,
+          "tokens": "28.95",
+          "at_value": 1150000,
+          "worth_cents": "3329.25",
+          "worth_dollars": "$33.29"
+        },
+        "tokens_after": {
+          "base_units": 51848,
+          "tokens": "518.48",
+          "at_value": 1150000,
+          "worth_cents": "59625.20",
+          "worth_dollars": "$596.25"
+        },
+        "lock_after": 0,
+        "cash_custody_after": {
+          "base_units": 12872,
+          "dollars": "$128.72"
+        }
+      },
+      "integrator": {
+        "owner_kind": "native key",
+        "tokens_in": {
+          "base_units": 300000,
+          "tokens": "3,000.00",
+          "at_value": 1100000,
+          "worth_cents": "330000.00",
+          "worth_dollars": "$3,300.00"
+        },
+        "withdrawn_while_locked": {
+          "base_units": 15908,
+          "tokens": "159.08",
+          "at_value": 1100000,
+          "worth_cents": "17498.80",
+          "worth_dollars": "$174.99"
+        },
+        "deposited": {
+          "base_units": 10000,
+          "tokens": "100.00",
+          "at_value": 1100000,
+          "worth_cents": "11000.00",
+          "worth_dollars": "$110.00"
+        },
+        "unlocked_to_free": {
+          "base_units": 17897,
+          "tokens": "178.97",
+          "at_value": 1150000,
+          "worth_cents": "20581.55",
+          "worth_dollars": "$205.82"
+        },
+        "dexter_shares": {
+          "base_units": 1158,
+          "tokens": "11.58",
+          "at_value": 1150000,
+          "worth_cents": "1331.70",
+          "worth_dollars": "$13.32"
+        },
+        "tokens_after": {
+          "base_units": 26739,
+          "tokens": "267.39",
+          "at_value": 1150000,
+          "worth_cents": "30749.85",
+          "worth_dollars": "$307.50"
+        },
+        "lock_after": 0,
+        "cash_custody_after": {
+          "base_units": 5159,
+          "dollars": "$51.59"
+        }
+      }
+    },
+    "custody_checks": {
+      "custodies": [
+        "customer's cash custody",
+        "customer's earning custody",
+        "prime's cash custody",
+        "prime's earning custody",
+        "integrator's cash custody",
+        "integrator's earning custody"
+      ],
+      "transactions_checked": 55,
+      "checks": 330
+    },
+    "published_value_writes": {
+      "count": 3,
+      "writes": [
+        {
+          "write": 1,
+          "value": 1000000,
+          "at": 1790000000,
+          "feed": "ENTjyrpj3AY5JhfKpkXS4KmSMpT5f6mBFNbFGeRzHXU5",
+          "second_account": "FJkZcds12WHBZ8khKZ9tneRA2jsv4hQGSVW5rjs7PAn2",
+          "owner": "F26tLgo2UsA77M6Y3svRVjcjyh6NiK6Z9aszNLT7nTHo",
+          "declared_under": "the test writes the published value $1.00 (1000000 at six decimals) at unix time 1790000000 into the feed account and the second account beside it (write 1)"
+        },
+        {
+          "write": 2,
+          "value": 1100000,
+          "at": 1790000000,
+          "feed": "ENTjyrpj3AY5JhfKpkXS4KmSMpT5f6mBFNbFGeRzHXU5",
+          "second_account": "FJkZcds12WHBZ8khKZ9tneRA2jsv4hQGSVW5rjs7PAn2",
+          "owner": "F26tLgo2UsA77M6Y3svRVjcjyh6NiK6Z9aszNLT7nTHo",
+          "declared_under": "the test writes the published value $1.10 (1100000 at six decimals) at unix time 1790000000 into the feed account and the second account beside it (write 2)"
+        },
+        {
+          "write": 3,
+          "value": 1150000,
+          "at": 1790000000,
+          "feed": "ENTjyrpj3AY5JhfKpkXS4KmSMpT5f6mBFNbFGeRzHXU5",
+          "second_account": "FJkZcds12WHBZ8khKZ9tneRA2jsv4hQGSVW5rjs7PAn2",
+          "owner": "F26tLgo2UsA77M6Y3svRVjcjyh6NiK6Z9aszNLT7nTHo",
+          "declared_under": "the test writes the published value $1.15 (1150000 at six decimals) at unix time 1790000000 into the feed account and the second account beside it (write 3)"
+        }
+      ]
+    }
+  }
+}

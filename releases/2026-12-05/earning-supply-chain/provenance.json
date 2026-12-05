@@ -1,0 +1,83 @@
+{
+  "schema": "dexter-selected-public-provenance/v1",
+  "release": "2026-12-03",
+  "program_source": {
+    "codebase": "Dexter Account",
+    "commit": "90bff44c9a6b4b19ffc67a6f271614568813a5ea",
+    "published": null
+  },
+  "sources": [
+    {
+      "file": "backing-join-supply-chain-trace.json.xz",
+      "source": {
+        "codebase": "Dexter Account",
+        "repository": "Dexter-DAO/dexter-account",
+        "commit": "90bff44c9a6b4b19ffc67a6f271614568813a5ea",
+        "path": "run output, not committed"
+      },
+      "source_sha256": "0e39303369bc036503469b3ab7531ebc84c58fcf8a16d44e787215ce266b3dd6",
+      "export_sha256": "750072f842c4ee02569ee5ef9a62273c67502935c654e09d51178ae28e14bc47",
+      "export": "xz -6 of the trace exactly as the run wrote it; no label or path field changed (export-map.json)",
+      "workspace_path_fields_replaced": 0,
+      "semantic_fields_changed": false,
+      "builder_run": {
+        "source_sha256": "4e49b63a3dd994b2370f4789bfa5ef795a25c497f53d35c6a12829653cbc7884",
+        "workspace_path_fields_replaced": 5,
+        "note": "the builder's own run at the same commit and build; with its workspace prefix removed from those fields it is byte for byte the published trace"
+      }
+    },
+    {
+      "file": "backing-join-supply-chain-results.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "repository": "Dexter-DAO/dexter-account",
+        "commit": "90bff44c9a6b4b19ffc67a6f271614568813a5ea",
+        "path": "run output, not committed"
+      },
+      "source_sha256": "203da4ede4dc4fb20e616787d66db14127522e27f85c7e7ac279f0e31d5e4b69",
+      "export_sha256": "203da4ede4dc4fb20e616787d66db14127522e27f85c7e7ac279f0e31d5e4b69",
+      "workspace_path_fields_replaced": 0,
+      "semantic_fields_changed": false,
+      "note": "byte for byte the builder's kept results"
+    },
+    {
+      "file": "backing-join-supply-chain-receipt.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "repository": "Dexter-DAO/dexter-account",
+        "commit": "90bff44c9a6b4b19ffc67a6f271614568813a5ea",
+        "path": "run output, not committed"
+      },
+      "source_sha256": "0e21fd9b98fb8c90b13f525265fd5c6bf885bba78bd17d251afa3f291871803e",
+      "export_sha256": "2b27dad6127dd3860bb1fab329a1e9f263dbe38997c41c83d9b18c8b88f52379",
+      "workspace_path_fields_replaced": 1,
+      "semantic_fields_changed": false
+    },
+    {
+      "file": "build-receipt.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "repository": "Dexter-DAO/dexter-account",
+        "commit": "90bff44c9a6b4b19ffc67a6f271614568813a5ea",
+        "path": "build output, not committed"
+      },
+      "source_sha256": "0ec2bc4955d36f3e651748ceda41a37ae18c4bff4cd8ef410834413a462625ec",
+      "export_sha256": "2f6d37df6cff38794e210c0e702bf7a018941feaf4347b75ae252a4dcf2bb46c",
+      "workspace_path_fields_replaced": 20,
+      "semantic_fields_changed": false
+    },
+    {
+      "file": "idl-receipt.json",
+      "source": {
+        "codebase": "Dexter Account",
+        "repository": "Dexter-DAO/dexter-account",
+        "commit": "90bff44c9a6b4b19ffc67a6f271614568813a5ea",
+        "path": "build output, not committed"
+      },
+      "source_sha256": "966398ffc39da47f6415662b08609c6ddf85e1bf859d71ff5967d4632c1eafb6",
+      "export_sha256": "2301e41dc93cc730b845867df65bcfa92fb7b19298f4ea522dfffa294202a1aa",
+      "workspace_path_fields_replaced": 20,
+      "semantic_fields_changed": false
+    }
+  ]
+}

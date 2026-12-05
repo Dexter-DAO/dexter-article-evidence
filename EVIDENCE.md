@@ -17,7 +17,7 @@ The release guides contain the detailed records. The research index connects all
 
 ## Capital ownership and backing
 
-[Capital that earns while committed](releases/2026-12-03/productive-backing/README.md) · [Owner-controlled yield-bearing capital](releases/2026-11-17/README.md) · [Shared reserves](releases/2026-11-18/shared-reserve/README.md) · [Seller-backed refunds](releases/2026-11-18/refund-promise/README.md)
+[A supply chain whose reserves earn](releases/2026-12-05/earning-supply-chain/README.md) · [Capital that earns while committed](releases/2026-12-03/productive-backing/README.md) · [Owner-controlled yield-bearing capital](releases/2026-11-17/README.md) · [Shared reserves](releases/2026-11-18/shared-reserve/README.md) · [Seller-backed refunds](releases/2026-11-18/refund-promise/README.md)
 
 ## Commercial commitments, delivery and settlement
 
