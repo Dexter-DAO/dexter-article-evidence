@@ -2,7 +2,7 @@
 
 # Research areas
 
-[Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](releases/2026-12-03/CLAIMS.md)
+[Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](releases/2026-12-05/CLAIMS.md)
 
 The release guides contain the detailed records. The research index connects all demonstrated results and evidence collections to their execution environments and source files.
 
@@ -27,7 +27,7 @@ The release guides contain the detailed records. The research index connects all
 
 ## Independent authority and account continuity
 
-[An owner changes its kind of key](releases/2026-12-03/owner-kinds/README.md) · [Permission rules](releases/2026-11-18/permission-rules/README.md) · [Pinned terms](releases/2026-11-18/pinned-terms/README.md) · [Pinned delivery](releases/2026-11-18/pinned-delivery/README.md) · [Pinned price](releases/2026-11-18/pinned-price/README.md) · [Revocation](releases/2026-11-18/revocation/README.md) · [Guardian recovery](releases/2026-11-06/recovery/README.md) · [Collection after revocation](excerpts/records.md#billing-after-revocation)
+[Fail-small on Solana devnet](releases/2026-12-05/fail-small/README.md) · [An owner changes its kind of key](releases/2026-12-03/owner-kinds/README.md) · [Permission rules](releases/2026-11-18/permission-rules/README.md) · [Pinned terms](releases/2026-11-18/pinned-terms/README.md) · [Pinned delivery](releases/2026-11-18/pinned-delivery/README.md) · [Pinned price](releases/2026-11-18/pinned-price/README.md) · [Revocation](releases/2026-11-18/revocation/README.md) · [Guardian recovery](releases/2026-11-06/recovery/README.md) · [Collection after revocation](excerpts/records.md#billing-after-revocation)
 
 ## Public-network Account verification
 
