@@ -10,12 +10,14 @@ Dexter Labs Corporation is building a financial network around **principal-centr
 
 Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. This repository contains the execution records, program source and reproducible tests behind that architecture.
 
-[Company reference](https://dexter.cash/llms.txt) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-03/CLAIMS.md)
+[Company reference](https://dexter.cash/llms.txt) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-05/CLAIMS.md)
 
 ## What the records show
 
 <a id="featured-evidence--december-1-2026"></a>
 <a id="economic-organization-and-independent-financing"></a>
+
+**Fail-small, on Solana devnet.** An Account held $10,000 with an instant allowance of $200 a day. A forged copy of the owner's passkey took the $200 and, after the refill, $8. Its withdrawal of the other $9,800 was refused, two guardians locked the Account and started a recovery to a new key, and five further attempts by the forged key were refused. The Account kept its address and $9,792, and the old passkey no longer acts. Every step is a transaction on Solana devnet, and the record's checker reads each one back from a public RPC. [Fail-small record](releases/2026-12-05/fail-small/README.md)
 
 **Capital that earns while it is committed.** A $1,000 order was backed with $400 in dollars and $600 in an earning token its owner bought at $1.10. The order was paid with the token at $1.20, $1.15, $1.12, $1.113464 and $1.05, and the seller received exactly $1,000 every time. The gain while the order waited went to the owner, Dexter took 10% of it, and at $1.05 the program made up $28.74 from the owner's other dollars. [Productive backing record](releases/2026-12-03/productive-backing/README.md)
 
@@ -51,7 +53,7 @@ Capital providers, coordinators and producers can operate through independently 
 
 **Public-network verification.** On Solana devnet the Account programs matched their builds byte for byte, accepted 62 of 74 transactions and refused the 12 that broke a rule. [Devnet run](releases/2026-11-19/devnet/README.md)
 
-The [claims map](releases/2026-12-03/CLAIMS.md) connects thirteen claims to their supporting records, conventional alternatives and falsification criteria.
+The [claims map](releases/2026-12-05/CLAIMS.md) connects fourteen claims to their supporting records, conventional alternatives and falsification criteria.
 
 ## Evidence library
 
@@ -62,6 +64,7 @@ The [claims map](releases/2026-12-03/CLAIMS.md) connects thirteen claims to thei
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
+- [December 5](releases/2026-12-05/README.md) — fail-small on Solana devnet: a forged key takes a capped amount and the owner keeps the Account.
 - [December 3](releases/2026-12-03/README.md) — capital that earns while committed, credit repaid from income, a chain backed with less, and an owner changing its kind of key.
 - [December 1](releases/2026-12-01/README.md) — enterprise and credit.
 - [November 19](releases/2026-11-19/README.md) — settlement, public-network verification and [Account program source](releases/2026-11-19/source/README.md).

@@ -14,10 +14,11 @@ Identity signals help establish who acted or paid. Chargebacks give a cardholder
 
 ## What Dexter has demonstrated
 
-Records through December 3, 2026. Other public sources checked November 24, 2026.
+Records through December 5, 2026. Other public sources checked November 24, 2026.
 
 | Result | Where and when |
 | --- | --- |
+| A forged copy of an owner's passkey took $208 of an Account's $10,000: the instant allowance and its refill. Its larger withdrawal was refused, two guardians locked the Account and recovered it to a new key, and the Account kept its address and $9,792. | Solana devnet, December 5, 2026. [Record](releases/2026-12-05/fail-small/README.md) |
 | Money committed to an order was held in an earning token and kept earning for its owner. A $1,000 order was paid in full with the token at $1.20, $1.15, $1.12, $1.113464 and $1.05; the owner kept the gain, Dexter took 10% of it, and below cost the program made up the difference from the owner's other dollars. | Local execution of the compiled Account programs, December 3, 2026. [Record](releases/2026-12-03/productive-backing/README.md) |
 | A lender was repaid from a borrower's income as it arrived, with no further signature from the borrower: pay pledged to a purchase, pay sold for cash today, an order pledged to a loan, and a default declared, collected against and cured. | Local execution, December 3, 2026. [Record](releases/2026-12-03/repayment-from-income/README.md) |
 | A 1,000,000 supply chain of six orders was admitted with 1,300,000 of reserve where the same orders unlinked need 2,050,000, and refused with one unit less either way. Two independent models find 1,300,000 is exactly enough. | Local execution, December 3, 2026. [Record](releases/2026-12-03/linked-orders/README.md) |

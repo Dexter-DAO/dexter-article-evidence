@@ -1,0 +1,179 @@
+RPC https://api.devnet.solana.com, node 4.5.0-rc.1, genesis EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG
+ok    this is Solana devnet
+
+=== compressed run: Account DF2KzDaqKQY5Vpm4An26tpZs1UNn3dmUtZ4Ube7xJcJ ===
+    programs: PrincipalRegistry H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn, ClaimsCore AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U
+
+  setup
+ok    setup  1 landed, version 1: a test dollar is made, $10,000 of it in the owner's own wallet
+ok    setup  2 landed, version 1: the owner's passkey is registered
+ok    setup  3 landed, version 1: the owner opens the Account with that passkey
+ok    setup  4 landed, version 1: the new key the guardians will recover to is registered; it controls nothing
+ok    setup  5 landed, version 1: the Account's wallet is created
+ok    setup  6 landed, version 1: the Account's books and its token account for the test dollar are opened
+ok    setup  7 landed, version 1: the owner binds the wallet to the Account
+ok    setup  8 landed, version 1: the owner lets the Account hold the test dollar
+ok    setup  9 landed, version 1: the owner deposits $10,000
+ok    setup 10 landed, version 1: the owner turns on protection
+ok    setup 11 landed, version 1: the owner sets an instant allowance of $200 a day
+ok    setup 12 landed, version 1: the owner names three guardians; two of them can lock the Account and recover it
+ok    setup 13 landed, version 1: the owner sets a wait of two minutes on key changes and other large changes
+
+  the story
+ok    step  1 the forged key takes $200, the whole instant allowance: on chain, finalized, version 1 (slot 529903608)
+ok            landed
+ok            the Account's wallet held $10,000.000000 before, continuing from the last step
+ok            the taker held $0.000000 before
+ok            moved $200.000000 from the Account's wallet to the taker
+ok            the amount asked for, $200.000000, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  2 its $9,800 withdrawal is refused: on chain, finalized, version 1 (slot 529903620)
+ok            refused: ProtectorOverLimit, error 6806 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            the Account's wallet held $9,800.000000 before, continuing from the last step
+ok            the taker held $200.000000 before
+ok            nothing moved
+ok            the amount asked for, $9,800.000000, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  3 it files the $9,800 as a request: the request waits, and only the guardians can approve it: on chain, finalized, version 1 (slot 529903628)
+ok            landed
+ok            no token account is touched
+ok            the amount asked for, $9,800.000000, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  4 it asks to replace the owner's key: that must wait two minutes: on chain, finalized, version 1 (slot 529903638)
+ok            landed
+ok            no token account is touched
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  5 it asks to raise the allowance to $10,000: that must wait two minutes: on chain, finalized, version 1 (slot 529903648)
+ok            landed
+ok            no token account is touched
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  6 before the allowance has refilled for a minute it asks for $8.333334, one unit more than that refill, and is refused: on chain, finalized, version 1 (slot 529903786)
+ok            refused: ProtectorOverLimit, error 6806 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            the Account's wallet held $9,800.000000 before, continuing from the last step
+ok            the taker held $200.000000 before
+ok            nothing moved
+ok            the amount asked for, $8.333334, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  7 a minute after the first take the allowance has refilled $8.33 and it takes $8: on chain, finalized, version 1 (slot 529903866)
+ok            landed
+ok            the Account's wallet held $9,800.000000 before, continuing from the last step
+ok            the taker held $200.000000 before
+ok            moved $8.000000 from the Account's wallet to the taker
+ok            the amount asked for, $8.000000, is in the transaction
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step  8 two guardians lock the Account and start a recovery to a new key, in one transaction: on chain, finalized, version 1 (slot 529903876)
+ok            landed
+ok            no token account is touched
+ok            three signatures: the fee payer and two guardians
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step  9 the forged key cannot lift the lock: on chain, finalized, version 1 (slot 529903888)
+ok            refused: ProtectorQuorumLock, error 6822 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            no token account is touched
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 10 the forged key cannot cancel the recovery: on chain, finalized, version 1 (slot 529903897)
+ok            refused: RecoveryBound, error 6821 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            no token account is touched
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 11 the forged key cannot collect its waiting $9,800: on chain, finalized, version 1 (slot 529903908)
+ok            refused: ProtectorLocked, error 6801 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            the Account's wallet held $9,792.000000 before, continuing from the last step
+ok            the taker held $208.000000 before
+ok            nothing moved
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 12 the forged key's next withdrawal, $1, is refused: on chain, finalized, version 1 (slot 529903920)
+ok            refused: ProtectorLocked, error 6801 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            the Account's wallet held $9,792.000000 before, continuing from the last step
+ok            the taker held $208.000000 before
+ok            nothing moved
+ok            the amount asked for, $1.000000, is in the transaction
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 13 the forged key cannot remove the two guardians who voted: on chain, finalized, version 1 (slot 529903935)
+ok            refused: RecoveryBound, error 6821 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            no token account is touched
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 14 two minutes after the lock, a key with no role completes the recovery: on chain, finalized, version 1 (slot 529904373)
+ok            landed
+ok            no token account is touched
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 15 the new key acts as owner: it cancels the dead $9,800 request: on chain, finalized, version 1 (slot 529904382)
+ok            landed
+ok            no token account is touched
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+ok    step 16 the old passkey is refused: it no longer owns the Account: on chain, finalized, version 1 (slot 529904396)
+ok            refused: PasskeyGeneration, error 6047 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            the Account's wallet held $9,792.000000 before, continuing from the last step
+ok            the taker held $208.000000 before
+ok            nothing moved
+        after: the Account holds $9,792.000000, the taker holds $208.000000
+
+  totals
+        16 story transactions: 8 landed, 8 refused
+ok            nothing is lost: $9,792.000000 + $208.000000 = $10,000.000000
+ok            the Account ends with $9,792.000000 and the taker with $208.000000
+ok            62 seconds passed between the first take and the take after the refill (at least 60)
+ok            120 seconds passed between the guardians' lock and the completed recovery (at least 120)
+ok            the Account is still at DF2KzDaqKQY5Vpm4An26tpZs1UNn3dmUtZ4Ube7xJcJ, held by PrincipalRegistry
+ok            its record now names the new key CfJTQDyKC1VzimjqwZBUrkVdjkdUgFrTFFXj55sY64L8 and no longer the old one EotFzoWVW2wjVthNw6FNmfm8FjVkMsCqx9Yu6imgrzQ5
+ok            read from the chain now, the Account's wallet holds $9,792.000000
+
+=== real-time run: Account F3eBvn7feRyuWuaKhABztVsxBTuTTHBQj6yutCQy1fNp ===
+    programs: PrincipalRegistry H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn, ClaimsCore AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U
+
+  setup
+ok    setup  1 landed, version 1: a test dollar is made, $10,000 of it in the owner's own wallet
+ok    setup  2 landed, version 1: the owner's passkey is registered
+ok    setup  3 landed, version 1: the owner opens the Account with that passkey
+ok    setup  4 landed, version 1: the new key the guardians will recover to is registered; it controls nothing
+ok    setup  5 landed, version 1: the Account's wallet is created
+ok    setup  6 landed, version 1: the Account's books and its token account for the test dollar are opened
+ok    setup  7 landed, version 1: the owner binds the wallet to the Account
+ok    setup  8 landed, version 1: the owner lets the Account hold the test dollar
+ok    setup  9 landed, version 1: the owner deposits $10,000
+ok    setup 10 landed, version 1: the owner turns on protection
+ok    setup 11 landed, version 1: the owner sets an instant allowance of $200 a day
+ok    setup 12 landed, version 1: the owner names three guardians; two of them can lock the Account and recover it
+ok    setup 13 landed, version 1: the owner sets a wait of two days on key changes and other large changes
+
+  the story
+ok    step  1 the forged key takes $200, the whole instant allowance: on chain, finalized, version 1 (slot 529904542)
+ok            landed
+ok            the Account's wallet held $10,000.000000 before, continuing from the last step
+ok            the taker held $0.000000 before
+ok            moved $200.000000 from the Account's wallet to the taker
+ok            the amount asked for, $200.000000, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  2 its $9,800 withdrawal is refused: on chain, finalized, version 1 (slot 529904554)
+ok            refused: ProtectorOverLimit, error 6806 (the program's own log names it)
+ok            raised by principal_registry (H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn)
+ok            the Account's wallet held $9,800.000000 before, continuing from the last step
+ok            the taker held $200.000000 before
+ok            nothing moved
+ok            the amount asked for, $9,800.000000, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  3 it files the $9,800 as a request: the request waits, and only the guardians can approve it: on chain, finalized, version 1 (slot 529904563)
+ok            landed
+ok            no token account is touched
+ok            the amount asked for, $9,800.000000, is in the transaction
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  4 it asks to replace the owner's key: that must wait two days: on chain, finalized, version 1 (slot 529904572)
+ok            landed
+ok            no token account is touched
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+ok    step  5 it asks to raise the allowance to $10,000: that must wait two days: on chain, finalized, version 1 (slot 529904582)
+ok            landed
+ok            no token account is touched
+        after: the Account holds $9,800.000000, the taker holds $200.000000
+
+  totals
+        5 story transactions: 4 landed, 1 refused
+ok            nothing is lost: $9,800.000000 + $200.000000 = $10,000.000000
+
+RESULT: every transaction and every balance as listed
