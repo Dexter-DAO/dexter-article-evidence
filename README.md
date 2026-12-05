@@ -10,7 +10,7 @@ Dexter Labs Corporation is building a financial network around **principal-centr
 
 Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. This repository contains the execution records, program source and reproducible tests behind that architecture.
 
-[Company reference](https://dexter.cash/llms.txt) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-01/CLAIMS.md)
+[Company reference](https://dexter.cash/llms.txt) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-03/CLAIMS.md)
 
 ## What the records show
 
@@ -73,11 +73,11 @@ The [claims map](releases/2026-12-03/CLAIMS.md) connects thirteen claims to thei
 
 ## Check them yourself
 
-[Download the December 1 evidence package](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip) · [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS) · [Reproduction harness](releases/2026-12-01/harness/README.md).
+[Download the December 3 evidence package](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip) · [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS) · [Reproduction harness](releases/2026-12-01/harness/README.md).
 
 ```sh
-curl -LO https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/dexter-article-evidence-2026-12-01.zip
-curl -LO https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-01/SHA256SUMS
+curl -LO https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip
+curl -LO https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS
 sha256sum -c SHA256SUMS    # on macOS: shasum -a 256 -c SHA256SUMS
 ```
 
