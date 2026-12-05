@@ -53,7 +53,7 @@ Eight traces in all: 2,176 transactions, 207 refused, 5,653 recorded checks, all
 - The earning token and the dollar are test tokens, and the token's value is set by the test in an account in Chainlink's feed layout at a test address in the local ledger. The trace declares each of the 21 times it does so, and the checker confirms the value never changes without a declared write. The market is the Orca Whirlpool program at the recorded Orca configuration, holding test liquidity. Yield from a live asset under an owner's passkey is the [July 18 mainnet record](../../2026-11-17/README.md).
 - Dexter Account commit `d52f8110febf20d282a48e13f8d0d32e7e7e0601`. Program hashes are in `provenance.json`; every trace records them.
 - The worked case was run again from a clean copy at this commit and reproduced its trace byte for byte.
-- Independent review: at this commit every published figure of the worked case reproduces to the last unit from the order's numbers and the market's state, and in all five cases the seller's own account gains exactly 1,000.000000 with nothing lost between the accounts; the review found nothing at this commit that makes a published figure wrong.
+- Independent review: at this commit every published figure of the worked case reproduces to the last unit from the order's numbers and the market's state, and in all five cases the seller's own account gains exactly 1,000.000000 with nothing lost between the accounts; the review found nothing at this commit that makes a published figure wrong. The reviewer also rebuilt the programs from this commit's source and got the same ClaimsCore, sha256 `62d11c2064b1760f74e46c95be7e2523d40222799a5768e8413f109874aa12e1`, the hash every trace here records.
 
 ## Check it
 
