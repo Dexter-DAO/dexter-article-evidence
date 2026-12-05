@@ -24,7 +24,7 @@ The change itself carries two things: the current owner's approval and proof tha
 
 ## The kinds of key
 
-The programs accept three kinds of owner: a passkey, a P-256 key, and a program that signs for an address. A plain signing key is accepted in this build for testing and transition. The owner record names its kind, and the same check serves every kind, so a further kind is an addition to that check and not a new Account: an Account moves to it the way these three changes ran, with its address, money and commitments in place. No post-quantum kind is built.
+The programs accept three kinds of owner: a passkey, a P-256 key, and a program that signs for an address. A plain signing key is accepted in this build for testing and transition. The owner record names its kind, and the same check serves every kind, so a further kind is an addition to that check and not a new Account: an Account moves to it the way these three changes ran, with its address, money and commitments in place.
 
 ## Counts
 
