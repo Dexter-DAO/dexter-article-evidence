@@ -106,3 +106,12 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 - Record: [fail-small](fail-small/README.md), Solana devnet: an Account holding $10,000 with a $200-a-day instant allowance. The forged key took $200 and, after the refill, $8. Its $9,800 withdrawal was refused; two guardians locked the Account and started a recovery; five further attempts by the forged key were refused; the recovery completed to a new key. The Account kept its address and $9,792. Sixteen transactions, eight of them refusals, each on chain.
 - Conventional alternative: a key that controls everything it touches until it is rotated, with the money moved to a new wallet afterwards if there is still money to move.
 - It would be false if: the forged key took more than the allowance, lifted the guardians' lock, stopped the recovery, or still acted after it; or the Account's address or balance changed in the recovery.
+
+## 15. A lender collects what it is owed from a borrower that has the money and stops paying
+
+- Claim: a lender collects what it is owed from a borrower that has the money and stops paying, with only its own key, and the borrower keeps everything above its debt.
+- Record: [lender's remedy](lender-remedy/README.md), local: a borrower holding 1,230,000 and owing 903,287 on a line secured in full by its own wallet, the security posted when the loan is made. It could not withdraw one unit of the 903,287 held; after 30 days to pay and 7 days of grace the lender declared the default and collected all 903,287 alone; the borrower kept 326,713. On a line secured at half the lender collected 451,644. Four traces, 326 transactions, 17 refused. The same borrower on the November 19 build: [non-payment](../2026-12-01/non-payment/README.md).
+- Conventional alternative: a lien on a bank account that the bank controls, a court judgment and a levy, or collateral moved into the lender's custody.
+- It would be false if: the borrower withdrew any of the held money, the lender could declare before the grace had run or take more than is owed, or the collection needed the borrower's signature.
+- Scope of the record: the lender collects what the line's security holds. On an unsecured line the collection takes nothing.
+

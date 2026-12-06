@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "results": {
+    "secured": {
+      "attempts": {
+        "token_transfer": "OwnerMismatch",
+        "repayment_from_borrower": "ConstraintTokenOwner",
+        "withdrawal": "OwnerAuthority"
+      },
+      "borrower_held": 1230000,
+      "owed": 903287,
+      "lender_collected": 903287,
+      "borrower_kept": 326713,
+      "owner": "native key"
+    },
+    "secured-passkey": {
+      "attempts": {
+        "token_transfer": "OwnerMismatch",
+        "repayment_from_borrower": "ConstraintTokenOwner",
+        "withdrawal": "OwnerAuthority"
+      },
+      "borrower_held": 1230000,
+      "owed": 903287,
+      "lender_collected": 903287,
+      "borrower_kept": 326713,
+      "owner": "passkey"
+    },
+    "secured-half": {
+      "attempts": {
+        "token_transfer": "OwnerMismatch",
+        "repayment_from_borrower": "ConstraintTokenOwner",
+        "withdrawal": "OwnerAuthority"
+      },
+      "borrower_held": 1230000,
+      "owed": 903287,
+      "secured_bps": 5000,
+      "held": 451644,
+      "lender_collected": 451644,
+      "still_owed": 451643,
+      "borrower_kept": 778356,
+      "default": "open"
+    },
+    "unsecured": {
+      "attempts": {
+        "token_transfer": "OwnerMismatch",
+        "repayment_from_borrower": "ConstraintTokenOwner",
+        "withdrawal": "OwnerAuthority"
+      },
+      "borrower_held": 1230000,
+      "owed": 903287,
+      "lender_collected": 0,
+      "borrower_kept": 1230000
+    }
+  },
+  "failed": []
+}
