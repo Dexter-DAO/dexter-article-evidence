@@ -1,0 +1,794 @@
+{
+ "network": "devnet",
+ "mode": "quick",
+ "programs": {
+  "principal_registry": "DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK",
+  "claims_core": "YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG",
+  "pool_issuer": "7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1",
+  "delivery_rules": "5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb"
+ },
+ "account": {
+  "address": "AkyEaSN6fPmJxanoarZQZc8a74VKumTgrrGqnTocFDuj",
+  "wallet": "7RugMVep3waea35iBA4GpBk2LtdUU2pqMU9EE21fwx51",
+  "mint": "D4B2ZiSizfYgU4zN54TYBmi8a8wk9JMau47uEwnES8E6"
+ },
+ "settings": {
+  "allowance_per_day": "200.000000",
+  "allowance_period_seconds": 1440,
+  "owner_wait_seconds": 120,
+  "guardians": 3,
+  "pause_threshold": 1,
+  "lock_threshold": 2,
+  "recovery_threshold": 2,
+  "approval_threshold": 2,
+  "asset": "dollar",
+  "asset_name": "Test USD",
+  "unlisted_assets": "guardians' approval for any amount",
+  "scale": "a day is played in 24 minutes (1,440 seconds); the owner's wait is two minutes (120 seconds)"
+ },
+ "waits": {
+  "refill_seconds": 60,
+  "owner_wait_seconds": 120,
+  "recovery_completes_at": "2026-12-06T08:13:06Z",
+  "refill_from": "2026-12-06T08:10:02Z",
+  "refill_at": "2026-12-06T08:11:02Z",
+  "key_change_due_at": "2026-12-06T08:12:09Z"
+ },
+ "status": "complete",
+ "setup": [
+  {
+   "n": 1,
+   "at": "2026-12-06T08:09:33Z",
+   "actor": "owner",
+   "title": "A new test token, Test USD; 10,000 Test USD of it in the owner's own wallet",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5feceatSdSs7Fyto3XuW1pdBsSS8RmHuieKR2Gf4zx14yjGV7gzzKH5Dqu9FtuzyKy2yQW2L2edr3MYQfNUKBDsw",
+   "explorer": "https://solscan.io/tx/5feceatSdSs7Fyto3XuW1pdBsSS8RmHuieKR2Gf4zx14yjGV7gzzKH5Dqu9FtuzyKy2yQW2L2edr3MYQfNUKBDsw?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038427,
+   "block_time": 1796544573,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "D4B2ZiSizfYgU4zN54TYBmi8a8wk9JMau47uEwnES8E6"
+   ]
+  },
+  {
+   "n": 2,
+   "at": "2026-12-06T08:09:35Z",
+   "actor": "owner",
+   "title": "The owner's passkey is registered (no control yet)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "34JZaEguvCvHoaxx4SFY23tV94wwwNefpZK35gZ1x3pC2i8gxhvo3yqDPU7EnPErk3ra16EDaL3Q994vWAdUb1kG",
+   "explorer": "https://solscan.io/tx/34JZaEguvCvHoaxx4SFY23tV94wwwNefpZK35gZ1x3pC2i8gxhvo3yqDPU7EnPErk3ra16EDaL3Q994vWAdUb1kG?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038434,
+   "block_time": 1796544575,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 3,
+   "at": "2026-12-06T08:09:37Z",
+   "actor": "owner",
+   "title": "The owner opens the Account with a passkey",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4MBR38bqgCuhK1rvRjQE8QhAgsdaKyi48dT41BZTyPin6YccnvCwjYu4ygXiWSe9Gury5ZEFx7Wuwts37bNa1vgB",
+   "explorer": "https://solscan.io/tx/4MBR38bqgCuhK1rvRjQE8QhAgsdaKyi48dT41BZTyPin6YccnvCwjYu4ygXiWSe9Gury5ZEFx7Wuwts37bNa1vgB?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038443,
+   "block_time": 1796544577,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 4,
+   "at": "2026-12-06T08:09:39Z",
+   "actor": "owner",
+   "title": "The new key the guardians will recover to is registered (it controls nothing)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4PHHaxkawRtt7yWgAQMvjZhyXEzyShvxFpLp6Jj3CgTpmo8UzmrY9nVsyCRLCVDV44hfHBBiUJPMfchfteWt6eNz",
+   "explorer": "https://solscan.io/tx/4PHHaxkawRtt7yWgAQMvjZhyXEzyShvxFpLp6Jj3CgTpmo8UzmrY9nVsyCRLCVDV44hfHBBiUJPMfchfteWt6eNz?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038451,
+   "block_time": 1796544579,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 5,
+   "at": "2026-12-06T08:09:41Z",
+   "actor": "owner",
+   "title": "The Account's wallet is created",
+   "outcome": "landed",
+   "error": null,
+   "signature": "pbpQagGEKttksQWtP1CtCLRX4Z33wDmdP9jJvisCrtD3LzcwcqAuZazfG3M3sDXQFUbbdDbWbbB91rpHH27TH4H",
+   "explorer": "https://solscan.io/tx/pbpQagGEKttksQWtP1CtCLRX4Z33wDmdP9jJvisCrtD3LzcwcqAuZazfG3M3sDXQFUbbdDbWbbB91rpHH27TH4H?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038459,
+   "block_time": 1796544581,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 6,
+   "at": "2026-12-06T08:09:43Z",
+   "actor": "owner",
+   "title": "The Account's books and its token account for Test USD are opened",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5JUVQ4S4CimEQu1cDd8K5yB4YSRPrZRZCsZ7fMKwYdJUfbEUQx3XfTWBUnwggGiEkBhUEuX8aUonbMRJrtp3EqoR",
+   "explorer": "https://solscan.io/tx/5JUVQ4S4CimEQu1cDd8K5yB4YSRPrZRZCsZ7fMKwYdJUfbEUQx3XfTWBUnwggGiEkBhUEuX8aUonbMRJrtp3EqoR?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038467,
+   "block_time": 1796544583,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 7,
+   "at": "2026-12-06T08:09:45Z",
+   "actor": "owner",
+   "title": "The owner binds the wallet to the Account",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5JQ7Xx6chMDLmea1FQxZLQoFBX7HXCGM1TxVTMbFBdJBRqQXZQ4PzzZPTrdN7TpevGTNnZu4iiZTRBiD3ixE3TaZ",
+   "explorer": "https://solscan.io/tx/5JQ7Xx6chMDLmea1FQxZLQoFBX7HXCGM1TxVTMbFBdJBRqQXZQ4PzzZPTrdN7TpevGTNnZu4iiZTRBiD3ixE3TaZ?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038476,
+   "block_time": 1796544585,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 8,
+   "at": "2026-12-06T08:09:47Z",
+   "actor": "owner",
+   "title": "The owner lets the Account hold Test USD",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3WA2srfHyx18i46nRYYny42QK9TL2AojSY38q1a3ps5m6BNfREvRkUxV3rsn1wBAs1fUYtfCCUtjYAfWkmkPNHHT",
+   "explorer": "https://solscan.io/tx/3WA2srfHyx18i46nRYYny42QK9TL2AojSY38q1a3ps5m6BNfREvRkUxV3rsn1wBAs1fUYtfCCUtjYAfWkmkPNHHT?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038485,
+   "block_time": 1796544587,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 9,
+   "at": "2026-12-06T08:09:50Z",
+   "actor": "owner",
+   "title": "The owner deposits 10,000 Test USD",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2DKRBKWALSpmjw6ypRJ9iZk5vMR2TRj5UkHporCtnDrR5684uvA1B32P5sHgAvmRgF7PMJfk6DPvLBwdkHgRLvFM",
+   "explorer": "https://solscan.io/tx/2DKRBKWALSpmjw6ypRJ9iZk5vMR2TRj5UkHporCtnDrR5684uvA1B32P5sHgAvmRgF7PMJfk6DPvLBwdkHgRLvFM?cluster=devnet",
+   "moved": "10000.000000",
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038494,
+   "block_time": 1796544590,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "AsdodRjAJysRS5vGjgqqRvqB24NpyEztJ84jNqjeMDXG"
+   ]
+  },
+  {
+   "n": 10,
+   "at": "2026-12-06T08:09:52Z",
+   "actor": "owner",
+   "title": "The owner turns on protection: any asset without an allowance of its own can leave only with two guardians' approval",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2CE7ug5VD1L18a7Q3EYU93kd6yQkvDWNxqR1uwSubLDt9vyjv4Yi9vAicJ2kyyMmZuPuLf8xnCMQUUmgFYbDyN7v",
+   "explorer": "https://solscan.io/tx/2CE7ug5VD1L18a7Q3EYU93kd6yQkvDWNxqR1uwSubLDt9vyjv4Yi9vAicJ2kyyMmZuPuLf8xnCMQUUmgFYbDyN7v?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038505,
+   "block_time": 1796544592,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 11,
+   "at": "2026-12-06T08:09:54Z",
+   "actor": "owner",
+   "title": "The owner sets an instant allowance of 200 Test USD a day (the day played in 24 minutes), refilling gradually",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3ed613k7bqiVjD3fhgfGNNtUrv4PWHPCVuhFgHjCaJYNzZGB4hrcA2f2BhF1ZZxcmPZMBN9VXw2QnjaHQgRg2zhV",
+   "explorer": "https://solscan.io/tx/3ed613k7bqiVjD3fhgfGNNtUrv4PWHPCVuhFgHjCaJYNzZGB4hrcA2f2BhF1ZZxcmPZMBN9VXw2QnjaHQgRg2zhV?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038515,
+   "block_time": 1796544594,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 12,
+   "at": "2026-12-06T08:09:57Z",
+   "actor": "owner",
+   "title": "The owner names three guardians: any one of them can pause the Account; two together lock it beyond the owner's key and start a recovery; two must approve anything over the allowance",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3WhDiYjbhK4aSEnb8ww8qmRPaX6RYDMRrBzPsuPxht87PYY8xEvgkEJGtYFWBk6rmQp9Gj3pFoQ8ZixDHZkCrfeL",
+   "explorer": "https://solscan.io/tx/3WhDiYjbhK4aSEnb8ww8qmRPaX6RYDMRrBzPsuPxht87PYY8xEvgkEJGtYFWBk6rmQp9Gj3pFoQ8ZixDHZkCrfeL?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038524,
+   "block_time": 1796544597,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "28fuzjtrbmykCKuPDYsgudbfMUFZURu9sYreFgmroqHj",
+    "BH67pEnncVU3ombBb82M8G9dkQTAZk3AejUsGPXGsBsv",
+    "DnEnfBet7DTQyxqXmAH1RuUxnBtz8ZXiWS6gUxRtQSTm"
+   ]
+  },
+  {
+   "n": 13,
+   "at": "2026-12-06T08:09:59Z",
+   "actor": "owner",
+   "title": "The owner sets a wait of two minutes on key changes and other risky changes, and two guardians' approval for anything over the allowance",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4VdixYafBpAK5M3HvCzEMWpctchnt2GcJa8SQ4uEGEBuUJV1S6h4isvJnTvnjPUY55DcAiF1VQWLnvvbwLSMPRac",
+   "explorer": "https://solscan.io/tx/4VdixYafBpAK5M3HvCzEMWpctchnt2GcJa8SQ4uEGEBuUJV1S6h4isvJnTvnjPUY55DcAiF1VQWLnvvbwLSMPRac?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "slot": 530038534,
+   "block_time": 1796544599,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "at": "2026-12-06T08:10:02Z",
+   "actor": "attacker",
+   "title": "The stolen key withdraws 200 Test USD",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3Rum14Q2QtNX75VLtLbYbV6udacJetkyGnaupuLDTiGpNt3kqeaKwCDBejC4FyBBSrxBmFdjbZXTt2f7uCx2RGut",
+   "explorer": "https://solscan.io/tx/3Rum14Q2QtNX75VLtLbYbV6udacJetkyGnaupuLDTiGpNt3kqeaKwCDBejC4FyBBSrxBmFdjbZXTt2f7uCx2RGut?cluster=devnet",
+   "moved": "200.000000",
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "slot": 530038547,
+   "block_time": 1796544602,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 2,
+   "at": "2026-12-06T08:10:05Z",
+   "actor": "attacker",
+   "title": "The stolen key's 9,800 Test USD withdrawal is refused",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "5CbLAfBxjnVNTMsgaatZ623su5JQvjGyj3JEPGkKSXWzuraNdwyojQC29T9f6Tx6Z3Rm8TCPh9qysMtN3WN3eUJN",
+   "explorer": "https://solscan.io/tx/5CbLAfBxjnVNTMsgaatZ623su5JQvjGyj3JEPGkKSXWzuraNdwyojQC29T9f6Tx6Z3Rm8TCPh9qysMtN3WN3eUJN?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "slot": 530038559,
+   "block_time": 1796544605,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 3,
+   "at": "2026-12-06T08:10:07Z",
+   "actor": "attacker",
+   "title": "The stolen key asks for the 9,800 Test USD anyway: the request waits, and only the guardians could approve it",
+   "outcome": "landed",
+   "error": null,
+   "signature": "tREXfyHZ8MwoP4qzQtJ4T1oc3ZhzAnD9JwwwE4FNMFPsxs4BaRGrxH3rFbWNWu46XuEn7EhqmjMen9e4YsBmwiY",
+   "explorer": "https://solscan.io/tx/tREXfyHZ8MwoP4qzQtJ4T1oc3ZhzAnD9JwwwE4FNMFPsxs4BaRGrxH3rFbWNWu46XuEn7EhqmjMen9e4YsBmwiY?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "slot": 530038568,
+   "block_time": 1796544607,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 4,
+   "at": "2026-12-06T08:10:09Z",
+   "actor": "attacker",
+   "title": "The stolen key asks to replace the owner's key; it must wait two minutes",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2RQ7abzf1YSXgt3ZqLRqdWPr5yYNg8QEs9DvkVib83mywy8cQP2MCVqkErZkfxzh62Kr2aBeMVX1Qxq3tRteutcP",
+   "explorer": "https://solscan.io/tx/2RQ7abzf1YSXgt3ZqLRqdWPr5yYNg8QEs9DvkVib83mywy8cQP2MCVqkErZkfxzh62Kr2aBeMVX1Qxq3tRteutcP?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "slot": 530038577,
+   "block_time": 1796544609,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 5,
+   "at": "2026-12-06T08:10:12Z",
+   "actor": "attacker",
+   "title": "The stolen key asks to raise the allowance to 10,000 Test USD; it must wait two minutes",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2Qmx5DCuEjzUhcnrz5vaFwdNJjM6dQfjTkiw2SnjV6ioJ9U87VEuff2jWv5gNeGRerYyyzyx28vCSQvJPGivsL9B",
+   "explorer": "https://solscan.io/tx/2Qmx5DCuEjzUhcnrz5vaFwdNJjM6dQfjTkiw2SnjV6ioJ9U87VEuff2jWv5gNeGRerYyyzyx28vCSQvJPGivsL9B?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "slot": 530038586,
+   "block_time": 1796544612,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 6,
+   "at": "2026-12-06T08:10:45Z",
+   "actor": "attacker",
+   "title": "The stolen key tries to take 8.333334 Test USD, one unit more than a minute's refill, and is refused",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "2PpWgLPYccc1Zsqc2mPCs1pAgW3oPdaURkw8mSYLMZJugi2VZ58N4symPxtzXPQT4y1XV6dw7v7oCDdzBuWy4vRF",
+   "explorer": "https://solscan.io/tx/2PpWgLPYccc1Zsqc2mPCs1pAgW3oPdaURkw8mSYLMZJugi2VZ58N4symPxtzXPQT4y1XV6dw7v7oCDdzBuWy4vRF?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "allowance_available": "5.972222",
+   "asked": "8.333334",
+   "slot": 530038724,
+   "block_time": 1796544645,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 7,
+   "at": "2026-12-06T08:11:04Z",
+   "actor": "attacker",
+   "title": "A minute later the allowance has refilled 8.33 Test USD; the stolen key takes 8 Test USD",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5sAFSua7TqB5KqKSRSgknRq1sZ2tjDaYL3Up8oZzpZn5ZAaGSzMCJtZTWkaghmNznUmCLKXMvMrsC91o8iJQBZhH",
+   "explorer": "https://solscan.io/tx/5sAFSua7TqB5KqKSRSgknRq1sZ2tjDaYL3Up8oZzpZn5ZAaGSzMCJtZTWkaghmNznUmCLKXMvMrsC91o8iJQBZhH?cluster=devnet",
+   "moved": "8.000000",
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "allowance_available": "8.611111",
+   "slot": 530038805,
+   "block_time": 1796544664,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 8,
+   "at": "2026-12-06T08:11:06Z",
+   "actor": "guardians",
+   "title": "Two guardians lock the Account and start a recovery to a new key",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3GWHEpJKYvt4a4GsZToqanjmTeQpaUqgksCL34Z5anPzF3YjL1g18ti37pQxwHayJM82ZzVtNnJ9Cno52r46ATv9",
+   "explorer": "https://solscan.io/tx/3GWHEpJKYvt4a4GsZToqanjmTeQpaUqgksCL34Z5anPzF3YjL1g18ti37pQxwHayJM82ZzVtNnJ9Cno52r46ATv9?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530038815,
+   "block_time": 1796544666,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "28fuzjtrbmykCKuPDYsgudbfMUFZURu9sYreFgmroqHj",
+    "BH67pEnncVU3ombBb82M8G9dkQTAZk3AejUsGPXGsBsv"
+   ]
+  },
+  {
+   "n": 9,
+   "at": "2026-12-06T08:11:09Z",
+   "actor": "attacker",
+   "title": "The stolen key cannot lift the guardians' lock",
+   "outcome": "refused",
+   "error": "ProtectorQuorumLock",
+   "signature": "1Z7AJJr16afuCJKs6u8S48y4387joUJeYr4UQJnKYZccRPR3wru9SuE2EnAGveuiViW86SYmBMCmdrx5MascF96",
+   "explorer": "https://solscan.io/tx/1Z7AJJr16afuCJKs6u8S48y4387joUJeYr4UQJnKYZccRPR3wru9SuE2EnAGveuiViW86SYmBMCmdrx5MascF96?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530038826,
+   "block_time": 1796544669,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 10,
+   "at": "2026-12-06T08:11:12Z",
+   "actor": "attacker",
+   "title": "The stolen key cannot cancel the recovery",
+   "outcome": "refused",
+   "error": "RecoveryBound",
+   "signature": "4dCMv96pHJfbbvn4jWK92X1sSxAasdLcKUQPA5qnSsGjHoNYreNDAktu5fynRHhHp8ZrtcCBXja7NU2DbXKJdFex",
+   "explorer": "https://solscan.io/tx/4dCMv96pHJfbbvn4jWK92X1sSxAasdLcKUQPA5qnSsGjHoNYreNDAktu5fynRHhHp8ZrtcCBXja7NU2DbXKJdFex?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530038836,
+   "block_time": 1796544672,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 11,
+   "at": "2026-12-06T08:11:14Z",
+   "actor": "attacker",
+   "title": "The stolen key cannot collect its waiting 9,800 Test USD: the lock stopped it",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "3m5yU6sw57g6CkHtJPkVytq2Epz7avoK1wSjjZe9GEH9jK4zeQvaDhb348ATwG4kHceVctZV3zqidGbunhVn5c8J",
+   "explorer": "https://solscan.io/tx/3m5yU6sw57g6CkHtJPkVytq2Epz7avoK1wSjjZe9GEH9jK4zeQvaDhb348ATwG4kHceVctZV3zqidGbunhVn5c8J?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530038848,
+   "block_time": 1796544674,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 12,
+   "at": "2026-12-06T08:11:17Z",
+   "actor": "attacker",
+   "title": "The stolen key's next withdrawal, 1 Test USD, is refused",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "4txEd5zLGwg3udQYPu5nuyE7njYp5743aLYnoGH1Ukb3DniM2XZCwoZfxNU2aoSm88nwRQpWUh8wLnebXrJpUoxM",
+   "explorer": "https://solscan.io/tx/4txEd5zLGwg3udQYPu5nuyE7njYp5743aLYnoGH1Ukb3DniM2XZCwoZfxNU2aoSm88nwRQpWUh8wLnebXrJpUoxM?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530038860,
+   "block_time": 1796544677,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 13,
+   "at": "2026-12-06T08:11:20Z",
+   "actor": "attacker",
+   "title": "The stolen key cannot remove the two guardians who voted",
+   "outcome": "refused",
+   "error": "ProtectorGuardians",
+   "signature": "5zJsYJpVHj9gBRWdC1RvxTq7z4NFg3LJ5tNJPyMEi4QAu6C5MEiPhhcZwagFicZLECHmohYLEzHsQwXqnKXMuCs4",
+   "explorer": "https://solscan.io/tx/5zJsYJpVHj9gBRWdC1RvxTq7z4NFg3LJ5tNJPyMEi4QAu6C5MEiPhhcZwagFicZLECHmohYLEzHsQwXqnKXMuCs4?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530038871,
+   "block_time": 1796544680,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 14,
+   "at": "2026-12-06T08:12:11Z",
+   "actor": "attacker",
+   "title": "Two minutes after asking, the stolen key tries to finish replacing the owner's key: refused, the guardians' lock stopped it",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "3iX9kF65BgJUv5YrjWU4146Sbz4ZvWeT7GiN8z6n8Qu3bCA3zdRjgKj8ua7qhnVJNpQs1U7Dn3ZbGkQKVq7G6udU",
+   "explorer": "https://solscan.io/tx/3iX9kF65BgJUv5YrjWU4146Sbz4ZvWeT7GiN8z6n8Qu3bCA3zdRjgKj8ua7qhnVJNpQs1U7Dn3ZbGkQKVq7G6udU?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530039081,
+   "block_time": 1796544731,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  },
+  {
+   "n": 15,
+   "at": "2026-12-06T08:13:07Z",
+   "actor": "anyone",
+   "title": "Two minutes after it started, anyone completes the recovery",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4Ahcs2d1Hv9a57JJP4hxjpbxdYbnZRMTKtXKR3zipnRBfrM8VacwjnnrnWj7BJsTMK4ajJE5RtQW283GPL8ywg39",
+   "explorer": "https://solscan.io/tx/4Ahcs2d1Hv9a57JJP4hxjpbxdYbnZRMTKtXKR3zipnRBfrM8VacwjnnrnWj7BJsTMK4ajJE5RtQW283GPL8ywg39?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530039309,
+   "block_time": 1796544787,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 16,
+   "at": "2026-12-06T08:13:09Z",
+   "actor": "owner",
+   "title": "The new key works: it cancels the stolen key's dead 9,800 Test USD request",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4CYAejydxdXZoQUTwkiSihXwfowksqK6ucoBrVN223S3AuK9UypZM6sSPH3Suirba4NPdVwrKBVt7m62HJqXrsKa",
+   "explorer": "https://solscan.io/tx/4CYAejydxdXZoQUTwkiSihXwfowksqK6ucoBrVN223S3AuK9UypZM6sSPH3Suirba4NPdVwrKBVt7m62HJqXrsKa?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530039318,
+   "block_time": 1796544789,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+   ]
+  },
+  {
+   "n": 17,
+   "at": "2026-12-06T08:13:12Z",
+   "actor": "attacker",
+   "title": "The old passkey is refused: it no longer owns the Account",
+   "outcome": "refused",
+   "error": "PasskeyGeneration",
+   "signature": "3A8ZnMwyD1U3mWNxkJSi5JkMXq4dT1ngKAsr3uJrGB86xt5eNGzLuuTK3HV1iSK2zmeCLLsji61hMJ7S2iGfeh1V",
+   "explorer": "https://solscan.io/tx/3A8ZnMwyD1U3mWNxkJSi5JkMXq4dT1ngKAsr3uJrGB86xt5eNGzLuuTK3HV1iSK2zmeCLLsji61hMJ7S2iGfeh1V?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9792.000000",
+   "attacker_balance_after": "208.000000",
+   "slot": 530039331,
+   "block_time": 1796544792,
+   "fee_payer": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "signers": [
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+   ]
+  }
+ ],
+ "result": {
+  "account_address_unchanged": true,
+  "account_balance": "9792.000000",
+  "attacker_took": "208.000000",
+  "owner_key_before": "5fZTGGkMBbBp5GWG9w1d89hV13mwkjhoqJcJZVEkZkrn",
+  "owner_key_after": "4Qz2TAb7GbFYRnEr6dAhfsva1NaBmre4JakVaPNTRNpT",
+  "locked": false
+ },
+ "counts": {
+  "setup": 13,
+  "steps": 17,
+  "landed": 8,
+  "refused": 9
+ },
+ "rpc": {
+  "host": "devnet.helius-rpc.com",
+  "resumes": [],
+  "switches": []
+ },
+ "time_source": "each step's `at` is its transaction's block time (the cluster's), and `slot` the slot it landed in; neither is the driver's clock",
+ "custody": "One script on one machine held every key in this run: the owner's passkey (which the attack signs with too), the new key, all three guardians, the attacker's wallet and the fee payer.",
+ "programs_on_chain": {
+  "programs": {
+   "principal_registry": {
+    "address": "DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK",
+    "last_deployed_slot": 530037252,
+    "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "sha256": "26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9",
+    "bytes": 1641512,
+    "read_at_slot": 530132543
+   },
+   "claims_core": {
+    "address": "YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG",
+    "last_deployed_slot": 530037603,
+    "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "sha256": "9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069",
+    "bytes": 2442920,
+    "read_at_slot": 530132545
+   },
+   "pool_issuer": {
+    "address": "7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1",
+    "last_deployed_slot": 530037356,
+    "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "sha256": "b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d",
+    "bytes": 197416,
+    "read_at_slot": 530132547
+   },
+   "delivery_rules": {
+    "address": "5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb",
+    "last_deployed_slot": 530037439,
+    "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+    "sha256": "13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca",
+    "bytes": 265344,
+    "read_at_slot": 530132549
+   }
+  },
+  "read_via": "devnet.helius-rpc.com"
+ },
+ "titles": {
+  "wording": "actor='the stolen key';currency_sign=False",
+  "actor": "the stolen key",
+  "asset_label": "Test USD",
+  "currency_sign": false,
+  "rendered_at": "2026-12-06T14:26:48Z"
+ },
+ "provenance": {
+  "build": {
+   "deployed_commit": "8f4a6130a4fac6213ee7e4a3a3fc96198cee0ee8",
+   "source_commit": "e3383b642fd1154051b72ee7d0063f5da66a9696",
+   "commits": "The deployed commit is the source commit with only the four program ids changed (its own devnet addresses), and the generated client and tests that name them.",
+   "built_by": "Built twice, independently, from clean checkouts of the deployed commit: by the round's builder and by its reviewer, with the same four sha256; the reviewer then read every program's bytes back off the chain and found them equal to its own build.",
+   "programs": {
+    "principal_registry": {
+     "address": "DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK",
+     "sha256": "26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9",
+     "last_deployed_slot": 530037252,
+     "on_chain_sha256": "26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9"
+    },
+    "claims_core": {
+     "address": "YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG",
+     "sha256": "9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069",
+     "last_deployed_slot": 530037603,
+     "on_chain_sha256": "9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069"
+    },
+    "pool_issuer": {
+     "address": "7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1",
+     "sha256": "b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d",
+     "last_deployed_slot": 530037356,
+     "on_chain_sha256": "b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d"
+    },
+    "delivery_rules": {
+     "address": "5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb",
+     "sha256": "13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca",
+     "last_deployed_slot": 530037439,
+     "on_chain_sha256": "13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca"
+    }
+   },
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+  },
+  "keys": {
+   "statement": "One script on one machine held every key in this run, the three guardians included.",
+   "keys": [
+    {
+     "role": "the owner's passkey (P-256); the attack signs with a copy of it",
+     "public_key": "0349b203618d9828e002eea79037ec9bed83d152246d0ab68c199a66327bd525b6"
+    },
+    {
+     "role": "the attacker's own wallet: signs and receives its withdrawals",
+     "address": "ABm332ehMDvfwoiQzfx9GWx7zyXN8XPFXZtenznnJJhE"
+    },
+    {
+     "role": "guardian 1",
+     "address": "BH67pEnncVU3ombBb82M8G9dkQTAZk3AejUsGPXGsBsv"
+    },
+    {
+     "role": "guardian 2",
+     "address": "28fuzjtrbmykCKuPDYsgudbfMUFZURu9sYreFgmroqHj"
+    },
+    {
+     "role": "guardian 3",
+     "address": "DnEnfBet7DTQyxqXmAH1RuUxnBtz8ZXiWS6gUxRtQSTm"
+    },
+    {
+     "role": "the new key the guardians recover the Account to (P-256)",
+     "public_key": "022e5d73d4a62a7023e80dcabe961d2da7668b4f91b9af47b3c0410e9d34ee85ed"
+    },
+    {
+     "role": "the owner's own wallet: the deposit's source",
+     "address": "AsdodRjAJysRS5vGjgqqRvqB24NpyEztJ84jNqjeMDXG"
+    },
+    {
+     "role": "the test token's mint",
+     "address": "D4B2ZiSizfYgU4zN54TYBmi8a8wk9JMau47uEwnES8E6"
+    },
+    {
+     "role": "fee payer for every transaction, and the programs' upgrade authority",
+     "address": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB"
+    }
+   ]
+  },
+  "interfaces": {
+   "principal_registry": {
+    "file": "interfaces/principal_registry.json",
+    "sha256": "2cafaaecf26b861ef06b83483d38068fb090b3a637af8412baa7763ac4fd5d9a"
+   },
+   "claims_core": {
+    "file": "interfaces/claims_core.json",
+    "sha256": "766b2c44b33dadd74dc387f90328eff517686f6504b74ab7e22f3b6a9c5d7575"
+   },
+   "pool_issuer": {
+    "file": "interfaces/pool_issuer.json",
+    "sha256": "8293ceb4f0ebbc7f7c4dc137af1b5579b5f01b74e17884eee9f7162d192c7443"
+   },
+   "delivery_rules": {
+    "file": "interfaces/delivery_rules.json",
+    "sha256": "66ea6d30ab9de16ff6ddb828d429bc4e9f1cdfa1cfbfecd0efdc5845ea43f5f1"
+   }
+  },
+  "raw": {
+   "file": "record.raw.json",
+   "sha256": "5dc6c8d3df3ecec6a5620d8f87dfd4dcaf5021fc3cdfe313ac2e09dd6cc0d866",
+   "statement": "The record exactly as the run wrote it; this one differs only in its titles and the fields added."
+  }
+ }
+}
