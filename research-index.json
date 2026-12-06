@@ -19,6 +19,25 @@
   "results": [
     {
       "topic": "Economic organization and independent financing",
+      "result": "A lender collects what it is owed from a borrower that has the money and stops paying. A borrower held 1,230,000 and owed 903,287 on a credit line secured in full by its own wallet, the security posted when the loan was made. Its withdrawal of one unit of the held money was refused. One second after the line's 30 days to pay and 7 days of grace had run, the lender declared the default and collected all 903,287 in a transaction carrying only its own signature; the borrower kept the 326,713 above its debt. On a line secured at half the lender collected 451,644 and 451,643 stayed owed; on an unsecured line the collection took nothing. Four traces, 326 transactions, 17 refused. It is the borrower of the December 1 non-payment record.",
+      "execution": "Local SVM; Dec 5, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-05/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-05/lender-remedy/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-05/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Economic organization and independent financing",
       "result": "A lender is repaid from the borrower's income as it arrives, without the borrower's further signature. A worker pledged 20% of its pay to a $200 purchase: $100 of each $500 pay period was held and moved to the lender by an outside key, the debt was zero after two periods and the third arrived whole. A worker sold $300 of coming pay for $285; the financier received $298.50 and Dexter $1.50. A store pledged half of a customer's order to a $1,000 restock loan and the lender was paid $600 from it. A secured loan past due was declared in default, $963.00 was collected with no signature from the borrower, and the loan was paid $1,012.33 in all and cured. The borrower's attempts to withdraw held income, cancel a locked pledge or release it were refused. Eleven traces, 1,888 transactions, 111 refused.",
       "execution": "Local SVM; Dec 3, 2026",
       "references": [
@@ -633,6 +652,17 @@
         {
           "label": "record",
           "path": "releases/2026-12-05/earning-supply-chain/README.md"
+        }
+      ]
+    },
+    {
+      "group": "December 5 — fail-small on Solana devnet",
+      "title": "December 5 lender's remedy record",
+      "description": "A borrower that has the money and stops paying, on lines secured in full, at half and not at all; the lender declares the default and collects with its own key. Five traces, the case index and a checker.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-05/lender-remedy/README.md"
         }
       ]
     },

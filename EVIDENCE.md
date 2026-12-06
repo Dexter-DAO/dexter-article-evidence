@@ -13,7 +13,7 @@ The release guides contain the detailed records. The research index connects all
 
 <a id="featured-evidence--december-1-2026"></a>
 
-[A chain backed with less capital](releases/2026-12-03/linked-orders/README.md) · [Credit repaid from income](releases/2026-12-03/repayment-from-income/README.md) · [Three-level enterprise](releases/2026-12-01/README.md) · [Non-payment](releases/2026-12-01/non-payment/README.md) · [One account buying and selling](releases/2026-11-18/both-sides/README.md)
+[The lender's remedy](releases/2026-12-05/lender-remedy/README.md) · [A chain backed with less capital](releases/2026-12-03/linked-orders/README.md) · [Credit repaid from income](releases/2026-12-03/repayment-from-income/README.md) · [Three-level enterprise](releases/2026-12-01/README.md) · [Non-payment](releases/2026-12-01/non-payment/README.md) · [One account buying and selling](releases/2026-11-18/both-sides/README.md)
 
 ## Capital ownership and backing
 

@@ -1,0 +1,3348 @@
+{
+ "schema": "lender-remedy-case-index/v1",
+ "source": "each trace's own transactions list: name, expected, passed, result.err and the result's logs",
+ "traces": {
+  "lender-remedy-secured-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 2,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 4,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "protocol's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "fee's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms: the payer funds the signing key, which pays the record's deposit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "create company custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "prefund company token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "owner allocates company capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "the borrower and its lender sign that the borrower's Dexter wallet secures the line in full: each loan's whole cost is held in it as the loan is made",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "Dexter's upgrade authority sets the default seller rate to 0 bps for the Tabs that follow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "day 0: the borrower's 1,000,000 order is accepted on its line secured in full; as the loan is made, 1,003,287 of the 1,003,287 the loan can cost is held in the borrower's wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "day 0: the seller delivers in full; the borrower owes 1,000,000",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "day 0: the seller is paid 1,000,000 from the lender's side",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "day 20: the borrower pays 100,000 from its own token account: 3,287 of interest, 96,713 of principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "refused: the borrower withdraws 326,714, one unit past what is free",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 73,
+    "label": "the borrower withdraws 26,713 of its free 326,713",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 74,
+    "label": "refused: the lender's owner signs a token transfer of 903,287 out of the borrower's wallet",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 4
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 4,
+     "name": null,
+     "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    }
+   },
+   {
+    "index": 75,
+    "label": "refused: the lender's owner sends the repayment itself, naming the borrower's wallet as the source",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 2015
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 2015,
+     "name": "ConstraintTokenOwner",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 76,
+    "label": "refused: the lender's owner withdraws 903,287 from the borrower's wallet to itself",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6001
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6001,
+     "name": "OwnerAuthority",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 77,
+    "label": "the bill fell due 30 days after the order closed; when the line's 7 days of grace have run, 7 days and one second after the due date, the lender's owner declares the default",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 78,
+    "label": "the lender collects 903,287 from the borrower's wallet; the borrower signs nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 79,
+    "label": "the lender sends the collection again: it lands and moves nothing (nothing is owed)",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 80,
+    "label": "anyone closes the default: nothing is owed",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 81,
+    "label": "the borrower withdraws the 300,000 still in its wallet: it is free",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ],
+  "lender-remedy-secured-passkey-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "unrelated signer cannot attest deployment genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 2,
+    "label": "actual local loader authority attests immutable deployment genesis",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialized deployment cannot change genesis",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6042
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6042,
+     "name": "PasskeyDeployment",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 4,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "protocol's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "fee's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms: the payer funds the signing key, which pays the record's deposit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "create company custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "prefund company token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "owner allocates company capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "the borrower and its lender sign that the borrower's Dexter wallet secures the line in full: each loan's whole cost is held in it as the loan is made",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "Dexter's upgrade authority sets the default seller rate to 0 bps for the Tabs that follow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "day 0: the borrower's 1,000,000 order is accepted on its line secured in full; as the loan is made, 1,003,287 of the 1,003,287 the loan can cost is held in the borrower's wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "day 0: the seller delivers in full; the borrower owes 1,000,000",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 73,
+    "label": "day 0: the seller is paid 1,000,000 from the lender's side",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 74,
+    "label": "day 20: the borrower pays 100,000 from its own token account: 3,287 of interest, 96,713 of principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 75,
+    "label": "the borrower registers its WebAuthn passkey",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 76,
+    "label": "existing financial authority and exact passkey possession adopt continuing Principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 77,
+    "label": "refused: the borrower withdraws 326,714, one unit past what is free",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       3,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 3,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 78,
+    "label": "the borrower withdraws 26,713 of its free 326,713",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 79,
+    "label": "refused: the lender's owner signs a token transfer of 903,287 out of the borrower's wallet",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 4
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 4,
+     "name": null,
+     "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    }
+   },
+   {
+    "index": 80,
+    "label": "refused: the lender's owner sends the repayment itself, naming the borrower's wallet as the source",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 2015
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 2015,
+     "name": "ConstraintTokenOwner",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 81,
+    "label": "refused: the lender's owner withdraws 903,287 from the borrower's wallet to itself",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6001
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6001,
+     "name": "OwnerAuthority",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 82,
+    "label": "the bill fell due 30 days after the order closed; when the line's 7 days of grace have run, 7 days and one second after the due date, the lender's owner declares the default",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 83,
+    "label": "the lender collects 903,287 from the borrower's wallet; the borrower signs nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 84,
+    "label": "the lender sends the collection again: it lands and moves nothing (nothing is owed)",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 85,
+    "label": "anyone closes the default: nothing is owed",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 86,
+    "label": "the borrower withdraws the 300,000 still in its wallet: it is free",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ],
+  "lender-remedy-secured-half-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 2,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 4,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "protocol's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "fee's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms: the payer funds the signing key, which pays the record's deposit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "create company custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "prefund company token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "owner allocates company capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "the borrower and its lender sign that the borrower's Dexter wallet secures half of the line: half of each loan's cost is held in it as the loan is made",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "Dexter's upgrade authority sets the default seller rate to 0 bps for the Tabs that follow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "day 0: the borrower's 1,000,000 order is accepted on its line secured at 50%; as the loan is made, 501,644 of the 1,003,287 the loan can cost is held in the borrower's wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "day 0: the seller delivers in full; the borrower owes 1,000,000",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "day 0: the seller is paid 1,000,000 from the lender's side",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "day 20: the borrower pays 100,000 from its own token account: 3,287 of interest, 96,713 of principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "refused: the borrower withdraws 778,357, one unit past what is free",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6033
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6033,
+     "name": "FundingCashShortfall",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 73,
+    "label": "the borrower withdraws the 778,356 that is free",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 74,
+    "label": "refused: the lender's owner signs a token transfer of 451,644 out of the borrower's wallet",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 4
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 4,
+     "name": null,
+     "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    }
+   },
+   {
+    "index": 75,
+    "label": "refused: the lender's owner sends the repayment itself, naming the borrower's wallet as the source",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 2015
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 2015,
+     "name": "ConstraintTokenOwner",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 76,
+    "label": "refused: the lender's owner withdraws 903,287 from the borrower's wallet to itself",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6001
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6001,
+     "name": "OwnerAuthority",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 77,
+    "label": "the bill fell due 30 days after the order closed; when the line's 7 days of grace have run, 7 days and one second after the due date, the lender's owner declares the default",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 78,
+    "label": "the lender collects the 451,644 held from the borrower's wallet; the borrower signs nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 79,
+    "label": "the lender sends the collection again: the wallet is empty, so it lands and moves nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ],
+  "lender-remedy-unsecured-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 2,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 4,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "protocol's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "fee's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms: the payer funds the signing key, which pays the record's deposit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "create company custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "prefund company token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "owner allocates company capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "Dexter's upgrade authority sets the default seller rate to 0 bps for the Tabs that follow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "day 0: the borrower's 1,000,000 order is accepted on its unsecured line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "day 0: the seller delivers in full; the borrower owes 1,000,000",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "day 0: the seller is paid 1,000,000 from the lender's side",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "day 20: the borrower pays 100,000 from its own token account: 3,287 of interest, 96,713 of principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "refused: the lender's owner signs a token transfer of 903,287 out of the borrower's wallet",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 4
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 4,
+     "name": null,
+     "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    }
+   },
+   {
+    "index": 72,
+    "label": "refused: the lender's owner sends the repayment itself, naming the borrower's wallet as the source",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 2015
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 2015,
+     "name": "ConstraintTokenOwner",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 73,
+    "label": "refused: the lender's owner withdraws 903,287 from the borrower's wallet to itself",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6001
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6001,
+     "name": "OwnerAuthority",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 74,
+    "label": "the bill fell due 30 days after the order closed; when the line's 7 days of grace have run, 7 days and one second after the due date, the lender's owner declares the default",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 75,
+    "label": "the lender sends the collection after the default: the line pinned no wallet, so it lands and takes nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 76,
+    "label": "the borrower withdraws all 1,230,000 while it owes 903,287",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ],
+  "default-flow-late-then-cured-trace.json.xz": [
+   {
+    "index": 0,
+    "label": "initialize synthetic SPL token and disposable freeze authority",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 1,
+    "label": "register company continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 2,
+    "label": "initialize company canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 3,
+    "label": "initialize company zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 4,
+    "label": "create company owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 5,
+    "label": "register issuer continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 6,
+    "label": "initialize issuer canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 7,
+    "label": "initialize issuer zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 8,
+    "label": "create issuer owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 9,
+    "label": "register financier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 10,
+    "label": "initialize financier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 11,
+    "label": "initialize financier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 12,
+    "label": "create financier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 13,
+    "label": "register supplier continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 14,
+    "label": "initialize supplier canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 15,
+    "label": "initialize supplier zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 16,
+    "label": "create supplier owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 17,
+    "label": "register fee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 18,
+    "label": "initialize fee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 19,
+    "label": "initialize fee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 20,
+    "label": "create fee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 21,
+    "label": "register protocol continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 22,
+    "label": "initialize protocol canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 23,
+    "label": "initialize protocol zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 24,
+    "label": "create protocol owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 25,
+    "label": "register assignee continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 26,
+    "label": "initialize assignee canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 27,
+    "label": "initialize assignee zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 28,
+    "label": "create assignee owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 29,
+    "label": "register sponsor continuing principal",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 30,
+    "label": "initialize sponsor canonical financial book",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 31,
+    "label": "initialize sponsor zero-frontier Pool projection",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 32,
+    "label": "create sponsor owner token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 33,
+    "label": "fund only synthetic company owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 34,
+    "label": "fund only synthetic issuer owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 35,
+    "label": "fund only synthetic assignee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 36,
+    "label": "fund only synthetic fee owner cash",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 37,
+    "label": "owner initializes company allowance",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 38,
+    "label": "owner creates actor 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 39,
+    "label": "owner creates actor 2",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 40,
+    "label": "create protocol custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 41,
+    "label": "owner allocates protocol capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 42,
+    "label": "protocol's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 43,
+    "label": "create fee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 44,
+    "label": "owner allocates fee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 45,
+    "label": "fee's owner marks its custody as a fee or protocol destination",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 46,
+    "label": "create issuer custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 47,
+    "label": "prefund issuer token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 48,
+    "label": "owner allocates issuer capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 49,
+    "label": "create assignee custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 50,
+    "label": "owner allocates assignee capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 51,
+    "label": "create sponsor custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 52,
+    "label": "owner allocates sponsor capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 53,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 54,
+    "label": "create financier custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 55,
+    "label": "prefund financier token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 56,
+    "label": "owner allocates financier capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 57,
+    "label": "supplier approves immutable aggregate fee agreement main",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 58,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms: the payer funds the signing key, which pays the record's deposit",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 59,
+    "label": "ClaimsCore's upgrade authority writes Dexter's revenue terms",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 60,
+    "label": "approve external financing arrangement",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 61,
+    "label": "owner and issuer approve main customer credit line",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 62,
+    "label": "owner grants finite mandate 1",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 63,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 64,
+    "label": "create company custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 65,
+    "label": "prefund company token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 66,
+    "label": "owner allocates company capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 67,
+    "label": "the store and its lender secure half of the line on the store's Dexter wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 68,
+    "label": "Dexter's upgrade authority sets the default seller rate to 0 bps for the Tabs that follow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 69,
+    "label": "the store orders $1,000 of goods; half of the $1,050 it can cost ($525) is held in its wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 70,
+    "label": "the supplier delivers the goods",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 71,
+    "label": "the lender's backer pays the supplier",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 72,
+    "label": "refused: a collection before any declaration (no default record)",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 3012
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 3012,
+     "name": "AccountNotInitialized",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 73,
+    "label": "refused: on day 20 the bill is not yet due",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6903
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6903,
+     "name": "NotYetDeclarable",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 74,
+    "label": "refused: the last second of the 7-day grace",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6903
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6903,
+     "name": "NotYetDeclarable",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 75,
+    "label": "refused: the store's own owner declares (only the run's creditor may)",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6905
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6905,
+     "name": "DefaultCreditor",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 76,
+    "label": "refused: the lender's declaration with neither its owner's signature nor an approval",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6052
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6052,
+     "name": "FundingCorrectionAuthority",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 77,
+    "label": "the lender declares the default one second after the grace",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 78,
+    "label": "the same declaration sent again lands and changes nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 79,
+    "label": "anyone collects $525 from the store's held cash for the lender",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 80,
+    "label": "the same collection sent again lands and moves nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 81,
+    "label": "refused: a collection naming another custody as the creditor's",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6045
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6045,
+     "name": "FundingCreditor",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 82,
+    "label": "create and bind exact governed financier wallet",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 83,
+    "label": "create company custody token account",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 84,
+    "label": "prefund company token account before explicit allocation",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 85,
+    "label": "owner allocates company capital without inventing token inflow",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 86,
+    "label": "refused: a collection out of the store's other wallet (not the line's pinned cash)",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       1,
+       {
+        "Custom": 6907
+       }
+      ]
+     },
+     "instruction": 1,
+     "number": 6907,
+     "name": "DefaultCollection",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 87,
+    "label": "refused by the Registry: action 12 with an owner named",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6030
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6030,
+     "name": "FundingAction",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 88,
+    "label": "refused by the Registry: action 12 under an owner generation",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6020
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6020,
+     "name": "WalletGeneration",
+     "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS"
+    }
+   },
+   {
+    "index": 89,
+    "label": "refused: the wallet's Swig call without the Registry's authorization",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 3033
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 3033,
+     "name": null,
+     "program": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB"
+    }
+   },
+   {
+    "index": 90,
+    "label": "anyone collects the store's last $75",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 91,
+    "label": "with no cash in the wallet a collection lands and moves nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 92,
+    "label": "$300 arrives in the store's wallet from outside",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 93,
+    "label": "anyone collects again as cash arrives: it counts the $300 that arrived, then takes $225",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 94,
+    "label": "refused: a cure while $186.26 is still owed",
+    "expected": "reject",
+    "passed": true,
+    "error": {
+     "err": {
+      "InstructionError": [
+       0,
+       {
+        "Custom": 6904
+       }
+      ]
+     },
+     "instruction": 0,
+     "number": 6904,
+     "name": "StillOwed",
+     "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu"
+    }
+   },
+   {
+    "index": 95,
+    "label": "the store's owner pays the $186.26 left from its own account, and the cure rides with it",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 96,
+    "label": "a cure sent again lands and changes nothing",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   },
+   {
+    "index": 97,
+    "label": "the run, its routes, the default record and the order close, deposits back",
+    "expected": "success",
+    "passed": true,
+    "error": null
+   }
+  ]
+ }
+}
