@@ -51,7 +51,7 @@
         },
         {
           "label": "claims",
-          "path": "releases/2026-12-03/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },
@@ -70,7 +70,7 @@
         },
         {
           "label": "claims",
-          "path": "releases/2026-12-03/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },
@@ -89,7 +89,7 @@
         },
         {
           "label": "claims",
-          "path": "releases/2026-12-01/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },
@@ -157,7 +157,7 @@
         },
         {
           "label": "claims",
-          "path": "releases/2026-12-03/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },
@@ -377,7 +377,7 @@
     },
     {
       "topic": "Independent authority and account continuity",
-      "result": "A forged key takes a capped amount and the owner keeps the Account. An Account held $10,000 of a test dollar with an instant allowance of $200 a day. A forged copy of the owner's passkey took $200 and, after the refill, $8; its $9,800 withdrawal was refused and waited as a request only the guardians could approve; two guardians locked the Account and started a recovery to a new key; five further attempts by the forged key were refused; the recovery completed. The Account kept its address and $9,792 and the old passkey was refused. Sixteen transactions on Solana devnet, eight of them refusals, each read back by the record's checker from a public RPC.",
+      "result": "A forged key takes a capped amount and the owner keeps the Account. An Account held 10,000 Test USD with an instant allowance of 200 a day. A forged copy of the owner's passkey took 200 and, after the refill, 8; its 9,800 withdrawal was refused and waited as a request only the guardians could approve; two guardians locked the Account and started a recovery to a new key; six further attempts by the forged key were refused, the last its own request to replace the owner's key; the recovery completed and two guardians lifted the lock. The Account kept its address and 9,792 and the old passkey was refused. Eighteen transactions on Solana devnet, nine of them refusals, each read back by the record's checker from a public RPC.",
       "execution": "Solana devnet; Dec 5, 2026",
       "references": [
         {
@@ -608,7 +608,7 @@
         },
         {
           "label": "claims",
-          "path": "releases/2026-12-03/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },
@@ -627,7 +627,7 @@
         },
         {
           "label": "ClaimsCore on devnet",
-          "path": "https://explorer.solana.com/address/DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu?cluster=devnet"
+          "path": "https://solscan.io/account/DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu?cluster=devnet"
         }
       ]
     },
@@ -666,7 +666,7 @@
     {
       "group": "December 5 — fail-small on Solana devnet",
       "title": "December 5 fail-small record",
-      "description": "An Account on Solana devnet whose forged key takes $208 of $10,000, is refused everything else, and is replaced by the owner's guardians without the Account moving. The step list, the checker that reads every transaction back from a public RPC, and its output.",
+      "description": "An Account on Solana devnet whose forged key takes 208 Test USD of 10,000, is refused everything else, and is replaced by the owner's guardians without the Account moving. The step list, the checker that reads every transaction back from a public RPC, and its output.",
       "references": [
         {
           "label": "record",
@@ -747,7 +747,7 @@
       "references": [
         {
           "label": "claims",
-          "path": "releases/2026-12-03/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },
@@ -784,7 +784,7 @@
       "references": [
         {
           "label": "Claims and the records that test them",
-          "path": "releases/2026-12-01/CLAIMS.md"
+          "path": "releases/2026-12-05/CLAIMS.md"
         }
       ]
     },

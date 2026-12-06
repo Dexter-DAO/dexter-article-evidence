@@ -31,7 +31,7 @@ The release guides contain the detailed records. The research index connects all
 
 ## Public-network Account verification
 
-[November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
+[Fail small, three hours on devnet, December 6](releases/2026-12-06/fail-small/README.md) · [Fail-small on devnet, December 5](releases/2026-12-05/fail-small/README.md) · [November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
 
 ## What the programs refused
 
