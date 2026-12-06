@@ -14,7 +14,7 @@ request sets maxSupportedTransactionVersion to 1), and for each one confirms:
 It prints the balances after every step, the waits measured from block times,
 and the totals, and exits with an error if anything differs.
 
-  python3 check_fail_small.py            # both runs
+  python3 check_fail_small.py            # every run in steps.json
   python3 check_fail_small.py --run compressed
   python3 check_fail_small.py --rpc https://api.devnet.solana.com --calls
 """
@@ -26,7 +26,7 @@ ARGS = sys.argv[1:]
 if "--rpc" in ARGS: RPC = ARGS[ARGS.index("--rpc") + 1]
 ONLY = ARGS[ARGS.index("--run") + 1] if "--run" in ARGS else None
 SHOW_CALLS = "--calls" in ARGS
-OPENING = 10_000_000_000          # $10,000.000000 in the Account's wallet when the story starts
+OPENING = 10_000_000_000          # $10,000.000000 in the Account's wallet when the story starts (the shares run states its own)
 B58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 fails = []
 
@@ -53,7 +53,12 @@ def call_line(sig):
     return ("curl -s %s -H 'Content-Type: application/json' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getTransaction\","
             "\"params\":[\"%s\",{\"encoding\":\"json\",\"maxSupportedTransactionVersion\":1}]}'" % (RPC, sig))
 
-def money(units): return "$%s.%06d" % (format(units // 1_000_000, ","), units % 1_000_000)
+SHARES = {"on": False, "unit": 1}
+def money(units):
+    if SHARES["on"]:
+        u = SHARES["unit"]; whole, part = units // u, units % u
+        return "%s%s shares" % (format(whole, ","), (".%s" % str(part).rjust(len(str(u)) - 1, "0")) if u > 1 and part else "")
+    return "$%s.%06d" % (format(units // 1_000_000, ","), units % 1_000_000)
 
 def check(ok, text):
     print(("ok    " if ok else "FAIL  ") + text)
@@ -88,14 +93,18 @@ def run(name, data):
     print("\n=== %s run: Account %s ===" % (name, data["account"]))
     print("    programs: PrincipalRegistry %s, ClaimsCore %s" % (data["programs"]["principal_registry"], data["programs"]["claims_core"]))
     wallet, mint = data["wallet"], data["mint"]
+    SHARES["on"] = data.get("asset") == "share"; SHARES["unit"] = 10 ** data.get("decimals", 0)
+    opening = data.get("opening", OPENING)
     names = {v: k for k, v in data["programs"].items()}
     print("\n  setup")
+    setup_times = {}
     for s in data["setup"]:
         tx = fetch(s["signature"])
+        if tx: setup_times[s["n"]] = tx.get("blockTime")
         check(tx is not None and tx.get("version") == 1 and tx["meta"]["err"] is None, "setup %2d landed, version 1: %s" % (s["n"], s["what"]))
         if SHOW_CALLS: print("        " + call_line(s["signature"]))
     print("\n  the story")
-    account, taker_key, taker = OPENING, None, 0
+    account, taker_key, taker = opening, None, 0
     times, landed, refused = {}, 0, 0
     for s in data["steps"]:
         tx = fetch(s["signature"])
@@ -145,14 +154,22 @@ def run(name, data):
         if SHOW_CALLS: print("        " + call_line(s["signature"]))
     print("\n  totals")
     print("        %d story transactions: %d landed, %d refused" % (landed + refused, landed, refused))
-    check(account + taker == OPENING, "        nothing is lost: %s + %s = %s" % (money(account), money(taker), money(OPENING)))
+    check(account + taker == opening, "        nothing is lost: %s + %s = %s" % (money(account), money(taker), money(opening)))
     ex = data.get("expect", {})
     if "account_after" in ex:
         check(account == ex["account_after"] and taker == ex["taker_after"], "        the Account ends with %s and the taker with %s" % (money(account), money(taker)))
     w = data.get("waits", {})
     if w.get("first_take") in times and w.get("refill_take") in times:
         gap = times[w["refill_take"]] - times[w["first_take"]]
-        check(gap >= w["refill_seconds"], "        %d seconds passed between the first take and the take after the refill (at least %d)" % (gap, w["refill_seconds"]))
+        if "allowance_set_in_setup" in w:
+            since_set = times[w["refill_take"]] - setup_times[w["allowance_set_in_setup"]]
+            print("        %d seconds passed between the first take and the take after the refill" % gap)
+            check(since_set >= w["refill_seconds"], "        %d seconds passed between the setting of the allowance and the take after the refill (at least %d, one whole unit's refill)" % (since_set, w["refill_seconds"]))
+        else:
+            check(gap >= w["refill_seconds"], "        %d seconds passed between the first take and the take after the refill (at least %d)" % (gap, w["refill_seconds"]))
+    if w.get("key_asked") in times and w.get("key_change_refused") in times:
+        gap = times[w["key_change_refused"]] - times[w["key_asked"]]
+        check(gap >= w["owner_wait_seconds"], "        %d seconds passed between the forged key's request to replace the owner's key and its refused attempt to finish it (at least %d)" % (gap, w["owner_wait_seconds"]))
     if w.get("lock") in times and w.get("completion") in times:
         gap = times[w["completion"]] - times[w["lock"]]
         check(gap >= w["owner_wait_seconds"], "        %d seconds passed between the guardians' lock and the completed recovery (at least %d)" % (gap, w["owner_wait_seconds"]))
@@ -171,9 +188,9 @@ def main():
     genesis = rpc("getGenesisHash", [])["result"]
     print("RPC %s, node %s, genesis %s" % (RPC, version, genesis))
     check(genesis == data["devnet_genesis"], "this is Solana devnet")
-    for name in ("compressed", "real-time"):
+    for name in data["runs"]:
         if ONLY and ONLY != name: continue
-        if name in data["runs"]: run(name, data["runs"][name])
+        run(name, data["runs"][name])
     print()
     if fails:
         print("RESULT: %d check(s) failed" % len(fails)); sys.exit(1)
