@@ -1,5 +1,7 @@
 # Fail-small: a forged key takes $208 of $10,000, and the owner keeps the Account
 
+> The [December 6 record](../../2026-12-06/fail-small/README.md) runs this story over three hours of real time on the next build of the programs.
+
 No single key, even a forged one, can take more than a capped amount. The rest waits where the owner's guardians can stop it. And the owner moves to a new key without moving a single coin.
 
 This ran on Solana's devnet with a test dollar and a test share. Every step below is a transaction on that network, the refusals included, and the checker in this folder reads each one back from a public RPC.

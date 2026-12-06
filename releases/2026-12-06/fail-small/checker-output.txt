@@ -1,0 +1,403 @@
+RPC https://api.devnet.solana.com, node 4.5.0-rc.1, genesis EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG
+ok    this is Solana devnet
+
+=== evening run: Account FgXEPussyXAVTtiucxoKFJFmNJW1xK8SQ9bB8VcDJTVE ===
+    a day is a real day (86,400 seconds); the owner's wait is two hours (7,200 seconds)
+
+  the files
+ok    record.raw.json has the sha256 the record states
+ok    the record differs from the raw record only in its titles and in fields it adds
+      errors.json lists 6 errors; the programs' full interface files are not in this release
+
+  setup
+ok    setup  1 A new test token, Test USD; 10,000 Test USD of it in the owner's own wallet: finalized, version 1, slot 530039546, block time 2026-12-06T08:14:04Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup  2 The owner's passkey is registered (no control yet): finalized, version 1, slot 530039554, block time 2026-12-06T08:14:06Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  3 The owner opens the Account with a passkey: finalized, version 1, slot 530039563, block time 2026-12-06T08:14:08Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  4 The new key the guardians will recover to is registered (it controls nothing): finalized, version 1, slot 530039569, block time 2026-12-06T08:14:10Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  5 The Account's wallet is created: finalized, version 1, slot 530039576, block time 2026-12-06T08:14:11Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  6 The Account's books and its token account for Test USD are opened: finalized, version 1, slot 530039584, block time 2026-12-06T08:14:13Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  7 The owner binds the wallet to the Account: finalized, version 1, slot 530039593, block time 2026-12-06T08:14:16Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  8 The owner lets the Account hold Test USD: finalized, version 1, slot 530039603, block time 2026-12-06T08:14:18Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  9 The owner deposits 10,000 Test USD: finalized, version 1, slot 530039612, block time 2026-12-06T08:14:20Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 10 The owner turns on protection: any asset without an allowance of its own can leave only with two guardians' approval: finalized, version 1, slot 530039621, block time 2026-12-06T08:14:22Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 11 The owner sets an instant allowance of 200 Test USD a day, refilling gradually: finalized, version 1, slot 530039631, block time 2026-12-06T08:14:25Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 12 The owner names three guardians: any one of them can pause the Account; two together lock it beyond the owner's key and start a recovery; two must approve anything over the allowance: finalized, version 1, slot 530039640, block time 2026-12-06T08:14:27Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 13 The owner sets a wait of two hours on key changes and other risky changes, and two guardians' approval for anything over the allowance: finalized, version 1, slot 530039649, block time 2026-12-06T08:14:29Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+
+  the story
+ok    step  1 The stolen key withdraws 200 Test USD: finalized, version 1, slot 530039660, block time 2026-12-06T08:14:32Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 10,000.000000 Test USD before, continuing from the last step
+ok            the taker held 0.000000 Test USD before
+ok            moved 200.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 200.000000 Test USD, is in the transaction
+ok    step  2 The stolen key's 9,800 Test USD withdrawal is refused: finalized, version 1, slot 530039672, block time 2026-12-06T08:14:35Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  3 The stolen key asks for the 9,800 Test USD anyway: the request waits, and only the guardians could approve it: finalized, version 1, slot 530039681, block time 2026-12-06T08:14:37Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  4 The stolen key asks to replace the owner's key; it must wait two hours: finalized, version 1, slot 530039691, block time 2026-12-06T08:14:39Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  5 The stolen key asks to raise the allowance to 10,000 Test USD; it must wait two hours: finalized, version 1, slot 530039700, block time 2026-12-06T08:14:42Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  6 The stolen key tries to take 8.333334 Test USD, one unit more than an hour's refill, and is refused: finalized, version 1, slot 530054571, block time 2026-12-06T09:14:15Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 8.333334 Test USD, is in the transaction
+ok    step  7 An hour later the allowance has refilled 8.33 Test USD; the stolen key takes 8 Test USD: finalized, version 1, slot 530054656, block time 2026-12-06T09:14:35Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            moved 8.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 8.000000 Test USD, is in the transaction
+ok    step  8 Two guardians lock the Account and start a recovery to a new key: finalized, version 1, slot 530054668, block time 2026-12-06T09:14:38Z
+ok            fee payer and 3 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            signed by the fee payer and 2 guardians
+ok    step  9 The stolen key cannot lift the guardians' lock: finalized, version 1, slot 530054682, block time 2026-12-06T09:14:42Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorQuorumLock, error 6822, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorQuorumLock the number 6822
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 10 The stolen key cannot cancel the recovery: finalized, version 1, slot 530054695, block time 2026-12-06T09:14:45Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: RecoveryBound, error 6821, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives RecoveryBound the number 6821
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 11 The stolen key cannot collect its waiting 9,800 Test USD: the lock stopped it: finalized, version 1, slot 530054708, block time 2026-12-06T09:14:48Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 12 The stolen key's next withdrawal, 1 Test USD, is refused: finalized, version 1, slot 530054724, block time 2026-12-06T09:14:52Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 1.000000 Test USD, is in the transaction
+ok    step 13 The stolen key cannot remove the two guardians who voted: finalized, version 1, slot 530054734, block time 2026-12-06T09:14:54Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorGuardians, error 6807, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorGuardians the number 6807
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 14 Two hours after asking, the stolen key tries to finish replacing the owner's key: refused, the guardians' lock stopped it: finalized, version 1, slot 530069653, block time 2026-12-06T10:14:41Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 15 Two hours after it started, anyone completes the recovery: finalized, version 1, slot 530084626, block time 2026-12-06T11:14:39Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 16 The new key works: it cancels the stolen key's dead 9,800 Test USD request: finalized, version 1, slot 530084636, block time 2026-12-06T11:14:41Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 17 The old passkey is refused: it no longer owns the Account: finalized, version 1, slot 530084648, block time 2026-12-06T11:14:44Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: PasskeyGeneration, error 6047, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives PasskeyGeneration the number 6047
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+
+  totals
+ok            17 story transactions: 8 landed, 9 refused
+ok            nothing is lost: 9,792.000000 Test USD + 208.000000 Test USD = 10,000.000000 Test USD
+ok            the Account ends with 9,792.000000 Test USD and the taker with 208.000000 Test USD
+
+  the waits, from block times
+ok            3,603 seconds between the first take and the take after the refill (at least 3,600)
+ok            at step 6, 3,583 seconds in, the allowance had refilled 8.293981 Test USD: less than the 8.333334 Test USD asked for
+ok            7,202 seconds between the request to replace the owner's key and the refused attempt to finish it (at least 7,200)
+ok            7,201 seconds between the guardians' lock and the completed recovery (at least 7,200)
+
+  the end, read from the chain now
+ok            the Account is still at FgXEPussyXAVTtiucxoKFJFmNJW1xK8SQ9bB8VcDJTVE, held by PrincipalRegistry
+ok            its record names the new owner key dRwPRzs1j1GMdD4ELx1xKjVmpk3nKJbbQftv79kYeCD and no longer the old one 2j4dqgNmfR5AmwewokTivYnWTdhoAEEBW9gd76fRizyK
+ok            the Account's wallet holds 9,792.000000 Test USD
+
+  the programs
+ok    PrincipalRegistry DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK: 1,641,512 bytes on chain, sha256 26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9, as the record states
+ok            last deployed in slot 530037252, before the run's first transaction (slot 530039546), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    ClaimsCore YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG: 2,442,920 bytes on chain, sha256 9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069, as the record states
+ok            last deployed in slot 530037603, before the run's first transaction (slot 530039546), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    PoolIssuer 7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1: 197,416 bytes on chain, sha256 b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d, as the record states
+ok            last deployed in slot 530037356, before the run's first transaction (slot 530039546), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    DeliveryRules 5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb: 265,344 bytes on chain, sha256 13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca, as the record states
+ok            last deployed in slot 530037439, before the run's first transaction (slot 530039546), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+
+RESULT: every file, program, transaction, balance and wait as the record states
+exit 0
+
+RPC https://api.devnet.solana.com, node 4.5.0-rc.1, genesis EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG
+ok    this is Solana devnet
+
+=== quick run: Account AkyEaSN6fPmJxanoarZQZc8a74VKumTgrrGqnTocFDuj ===
+    a day is played in 24 minutes (1,440 seconds); the owner's wait is two minutes (120 seconds)
+
+  the files
+ok    record.raw.json has the sha256 the record states
+ok    the record differs from the raw record only in its titles and in fields it adds
+      errors.json lists 6 errors; the programs' full interface files are not in this release
+
+  setup
+ok    setup  1 A new test token, Test USD; 10,000 Test USD of it in the owner's own wallet: finalized, version 1, slot 530038427, block time 2026-12-06T08:09:33Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup  2 The owner's passkey is registered (no control yet): finalized, version 1, slot 530038434, block time 2026-12-06T08:09:35Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  3 The owner opens the Account with a passkey: finalized, version 1, slot 530038443, block time 2026-12-06T08:09:37Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  4 The new key the guardians will recover to is registered (it controls nothing): finalized, version 1, slot 530038451, block time 2026-12-06T08:09:39Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  5 The Account's wallet is created: finalized, version 1, slot 530038459, block time 2026-12-06T08:09:41Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  6 The Account's books and its token account for Test USD are opened: finalized, version 1, slot 530038467, block time 2026-12-06T08:09:43Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  7 The owner binds the wallet to the Account: finalized, version 1, slot 530038476, block time 2026-12-06T08:09:45Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  8 The owner lets the Account hold Test USD: finalized, version 1, slot 530038485, block time 2026-12-06T08:09:47Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  9 The owner deposits 10,000 Test USD: finalized, version 1, slot 530038494, block time 2026-12-06T08:09:50Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 10 The owner turns on protection: any asset without an allowance of its own can leave only with two guardians' approval: finalized, version 1, slot 530038505, block time 2026-12-06T08:09:52Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 11 The owner sets an instant allowance of 200 Test USD a day (the day played in 24 minutes), refilling gradually: finalized, version 1, slot 530038515, block time 2026-12-06T08:09:54Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 12 The owner names three guardians: any one of them can pause the Account; two together lock it beyond the owner's key and start a recovery; two must approve anything over the allowance: finalized, version 1, slot 530038524, block time 2026-12-06T08:09:57Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 13 The owner sets a wait of two minutes on key changes and other risky changes, and two guardians' approval for anything over the allowance: finalized, version 1, slot 530038534, block time 2026-12-06T08:09:59Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+
+  the story
+ok    step  1 The stolen key withdraws 200 Test USD: finalized, version 1, slot 530038547, block time 2026-12-06T08:10:02Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 10,000.000000 Test USD before, continuing from the last step
+ok            the taker held 0.000000 Test USD before
+ok            moved 200.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 200.000000 Test USD, is in the transaction
+ok    step  2 The stolen key's 9,800 Test USD withdrawal is refused: finalized, version 1, slot 530038559, block time 2026-12-06T08:10:05Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  3 The stolen key asks for the 9,800 Test USD anyway: the request waits, and only the guardians could approve it: finalized, version 1, slot 530038568, block time 2026-12-06T08:10:07Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  4 The stolen key asks to replace the owner's key; it must wait two minutes: finalized, version 1, slot 530038577, block time 2026-12-06T08:10:09Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  5 The stolen key asks to raise the allowance to 10,000 Test USD; it must wait two minutes: finalized, version 1, slot 530038586, block time 2026-12-06T08:10:12Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  6 The stolen key tries to take 8.333334 Test USD, one unit more than a minute's refill, and is refused: finalized, version 1, slot 530038724, block time 2026-12-06T08:10:45Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 8.333334 Test USD, is in the transaction
+ok    step  7 A minute later the allowance has refilled 8.33 Test USD; the stolen key takes 8 Test USD: finalized, version 1, slot 530038805, block time 2026-12-06T08:11:04Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            moved 8.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 8.000000 Test USD, is in the transaction
+ok    step  8 Two guardians lock the Account and start a recovery to a new key: finalized, version 1, slot 530038815, block time 2026-12-06T08:11:06Z
+ok            fee payer and 3 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            signed by the fee payer and 2 guardians
+ok    step  9 The stolen key cannot lift the guardians' lock: finalized, version 1, slot 530038826, block time 2026-12-06T08:11:09Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorQuorumLock, error 6822, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorQuorumLock the number 6822
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 10 The stolen key cannot cancel the recovery: finalized, version 1, slot 530038836, block time 2026-12-06T08:11:12Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: RecoveryBound, error 6821, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives RecoveryBound the number 6821
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 11 The stolen key cannot collect its waiting 9,800 Test USD: the lock stopped it: finalized, version 1, slot 530038848, block time 2026-12-06T08:11:14Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 12 The stolen key's next withdrawal, 1 Test USD, is refused: finalized, version 1, slot 530038860, block time 2026-12-06T08:11:17Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 1.000000 Test USD, is in the transaction
+ok    step 13 The stolen key cannot remove the two guardians who voted: finalized, version 1, slot 530038871, block time 2026-12-06T08:11:20Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorGuardians, error 6807, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorGuardians the number 6807
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 14 Two minutes after asking, the stolen key tries to finish replacing the owner's key: refused, the guardians' lock stopped it: finalized, version 1, slot 530039081, block time 2026-12-06T08:12:11Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 15 Two minutes after it started, anyone completes the recovery: finalized, version 1, slot 530039309, block time 2026-12-06T08:13:07Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 16 The new key works: it cancels the stolen key's dead 9,800 Test USD request: finalized, version 1, slot 530039318, block time 2026-12-06T08:13:09Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 17 The old passkey is refused: it no longer owns the Account: finalized, version 1, slot 530039331, block time 2026-12-06T08:13:12Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: PasskeyGeneration, error 6047, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives PasskeyGeneration the number 6047
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+
+  totals
+ok            17 story transactions: 8 landed, 9 refused
+ok            nothing is lost: 9,792.000000 Test USD + 208.000000 Test USD = 10,000.000000 Test USD
+ok            the Account ends with 9,792.000000 Test USD and the taker with 208.000000 Test USD
+
+  the waits, from block times
+ok            62 seconds between the first take and the take after the refill (at least 60)
+ok            at step 6, 43 seconds in, the allowance had refilled 5.972222 Test USD: less than the 8.333334 Test USD asked for
+ok            122 seconds between the request to replace the owner's key and the refused attempt to finish it (at least 120)
+ok            121 seconds between the guardians' lock and the completed recovery (at least 120)
+
+  the end, read from the chain now
+ok            the Account is still at AkyEaSN6fPmJxanoarZQZc8a74VKumTgrrGqnTocFDuj, held by PrincipalRegistry
+ok            its record names the new owner key 4Qz2TAb7GbFYRnEr6dAhfsva1NaBmre4JakVaPNTRNpT and no longer the old one 5fZTGGkMBbBp5GWG9w1d89hV13mwkjhoqJcJZVEkZkrn
+ok            the Account's wallet holds 9,792.000000 Test USD
+
+  the programs
+ok    PrincipalRegistry DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK: 1,641,512 bytes on chain, sha256 26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9, as the record states
+ok            last deployed in slot 530037252, before the run's first transaction (slot 530038427), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    ClaimsCore YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG: 2,442,920 bytes on chain, sha256 9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069, as the record states
+ok            last deployed in slot 530037603, before the run's first transaction (slot 530038427), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    PoolIssuer 7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1: 197,416 bytes on chain, sha256 b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d, as the record states
+ok            last deployed in slot 530037356, before the run's first transaction (slot 530038427), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    DeliveryRules 5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb: 265,344 bytes on chain, sha256 13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca, as the record states
+ok            last deployed in slot 530037439, before the run's first transaction (slot 530038427), and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+
+RESULT: every file, program, transaction, balance and wait as the record states
+exit 0
