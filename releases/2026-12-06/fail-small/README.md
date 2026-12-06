@@ -72,6 +72,8 @@ The run used four programs on devnet, built from Dexter Account commit `8f4a6130
 
 A reviewer rebuilt the four programs from that commit and read every transaction of the run from the public devnet endpoint. All 30 transactions were finalized, every outcome on chain equals the record's, and the four programs on chain equal the reviewer's build byte for byte. The checker in this folder makes the same reads.
 
+The transactions call a fifth program. The Account's wallet is a Swig smart wallet, and each transaction that moves or tries to move its tokens calls the Swig program, [`swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB`](https://solscan.io/account/swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB?cluster=devnet). Swig is a separate program that Dexter did not write and does not control: its upgrade authority on devnet is `yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb`. On devnet it is 443,904 bytes, sha256 `688783a3968509e5079a4822ac4cc1440fdfa9c6a88ee5f680d8175657680ab2`, last deployed in slot 525489712, before this run. The same build runs on Solana mainnet: the program at that address there is byte for byte the same apart from trailing zero bytes, and with those removed both are 440,209 bytes with sha256 `b84131464fadbc0beb021eac9ad3b9237394045eb6ef6f680ea80098da0906de`. Both were read from the public endpoints on December 6, 2026.
+
 ## What the error numbers mean
 
 A refused transaction carries a number. [errors.json](errors.json) gives the name of each number the two runs meet. All six are PrincipalRegistry's:
