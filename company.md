@@ -14,10 +14,11 @@ Identity signals help establish who acted or paid. Chargebacks give a cardholder
 
 ## What Dexter has demonstrated
 
-Records through December 5, 2026. Other public sources checked November 24, 2026.
+Records through December 6, 2026. Other public sources checked November 24, 2026.
 
 | Result | Where and when |
 | --- | --- |
+| Over three hours on Solana devnet, a stolen copy of an owner's passkey took 208 of an Account's 10,000 Test USD: the instant allowance and an hour's refill. Its larger withdrawal was refused, two guardians locked the Account, six further attempts by the stolen key were refused, and the recovery to a new key completed two hours after the lock. The Account kept its address and 9,792 Test USD. | Solana devnet, December 6, 2026. [Record](releases/2026-12-06/fail-small/README.md) |
 | A borrower holding 1,230,000 and owing 903,287 on a line secured by its own wallet stopped paying; the lender declared the default after the grace period and collected all 903,287 with only its own key, and the borrower kept the rest. | Local execution of the compiled Account programs, December 5, 2026. [Record](releases/2026-12-05/lender-remedy/README.md) |
 | Across a three-level supply chain of six orders, each backed in full by its buyer's earning tokens, the reserve gained $970.65 while the orders waited and every seller was paid exactly its order in dollars. | Local execution of the compiled Account programs, December 5, 2026. [Record](releases/2026-12-05/earning-supply-chain/README.md) |
 | A forged copy of an owner's passkey took $208 of an Account's $10,000: the instant allowance and its refill. Its larger withdrawal was refused, two guardians locked the Account and recovered it to a new key, and the Account kept its address and $9,792. | Solana devnet, December 5, 2026. [Record](releases/2026-12-05/fail-small/README.md) |
