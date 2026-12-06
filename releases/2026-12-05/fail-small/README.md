@@ -43,13 +43,21 @@ Measured from the transactions' own block times, 62 seconds passed between the f
 
 ## The real-time run
 
-The same story with a $200-a-day allowance refilling over a real hour and a real two-day wait. Account `F3eBvn7feRyuWuaKhABztVsxBTuTTHBQj6yutCQy1fNp`. As this page is cut, its first 5 steps are on chain.
+The same story with a $200-a-day allowance refilling over a real hour and a real two-day wait. Account `F3eBvn7feRyuWuaKhABztVsxBTuTTHBQj6yutCQy1fNp`. As this page is cut, its first 13 steps are on chain. The guardians' lock has landed, and the recovery can be completed from Monday, December 7, 7:13 PM ET.
 
 1. The forged key takes $200, the whole instant allowance. Landed. Dec 5, 6:13:15 PM ET. [transaction](https://explorer.solana.com/tx/66RJWn6aePqrsraGPZqbc2Sx9MoM6CAAjHHNLPcca3JCVrMbUt7U8WqPmvPAmzU1Lv11k8shqA6znLP78L6Ew3YS?cluster=devnet)
 2. Its $9,800 withdrawal is refused. Refused: `ProtectorOverLimit` 6806. Dec 5, 6:13:18 PM ET. [transaction](https://explorer.solana.com/tx/kCRMM5qMYMEcwBD1SrGLDSwUBXv7e7CEVsDJY6mg7vH3mdEvc9G7zb4bJgsVX3CZVmczca8Bi1sngH1HK18Rum9?cluster=devnet)
 3. It files the $9,800 as a request: the request waits, and only the guardians can approve it. Landed. Dec 5, 6:13:20 PM ET. [transaction](https://explorer.solana.com/tx/4t1CJLhrou8KQiQkYbHVPXRfNZjqEHW9w1rgCtcotx1gKicvXkKpUXKXppRHKTejxFWxC8LwQQpLyynk8shm177E?cluster=devnet)
 4. It asks to replace the owner's key: that must wait two days. Landed. Dec 5, 6:13:23 PM ET. [transaction](https://explorer.solana.com/tx/2w4MnzdPw2vB37LvTcLHRp3czv86FoeE3wWCNC5F6DiwLU9vjbwrepexHKEth62mBhEUE6DUcyqc7xaJTUqJdkCB?cluster=devnet)
 5. It asks to raise the allowance to $10,000: that must wait two days. Landed. Dec 5, 6:13:25 PM ET. [transaction](https://explorer.solana.com/tx/3A4rnuERLbQL9vwgcxyVixUFd4MLyTA1B1H8vwKeUgsLzLCNTebBig9vnW8gp7ps1GpFMpygDA1o9DST2ihD9R4v?cluster=devnet)
+6. Before the allowance has refilled for an hour it asks for $8.333334, one unit more than that refill, and is refused. Refused: `ProtectorOverLimit` 6806. Dec 5, 7:12:58 PM ET. [transaction](https://explorer.solana.com/tx/5ZhvqFs3vbiFnTH5ejbFofELL9DpCKakHdyJd7zKKPN1E2gYoRXw1vevLWx3T4wsnjduec34sLnEpNLD4h9gGBQg?cluster=devnet)
+7. An hour after the first take the allowance has refilled $8.33 and it takes $8. Landed. Dec 5, 7:13:17 PM ET. [transaction](https://explorer.solana.com/tx/PNNZ9LUjqxo1k2SuiqSqJ34ngTreiRihp28sGhLbPYY7oACyHQWquyFod8ECs4D98DPbibAH98MTLvCS5f95WM8?cluster=devnet)
+8. Two guardians lock the Account and start a recovery to a new key, in one transaction. Landed. Dec 5, 7:13:20 PM ET. [transaction](https://explorer.solana.com/tx/2eMz79WwLCePRQ9yJZDrXcWyMUPHGAk7DKPzhzuf29L8A74epskVH4Sp3Xyyr16LgYzLBy3KFcLsSLxLywsr9MAS?cluster=devnet)
+9. The forged key cannot lift the lock. Refused: `ProtectorQuorumLock` 6822. Dec 5, 7:13:23 PM ET. [transaction](https://explorer.solana.com/tx/3DVF9BXtSJ7Zzc4UBsEEPdE9jr8mqfnfSskhkdponArTcbQWXpeBsETH7FXkuuTaXuo5x716dPNfJyBCNb98sx1C?cluster=devnet)
+10. The forged key cannot cancel the recovery. Refused: `RecoveryBound` 6821. Dec 5, 7:13:26 PM ET. [transaction](https://explorer.solana.com/tx/2Jhg8MQFa3TV93hbxoZxUGvnNy2DjCays5gn63KNS7QXkyb3rQnuArjSxxe3DtxZwVzmQfq4nn6fdAxfYJcVXR87?cluster=devnet)
+11. The forged key cannot collect its waiting $9,800. Refused: `ProtectorLocked` 6801. Dec 5, 7:13:29 PM ET. [transaction](https://explorer.solana.com/tx/4bJgMgrAThM6YUf8U7pjvwc2vamu2kjgWZRnUd5hDk9vDwsCAGA8E2ziNoRSY6FNjnNAR9RUdyUXvKVVu1GQAaYX?cluster=devnet)
+12. The forged key's next withdrawal, $1, is refused. Refused: `ProtectorLocked` 6801. Dec 5, 7:13:33 PM ET. [transaction](https://explorer.solana.com/tx/3rCkz7gH8n9Y2wtKJKtp153zJwR7vwc6xajyVENGvqS14MSL3vNY6hiidkNcTbLNdW56mdqdz1okZfJBLmgSw1rC?cluster=devnet)
+13. The forged key cannot remove the two guardians who voted. Refused: `RecoveryBound` 6821. Dec 5, 7:13:36 PM ET. [transaction](https://explorer.solana.com/tx/AfVpeNSQUoXVzvy5yyeWVo4t1MtNWhRHZBAot18Wv9hGzDLGbgJaEXVRBGJBwUuKdCQJEs3cxpUygbsNt6qDQxU?cluster=devnet)
 
 ## The refusals
 

@@ -235,7 +235,7 @@
     "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
     "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
    },
-   "status_when_cut": "attack",
+   "status_when_cut": "waiting for the recovery",
    "setup": [
     {
      "n": 1,
@@ -340,6 +340,77 @@
      "what": "it asks to raise the allowance to $10,000: that must wait two days",
      "signature": "3A4rnuERLbQL9vwgcxyVixUFd4MLyTA1B1H8vwKeUgsLzLCNTebBig9vnW8gp7ps1GpFMpygDA1o9DST2ihD9R4v",
      "outcome": "landed"
+    },
+    {
+     "n": 6,
+     "what": "before the allowance has refilled for an hour it asks for $8.333334, one unit more than that refill, and is refused",
+     "signature": "5ZhvqFs3vbiFnTH5ejbFofELL9DpCKakHdyJd7zKKPN1E2gYoRXw1vevLWx3T4wsnjduec34sLnEpNLD4h9gGBQg",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 8333334
+    },
+    {
+     "n": 7,
+     "what": "an hour after the first take the allowance has refilled $8.33 and it takes $8",
+     "signature": "PNNZ9LUjqxo1k2SuiqSqJ34ngTreiRihp28sGhLbPYY7oACyHQWquyFod8ECs4D98DPbibAH98MTLvCS5f95WM8",
+     "outcome": "landed",
+     "moves": 8000000,
+     "asks": 8000000
+    },
+    {
+     "n": 8,
+     "what": "two guardians lock the Account and start a recovery to a new key, in one transaction",
+     "signature": "2eMz79WwLCePRQ9yJZDrXcWyMUPHGAk7DKPzhzuf29L8A74epskVH4Sp3Xyyr16LgYzLBy3KFcLsSLxLywsr9MAS",
+     "outcome": "landed",
+     "signatures": 3
+    },
+    {
+     "n": 9,
+     "what": "the forged key cannot lift the lock",
+     "signature": "3DVF9BXtSJ7Zzc4UBsEEPdE9jr8mqfnfSskhkdponArTcbQWXpeBsETH7FXkuuTaXuo5x716dPNfJyBCNb98sx1C",
+     "outcome": "refused",
+     "error": "ProtectorQuorumLock",
+     "error_number": 6822,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 10,
+     "what": "the forged key cannot cancel the recovery",
+     "signature": "2Jhg8MQFa3TV93hbxoZxUGvnNy2DjCays5gn63KNS7QXkyb3rQnuArjSxxe3DtxZwVzmQfq4nn6fdAxfYJcVXR87",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 11,
+     "what": "the forged key cannot collect its waiting $9,800",
+     "signature": "4bJgMgrAThM6YUf8U7pjvwc2vamu2kjgWZRnUd5hDk9vDwsCAGA8E2ziNoRSY6FNjnNAR9RUdyUXvKVVu1GQAaYX",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 12,
+     "what": "the forged key's next withdrawal, $1, is refused",
+     "signature": "3rCkz7gH8n9Y2wtKJKtp153zJwR7vwc6xajyVENGvqS14MSL3vNY6hiidkNcTbLNdW56mdqdz1okZfJBLmgSw1rC",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry",
+     "asks": 1000000
+    },
+    {
+     "n": 13,
+     "what": "the forged key cannot remove the two guardians who voted",
+     "signature": "AfVpeNSQUoXVzvy5yyeWVo4t1MtNWhRHZBAot18Wv9hGzDLGbgJaEXVRBGJBwUuKdCQJEs3cxpUygbsNt6qDQxU",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
     }
    ],
    "waits": {
@@ -351,7 +422,7 @@
     "owner_wait_seconds": 172800
    },
    "wallet_token_account": "H5Uw3nUjfvfqzADVHqp2G5e7CGYX8QNpEib6wSztpD8M",
-   "recovery_completes_at": null
+   "recovery_completes_at": "2026-12-08T00:13:20Z"
   }
  }
 }
