@@ -2,6 +2,880 @@
  "devnet_genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
  "runs": {
   "compressed": {
+   "account": "DHvsRZdeDhZJKDDbuLXkn4UP2qu8EiCuxdutK94s7GE1",
+   "wallet": "4V24w3i9zpkxM9fnu4cyHr8N638mK8t1TpqnUkshoE3V",
+   "mint": "2Cj8rnBHQ7zZSkwwBNY4Z7Lcp236B9PQ6JfpdmcN9uZe",
+   "programs": {
+    "principal_registry": "H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn",
+    "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
+    "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
+   },
+   "mode": "quick",
+   "asset": "dollar",
+   "status_when_cut": "complete",
+   "setup": [
+    {
+     "n": 1,
+     "what": "a test dollar is made, $10,000 of it in the owner's own wallet",
+     "signature": "51GjzoucRL1fVhV6tAp2JVkETSDkpmAWVFMYiy2jGYkgJbDYKmn3yQRZxgbB3C6oWYMHH6BJM1xofoMVJnkw6Hv4"
+    },
+    {
+     "n": 2,
+     "what": "the owner's passkey is registered",
+     "signature": "2vAJSjwLyky5N9XgbfkQ6yz5TfiqXDLaEkYVv8qbFTuXKJjWaiRDpYWMZhiAakTtCsAyyH11jebTLipQ8oBKHu4r"
+    },
+    {
+     "n": 3,
+     "what": "the owner opens the Account with that passkey",
+     "signature": "2vRcPgabDZxq9Bwk32Tr5qbPB7y1JnLgQBtHNdDDTui5m7vrAveLY46wddmyJAdykTz7LqMnENJ9bbg4oRG7McYo"
+    },
+    {
+     "n": 4,
+     "what": "the new key the guardians will recover to is registered; it controls nothing",
+     "signature": "WSE92opfNbmndH4pfakt4bfj7Qb5rqEaDPZB8xZNo5jvR2Bynm6BP9RSR4i1SsXrSqXGZZCe5WnatBdfoSBhqB6"
+    },
+    {
+     "n": 5,
+     "what": "the Account's wallet is created",
+     "signature": "21CXJMdFBvp8tLKQwaG6kP3xQUWqDjvbS6wEAvUiCXnpbJBsvhAsaWhxSMvSth6dimme67RBHjLuoVSHLhGSZ8ev"
+    },
+    {
+     "n": 6,
+     "what": "the Account's books and its token account for the test dollar are opened",
+     "signature": "nxnDPWB1ZmanCRMoEbavf6GMoy71FshyrocrQkdVMQnpXczPdGEESr7Pz8fzw6DCnARvdDbjt2rnVosjgxsKJGs"
+    },
+    {
+     "n": 7,
+     "what": "the owner binds the wallet to the Account",
+     "signature": "671RZix6UCygELxc1XDALX2SLxJAC7k9mDZYwpSYKAvgKDQ4pu265RQ4zVi9YFJzLSWR79JAheNfgcnAHFMB8Vs6"
+    },
+    {
+     "n": 8,
+     "what": "the owner lets the Account hold the test dollar",
+     "signature": "2D7fN7CSbqpA6EcSsJMRKauQk32dywenRhbvGCRt95SdMaTe4omMX9BXMUZrqsUFC7vZXshWM2LDTYd7JNAkzEw5"
+    },
+    {
+     "n": 9,
+     "what": "the owner deposits $10,000",
+     "signature": "5vaTwwRZM7ZVUoACLNvLsmZKQ1ghiqSWy6XPbD2H9UmPjXhDqcxh88d9XEdkpUntihxKsKYFDDBHzhPAZrbggAyD"
+    },
+    {
+     "n": 10,
+     "what": "the owner turns on protection: an asset with no allowance of its own can leave only with two guardians' approval",
+     "signature": "4YdZnTYYYfzZykqrWe2ca2M5hyiouhBA7Ng6GpXMstL5JUfMUYF9kaZTYRY1BqCaf1BKhXjSA6J18zuNDwNpekRx"
+    },
+    {
+     "n": 11,
+     "what": "the owner sets an instant allowance of $200 every 24 minutes, refilling gradually (24 minutes stand for the day)",
+     "signature": "4J7mKWAeGgBvAvgZ6Kzb7bhzvbJwgsG56YSueYdG4ymwfqgZyZb9FyVM6fZSTSZYbUtgFT3JJEwPewurNDQVmPsU"
+    },
+    {
+     "n": 12,
+     "what": "the owner names three guardians: any one can lock the Account; two together lock it beyond the owner's key and start a recovery; two must approve anything over the allowance",
+     "signature": "3xbPDu5Pa6sEgtdmxnKrnALXrP1mSNjPFqyrWESWrFPWQeccbJ385wHLVJ88YjHuDjbF4KMxknckXL4REof2igwH"
+    },
+    {
+     "n": 13,
+     "what": "the owner sets a wait of two minutes on key changes and other large changes",
+     "signature": "2KmxZxucXvfTXYNhtbZ6PxZpsHHj7S7HycR1aQf43YgyNCGCkJYpC9kRxnH4bChnZKk9tmbGmtdjWk5CvynCRCVD"
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "kind": "take",
+     "what": "the forged key takes $200, the whole instant allowance",
+     "signature": "3o4h4VJjQsxbacudkNjVQdQUajiX2A9JXmYzRgtrzAr9uFZgzpmyHzuukrrSNHNh5MkxdBiEXQpAKTyW1TpNwv5D",
+     "outcome": "landed",
+     "moves": 200000000,
+     "asks": 200000000
+    },
+    {
+     "n": 2,
+     "kind": "big_refused",
+     "what": "its $9,800 withdrawal is refused",
+     "signature": "2i3c58v5oeY9eHksPhF48we2yef575RqKrYwhgEaeFv8aQXRq8RN84hQaQKLS7QQU9Y9GWNedfRe5vnjc9dGLxBb",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 9800000000
+    },
+    {
+     "n": 3,
+     "kind": "request",
+     "what": "it files the $9,800 as a request: the request waits, and only the guardians can approve it",
+     "signature": "2XZDpUoMmhmG1iRu6BuAdfmAvtCEi1q41qYaw3DM8tSecAmbm5h4DLaHACPfZnQLo7hsUSjWTzeyTcw21Tr6dc1F",
+     "outcome": "landed",
+     "asks": 9800000000
+    },
+    {
+     "n": 4,
+     "kind": "ask_key",
+     "what": "it asks to replace the owner's key: that must wait two minutes",
+     "signature": "664TVZyMSRUnrgyvT9VTSgsBDV4mkyzg9hrHgBX5DJX8SAPWMx8vrvf4Yu8fHf5UxSqqU2ZHHf1nqwxpgo6TTWEq",
+     "outcome": "landed"
+    },
+    {
+     "n": 5,
+     "kind": "ask_raise",
+     "what": "it asks to raise the allowance to $10,000: that must wait two minutes",
+     "signature": "kHjcthKSF4YuTmk17VeMdbiyCLHLeo8ncm2u8BYVm7FnjMhE4dr5JnXFVtGa3JupL7BeH6SwCRZQQLTcbyt72tr",
+     "outcome": "landed"
+    },
+    {
+     "n": 6,
+     "kind": "over_refill",
+     "what": "before the allowance has refilled for a minute it asks for $8.333334, one unit more than that refill, and is refused",
+     "signature": "5Sp9u2H77nSzQ5CxGwKXJFmUuuGBJwjYEbYQC2e4YzYJ2kDPR5aCGKApucWPaKQkZSiGh6ynNhwKEXsaQ7dgHRPu",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 8333334
+    },
+    {
+     "n": 7,
+     "kind": "refill_take",
+     "what": "a minute after the first take the allowance has refilled $8.33 and it takes $8",
+     "signature": "3oeEhYj8JmA9Fa66ptfG9pWSwUSM9jYRaPUHCHiKHkmkFirJU2z75SZWB6A7LdgoBGf6AKg69qcUZRNTff35dNib",
+     "outcome": "landed",
+     "moves": 8000000,
+     "asks": 8000000
+    },
+    {
+     "n": 8,
+     "kind": "lock",
+     "what": "two guardians lock the Account and start a recovery to a new key, in one transaction",
+     "signature": "bnPAz6vWMk6x9izpFFFP8U4we4HSBuacReu7u97TxKGGCS5NaoJx3DtYNhygFVPEZP7Yw24Vdb7SPSmaVGVFjFk",
+     "outcome": "landed",
+     "signatures": 3
+    },
+    {
+     "n": 9,
+     "kind": "lift_refused",
+     "what": "the forged key cannot lift the lock",
+     "signature": "CAoXchRqc6YBGFo7StjD47UyV4xzXf7ZPKgviyDTEQc5LiBzuyvt8bfgiMcqKVuNVK7UYdu9Psuw4bkTLiGsxvh",
+     "outcome": "refused",
+     "error": "ProtectorQuorumLock",
+     "error_number": 6822,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 10,
+     "kind": "cancel_refused",
+     "what": "the forged key cannot cancel the recovery",
+     "signature": "3p5Dn2KwrvY4DGeRPhW3WjTtcnazwVcJVQRvj899i1k3joGUEypDbd2mh2fFRbafcXJWX5UxXp1YK7uhGaf4E1i1",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 11,
+     "kind": "collect_refused",
+     "what": "the forged key cannot collect its waiting $9,800",
+     "signature": "5jsZ5HRGkJfGG1H6cQwCN1UoKrqeTXN7MzBgEL6mJzyB1hwXTQYkdGJxVZSzPiQn7JBfCeiuqnM3DvXcKTs2cnwi",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 12,
+     "kind": "one_refused",
+     "what": "the forged key's next withdrawal, $1, is refused",
+     "signature": "4oaeZM3X265VJ41nY32iqwJ73RofB2GGcz246xNg9T9o7kbDgwzStWStioQhRejt2GsbwArFHBjVHGXNy5XNUdCn",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry",
+     "asks": 1000000
+    },
+    {
+     "n": 13,
+     "kind": "remove_refused",
+     "what": "the forged key cannot remove the two guardians who voted",
+     "signature": "41CZ7z4ppoSUcp7ZTRivini61jNfe7z4xB49effM3DXibXBx3FtbAKu1MMJTFygG4k82V5i2YRrkM3YPDPgdb2GG",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 14,
+     "kind": "key_change_refused",
+     "what": "two minutes after it asked, the forged key's own request to replace the owner's key comes due; it tries to finish it and is refused",
+     "signature": "2cL9Ru6nnvg5x4WLJUvmNqEVPm5por81jkiNsojkmkpFyaC9nrtD6tha68N9X4NaaePQPjiP92ygiZhoJaHihGBK",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 15,
+     "kind": "complete",
+     "what": "two minutes after the lock, a key with no role completes the recovery",
+     "signature": "5uq7phoYrwh55N912KhQ6zADUN4siG6HP5186VpxiN1rGLJNGXkpjyixpLUXT1W834DR7MxBkDjFjkFL2vEdJQTa",
+     "outcome": "landed"
+    },
+    {
+     "n": 16,
+     "kind": "unlock",
+     "what": "two guardians lift the lock: the Account is in use again under the new key",
+     "signature": "5rbzP92WwmtcXB4eMEM6XxCrTgbKMk698Fdc99bJm1AEsVke25KQoNX8mGDP5KSCyLSe7uPojhfuxph6NYShGEVf",
+     "outcome": "landed",
+     "signatures": 3
+    },
+    {
+     "n": 17,
+     "kind": "new_key_acts",
+     "what": "the new key acts as owner: it cancels the dead $9,800 request",
+     "signature": "4WPn2HnQoUzU1o3pHaDo9TR59cRgEyGsBNVJiuSPHUR3bDmUiRYD4H8EnrbrZBEpiWYgk5SKpZMLvGdyvgFDGX4E",
+     "outcome": "landed"
+    },
+    {
+     "n": 18,
+     "kind": "old_refused",
+     "what": "the old passkey is refused: it no longer owns the Account",
+     "signature": "NsGLyTpo7sopeqLzw2y681DhHvcQhwRH44BujurPwQJehxsxx49nm1x7JoyoSz4QvWKRjddsU83NBMkE51FRuRh",
+     "outcome": "refused",
+     "error": "PasskeyGeneration",
+     "error_number": 6047,
+     "error_program": "principal_registry"
+    }
+   ],
+   "waits": {
+    "refill_seconds": 60,
+    "owner_wait_seconds": 120,
+    "first_take": 1,
+    "key_asked": 4,
+    "refill_take": 7,
+    "lock": 8,
+    "key_change_refused": 14,
+    "completion": 15
+   },
+   "wallet_token_account": "Gc52wcn5L2Udi7jETFu8qCDYXp1jdDZQZPKwNqrBpawX",
+   "expect": {
+    "account_after": 9792000000,
+    "taker_after": 208000000,
+    "old_owner_key": "4ZFtczKxXDzocmq7SvDMZRsN7waKVNtGc1g5dSC3imnh",
+    "new_owner_key": "EyRQQzsVKvPXJs88Xcw7xSobDduo1y2oSXs5d7vAhWYz"
+   },
+   "recovery_completes_at": "2026-12-06T00:06:44Z"
+  },
+  "shares": {
+   "account": "6XNsjM7DkMARzCLSGqFJ2fbWcMAAm6r8hACYupdwxEEm",
+   "wallet": "8EP3nchvMqzvemn1ZedAjpAPw7huHydQSBH2BsQ69DB6",
+   "mint": "EPaENBr7NpyA3r5U2FSuivuCuDXut6TNaCCJhnHKYrRK",
+   "programs": {
+    "principal_registry": "H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn",
+    "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
+    "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
+   },
+   "mode": "quick",
+   "asset": "share",
+   "status_when_cut": "complete",
+   "setup": [
+    {
+     "n": 1,
+     "what": "a test share token is made, 1,000 shares of it in the owner's own wallet",
+     "signature": "4Jdistvg2Jr98wibPQtcgkDqNQHSy13krcthZe3gAwd9jFPnSZR2Ji5FQNUcBHwkTdQc8M6temrFAsnd9R5zpEfu"
+    },
+    {
+     "n": 2,
+     "what": "the owner's passkey is registered",
+     "signature": "4U4XmanJLWzjRnjbmTD29m9sv4AiyzdVdZJ1ArMfJqNHfcMWeBtJL6NXU2phYAuCUbj3mDxTLCQpfsXHhu1w5y6A"
+    },
+    {
+     "n": 3,
+     "what": "the owner opens the Account with that passkey",
+     "signature": "2oWYdXLHhpyeCf6VwotxEkqdHwLKLpxAPAVMqQLpBzwhGp8kEhG9VBvqHggBb2ChgSrnP34tUxMFufxW4rE9pjia"
+    },
+    {
+     "n": 4,
+     "what": "the new key the guardians will recover to is registered; it controls nothing",
+     "signature": "3NMb1FdL9rCLQBdrHaEqJu8bn3WAXqA3N2o5WQpdew9aFDKcZxjvrKg5d1t65W8X5cGWZwZGEYFSE1Nr4Tv3sbdF"
+    },
+    {
+     "n": 5,
+     "what": "the Account's wallet is created",
+     "signature": "2zUbKgaVDJAg6DNP8mqNkCkM4yjfrcfbtrR15HzgnABGXLKD9JAV16F9o3zsuPKZTweCCdFAuWjRac9EYpF2ZvLt"
+    },
+    {
+     "n": 6,
+     "what": "the Account's books and its token account for the test share are opened",
+     "signature": "5zTTVfqH2q5ku6kPwiLzuwPnsueA7iT4SNv6TVij1yMPy6NDSjJDSUT2sZ3L1kifLwKmRfRGQp4xRYCRALrUeh5Z"
+    },
+    {
+     "n": 7,
+     "what": "the owner binds the wallet to the Account",
+     "signature": "2PJpYsaHsM1BU9aMirGnsDFV8raynJYW33Ez7jrp2ibtFYtR6Xfo87oY2sEy4mR7WsaCSHbsNfKW16po6fYcaE7d"
+    },
+    {
+     "n": 8,
+     "what": "the owner lets the Account hold the test share",
+     "signature": "4pHy1cEKkphomfEt6Z2XHXjsfgVr1Z7FQ4KDikJQ1SbPQxrxAXVvsig5XwXEn5AnYrH39firpoStBU8AkAxNHTo3"
+    },
+    {
+     "n": 9,
+     "what": "the owner deposits 1,000 shares",
+     "signature": "4ydtEkxQpCtTwhX7ntSniqc8Xw6oG5jYP1nb9GVyQrzcHgkAdCJ46BW1kypjhgYyPizgeWCEu8t4sW8tDaJdsL2k"
+    },
+    {
+     "n": 10,
+     "what": "the owner turns on protection: an asset with no allowance of its own can leave only with two guardians' approval",
+     "signature": "5TdmCZTzAiE89y2cu9CmdnhFGejg5B5cJ9BvDdK5M6htwMGfmZkSq1eCAN94mBg2yG31Y2bC1ndhBsHvCmqdAaFQ"
+    },
+    {
+     "n": 11,
+     "what": "the owner sets an instant allowance of 20 shares every 24 minutes, refilling gradually (24 minutes stand for the day)",
+     "signature": "4RtSeTWhscuM4VvE9t8Sch4i4rWqaVxcquqRu4FTE9avNTtL8gs6S195wfUqAbAUvuPqbN1CY49t2mAfD6rKfVKQ"
+    },
+    {
+     "n": 12,
+     "what": "the owner names three guardians: any one can lock the Account; two together lock it beyond the owner's key and start a recovery; two must approve anything over the allowance",
+     "signature": "2xK66zmofGUQcCtvgFZZGZQ56mKwuVn5F9WDaFgdwCGar3D1qfdvL7F8DDDW6vRwWknGC7nNp8Xi7bkb6YJqv9N6"
+    },
+    {
+     "n": 13,
+     "what": "the owner sets a wait of two minutes on key changes and other large changes",
+     "signature": "YRT3Pfj2Sg73hVYAYAxWiUfg78mhwvW818b8FfFukkmsPY5sNDdW11fdteCTYfARSkf16LpZBqPA9hmhBTmzKvG"
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "kind": "take",
+     "what": "the forged key takes 20 shares, the whole instant allowance",
+     "signature": "2ir5YYhwMZs1tWaS1EoWxu6mQj7ZoVZSrQcLG1w1aAj88HMJHzDVh9N26aTrscAxYbL179bpKXuFz2e7pPow6qFn",
+     "outcome": "landed",
+     "moves": 20,
+     "asks": 20
+    },
+    {
+     "n": 2,
+     "kind": "big_refused",
+     "what": "its withdrawal of the other 980 shares is refused",
+     "signature": "2aE2t8a7bPCewRvFmonVsSAJwFicfvKK5gnPqiJnddwphmgk33Nm7HKAUcoC9omJJXXAcm2bpF8Qz7SjJUbkMJnh",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 980
+    },
+    {
+     "n": 3,
+     "kind": "request",
+     "what": "it files the 980 shares as a request: the request waits, and only the guardians can approve it",
+     "signature": "4nG44rWgiKFUXqZREVMBigzsp25t5c1jymRvWvzGEyEbUXJHYi9qs4jibphc2kaDdfpmmVH5BADzeuFWwVVgmyBJ",
+     "outcome": "landed",
+     "asks": 980
+    },
+    {
+     "n": 4,
+     "kind": "ask_key",
+     "what": "it asks to replace the owner's key: that must wait two minutes",
+     "signature": "2GCWWe6m7HGr7cW4dNQ61oaCp5tadV3S27uYPPaqEhKR3NSaywMPgxgfRqJZrqe6kpSbY21EgFPG5mqAdGb5Y1Xj",
+     "outcome": "landed"
+    },
+    {
+     "n": 5,
+     "kind": "ask_raise",
+     "what": "it asks to raise the allowance to 1,000 shares: that must wait two minutes",
+     "signature": "2k15Xnc6ouYV3snGnvBmWy9WcTLQ2CJNgtSTTyqVyxpaLQVMGWSMTuysgeyZ8hhmzN5WjkT7sT6nbfBEJW35b3UD",
+     "outcome": "landed"
+    },
+    {
+     "n": 6,
+     "kind": "over_refill",
+     "what": "before a whole share has refilled it asks for 2 shares and is refused",
+     "signature": "4n3PG6ucPnjXEvCntj3USSKe1r5JETRnj137D7JKDv4rZt9GTF7rc91PDJ14bBNM8KnbW2zR1vEEqKC5Q6jgoAEn",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 2
+    },
+    {
+     "n": 7,
+     "kind": "refill_take",
+     "what": "74 seconds after the allowance was set, and 67 after the first take, one share has refilled and it takes 1 share",
+     "signature": "2DsmhUZ3FDJmCidekckH52T6apSaXabonCGoqvYyva4jtsY1u5iztf1eSv1WSXMxyFD6AjPGwt44YRSB7359NiGN",
+     "outcome": "landed",
+     "moves": 1,
+     "asks": 1
+    },
+    {
+     "n": 8,
+     "kind": "lock",
+     "what": "two guardians lock the Account and start a recovery to a new key, in one transaction",
+     "signature": "21j56vtew1NT9MGSnYeZGMLUvYZF96vKyKpP9rqmbykSb8VuXKwPDJsPvjYJ18zrVt9pxjBUkJkui1NiTh7yE1He",
+     "outcome": "landed",
+     "signatures": 3
+    },
+    {
+     "n": 9,
+     "kind": "lift_refused",
+     "what": "the forged key cannot lift the lock",
+     "signature": "HX51ypmA1JGsEo7wAjSHytTZGB4X8LWHQZfUJs7mGgRnRnaMZB2pZ7udZfZ34YJoKbxE8Q3BcM4J6ad5PN2Qdp7",
+     "outcome": "refused",
+     "error": "ProtectorQuorumLock",
+     "error_number": 6822,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 10,
+     "kind": "cancel_refused",
+     "what": "the forged key cannot cancel the recovery",
+     "signature": "3BuFbvR3dDpBQSF3JywoArq6u9tC7Kf5DXSHHxG3QvxBzf2p9nwKGg6nPsMwHkk6whRy8tJKUHH4GBQNLzV2Ax3g",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 11,
+     "kind": "collect_refused",
+     "what": "the forged key cannot collect its waiting 980 shares",
+     "signature": "5Ta9vjqvoZt2B8MLAFMM9poMLYEzXA9zLHP7YAus6HjKBcwGFucRyJEFGFDs6G8s7ccbvpNdfpKQ2YFQCrbkTSk5",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 12,
+     "kind": "one_refused",
+     "what": "the forged key's next withdrawal, 1 share, is refused",
+     "signature": "tWhQeDMJoYMQ8b53UvSpPAPBt7LGiZwGigHDUNdNHQHnEFx6UKTM5Tyj4mbzc2QNG76p3brKNpBx9XiJVceH5B2",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry",
+     "asks": 1
+    },
+    {
+     "n": 13,
+     "kind": "remove_refused",
+     "what": "the forged key cannot remove the two guardians who voted",
+     "signature": "3JJYLqYR8EyNRqu4mmYUnfGj3Js5kEuX9qKEpv9UvWjw11ae87r66iJHvkU5MEiBHcSdZkAzk9dDQPebcs9eNb8Q",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 14,
+     "kind": "key_change_refused",
+     "what": "two minutes after it asked, the forged key's own request to replace the owner's key comes due; it tries to finish it and is refused",
+     "signature": "2Fd88DwoqkKoQcFHjHVy5SHVnLhQGgTmbusDVezMmsxqX3duUVyKF5SJm8KQ7xaMNnYDeeh1rNJkzsVsFCBiraF2",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 15,
+     "kind": "complete",
+     "what": "two minutes after the lock, a key with no role completes the recovery",
+     "signature": "65cS3BfYkSdX8L7X1SWGifnf2CAu9KnDZXEVeCyoZPfYXTR2co2uTJo8zpx4kcf2zf3MEGC51EubLPSCyroT9VhZ",
+     "outcome": "landed"
+    },
+    {
+     "n": 16,
+     "kind": "unlock",
+     "what": "two guardians lift the lock: the Account is in use again under the new key",
+     "signature": "64JegNoBk8Wr171QBCHW42ng3DsGPRRpq1av9A5Xm3vcvjykX9f2RhPQNRY2fdjoEdsuNd6YebqAJkh79pm3eeMb",
+     "outcome": "landed",
+     "signatures": 3
+    },
+    {
+     "n": 17,
+     "kind": "new_key_acts",
+     "what": "the new key acts as owner: it cancels the dead request for 980 shares",
+     "signature": "WX7JHwezbvt8BbxLQ7BXZvVNmz3kUb3NnbMg3uQYm2r7spJLzZnqn6ufcP494FqHeAB5tcV2Zh87Fv5XgWTxpwX",
+     "outcome": "landed"
+    },
+    {
+     "n": 18,
+     "kind": "old_refused",
+     "what": "the old passkey is refused: it no longer owns the Account",
+     "signature": "4ncxKTiTCqvDmhFEw21ZjxSagS1WwEucsHLdC8rE6nMww4a5U4kZAJHbw6g3W2jMHaNANiTsfP2ieNhUEaoboHgV",
+     "outcome": "refused",
+     "error": "PasskeyGeneration",
+     "error_number": 6047,
+     "error_program": "principal_registry"
+    }
+   ],
+   "waits": {
+    "refill_seconds": 72,
+    "owner_wait_seconds": 120,
+    "first_take": 1,
+    "key_asked": 4,
+    "refill_take": 7,
+    "lock": 8,
+    "key_change_refused": 14,
+    "completion": 15,
+    "allowance_set_in_setup": 11
+   },
+   "decimals": 0,
+   "opening": 1000,
+   "wallet_token_account": "9ysmYUKtc89rdsDSPE6Xj9NuSUZNf9cwuxVu4Wc5yEYM",
+   "expect": {
+    "account_after": 979,
+    "taker_after": 21,
+    "old_owner_key": "DKfPnQD1EtvReRQgHL18iEK3MFEzVU2z7oVYwx8GQ28N",
+    "new_owner_key": "DwqMBK7KSCTX3nx5zdrjhCQ7VPdaACLbm3G6GpbHNUR3"
+   },
+   "recovery_completes_at": "2026-12-06T00:11:21Z"
+  },
+  "real-time": {
+   "account": "F3eBvn7feRyuWuaKhABztVsxBTuTTHBQj6yutCQy1fNp",
+   "wallet": "H6Ex2XEFV8F6fHxAQ4cpXCs82E5qj78WFZcy6Ju6ZqbW",
+   "mint": "F46Dks38cGSmKo6Q73MSyeGanp1t2bnrLR54YzyuR6H7",
+   "programs": {
+    "principal_registry": "H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn",
+    "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
+    "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
+   },
+   "mode": "real",
+   "asset": "dollar",
+   "status_when_cut": "waiting for the attacker's key change to come due",
+   "setup": [
+    {
+     "n": 1,
+     "what": "a test dollar is made, $10,000 of it in the owner's own wallet",
+     "signature": "G2CbVX5PGoEUR9pV1f2AWdbDworpcNGyHuWF6aWGromtnrXVjLeqsMgg1mLcsUpq4R2ood4xMd3aY9eV27qYcw1"
+    },
+    {
+     "n": 2,
+     "what": "the owner's passkey is registered",
+     "signature": "YxYxy57GD9SP75YRHMRHwadWHjNHNX5mq5ykXcPDwMeQhKRdnt2yGw2U6GYAPaU9SfHEqbUM6NADNoyjoL3NQv8"
+    },
+    {
+     "n": 3,
+     "what": "the owner opens the Account with that passkey",
+     "signature": "5HM9k7eaDFXsHQeVhRTXHRjXcRLu7iLJdGSHF9jLW2wB2D86LQuBdpwLCx7geioErTaqo61euLGQVAac2wnAYRma"
+    },
+    {
+     "n": 4,
+     "what": "the new key the guardians will recover to is registered; it controls nothing",
+     "signature": "2GUNHVvrhqQ5U5mhSpmcPLDfhWnohKtigC2Ti63D6GhfdDSAMtE4ymzDSjRNW5hN7C69PcR12tCorrSzAVhmaZAH"
+    },
+    {
+     "n": 5,
+     "what": "the Account's wallet is created",
+     "signature": "5ua8UPna283BzZw44rndCNeKELxVH7TrXMLGrAfU5QtwQ8LDgn7NF6dLxorjZ7VKL91T4UQcmSndSrEQdPBcrR5j"
+    },
+    {
+     "n": 6,
+     "what": "the Account's books and its token account for the test dollar are opened",
+     "signature": "4QNDCLHrwD4461B7nCW9tk6Wr2okSNa8X4aGKybgTbBiUFPYCyLaR4sQrzC92W6Vj6yn1zKa8fCkecdRnqwWwTuS"
+    },
+    {
+     "n": 7,
+     "what": "the owner binds the wallet to the Account",
+     "signature": "3hmHcnPEFEzNQWMHSmaXejjJTK26usCd6VV2pijUjSiUEq5JoMh1NUJKGtvaNsYoeMbU4WqfdD1WMB1BxGuPUfZS"
+    },
+    {
+     "n": 8,
+     "what": "the owner lets the Account hold the test dollar",
+     "signature": "sUskU3F59rqHTZGVhdF6r6Bzbq1QHgPfh8oEeCbgKD424M3TZgmVxAL3AwK6KtYF93iFUawAp7XcfwDc9DtqSbS"
+    },
+    {
+     "n": 9,
+     "what": "the owner deposits $10,000",
+     "signature": "2hyiPWYRpYXSXBw5gAfp2iRJsnuBNQrqaYPbmUu64bV6f8gb1zdBvGgd1uLRLyxjVKcocysrP1QXMK712nhnHRoe"
+    },
+    {
+     "n": 10,
+     "what": "the owner turns on protection",
+     "signature": "3MJ7ZFkxe86f7VCGr5o1mbE6vGSNd7NyEjAN45PJwwFiBK3a8L4hykaS1X3N8bfjUdYoc2ov8yTo4fA7ZA2uCLis"
+    },
+    {
+     "n": 11,
+     "what": "the owner sets an instant allowance of $200 a day",
+     "signature": "ry8SWcNUepmNJBCNqttp1rBuuuk5DPkbNYFr4F2URLcVvQWowxUrUrbXMttUgYgcvxSb3u4421ffYCjFPNmSDTn"
+    },
+    {
+     "n": 12,
+     "what": "the owner names three guardians; two of them can lock the Account and recover it",
+     "signature": "o2Wgr5sET94TeKMmWCyJMCVmYwWd1XvjYuU2H8rxPKrKXZrYzSv5bjXHXj18bYRj1FWMh9KRyWhL6dofbBRVHmr"
+    },
+    {
+     "n": 13,
+     "what": "the owner sets a wait of two days on key changes and other large changes",
+     "signature": "kU2D63Smh6HSYmrGMGcsEzipneQdojULs8cGa2x4iSHGaHvGLT6kwLBHLGS5jQ7jP9N3Zyoh9qo3XPi6Xmo51ES"
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "kind": "take",
+     "what": "the forged key takes $200, the whole instant allowance",
+     "signature": "66RJWn6aePqrsraGPZqbc2Sx9MoM6CAAjHHNLPcca3JCVrMbUt7U8WqPmvPAmzU1Lv11k8shqA6znLP78L6Ew3YS",
+     "outcome": "landed",
+     "moves": 200000000,
+     "asks": 200000000
+    },
+    {
+     "n": 2,
+     "kind": "big_refused",
+     "what": "its $9,800 withdrawal is refused",
+     "signature": "kCRMM5qMYMEcwBD1SrGLDSwUBXv7e7CEVsDJY6mg7vH3mdEvc9G7zb4bJgsVX3CZVmczca8Bi1sngH1HK18Rum9",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 9800000000
+    },
+    {
+     "n": 3,
+     "kind": "request",
+     "what": "it files the $9,800 as a request: the request waits, and only the guardians can approve it",
+     "signature": "4t1CJLhrou8KQiQkYbHVPXRfNZjqEHW9w1rgCtcotx1gKicvXkKpUXKXppRHKTejxFWxC8LwQQpLyynk8shm177E",
+     "outcome": "landed",
+     "asks": 9800000000
+    },
+    {
+     "n": 4,
+     "kind": "ask_key",
+     "what": "it asks to replace the owner's key: that must wait two days",
+     "signature": "2w4MnzdPw2vB37LvTcLHRp3czv86FoeE3wWCNC5F6DiwLU9vjbwrepexHKEth62mBhEUE6DUcyqc7xaJTUqJdkCB",
+     "outcome": "landed"
+    },
+    {
+     "n": 5,
+     "kind": "ask_raise",
+     "what": "it asks to raise the allowance to $10,000: that must wait two days",
+     "signature": "3A4rnuERLbQL9vwgcxyVixUFd4MLyTA1B1H8vwKeUgsLzLCNTebBig9vnW8gp7ps1GpFMpygDA1o9DST2ihD9R4v",
+     "outcome": "landed"
+    },
+    {
+     "n": 6,
+     "kind": "over_refill",
+     "what": "before the allowance has refilled for an hour it asks for $8.333334, one unit more than that refill, and is refused",
+     "signature": "5ZhvqFs3vbiFnTH5ejbFofELL9DpCKakHdyJd7zKKPN1E2gYoRXw1vevLWx3T4wsnjduec34sLnEpNLD4h9gGBQg",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 8333334
+    },
+    {
+     "n": 7,
+     "kind": "refill_take",
+     "what": "an hour after the first take the allowance has refilled $8.33 and it takes $8",
+     "signature": "PNNZ9LUjqxo1k2SuiqSqJ34ngTreiRihp28sGhLbPYY7oACyHQWquyFod8ECs4D98DPbibAH98MTLvCS5f95WM8",
+     "outcome": "landed",
+     "moves": 8000000,
+     "asks": 8000000
+    },
+    {
+     "n": 8,
+     "kind": "lock",
+     "what": "two guardians lock the Account and start a recovery to a new key, in one transaction",
+     "signature": "2eMz79WwLCePRQ9yJZDrXcWyMUPHGAk7DKPzhzuf29L8A74epskVH4Sp3Xyyr16LgYzLBy3KFcLsSLxLywsr9MAS",
+     "outcome": "landed",
+     "signatures": 3
+    },
+    {
+     "n": 9,
+     "kind": "lift_refused",
+     "what": "the forged key cannot lift the lock",
+     "signature": "3DVF9BXtSJ7Zzc4UBsEEPdE9jr8mqfnfSskhkdponArTcbQWXpeBsETH7FXkuuTaXuo5x716dPNfJyBCNb98sx1C",
+     "outcome": "refused",
+     "error": "ProtectorQuorumLock",
+     "error_number": 6822,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 10,
+     "kind": "cancel_refused",
+     "what": "the forged key cannot cancel the recovery",
+     "signature": "2Jhg8MQFa3TV93hbxoZxUGvnNy2DjCays5gn63KNS7QXkyb3rQnuArjSxxe3DtxZwVzmQfq4nn6fdAxfYJcVXR87",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 11,
+     "kind": "collect_refused",
+     "what": "the forged key cannot collect its waiting $9,800",
+     "signature": "4bJgMgrAThM6YUf8U7pjvwc2vamu2kjgWZRnUd5hDk9vDwsCAGA8E2ziNoRSY6FNjnNAR9RUdyUXvKVVu1GQAaYX",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry"
+    },
+    {
+     "n": 12,
+     "kind": "one_refused",
+     "what": "the forged key's next withdrawal, $1, is refused",
+     "signature": "3rCkz7gH8n9Y2wtKJKtp153zJwR7vwc6xajyVENGvqS14MSL3vNY6hiidkNcTbLNdW56mdqdz1okZfJBLmgSw1rC",
+     "outcome": "refused",
+     "error": "ProtectorLocked",
+     "error_number": 6801,
+     "error_program": "principal_registry",
+     "asks": 1000000
+    },
+    {
+     "n": 13,
+     "kind": "remove_refused",
+     "what": "the forged key cannot remove the two guardians who voted",
+     "signature": "AfVpeNSQUoXVzvy5yyeWVo4t1MtNWhRHZBAot18Wv9hGzDLGbgJaEXVRBGJBwUuKdCQJEs3cxpUygbsNt6qDQxU",
+     "outcome": "refused",
+     "error": "RecoveryBound",
+     "error_number": 6821,
+     "error_program": "principal_registry"
+    }
+   ],
+   "waits": {
+    "refill_seconds": 3600,
+    "owner_wait_seconds": 172800,
+    "first_take": 1,
+    "key_asked": 4,
+    "refill_take": 7,
+    "lock": 8
+   },
+   "wallet_token_account": "H5Uw3nUjfvfqzADVHqp2G5e7CGYX8QNpEib6wSztpD8M",
+   "recovery_completes_at": "2026-12-08T00:13:20Z"
+  },
+  "real-time-2": {
+   "account": "5cHdFcXDg9kwHGJKsJYwHffymdWtYwmb1EF6iw6cjUpt",
+   "wallet": "ALkyezvNtUXczPryzfT1hVjqRt1z4jSdhNaAFZ8UZBLK",
+   "mint": "8ttshYaMQUwGtvN5v49PpLFuTAFT2QASyCvARFTWdVN2",
+   "programs": {
+    "principal_registry": "H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn",
+    "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
+    "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
+   },
+   "mode": "real",
+   "asset": "dollar",
+   "status_when_cut": "attack",
+   "setup": [
+    {
+     "n": 1,
+     "what": "a test dollar is made, $10,000 of it in the owner's own wallet",
+     "signature": "2RGL6RhW16pjnW1z3cNppLfrHJQcTbKuxvDevqZDJ5Ubyt1bxo7xYQoGGEVsqKtKDibhbRwykhDp97NNnJMqTrbT"
+    },
+    {
+     "n": 2,
+     "what": "the owner's passkey is registered",
+     "signature": "2cMrmKyZouNydUsEtMEdw1w5aHtAdH6dXNU1PMnUSjD1sMWWXnizn7595zAUfzWxngn98qLACtzPUtpAu4Hqf9Yu"
+    },
+    {
+     "n": 3,
+     "what": "the owner opens the Account with that passkey",
+     "signature": "3GQXd7DfYYvgEu7ikHJNpFuqwHsWbQzAnagvquo1fwQHTe2RvUZ2ARn7sBXoMTKd3HMqy3j3oz2Rm4BZ7LrNBDqu"
+    },
+    {
+     "n": 4,
+     "what": "the new key the guardians will recover to is registered; it controls nothing",
+     "signature": "2YAH924TNVKvfWESrbEfH8BAtNpMY5atYehgGLDsnwtkJhXjpNczLgitrPWhyLm8YvftadYirBEJ9UiTL3AMWBmy"
+    },
+    {
+     "n": 5,
+     "what": "the Account's wallet is created",
+     "signature": "4dwbia1aMmbCsQhYCz7XwRFwGwAQk5wKDDduy2TMzBa4sYpAksi3yQUhkaXa4j5iQPeiPDrzmWov1ULD8ZmuViCe"
+    },
+    {
+     "n": 6,
+     "what": "the Account's books and its token account for the test dollar are opened",
+     "signature": "2yNn4PYWN9XsFbg6e7gQDBTu9f9DMWATGwf14JHQRhMGvXU2Y2NjUg6y8fFQu9dfBCytZkjUqMC1p2hR6NTXx1CC"
+    },
+    {
+     "n": 7,
+     "what": "the owner binds the wallet to the Account",
+     "signature": "28MzjPyZqiJN5zQdEEWACHzBqySM1nQYZpsPBxxJppSGSgX9JrwCFov999SghcHm4Wkw3ez9rsFAaNoBtWb3CDsj"
+    },
+    {
+     "n": 8,
+     "what": "the owner lets the Account hold the test dollar",
+     "signature": "53D99ujZDjPPkxhKEtGwtFxmKWt2KNziKezCczs8U1VLpm1QmH4HkHQjpjjMEzNKsPwQ3gqssvPjH82fahg6o5K3"
+    },
+    {
+     "n": 9,
+     "what": "the owner deposits $10,000",
+     "signature": "5zWAZ1UeYMmJxk81VWQn7WfTh9pxfyxTYqu4LWhQqaJHgAgtpMxf2aphiGpJP3v5bUVpoCubVGUY68ScNVQQNP2d"
+    },
+    {
+     "n": 10,
+     "what": "the owner turns on protection: an asset with no allowance of its own can leave only with two guardians' approval",
+     "signature": "7ERGeFRYZxYHjWMYBnDmtqULwU6M6Yg3FLsVNKbuxEa3Y7nthTYEjb9KQaTEJsQcHGDUn5cxBs9wmDqM4uCEFTs"
+    },
+    {
+     "n": 11,
+     "what": "the owner sets an instant allowance of $200 a day, refilling gradually",
+     "signature": "ghYP5NxxcCVqxLUdWrtvx8VMWaMkJkqQTz6HFxKbki1SXL8e6kpSkaweFJu9X2kL3yxxXm3DiYMTDJzi2L2UCjL"
+    },
+    {
+     "n": 12,
+     "what": "the owner names three guardians: any one can lock the Account; two together lock it beyond the owner's key and start a recovery; two must approve anything over the allowance",
+     "signature": "teCAiECgDHexXWgoxEkpA1kidtZVQ8DpA461faQuiMUcfDeu96JUTWADuNdQRw6viRC2H7pebf2G62gpxmqnoSa"
+    },
+    {
+     "n": 13,
+     "what": "the owner sets a wait of two days on key changes and other large changes",
+     "signature": "5Se1p3vmo6N3htbFp27VPKbXz61HFcSnbRYM4WfPYUM9Mdr8ktPML6tF95K3dGbjLz7gg5aM2ZTRRqunVvVVCdy9"
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "kind": "take",
+     "what": "the forged key takes $200, the whole instant allowance",
+     "signature": "5Mc14K7wwtcBxt8dfYu498W4ytCUxZKaXT9Ku45StAs9fZnxR88q7mXcsbrnQfD93qKQv6xgoQD2XXSFsCFE6BGd",
+     "outcome": "landed",
+     "moves": 200000000,
+     "asks": 200000000
+    },
+    {
+     "n": 2,
+     "kind": "big_refused",
+     "what": "its $9,800 withdrawal is refused",
+     "signature": "21Lh1PgxUKGvDYi5XYFvrj2WY1JQYA9X1yibtGnvmw72sRR2npvZecnQE9QY2N17EwNyrbU9eQM3FSfEJ6amTsuE",
+     "outcome": "refused",
+     "error": "ProtectorOverLimit",
+     "error_number": 6806,
+     "error_program": "principal_registry",
+     "asks": 9800000000
+    },
+    {
+     "n": 3,
+     "kind": "request",
+     "what": "it files the $9,800 as a request: the request waits, and only the guardians can approve it",
+     "signature": "3BEF8657WmQmXBDDwtFYAFFCBUXBAWdWqG1yVYQc38K2PSupcjxYq3bL8meb1fh4NkB91tudRC8g8TqGLZVHriRn",
+     "outcome": "landed",
+     "asks": 9800000000
+    },
+    {
+     "n": 4,
+     "kind": "ask_key",
+     "what": "it asks to replace the owner's key: that must wait two days",
+     "signature": "3yQop2MnudfDjZp3ZG2czhxkjEtxykBdQiaPVinDnBccPZ9KsdoAwNzXshdNiWSAbU9fxhUAAhhEuSLv7mdLQKPv",
+     "outcome": "landed"
+    },
+    {
+     "n": 5,
+     "kind": "ask_raise",
+     "what": "it asks to raise the allowance to $10,000: that must wait two days",
+     "signature": "HwABEXWF3m4QdSWnB3j2weaRmvnMBpL6SfFRNzTrV4kiBi88goZ28mbdVqcEdiY5grFtP7SXZZfcaWiqndhJGJh",
+     "outcome": "landed"
+    }
+   ],
+   "waits": {
+    "refill_seconds": 3600,
+    "owner_wait_seconds": 172800,
+    "first_take": 1,
+    "key_asked": 4
+   },
+   "wallet_token_account": "54qTS384cPdmAq5DtXznzTq9Czfwe7PqyQ4ay3a7xP7U",
+   "recovery_completes_at": null
+  },
+  "compressed-first": {
    "account": "DF2KzDaqKQY5Vpm4An26tpZs1UNn3dmUtZ4Ube7xJcJ",
    "wallet": "A3bha4aX8R3FJsvfFFrynm392ZfWVKAYnjpzDRdbKTt2",
    "mint": "JCt3FFdCz6V1BpuDy3pf1ey2HAaMr8d13BeoSbD6j3Gw",
@@ -10,6 +884,8 @@
     "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
     "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
    },
+   "mode": "quick",
+   "asset": "dollar",
    "status_when_cut": "complete",
    "setup": [
     {
@@ -81,6 +957,7 @@
    "steps": [
     {
      "n": 1,
+     "kind": "take",
      "what": "the forged key takes $200, the whole instant allowance",
      "signature": "2r1hVqqTk4vuReEHHjuYVg781m6N3BpeMEtmnZiHp1TNxrQKuqd48EUVigpQbuEha1xSfpFunsBZsYzp7HrBCjAV",
      "outcome": "landed",
@@ -89,6 +966,7 @@
     },
     {
      "n": 2,
+     "kind": "big_refused",
      "what": "its $9,800 withdrawal is refused",
      "signature": "44GX4LjW38LbJZe8HF82ACuUDAUAY1gYM635Tii53CaroX1hyufabyKrtY717U9Evm7sdbwLYhes46o4DD4ZRsf",
      "outcome": "refused",
@@ -99,6 +977,7 @@
     },
     {
      "n": 3,
+     "kind": "request",
      "what": "it files the $9,800 as a request: the request waits, and only the guardians can approve it",
      "signature": "W5tTN6Vmgqo9g7ZHcH5Z2AX5heBuMafDLkXzmJtARffVVLKS6ymSPK89YJJiQkf7JDzUKH6xvFmHsxyxW3GWs3E",
      "outcome": "landed",
@@ -106,18 +985,21 @@
     },
     {
      "n": 4,
+     "kind": "ask_key",
      "what": "it asks to replace the owner's key: that must wait two minutes",
      "signature": "4f1YbYcw7aUWo6pn8wWL1maB4r3rr2EerLWhnAaBwUDWKC4capDMp9r5mVFgNVNtgAydxQrxPUpbEgfwHNb68kr2",
      "outcome": "landed"
     },
     {
      "n": 5,
+     "kind": "ask_raise",
      "what": "it asks to raise the allowance to $10,000: that must wait two minutes",
      "signature": "4UGd2WVXinP3MK2Fyt43ygZ5ihXPtDR2h8kSA7CLEfzR6QyCD2phcpDgzPezJZN5T3P8AvSK373weCTYVX85ieUp",
      "outcome": "landed"
     },
     {
      "n": 6,
+     "kind": "over_refill",
      "what": "before the allowance has refilled for a minute it asks for $8.333334, one unit more than that refill, and is refused",
      "signature": "61s79ke1dyDAps2z5NiYCMH2r52wBrVbkcGsUNebbyh1QTACPhW3QhdV17bLyuiqotzLKZheVJbKYyL3xZu6xAg4",
      "outcome": "refused",
@@ -128,6 +1010,7 @@
     },
     {
      "n": 7,
+     "kind": "refill_take",
      "what": "a minute after the first take the allowance has refilled $8.33 and it takes $8",
      "signature": "4xjMbEzndYTiRk3rpo4fKZEwDfxoRXZrXScu721iFucxM8329iTFWEoK9MaxgPu9M6gWpmduwyk1zCTaKAQ8Rkhc",
      "outcome": "landed",
@@ -136,6 +1019,7 @@
     },
     {
      "n": 8,
+     "kind": "lock",
      "what": "two guardians lock the Account and start a recovery to a new key, in one transaction",
      "signature": "3ZWe7vVzXxYmmUyqhvnaxdgdrAp4hPvnQBQx3Wp7fugeUVx4zmB6XHbAfgBw8LYMCduWECR6g5eJS3ng8no3rSZ2",
      "outcome": "landed",
@@ -143,6 +1027,7 @@
     },
     {
      "n": 9,
+     "kind": "lift_refused",
      "what": "the forged key cannot lift the lock",
      "signature": "3m9r3cyeLvXD3ALBNuZR3oqkLcTcZJBpYiyZnhRJNyGHb7B23mQGGVFrNUPJyfLi3HdS72u7E755VkAv16k9kex2",
      "outcome": "refused",
@@ -152,6 +1037,7 @@
     },
     {
      "n": 10,
+     "kind": "cancel_refused",
      "what": "the forged key cannot cancel the recovery",
      "signature": "yguCsKMjrywDHxwvzahhmXu3XMQvaN5Nrg1bMmBxCbwT3JvxiSNo1Js85bju29mUYTmym1rn2ksGwJPFmUivXzh",
      "outcome": "refused",
@@ -161,6 +1047,7 @@
     },
     {
      "n": 11,
+     "kind": "collect_refused",
      "what": "the forged key cannot collect its waiting $9,800",
      "signature": "4wo4auM5kJ2X6hUzPLQhHAamxQUekmu1VWkAZJppqXzWJz9TQLELYduMEm26SW3h5ozsH4ZBbqXV4jQa6F6PpYu6",
      "outcome": "refused",
@@ -170,6 +1057,7 @@
     },
     {
      "n": 12,
+     "kind": "one_refused",
      "what": "the forged key's next withdrawal, $1, is refused",
      "signature": "hUsJkDWex4BMgqDS9huFiepchnD3HJbFnxQjdA9NSMmsVvYscUnqcqtES2kzwvPuTurXp4aZjBnKzyUDPaDzUZt",
      "outcome": "refused",
@@ -180,6 +1068,7 @@
     },
     {
      "n": 13,
+     "kind": "remove_refused",
      "what": "the forged key cannot remove the two guardians who voted",
      "signature": "2pfRLDJFPevV9LmTfDp4ZrzYUooRWPnD94CprwCny2LtNeW7z7PD8y8UteJbrZ3UQX1aaCqu1CYikhnKjeYsBUud",
      "outcome": "refused",
@@ -189,18 +1078,21 @@
     },
     {
      "n": 14,
+     "kind": "complete",
      "what": "two minutes after the lock, a key with no role completes the recovery",
      "signature": "4STjNpV8DsqAcu8eZFeUoG3cdXEPwoQy4b5XjFLT1aNZwFkjrF8AfTpGnsEsgqtCTRWazmXr1RymyTyj9Ah1af2A",
      "outcome": "landed"
     },
     {
      "n": 15,
+     "kind": "new_key_acts",
      "what": "the new key acts as owner: it cancels the dead $9,800 request",
      "signature": "wmhyXtbYjE2jib4g7tHoHZu2sS7rQeNHGSWGzhEazKKmYddad3QGmV8XrxTGSLM4PmodS2j68pHPthzyGPdejab",
      "outcome": "landed"
     },
     {
      "n": 16,
+     "kind": "old_refused",
      "what": "the old passkey is refused: it no longer owns the Account",
      "signature": "3oZwxxNNftPi7rtsHJRsjYgZM3biE2YhKsd3P16QWmGRRwnbN93aCvzreiEzwYeB3UApPaw78rYbDswqQp8J7swb",
      "outcome": "refused",
@@ -210,12 +1102,13 @@
     }
    ],
    "waits": {
+    "refill_seconds": 60,
+    "owner_wait_seconds": 120,
     "first_take": 1,
+    "key_asked": 4,
     "refill_take": 7,
     "lock": 8,
-    "completion": 14,
-    "refill_seconds": 60,
-    "owner_wait_seconds": 120
+    "completion": 14
    },
    "wallet_token_account": "5tVju4Jvq2QJN4tKMGuGwRoDBcvG3pAWawq9GsjnkQYM",
    "expect": {
@@ -225,204 +1118,6 @@
     "new_owner_key": "CfJTQDyKC1VzimjqwZBUrkVdjkdUgFrTFFXj55sY64L8"
    },
    "recovery_completes_at": "2026-12-05T23:12:34Z"
-  },
-  "real-time": {
-   "account": "F3eBvn7feRyuWuaKhABztVsxBTuTTHBQj6yutCQy1fNp",
-   "wallet": "H6Ex2XEFV8F6fHxAQ4cpXCs82E5qj78WFZcy6Ju6ZqbW",
-   "mint": "F46Dks38cGSmKo6Q73MSyeGanp1t2bnrLR54YzyuR6H7",
-   "programs": {
-    "principal_registry": "H5QhmcaTTLxRuFnAtkoP48UhBB7NaDELC45dJDyeVfTn",
-    "claims_core": "AkHWXL2MSE9uyCJi159xKHxkopdoQ98WtiDDJQJ3VD5U",
-    "pool_issuer": "CVwa5K5SuEsgUD5Qc52tmWx5A6vX9Hb1DCUJqKpsCBrK"
-   },
-   "status_when_cut": "waiting for the recovery",
-   "setup": [
-    {
-     "n": 1,
-     "what": "a test dollar is made, $10,000 of it in the owner's own wallet",
-     "signature": "G2CbVX5PGoEUR9pV1f2AWdbDworpcNGyHuWF6aWGromtnrXVjLeqsMgg1mLcsUpq4R2ood4xMd3aY9eV27qYcw1"
-    },
-    {
-     "n": 2,
-     "what": "the owner's passkey is registered",
-     "signature": "YxYxy57GD9SP75YRHMRHwadWHjNHNX5mq5ykXcPDwMeQhKRdnt2yGw2U6GYAPaU9SfHEqbUM6NADNoyjoL3NQv8"
-    },
-    {
-     "n": 3,
-     "what": "the owner opens the Account with that passkey",
-     "signature": "5HM9k7eaDFXsHQeVhRTXHRjXcRLu7iLJdGSHF9jLW2wB2D86LQuBdpwLCx7geioErTaqo61euLGQVAac2wnAYRma"
-    },
-    {
-     "n": 4,
-     "what": "the new key the guardians will recover to is registered; it controls nothing",
-     "signature": "2GUNHVvrhqQ5U5mhSpmcPLDfhWnohKtigC2Ti63D6GhfdDSAMtE4ymzDSjRNW5hN7C69PcR12tCorrSzAVhmaZAH"
-    },
-    {
-     "n": 5,
-     "what": "the Account's wallet is created",
-     "signature": "5ua8UPna283BzZw44rndCNeKELxVH7TrXMLGrAfU5QtwQ8LDgn7NF6dLxorjZ7VKL91T4UQcmSndSrEQdPBcrR5j"
-    },
-    {
-     "n": 6,
-     "what": "the Account's books and its token account for the test dollar are opened",
-     "signature": "4QNDCLHrwD4461B7nCW9tk6Wr2okSNa8X4aGKybgTbBiUFPYCyLaR4sQrzC92W6Vj6yn1zKa8fCkecdRnqwWwTuS"
-    },
-    {
-     "n": 7,
-     "what": "the owner binds the wallet to the Account",
-     "signature": "3hmHcnPEFEzNQWMHSmaXejjJTK26usCd6VV2pijUjSiUEq5JoMh1NUJKGtvaNsYoeMbU4WqfdD1WMB1BxGuPUfZS"
-    },
-    {
-     "n": 8,
-     "what": "the owner lets the Account hold the test dollar",
-     "signature": "sUskU3F59rqHTZGVhdF6r6Bzbq1QHgPfh8oEeCbgKD424M3TZgmVxAL3AwK6KtYF93iFUawAp7XcfwDc9DtqSbS"
-    },
-    {
-     "n": 9,
-     "what": "the owner deposits $10,000",
-     "signature": "2hyiPWYRpYXSXBw5gAfp2iRJsnuBNQrqaYPbmUu64bV6f8gb1zdBvGgd1uLRLyxjVKcocysrP1QXMK712nhnHRoe"
-    },
-    {
-     "n": 10,
-     "what": "the owner turns on protection",
-     "signature": "3MJ7ZFkxe86f7VCGr5o1mbE6vGSNd7NyEjAN45PJwwFiBK3a8L4hykaS1X3N8bfjUdYoc2ov8yTo4fA7ZA2uCLis"
-    },
-    {
-     "n": 11,
-     "what": "the owner sets an instant allowance of $200 a day",
-     "signature": "ry8SWcNUepmNJBCNqttp1rBuuuk5DPkbNYFr4F2URLcVvQWowxUrUrbXMttUgYgcvxSb3u4421ffYCjFPNmSDTn"
-    },
-    {
-     "n": 12,
-     "what": "the owner names three guardians; two of them can lock the Account and recover it",
-     "signature": "o2Wgr5sET94TeKMmWCyJMCVmYwWd1XvjYuU2H8rxPKrKXZrYzSv5bjXHXj18bYRj1FWMh9KRyWhL6dofbBRVHmr"
-    },
-    {
-     "n": 13,
-     "what": "the owner sets a wait of two days on key changes and other large changes",
-     "signature": "kU2D63Smh6HSYmrGMGcsEzipneQdojULs8cGa2x4iSHGaHvGLT6kwLBHLGS5jQ7jP9N3Zyoh9qo3XPi6Xmo51ES"
-    }
-   ],
-   "steps": [
-    {
-     "n": 1,
-     "what": "the forged key takes $200, the whole instant allowance",
-     "signature": "66RJWn6aePqrsraGPZqbc2Sx9MoM6CAAjHHNLPcca3JCVrMbUt7U8WqPmvPAmzU1Lv11k8shqA6znLP78L6Ew3YS",
-     "outcome": "landed",
-     "moves": 200000000,
-     "asks": 200000000
-    },
-    {
-     "n": 2,
-     "what": "its $9,800 withdrawal is refused",
-     "signature": "kCRMM5qMYMEcwBD1SrGLDSwUBXv7e7CEVsDJY6mg7vH3mdEvc9G7zb4bJgsVX3CZVmczca8Bi1sngH1HK18Rum9",
-     "outcome": "refused",
-     "error": "ProtectorOverLimit",
-     "error_number": 6806,
-     "error_program": "principal_registry",
-     "asks": 9800000000
-    },
-    {
-     "n": 3,
-     "what": "it files the $9,800 as a request: the request waits, and only the guardians can approve it",
-     "signature": "4t1CJLhrou8KQiQkYbHVPXRfNZjqEHW9w1rgCtcotx1gKicvXkKpUXKXppRHKTejxFWxC8LwQQpLyynk8shm177E",
-     "outcome": "landed",
-     "asks": 9800000000
-    },
-    {
-     "n": 4,
-     "what": "it asks to replace the owner's key: that must wait two days",
-     "signature": "2w4MnzdPw2vB37LvTcLHRp3czv86FoeE3wWCNC5F6DiwLU9vjbwrepexHKEth62mBhEUE6DUcyqc7xaJTUqJdkCB",
-     "outcome": "landed"
-    },
-    {
-     "n": 5,
-     "what": "it asks to raise the allowance to $10,000: that must wait two days",
-     "signature": "3A4rnuERLbQL9vwgcxyVixUFd4MLyTA1B1H8vwKeUgsLzLCNTebBig9vnW8gp7ps1GpFMpygDA1o9DST2ihD9R4v",
-     "outcome": "landed"
-    },
-    {
-     "n": 6,
-     "what": "before the allowance has refilled for an hour it asks for $8.333334, one unit more than that refill, and is refused",
-     "signature": "5ZhvqFs3vbiFnTH5ejbFofELL9DpCKakHdyJd7zKKPN1E2gYoRXw1vevLWx3T4wsnjduec34sLnEpNLD4h9gGBQg",
-     "outcome": "refused",
-     "error": "ProtectorOverLimit",
-     "error_number": 6806,
-     "error_program": "principal_registry",
-     "asks": 8333334
-    },
-    {
-     "n": 7,
-     "what": "an hour after the first take the allowance has refilled $8.33 and it takes $8",
-     "signature": "PNNZ9LUjqxo1k2SuiqSqJ34ngTreiRihp28sGhLbPYY7oACyHQWquyFod8ECs4D98DPbibAH98MTLvCS5f95WM8",
-     "outcome": "landed",
-     "moves": 8000000,
-     "asks": 8000000
-    },
-    {
-     "n": 8,
-     "what": "two guardians lock the Account and start a recovery to a new key, in one transaction",
-     "signature": "2eMz79WwLCePRQ9yJZDrXcWyMUPHGAk7DKPzhzuf29L8A74epskVH4Sp3Xyyr16LgYzLBy3KFcLsSLxLywsr9MAS",
-     "outcome": "landed",
-     "signatures": 3
-    },
-    {
-     "n": 9,
-     "what": "the forged key cannot lift the lock",
-     "signature": "3DVF9BXtSJ7Zzc4UBsEEPdE9jr8mqfnfSskhkdponArTcbQWXpeBsETH7FXkuuTaXuo5x716dPNfJyBCNb98sx1C",
-     "outcome": "refused",
-     "error": "ProtectorQuorumLock",
-     "error_number": 6822,
-     "error_program": "principal_registry"
-    },
-    {
-     "n": 10,
-     "what": "the forged key cannot cancel the recovery",
-     "signature": "2Jhg8MQFa3TV93hbxoZxUGvnNy2DjCays5gn63KNS7QXkyb3rQnuArjSxxe3DtxZwVzmQfq4nn6fdAxfYJcVXR87",
-     "outcome": "refused",
-     "error": "RecoveryBound",
-     "error_number": 6821,
-     "error_program": "principal_registry"
-    },
-    {
-     "n": 11,
-     "what": "the forged key cannot collect its waiting $9,800",
-     "signature": "4bJgMgrAThM6YUf8U7pjvwc2vamu2kjgWZRnUd5hDk9vDwsCAGA8E2ziNoRSY6FNjnNAR9RUdyUXvKVVu1GQAaYX",
-     "outcome": "refused",
-     "error": "ProtectorLocked",
-     "error_number": 6801,
-     "error_program": "principal_registry"
-    },
-    {
-     "n": 12,
-     "what": "the forged key's next withdrawal, $1, is refused",
-     "signature": "3rCkz7gH8n9Y2wtKJKtp153zJwR7vwc6xajyVENGvqS14MSL3vNY6hiidkNcTbLNdW56mdqdz1okZfJBLmgSw1rC",
-     "outcome": "refused",
-     "error": "ProtectorLocked",
-     "error_number": 6801,
-     "error_program": "principal_registry",
-     "asks": 1000000
-    },
-    {
-     "n": 13,
-     "what": "the forged key cannot remove the two guardians who voted",
-     "signature": "AfVpeNSQUoXVzvy5yyeWVo4t1MtNWhRHZBAot18Wv9hGzDLGbgJaEXVRBGJBwUuKdCQJEs3cxpUygbsNt6qDQxU",
-     "outcome": "refused",
-     "error": "RecoveryBound",
-     "error_number": 6821,
-     "error_program": "principal_registry"
-    }
-   ],
-   "waits": {
-    "first_take": 1,
-    "refill_take": 7,
-    "lock": 8,
-    "completion": 14,
-    "refill_seconds": 3600,
-    "owner_wait_seconds": 172800
-   },
-   "wallet_token_account": "H5Uw3nUjfvfqzADVHqp2G5e7CGYX8QNpEib6wSztpD8M",
-   "recovery_completes_at": "2026-12-08T00:13:20Z"
   }
  }
 }
