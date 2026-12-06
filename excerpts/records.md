@@ -13,9 +13,9 @@ Dexter signed a transfer to the wrong recipient. The Vault program refused it an
 13: The record retains DebtTransferMismatch (6070) at slot 463186079 for the
 14: attempted diversion. Its later settlement reference pays the approved seller.
 16: Refused diversion:
-17: https://explorer.solana.com/tx/4MMw5EVLvGK6yQBrGUWRJxNH4LudxFkZRcKdkayUUxxpjzLMPHnE8Z9QjBD6U8niYuNn5yxjR99Q9XHPn5DLFxXg
+17: https://solscan.io/tx/4MMw5EVLvGK6yQBrGUWRJxNH4LudxFkZRcKdkayUUxxpjzLMPHnE8Z9QjBD6U8niYuNn5yxjR99Q9XHPn5DLFxXg
 18: Subsequent collection of that same claim:
-19: https://explorer.solana.com/tx/QNb41FGAxugzUWaWiKjj8vsouA2sLngHVftaXuycR4JmBxMg5CetYmUGVwmymuo7hCF3P3h8DkSmKXJkg96eN8h
+19: https://solscan.io/tx/QNb41FGAxugzUWaWiKjj8vsouA2sLngHVftaXuycR4JmBxMg5CetYmUGVwmymuo7hCF3P3h8DkSmKXJkg96eN8h
 21: This is the concrete payment-binding example: an accepted claim cannot be
 22: settled by substituting a different recipient. The pinned verifier checks the
 23: signed Swig payout instructions, token balance changes, claim closure, exact

@@ -12,15 +12,15 @@ All nine transactions are final and none failed. The earning token is Maple's sy
 
 | Time (UTC) | Step | Owner's wallet after the step | Transaction |
 |---|---|---|---|
-| 10:58:47 | Funded with 2.000000 USDC | 2.000000 USDC | [5it5rQgo](https://explorer.solana.com/tx/5it5rQgoZ5rGeZ2eGeesM8g9ABNV72E9WShhmspFURsPkwqyKPV9qM9szSYpdiLz2PEXkP23rqMBcuDq7oug8keR) |
-| 10:58:48 | Vault set up under the owner's passkey | 2.000000 USDC | [5ejecxVF](https://explorer.solana.com/tx/5ejecxVFsPU5m3Cvuz8fSaTxQLYAT7bTiHpsuwh18hJd1NtFxa2fufQY8wx8S2YM8SJDVdPWKozf7okhm1nA5Hiv) |
-| 11:06:43 | Bought the earning token with 1.000000 USDC | 1.000000 USDC and 0.851800 syrupUSDC | [3a91Esk3](https://explorer.solana.com/tx/3a91Esk3yyC2uictro8in3wyT89tBevZAD75v5CG9aWNHKKDnzUz9LrvPp1mEYRBmdRg9tLw86oNJ75S6ZsUMSJa) |
-| 11:06:57 | Sold the whole position | 1.999798 USDC | [5q7CEBBu](https://explorer.solana.com/tx/5q7CEBButxXi4gsZ5e9vVHxPdqQJB3o2Yf17Byo79JrqodvoThLk3R657UvczFwGWv3fNcWkUQ8ATHuUqJxXqbrc) |
-| 11:07:28 | Funded with 2.000000 USDC more | 3.999798 USDC | [4TSmiVUx](https://explorer.solana.com/tx/4TSmiVUx1EfmB87hcyWyDdSKA849CjLe6nLjpcQQ6yQpDp9Ya29iWj5b9xf1vQTfpaDX7NzbCwgbVR8wfxV26rgy) |
-| 11:07:32 | Bought the earning token with 1.000000 USDC | 2.999798 USDC and 0.851800 syrupUSDC | [3fnTzwP3](https://explorer.solana.com/tx/3fnTzwP3wPoJCNysVaHYFCm3RjRKBu7N5PL3CE5PGdNV2kbvr8cCZuc8Q3tZk6uaq6TLGhHckEUmktkAjeYBFZmX) |
-| 11:07:46 | Sold the whole position | 3.999596 USDC | [28puEGSV](https://explorer.solana.com/tx/28puEGSVDXWukxdHDATkAK4drdkcYqqTKybDMAzApjnexS1YUmfjyx2JevBTrhfB1CRbc27yBUsb7rWzRPkSUrED) |
-| 11:07:49 | Owner requested a withdrawal | 3.999596 USDC | [3AJzQqwt](https://explorer.solana.com/tx/3AJzQqwtz3Y2dewLzm89wQCzucCC5Aa2Fnm2qgje5Gup8Xt3efiXn76ds1qo34JJuxB3Nhnr2ZUAJeBmrDLvdJwW) |
-| 11:07:50 | Withdrawal paid out | 0 | [5QGAzPYP](https://explorer.solana.com/tx/5QGAzPYPbAT3C1JuVXJfqJSy21X9jJ3fRfw4V6gTmG2X2y4PP2t5Wm7JpS6PAkwQT7Q4bmKFdeuats1NzZZFj8zm) |
+| 10:58:47 | Funded with 2.000000 USDC | 2.000000 USDC | [5it5rQgo](https://solscan.io/tx/5it5rQgoZ5rGeZ2eGeesM8g9ABNV72E9WShhmspFURsPkwqyKPV9qM9szSYpdiLz2PEXkP23rqMBcuDq7oug8keR) |
+| 10:58:48 | Vault set up under the owner's passkey | 2.000000 USDC | [5ejecxVF](https://solscan.io/tx/5ejecxVFsPU5m3Cvuz8fSaTxQLYAT7bTiHpsuwh18hJd1NtFxa2fufQY8wx8S2YM8SJDVdPWKozf7okhm1nA5Hiv) |
+| 11:06:43 | Bought the earning token with 1.000000 USDC | 1.000000 USDC and 0.851800 syrupUSDC | [3a91Esk3](https://solscan.io/tx/3a91Esk3yyC2uictro8in3wyT89tBevZAD75v5CG9aWNHKKDnzUz9LrvPp1mEYRBmdRg9tLw86oNJ75S6ZsUMSJa) |
+| 11:06:57 | Sold the whole position | 1.999798 USDC | [5q7CEBBu](https://solscan.io/tx/5q7CEBButxXi4gsZ5e9vVHxPdqQJB3o2Yf17Byo79JrqodvoThLk3R657UvczFwGWv3fNcWkUQ8ATHuUqJxXqbrc) |
+| 11:07:28 | Funded with 2.000000 USDC more | 3.999798 USDC | [4TSmiVUx](https://solscan.io/tx/4TSmiVUx1EfmB87hcyWyDdSKA849CjLe6nLjpcQQ6yQpDp9Ya29iWj5b9xf1vQTfpaDX7NzbCwgbVR8wfxV26rgy) |
+| 11:07:32 | Bought the earning token with 1.000000 USDC | 2.999798 USDC and 0.851800 syrupUSDC | [3fnTzwP3](https://solscan.io/tx/3fnTzwP3wPoJCNysVaHYFCm3RjRKBu7N5PL3CE5PGdNV2kbvr8cCZuc8Q3tZk6uaq6TLGhHckEUmktkAjeYBFZmX) |
+| 11:07:46 | Sold the whole position | 3.999596 USDC | [28puEGSV](https://solscan.io/tx/28puEGSVDXWukxdHDATkAK4drdkcYqqTKybDMAzApjnexS1YUmfjyx2JevBTrhfB1CRbc27yBUsb7rWzRPkSUrED) |
+| 11:07:49 | Owner requested a withdrawal | 3.999596 USDC | [3AJzQqwt](https://solscan.io/tx/3AJzQqwtz3Y2dewLzm89wQCzucCC5Aa2Fnm2qgje5Gup8Xt3efiXn76ds1qo34JJuxB3Nhnr2ZUAJeBmrDLvdJwW) |
+| 11:07:50 | Withdrawal paid out | 0 | [5QGAzPYP](https://solscan.io/tx/5QGAzPYPbAT3C1JuVXJfqJSy21X9jJ3fRfw4V6gTmG2X2y4PP2t5Wm7JpS6PAkwQT7Q4bmKFdeuats1NzZZFj8zm) |
 
 Each round trip returned 0.999798 of the 1.000000 USDC it started with. The 0.000202 USDC difference is the cost of trading through the pool.
 
@@ -28,7 +28,7 @@ Each round trip returned 0.999798 of the 1.000000 USDC it started with. The 0.00
 
 ## The rule the program enforces
 
-A purchase of the earning token goes through only if the stablecoin left in the wallet still covers what the wallet owes. That is the amount locked for sellers and, where a lender financed the owner, the amount drawn plus interest. These lines are from `finish_swap.rs` in the Vault program at commit `1d6e752`, the version [deployed to mainnet](https://explorer.solana.com/tx/3yUCMti9aS48LKGca7toqxC7QnBR6v37FZWmZXZ6J1ZDHPgs4HZGj2KQnY8cEVc6jcUDrzFtf9ViBXwaiLtwDAsH) at 07:50 UTC on July 18:
+A purchase of the earning token goes through only if the stablecoin left in the wallet still covers what the wallet owes. That is the amount locked for sellers and, where a lender financed the owner, the amount drawn plus interest. These lines are from `finish_swap.rs` in the Vault program at commit `1d6e752`, the version [deployed to mainnet](https://solscan.io/tx/3yUCMti9aS48LKGca7toqxC7QnBR6v37FZWmZXZ6J1ZDHPgs4HZGj2KQnY8cEVc6jcUDrzFtf9ViBXwaiLtwDAsH) at 07:50 UTC on July 18:
 
 ```rust
 // Reservation invariant (finalize_withdrawal's, verbatim logic):
