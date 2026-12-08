@@ -35,6 +35,8 @@ Capital providers, coordinators and producers can operate through independently 
 
 **Seller payment without borrower credit risk.** A lender takes the risk that a borrower does not repay and is paid interest for it; the seller takes none. The seller collected its last 600,000 after both debtors stopped repaying and the lender switched its facility off. The lender's attempt to reclaim the promised funds was refused. [Non-payment record](releases/2026-12-01/non-payment/README.md)
 
+**One principal buys and sells at once.** In a local compiled-program run, a company's single financial book recorded its 100,000 purchase and 150,000 sale simultaneously, funded by two different lenders. Both accepted orders remained byte-identical across an agent change and an owner-key change; each seller collected from its own order's backing. 74 transactions and 233 recorded assertions. [Both-sides record](releases/2026-11-18/both-sides/README.md)
+
 <a id="capital-ownership-and-backing"></a>
 
 **Productive capital under independent ownership.** In nine Solana mainnet transactions, Dexter's Vault program demonstrated an owner's dollars moving into a yield-bearing token and back, under the owner's passkey and inside the owner's wallet. The accompanying test demonstrated that purchases leaving insufficient stablecoin to cover existing obligations are refused. [Mainnet record and program rule](releases/2026-11-17/README.md)
@@ -47,9 +49,15 @@ Capital providers, coordinators and producers can operate through independently 
 
 **Enforceable commercial commitments.** An order binds only when the owner's permission, the backing and the seller's agreed terms pass together. The program refused 23 orders with one fact wrong in each attempt: eight for permission, five for backing and ten for the seller or terms. A key with no role in the accepted order then collected the seller's earned 60,000. [Commit record](releases/2026-11-18/README.md)
 
+**Agreed rules decide what a seller earned.** In a local compiled-program run, a carrier attested delivery of 900 against a seller's claim of 1,400; the rule settled 900 after the objection window. On another order an inspector decided 600 after an objection. A sweep of 60 orders over 30 rule shapes matched an independent brute-force calculation. This tests rule execution, not truth of external attestations. [Delivery-rules record](releases/2026-11-18/delivery-rules/README.md)
+
 <a id="independent-authority-and-account-continuity"></a>
 
+**Bounded commercial authority.** In a local compiled-program run, one standing permission admitted 17 orders within the owner's named sellers, allowed terms, quantities, price and spending limits. Orders outside those rules, including a stale permission revision, were refused; shared budget limits still applied. [Permission-rules record](releases/2026-11-18/permission-rules/README.md) · [Pinned terms and price on devnet](releases/2026-11-18/devnet/README.md#terms-and-price-the-owner-pins)
+
 **Portable economic authority.** After an owner revoked its agent, the agent's next order was refused, the seller still collected 160,000 on its earlier orders, and a new agent placed the next one. [Revocation record](releases/2026-11-18/revocation/README.md) · [Account recovery](releases/2026-11-06/recovery/README.md)
+
+**Recovery while claims are being collected.** In a local compiled-program run, two of three enrolled guardians restored authority without the old owner's signature. The supplier collected 400 of an established 900-unit bill, recovered its account, and collected the remaining 500 into the same accepted custody. Buyer debt remained 900; old grants and stale owner proofs failed. [Recovery record](releases/2026-11-06/recovery/README.md)
 
 **Payment cannot be redirected by the operator.** On Solana mainnet, Dexter signed a payout to the wrong recipient with its own payment key. The program refused it, and the approved store collected the claim. [Mainnet record](excerpts/records.md#the-oct-30-mainnet-record)
 
