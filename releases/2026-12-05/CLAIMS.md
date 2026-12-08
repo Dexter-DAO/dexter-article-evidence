@@ -61,7 +61,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 - Record: [three-level enterprise](../2026-12-01/recursive-enterprise/README.md), local: 127 transactions in the base run, 177 in the stress run with 25 refused, 1,655 recorded checks.
 - Conventional alternative: a general contractor with subcontracts, each financed by its own bank line or by the contractor's balance sheet, with payment flowing down the chain as each level is paid.
 - It would be false if: a coordinator could redirect a supplier's payment, count money promised to it as cash, or use one level's lender for another level's order.
-- What the record also shows: with separate orders every level is backed in full, 2,050,000 for a 1,000,000 sale. Claim 12 is the same chain backed with 1,300,000.
+- What the record also shows: with separate orders every level is backed in full, 2,050,000 for a 1,000,000 sale. Claim 12 is the same chain backed with 1,300,000; it also identifies the 1,000,000 bound-earning model.
 
 ## 9. The seller is paid when the buyer does not pay
 
@@ -92,6 +92,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 - Conventional alternative: each level borrows against its own balance sheet, or one firm owns every level and finances the whole.
 - It would be false if: the chain were admitted with less than 1,300,000 held, or either model found a sequence of deliveries and payments that leaves the wallet short.
 - Scope of the record: admission and the first payments on the compiled programs; payment through to the end of a linked chain is covered by the models.
+- Next step (model only): when a supplier's delivery also counts as earned on the order above it, the [bound-earning form](../2026-12-03/linked-orders/README.md#the-next-step-designed-and-model-checked) reduces the modeled reserve to 1,000,000, or 1,000,600 with fee and interest. The [model guide](../2026-12-03/linked-orders/MODELS.md) identifies the reproduction jobs. This is a narrower earning rule and is not a compiled-program result or a universal capital requirement.
 
 ## 13. An Account's owner can change to a different kind of key
 
