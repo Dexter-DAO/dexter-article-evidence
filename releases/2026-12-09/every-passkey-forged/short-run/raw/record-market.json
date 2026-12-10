@@ -1,0 +1,83 @@
+{
+ "network": "devnet",
+ "part": "market",
+ "steps": [
+  {
+   "n": 1,
+   "at": "2026-12-09T19:55:29Z",
+   "actor": "market",
+   "title": "A new test token, Test USD (six decimals); the run's payer mints it",
+   "outcome": "landed",
+   "error": null,
+   "signature": "9iLQFnouCnW6N2TqsqnNX3F9HyV8d6Cyiv6WE5BUo7urrNLAiM6NVDGyBS3PatmFSVJf4JHRmiRnpH8KENWuZd9",
+   "explorer": "https://solscan.io/tx/9iLQFnouCnW6N2TqsqnNX3F9HyV8d6Cyiv6WE5BUo7urrNLAiM6NVDGyBS3PatmFSVJf4JHRmiRnpH8KENWuZd9?cluster=devnet"
+  },
+  {
+   "n": 2,
+   "at": "2026-12-09T19:55:31Z",
+   "actor": "market",
+   "title": "The issuer (an Ed25519 owner) registers and opens its books",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5HVPCunZKnozoPGp6UXnkiA55FKHfe4GeHpwSp1nFrV2KVi2Ys72N1S3LJiP8zff81Lp4MU3EEPwE891szJgVViR",
+   "explorer": "https://solscan.io/tx/5HVPCunZKnozoPGp6UXnkiA55FKHfe4GeHpwSp1nFrV2KVi2Ys72N1S3LJiP8zff81Lp4MU3EEPwE891szJgVViR?cluster=devnet"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-09T19:55:32Z",
+   "actor": "market",
+   "title": "The seller (an Ed25519 owner) registers and opens its books",
+   "outcome": "landed",
+   "error": null,
+   "signature": "23eGYr28aVGxu7CnXjyER7p3qfRBDDjZZhkRgJZS91zT6jpf2HZ3JHN7sx1NwDF5vKxiRVgPaTHQ1a7NKnSyU6Wk",
+   "explorer": "https://solscan.io/tx/23eGYr28aVGxu7CnXjyER7p3qfRBDDjZZhkRgJZS91zT6jpf2HZ3JHN7sx1NwDF5vKxiRVgPaTHQ1a7NKnSyU6Wk?cluster=devnet"
+  },
+  {
+   "n": 4,
+   "at": "2026-12-09T19:55:34Z",
+   "actor": "market",
+   "title": "The issuer puts 20,000 Test USD in its escrow",
+   "outcome": "landed",
+   "error": null,
+   "signature": "LJCF1MUTkfwLP1fzAnCxzeSA5hZQhTDiY1vCjiHW15qZhsQYLvDRGEkgRBk5DStUx7i9FtE7T28K4YZVg7ingsU",
+   "explorer": "https://solscan.io/tx/LJCF1MUTkfwLP1fzAnCxzeSA5hZQhTDiY1vCjiHW15qZhsQYLvDRGEkgRBk5DStUx7i9FtE7T28K4YZVg7ingsU?cluster=devnet"
+  },
+  {
+   "n": 5,
+   "at": "2026-12-09T19:55:45Z",
+   "actor": "market",
+   "title": "The issuer opens an interest-free facility over its own escrow",
+   "outcome": "landed",
+   "error": null,
+   "signature": "hSTuL9T7N7Pa8JjacxhsCjtdXzbtNeZmsnayiqXpHsZiZrah7xFjgkDKJg3CW7y7pT7Bfq3VYZ5Sih2mRg35xYh",
+   "explorer": "https://solscan.io/tx/hSTuL9T7N7Pa8JjacxhsCjtdXzbtNeZmsnayiqXpHsZiZrah7xFjgkDKJg3CW7y7pT7Bfq3VYZ5Sih2mRg35xYh?cluster=devnet"
+  },
+  {
+   "n": 6,
+   "at": "2026-12-09T19:55:47Z",
+   "actor": "market",
+   "title": "The seller opens the custody its orders pay into",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5ysFJH3WXYkpHiLjmPDx5ggMFn2FMktzZvXcPfWLBzn7xQGomm34f5qfSpYV7g25Kd64tZmYoZxw553nazwc97Kq",
+   "explorer": "https://solscan.io/tx/5ysFJH3WXYkpHiLjmPDx5ggMFn2FMktzZvXcPfWLBzn7xQGomm34f5qfSpYV7g25Kd64tZmYoZxw553nazwc97Kq?cluster=devnet"
+  }
+ ],
+ "issuer": "27CJeqNzE8Mq61ZM9rT8xYJrSvKXeLGSUc5JvYXyZwvU",
+ "seller": "662KBfFeHfS7kuwARuqrYvCPagVnySeChEPmR2AdAiG8",
+ "mint": "EuB7SdxkDwgT3LQpMiYU9h6fYrE8P1GcNogzBZN1kWuY",
+ "rpc": {
+  "host": "api.devnet.solana.com",
+  "resumes": [],
+  "switches": [
+   {
+    "from_host": "devnet.helius-rpc.com",
+    "to_host": "api.devnet.solana.com",
+    "at": "2026-12-09T19:55:26Z",
+    "step": null,
+    "method": "getGenesisHash",
+    "reason": "getGenesisHash: no answer after 9 attempts"
+   }
+  ]
+ }
+}

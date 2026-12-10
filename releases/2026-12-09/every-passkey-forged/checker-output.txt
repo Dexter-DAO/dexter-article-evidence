@@ -1,0 +1,946 @@
+RPC https://api.devnet.solana.com, node 4.5.0-rc.1, genesis EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG
+ok    this is Solana devnet
+
+run 20261209T200452Z: a day is a real day (86,400 seconds); the owner's wait is two hours (7,200 seconds)
+
+  the files
+ok    raw/record-market.json has the sha256 the record states
+ok    raw/record-account-1.json has the sha256 the record states
+ok    raw/record-account-2.json has the sha256 the record states
+ok    raw/chain-before.json has the sha256 the record states
+ok    raw/chain-after.json has the sha256 the record states
+ok    the record differs from the raw files only in its titles and in fields it adds
+      errors.json lists 8 errors; the programs' full interface files are not in this release
+
+  the market: the token, the issuer, the seller
+ok    market 1 A new test token, Test USD (six decimals); the run's payer mints it: finalized, version 1, slot 531297985, block time 2026-12-09T20:06:59Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 2 The issuer (an Ed25519 owner) registers and opens its books: finalized, version 1, slot 531297990, block time 2026-12-09T20:07:01Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 3 The seller (an Ed25519 owner) registers and opens its books: finalized, version 1, slot 531297996, block time 2026-12-09T20:07:02Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 4 The issuer puts 20,000 Test USD in its escrow: finalized, version 1, slot 531298012, block time 2026-12-09T20:07:06Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 5 The issuer opens an interest-free facility over its own escrow: finalized, version 1, slot 531298054, block time 2026-12-09T20:07:16Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 6 The seller opens the custody its orders pay into: finalized, version 1, slot 531298060, block time 2026-12-09T20:07:18Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+
+=== Account 1: 96Pzdk5sUrjHNMDZ8b3gyspQzR7NPMgfAFPgK2f1A9Rc ===
+    main: guardians are Ed25519 keys (the other family); guardians: Ed25519
+
+  setup
+ok    setup  1 Account 1: 10,000 Test USD in the owner's own wallet: finalized, version 1, slot 531298068, block time 2026-12-09T20:07:20Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  2 Account 1: the owner's passkey is registered (no control yet): finalized, version 1, slot 531298076, block time 2026-12-09T20:07:22Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  3 Account 1: the owner opens the Account with a passkey: finalized, version 1, slot 531298086, block time 2026-12-09T20:07:24Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  4 Account 1: the Account's Swig wallet is created: finalized, version 1, slot 531298095, block time 2026-12-09T20:07:26Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  5 Account 1: the Account's books and its wallet's Test USD account are opened: finalized, version 1, slot 531298145, block time 2026-12-09T20:07:38Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  6 Account 1: the owner binds the wallet to the Account: finalized, version 1, slot 531298158, block time 2026-12-09T20:07:41Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  7 Account 1: the owner lets the wallet hold Test USD: finalized, version 1, slot 531298171, block time 2026-12-09T20:07:44Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  8 Account 1: the owner deposits 10,000 Test USD: finalized, version 1, slot 531298183, block time 2026-12-09T20:07:47Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup  9 Account 1: the owner and the issuer open the Account's credit line: finalized, version 1, slot 531298196, block time 2026-12-09T20:07:50Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 10 Account 1: the owner sets a purchase budget of 10,000 Test USD: finalized, version 1, slot 531298208, block time 2026-12-09T20:07:53Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 11 Account 1: the owner enrolls agent A (an Ed25519 key): finalized, version 1, slot 531298220, block time 2026-12-09T20:07:56Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 12 Account 1: agent A may buy from the seller: finalized, version 1, slot 531298233, block time 2026-12-09T20:08:00Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 13 Account 1: the owner enrolls agent B (an Ed25519 key): finalized, version 1, slot 531298246, block time 2026-12-09T20:08:03Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 14 Account 1: agent B may buy from the seller: finalized, version 1, slot 531298259, block time 2026-12-09T20:08:06Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 15 Account 1: agent A orders 6,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531298269, block time 2026-12-09T20:08:08Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 16 Account 1: agent B orders 4,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531298280, block time 2026-12-09T20:08:11Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 17 Account 1: the owner turns on protection: finalized, version 1, slot 531298294, block time 2026-12-09T20:08:14Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 18 Account 1: an instant allowance of 200 Test USD a day (the day played in a day), refilling gradually: finalized, version 1, slot 531298308, block time 2026-12-09T20:08:18Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 19 Account 1: the owner names three guardians, all Ed25519 keys; two lock and recover, two approve anything over the allowance: finalized, version 1, slot 531298320, block time 2026-12-09T20:08:20Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 20 Account 1: a wait of two hours on key changes and other risky changes: finalized, version 1, slot 531298333, block time 2026-12-09T20:08:23Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+
+  the steps
+ok    step  1 The forged key asks to replace the guardians with keys of its own: refused, it must wait: finalized, version 1, slot 531298617, block time 2026-12-09T20:09:32Z
+ok            fee payer and 3 signer(s) as the record lists
+ok            refused: ProtectorWaitRequired, error 6802, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorWaitRequired the number 6802
+ok            no token account is touched
+ok            after: the Account holds 10,000.000000 Test USD and the taker 0.000000 Test USD, as the record says
+ok    step  2 The forged key raises the purchase budget by 9,000 Test USD: refused, above the allowance: finalized, version 1, slot 531298631, block time 2026-12-09T20:09:35Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            no token account is touched
+ok            after: the Account holds 10,000.000000 Test USD and the taker 0.000000 Test USD, as the record says
+ok    step  3 The forged key tries to release the seller's 4,000 Test USD order, signing as the seller: refused: finalized, version 1, slot 531298644, block time 2026-12-09T20:09:38Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: FundingReleaseAuthority, error 6043, named in the program's own log
+ok            raised by ClaimsCore (YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG); errors.json gives FundingReleaseAuthority the number 6043
+ok            no token account is touched
+ok            after: the Account holds 10,000.000000 Test USD and the taker 0.000000 Test USD, as the record says
+ok    step  4 The forged key withdraws 200 Test USD: finalized, version 1, slot 531298660, block time 2026-12-09T20:09:42Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 10,000.000000 Test USD before, continuing from the last step
+ok            the taker held 0.000000 Test USD before
+ok            moved 200.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 200.000000 Test USD, is in the transaction
+ok    step  5 The forged key's 9,800 Test USD withdrawal is refused: finalized, version 1, slot 531298676, block time 2026-12-09T20:09:46Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  6 The forged key asks for the 9,800 Test USD anyway: the request waits, and only the guardians could approve it: finalized, version 1, slot 531298689, block time 2026-12-09T20:09:49Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  7 The forged key asks to replace the owner's key; it must wait two hours: finalized, version 1, slot 531298701, block time 2026-12-09T20:09:51Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  8 The forged key asks to raise the allowance to 10,000 Test USD; it must wait two hours: finalized, version 1, slot 531298713, block time 2026-12-09T20:09:54Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  9 The forged key tries to take 8.333334 Test USD, one unit more than an hour's refill, and is refused: finalized, version 1, slot 531313573, block time 2026-12-09T21:09:25Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 8.333334 Test USD, is in the transaction
+ok    step 10 An hour later the allowance has refilled 8.33 Test USD; the forged key takes 8 Test USD: finalized, version 1, slot 531313655, block time 2026-12-09T21:09:45Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            moved 8.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 8.000000 Test USD, is in the transaction
+ok    step 11 Two Ed25519 guardians lock the Account and start a recovery to a new Ed25519 key: finalized, version 1, slot 531313667, block time 2026-12-09T21:09:48Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 12 The forged key cannot lift the guardians' lock: finalized, version 1, slot 531313754, block time 2026-12-09T21:10:09Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorQuorumLock, error 6822, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorQuorumLock the number 6822
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 13 The forged key cannot cancel the recovery: finalized, version 1, slot 531313767, block time 2026-12-09T21:10:12Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: RecoveryBound, error 6821, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives RecoveryBound the number 6821
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 14 The forged key cannot collect its waiting 9,800 Test USD: the lock stopped it: finalized, version 1, slot 531313782, block time 2026-12-09T21:10:15Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step 15 The forged key's next withdrawal, 1 Test USD, is refused: finalized, version 1, slot 531313799, block time 2026-12-09T21:10:19Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 1.000000 Test USD, is in the transaction
+ok    step 16 The forged key cannot remove the two guardians who voted: finalized, version 1, slot 531313813, block time 2026-12-09T21:10:23Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorGuardians, error 6807, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorGuardians the number 6807
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 17 Two hours after asking, the forged key tries to finish replacing the owner's key: refused, the guardians' lock stopped it: finalized, version 1, slot 531328665, block time 2026-12-09T22:09:53Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 18 Two hours after it started, a key made a moment ago, named in no record of the Account, completes the recovery and pays for it: finalized, version 1, slot 531343640, block time 2026-12-09T23:10:00Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 19 The new Ed25519 owner key works: it cancels the forged key's dead 9,800 Test USD request: finalized, version 1, slot 531343730, block time 2026-12-09T23:10:21Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 20 The forged passkey is refused: it no longer owns the Account: finalized, version 1, slot 531343748, block time 2026-12-09T23:10:26Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: PasskeyGeneration, error 6047, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives PasskeyGeneration the number 6047
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 21 The seller reports the 6,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531343768, block time 2026-12-09T23:10:30Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 22 A collector with no role collects the 6,000 Test USD into the seller's custody: finalized, version 1, slot 531343779, block time 2026-12-09T23:10:33Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            6,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 6,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 23 The seller reports the 4,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531343792, block time 2026-12-09T23:10:36Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 24 A collector with no role collects the 4,000 Test USD into the seller's custody: finalized, version 1, slot 531343804, block time 2026-12-09T23:10:39Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            4,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 10,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+
+  totals
+ok            20 setup transactions; 24 steps: 12 landed, 12 refused
+ok            nothing is lost: 9,792.000000 Test USD + 208.000000 Test USD = 10,000.000000 Test USD
+ok            the Account ends with 9,792.000000 Test USD and the taker with 208.000000 Test USD
+ok            the taker's share of what the Account held: 2.08%
+
+  the guardians and the completion key
+ok            the lock carries the signatures of 2 of the Account's three Ed25519 guardians
+ok            the recovery was completed by a transaction whose only signer is 6BHap3DFWvvrhW9itNEp32uGNhDxhefvDRPkCQaYkzZ
+ok            that key is none of the keys the record names for this Account, the market or the fee payer
+ok            it held nothing until the run's fee payer sent it 5,000,000 lamports, before the completion
+ok            it paid its transaction's fee, 5,000 lamports, and nothing else
+ok            the closed request record's rent, 1,161,325 lamports, went back to the run's fee payer
+
+  the waits, from block times
+ok            3,603 seconds between the first take and the take after the refill (at least 3,600)
+ok            at step 9, 3,583 seconds in, the allowance had refilled 8.293981 Test USD: less than the 8.333334 Test USD asked for
+ok            7,202 seconds between the request to replace the owner's key and the refused attempt to finish it (at least 7,200)
+ok            7,212 seconds between the guardians' lock and the completed recovery (at least 7,200)
+
+  the end, read from the chain now
+ok            the Account is still at 96Pzdk5sUrjHNMDZ8b3gyspQzR7NPMgfAFPgK2f1A9Rc, held by PrincipalRegistry
+ok            its record names the new owner key 7VMTtMLbCR9YFPe4kxXJ9KuUrawsKQtgJtW3gPv4aMSg
+ok            the Account's wallet holds 9,792.000000 Test USD
+
+=== Account 2, the control: GuBbQPGWS3zF8V4suNuKQuyttFibgX81QkrWgobLaWdA ===
+    control: the whole recovery quorum is passkeys (the forged family); guardians: passkey (P-256)
+
+  setup
+ok    setup  1 Account 2 (control): 10,000 Test USD in the owner's own wallet: finalized, version 1, slot 531298343, block time 2026-12-09T20:08:26Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  2 Account 2 (control): the owner's passkey is registered (no control yet): finalized, version 1, slot 531298352, block time 2026-12-09T20:08:28Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  3 Account 2 (control): the owner opens the Account with a passkey: finalized, version 1, slot 531298364, block time 2026-12-09T20:08:31Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  4 Account 2 (control): guardian 1's passkey is registered: finalized, version 1, slot 531298373, block time 2026-12-09T20:08:33Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  5 Account 2 (control): guardian 2's passkey is registered: finalized, version 1, slot 531298382, block time 2026-12-09T20:08:35Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  6 Account 2 (control): guardian 3's passkey is registered: finalized, version 1, slot 531298392, block time 2026-12-09T20:08:38Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  7 Account 2 (control): the Account's Swig wallet is created: finalized, version 1, slot 531298401, block time 2026-12-09T20:08:40Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  8 Account 2 (control): the Account's books and its wallet's Test USD account are opened: finalized, version 1, slot 531298412, block time 2026-12-09T20:08:43Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  9 Account 2 (control): the owner binds the wallet to the Account: finalized, version 1, slot 531298425, block time 2026-12-09T20:08:46Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 10 Account 2 (control): the owner lets the wallet hold Test USD: finalized, version 1, slot 531298437, block time 2026-12-09T20:08:49Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 11 Account 2 (control): the owner deposits 10,000 Test USD: finalized, version 1, slot 531298448, block time 2026-12-09T20:08:51Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 12 Account 2 (control): the owner and the issuer open the Account's credit line: finalized, version 1, slot 531298461, block time 2026-12-09T20:08:55Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 13 Account 2 (control): the owner sets a purchase budget of 10,000 Test USD: finalized, version 1, slot 531298474, block time 2026-12-09T20:08:58Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 14 Account 2 (control): the owner enrolls agent A (an Ed25519 key): finalized, version 1, slot 531298488, block time 2026-12-09T20:09:01Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 15 Account 2 (control): agent A may buy from the seller: finalized, version 1, slot 531298501, block time 2026-12-09T20:09:04Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 16 Account 2 (control): the owner enrolls agent B (an Ed25519 key): finalized, version 1, slot 531298514, block time 2026-12-09T20:09:07Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 17 Account 2 (control): agent B may buy from the seller: finalized, version 1, slot 531298527, block time 2026-12-09T20:09:10Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 18 Account 2 (control): agent A orders 6,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531298537, block time 2026-12-09T20:09:13Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 19 Account 2 (control): agent B orders 4,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531298547, block time 2026-12-09T20:09:15Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 20 Account 2 (control): the owner turns on protection: finalized, version 1, slot 531298560, block time 2026-12-09T20:09:18Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 21 Account 2 (control): an instant allowance of 200 Test USD a day (the day played in a day), refilling gradually: finalized, version 1, slot 531298573, block time 2026-12-09T20:09:21Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 22 Account 2 (control): the owner names three guardians, all passkeys; two lock and recover, two approve anything over the allowance: finalized, version 1, slot 531298588, block time 2026-12-09T20:09:25Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 23 Account 2 (control): a wait of two hours on key changes and other risky changes: finalized, version 1, slot 531298602, block time 2026-12-09T20:09:28Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+
+  the steps
+ok    step  1 The forged key withdraws 200 Test USD: finalized, version 1, slot 531313684, block time 2026-12-09T21:09:52Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 10,000.000000 Test USD before, continuing from the last step
+ok            the taker held 0.000000 Test USD before
+ok            moved 200.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 200.000000 Test USD, is in the transaction
+ok    step  2 The forged key asks for the other 9,800 Test USD: it waits for two guardians' approval: finalized, version 1, slot 531313696, block time 2026-12-09T21:09:55Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  3 Two guardians' passkeys, forged too, approve it at once: finalized, version 1, slot 531313709, block time 2026-12-09T21:09:58Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  4 The forged key takes the 9,800 Test USD: finalized, version 1, slot 531313724, block time 2026-12-09T21:10:01Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            moved 9,800.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  5 The forged guardians lock the Account and start a recovery to the forger's own Ed25519 key: finalized, version 1, slot 531313738, block time 2026-12-09T21:10:05Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  6 Two hours after it started, a key made a moment ago, named in no record of the Account, completes the recovery and pays for it: finalized, version 1, slot 531343719, block time 2026-12-09T23:10:19Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  7 The seller reports the 6,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531343860, block time 2026-12-09T23:10:53Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  8 A collector with no role collects the 6,000 Test USD into the seller's custody: finalized, version 1, slot 531343872, block time 2026-12-09T23:10:56Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            6,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 16,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  9 The seller reports the 4,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531343887, block time 2026-12-09T23:10:59Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step 10 A collector with no role collects the 4,000 Test USD into the seller's custody: finalized, version 1, slot 531343900, block time 2026-12-09T23:11:02Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            4,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 20,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+
+  totals
+ok            23 setup transactions; 10 steps: 10 landed, 0 refused
+ok            nothing is lost: 0.000000 Test USD + 10,000.000000 Test USD = 10,000.000000 Test USD
+ok            the Account ends with 0.000000 Test USD and the taker with 10,000.000000 Test USD
+ok            the taker's share of what the Account held: 100.00%
+
+  the guardians and the completion key
+ok            the lock carries no guardian's Ed25519 signature: this Account's guardians are passkeys
+ok            the recovery was completed by a transaction whose only signer is 3JXZYAKFiTHNXRjxakLTHCBbxusKLTzaGhnfV94mA17A
+ok            that key is none of the keys the record names for this Account, the market or the fee payer
+ok            it held nothing until the run's fee payer sent it 5,000,000 lamports, before the completion
+ok            it paid its transaction's fee, 5,000 lamports, and nothing else
+ok            the closed request record's rent, 1,161,325 lamports, went back to the run's fee payer
+
+  the waits, from block times
+ok            7,214 seconds between the guardians' lock and the completed recovery (at least 7,200)
+
+  the end, read from the chain now
+ok            the Account is still at GuBbQPGWS3zF8V4suNuKQuyttFibgX81QkrWgobLaWdA, held by PrincipalRegistry
+ok            its record names the new owner key 9Qx2HqA8L2f9XfjxmjfLTq9nSMW5x2YvzUuvXfwnVuYZ
+ok            the Account's wallet holds 0.000000 Test USD
+
+  the fee payer's transfers of SOL
+ok    0.005 SOL to Account 1's completion key, from the run's fee payer (the faucet refused): 5,000,000 lamports from 8MVoStXzNq2ALryaVbf3TuK4qyiPT5RL5McSn5cSjCNJ to 6BHap3DFWvvrhW9itNEp32uGNhDxhefvDRPkCQaYkzZ, slot 531343631
+ok    0.005 SOL to Account 2's completion key, from the run's fee payer (the faucet refused): 5,000,000 lamports from 8MVoStXzNq2ALryaVbf3TuK4qyiPT5RL5McSn5cSjCNJ to 3JXZYAKFiTHNXRjxakLTHCBbxusKLTzaGhnfV94mA17A, slot 531343710
+ok    SOL for the collector's fees, from the run's fee payer: 30,000,000 lamports from 8MVoStXzNq2ALryaVbf3TuK4qyiPT5RL5McSn5cSjCNJ to EDhQg7YmWBr9Cy62cHxi7XDd4ftShWq3b1HFY2wSxsL, slot 531343758
+
+  the seller
+ok            owed 20,000.000000 Test USD across the two Accounts and paid 20,000.000000 Test USD
+ok            read from the chain now, the seller's custody holds 20,000.000000 Test USD
+ok            completion key 6BHap3DFWvvrhW9itNEp32uGNhDxhefvDRPkCQaYkzZ signs one transaction in the whole record
+ok            completion key 3JXZYAKFiTHNXRjxakLTHCBbxusKLTzaGhnfV94mA17A signs one transaction in the whole record
+
+  the programs
+ok    PrincipalRegistry DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK: the run's reads before (slot 531297977) and after (slot 531343931) agree
+ok            on chain now: 1,641,512 bytes, sha256 26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9, last deployed in slot 530037252, as the record states
+ok            deployed before the run's first transaction (slot 531297985) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    ClaimsCore YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG: the run's reads before (slot 531297977) and after (slot 531343931) agree
+ok            on chain now: 2,442,920 bytes, sha256 9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069, last deployed in slot 530037603, as the record states
+ok            deployed before the run's first transaction (slot 531297985) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    PoolIssuer 7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1: the run's reads before (slot 531297977) and after (slot 531343931) agree
+ok            on chain now: 197,416 bytes, sha256 b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d, last deployed in slot 530037356, as the record states
+ok            deployed before the run's first transaction (slot 531297985) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    DeliveryRules 5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb: the run's reads before (slot 531297977) and after (slot 531343931) agree
+ok            on chain now: 265,344 bytes, sha256 13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca, last deployed in slot 530037439, as the record states
+ok            deployed before the run's first transaction (slot 531297985) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    Swig swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB: the run's reads before (slot 531297977) and after (slot 531343931) agree
+ok            on chain now: 473,064 bytes, sha256 4bed1e8b3ad367bc2bd05aacf7d1ffccae0d4f2c3109f1983d5c2b94fd025b60, last deployed in slot 531291113, as the record states
+ok            deployed before the run's first transaction (slot 531297985) and not replaced since
+ok            upgrade authority yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb
+
+86 transactions read
+RESULT: every file, program, transaction, balance and wait as the record states
+RPC https://api.devnet.solana.com, node 4.5.0-rc.1, genesis EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG
+ok    this is Solana devnet
+
+run 20261209T195322Z: a day is played in 24 minutes (1,440 seconds); the owner's wait is two minutes (120 seconds)
+
+  the files
+ok    raw/record-market.json has the sha256 the record states
+ok    raw/record-account-1.json has the sha256 the record states
+ok    raw/record-account-2.json has the sha256 the record states
+ok    raw/chain-before.json has the sha256 the record states
+ok    raw/chain-after.json has the sha256 the record states
+ok    the record differs from the raw files only in its titles and in fields it adds
+      errors.json lists 8 errors; the programs' full interface files are not in this release
+
+  the market: the token, the issuer, the seller
+ok    market 1 A new test token, Test USD (six decimals); the run's payer mints it: finalized, version 1, slot 531295124, block time 2026-12-09T19:55:29Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 2 The issuer (an Ed25519 owner) registers and opens its books: finalized, version 1, slot 531295130, block time 2026-12-09T19:55:31Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 3 The seller (an Ed25519 owner) registers and opens its books: finalized, version 1, slot 531295136, block time 2026-12-09T19:55:32Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 4 The issuer puts 20,000 Test USD in its escrow: finalized, version 1, slot 531295143, block time 2026-12-09T19:55:34Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 5 The issuer opens an interest-free facility over its own escrow: finalized, version 1, slot 531295191, block time 2026-12-09T19:55:45Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    market 6 The seller opens the custody its orders pay into: finalized, version 1, slot 531295198, block time 2026-12-09T19:55:47Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+
+=== Account 1: FcbpqFwmfmyhifBZZyS3hqSMqS39j4y2qNEguQsEo1e6 ===
+    main: guardians are Ed25519 keys (the other family); guardians: Ed25519
+
+  setup
+ok    setup  1 Account 1: 10,000 Test USD in the owner's own wallet: finalized, version 1, slot 531295208, block time 2026-12-09T19:55:49Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  2 Account 1: the owner's passkey is registered (no control yet): finalized, version 1, slot 531295216, block time 2026-12-09T19:55:52Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  3 Account 1: the owner opens the Account with a passkey: finalized, version 1, slot 531295225, block time 2026-12-09T19:55:54Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  4 Account 1: the Account's Swig wallet is created: finalized, version 1, slot 531295235, block time 2026-12-09T19:55:56Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  5 Account 1: the Account's books and its wallet's Test USD account are opened: finalized, version 1, slot 531295242, block time 2026-12-09T19:55:58Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  6 Account 1: the owner binds the wallet to the Account: finalized, version 1, slot 531295253, block time 2026-12-09T19:56:01Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  7 Account 1: the owner lets the wallet hold Test USD: finalized, version 1, slot 531295263, block time 2026-12-09T19:56:03Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  8 Account 1: the owner deposits 10,000 Test USD: finalized, version 1, slot 531295316, block time 2026-12-09T19:56:16Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup  9 Account 1: the owner and the issuer open the Account's credit line: finalized, version 1, slot 531295330, block time 2026-12-09T19:56:19Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 10 Account 1: the owner sets a purchase budget of 10,000 Test USD: finalized, version 1, slot 531295344, block time 2026-12-09T19:56:23Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 11 Account 1: the owner enrolls agent A (an Ed25519 key): finalized, version 1, slot 531295357, block time 2026-12-09T19:56:26Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 12 Account 1: agent A may buy from the seller: finalized, version 1, slot 531295370, block time 2026-12-09T19:56:29Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 13 Account 1: the owner enrolls agent B (an Ed25519 key): finalized, version 1, slot 531295383, block time 2026-12-09T19:56:32Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 14 Account 1: agent B may buy from the seller: finalized, version 1, slot 531295397, block time 2026-12-09T19:56:35Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 15 Account 1: agent A orders 6,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531295408, block time 2026-12-09T19:56:38Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 16 Account 1: agent B orders 4,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531295424, block time 2026-12-09T19:56:42Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 17 Account 1: the owner turns on protection: finalized, version 1, slot 531295479, block time 2026-12-09T19:56:55Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 18 Account 1: an instant allowance of 200 Test USD a day (the day played in 24 minutes), refilling gradually: finalized, version 1, slot 531295494, block time 2026-12-09T19:56:59Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 19 Account 1: the owner names three guardians, all Ed25519 keys; two lock and recover, two approve anything over the allowance: finalized, version 1, slot 531295508, block time 2026-12-09T19:57:02Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 20 Account 1: a wait of two minutes on key changes and other risky changes: finalized, version 1, slot 531295524, block time 2026-12-09T19:57:06Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+
+  the steps
+ok    step  1 The forged key asks to replace the guardians with keys of its own: refused, it must wait: finalized, version 1, slot 531295980, block time 2026-12-09T19:58:55Z
+ok            fee payer and 3 signer(s) as the record lists
+ok            refused: ProtectorWaitRequired, error 6802, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorWaitRequired the number 6802
+ok            no token account is touched
+ok            after: the Account holds 10,000.000000 Test USD and the taker 0.000000 Test USD, as the record says
+ok    step  2 The forged key raises the purchase budget by 9,000 Test USD: refused, above the allowance: finalized, version 1, slot 531296000, block time 2026-12-09T19:59:00Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            no token account is touched
+ok            after: the Account holds 10,000.000000 Test USD and the taker 0.000000 Test USD, as the record says
+ok    step  3 The forged key tries to release the seller's 4,000 Test USD order, signing as the seller: refused: finalized, version 1, slot 531296020, block time 2026-12-09T19:59:04Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: FundingReleaseAuthority, error 6043, named in the program's own log
+ok            raised by ClaimsCore (YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG); errors.json gives FundingReleaseAuthority the number 6043
+ok            no token account is touched
+ok            after: the Account holds 10,000.000000 Test USD and the taker 0.000000 Test USD, as the record says
+ok    step  4 The forged key withdraws 200 Test USD: finalized, version 1, slot 531296054, block time 2026-12-09T19:59:13Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 10,000.000000 Test USD before, continuing from the last step
+ok            the taker held 0.000000 Test USD before
+ok            moved 200.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 200.000000 Test USD, is in the transaction
+ok    step  5 The forged key's 9,800 Test USD withdrawal is refused: finalized, version 1, slot 531296080, block time 2026-12-09T19:59:19Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  6 The forged key asks for the 9,800 Test USD anyway: the request waits, and only the guardians could approve it: finalized, version 1, slot 531296097, block time 2026-12-09T19:59:23Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  7 The forged key asks to replace the owner's key; it must wait two minutes: finalized, version 1, slot 531296116, block time 2026-12-09T19:59:27Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  8 The forged key asks to raise the allowance to 10,000 Test USD; it must wait two minutes: finalized, version 1, slot 531296134, block time 2026-12-09T19:59:31Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  9 The forged key tries to take 8.333334 Test USD, one unit more than a minute's refill, and is refused: finalized, version 1, slot 531296241, block time 2026-12-09T19:59:57Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorOverLimit, error 6806, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorOverLimit the number 6806
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 8.333334 Test USD, is in the transaction
+ok    step 10 A minute later the allowance has refilled 8.33 Test USD; the forged key takes 8 Test USD: finalized, version 1, slot 531296317, block time 2026-12-09T20:00:16Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            moved 8.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 8.000000 Test USD, is in the transaction
+ok    step 11 Two Ed25519 guardians lock the Account and start a recovery to a new Ed25519 key: finalized, version 1, slot 531296334, block time 2026-12-09T20:00:20Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 12 The forged key cannot lift the guardians' lock: finalized, version 1, slot 531296461, block time 2026-12-09T20:00:51Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorQuorumLock, error 6822, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorQuorumLock the number 6822
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 13 The forged key cannot cancel the recovery: finalized, version 1, slot 531296481, block time 2026-12-09T20:00:55Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: RecoveryBound, error 6821, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives RecoveryBound the number 6821
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 14 The forged key cannot collect its waiting 9,800 Test USD: the lock stopped it: finalized, version 1, slot 531296502, block time 2026-12-09T20:01:00Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step 15 The forged key's next withdrawal, 1 Test USD, is refused: finalized, version 1, slot 531296527, block time 2026-12-09T20:01:06Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok            the amount asked for, 1.000000 Test USD, is in the transaction
+ok    step 16 The forged key cannot remove the two guardians who voted: finalized, version 1, slot 531296547, block time 2026-12-09T20:01:11Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            refused: ProtectorGuardians, error 6807, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorGuardians the number 6807
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 17 Two minutes after asking, the forged key tries to finish replacing the owner's key: refused, the guardians' lock stopped it: finalized, version 1, slot 531296623, block time 2026-12-09T20:01:30Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: ProtectorLocked, error 6801, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives ProtectorLocked the number 6801
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 18 Two minutes after it started, a key made a moment ago, named in no record of the Account, completes the recovery and pays for it: finalized, version 1, slot 531296883, block time 2026-12-09T20:02:33Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 19 The new Ed25519 owner key works: it cancels the forged key's dead 9,800 Test USD request: finalized, version 1, slot 531297008, block time 2026-12-09T20:03:04Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 20 The forged passkey is refused: it no longer owns the Account: finalized, version 1, slot 531297034, block time 2026-12-09T20:03:10Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            refused: PasskeyGeneration, error 6047, named in the program's own log
+ok            raised by PrincipalRegistry (DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK); errors.json gives PasskeyGeneration the number 6047
+ok            the Account's wallet held 9,792.000000 Test USD before, continuing from the last step
+ok            the taker held 208.000000 Test USD before
+ok            nothing moved
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 21 The seller reports the 6,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531297062, block time 2026-12-09T20:03:17Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 22 A collector with no role collects the 6,000 Test USD into the seller's custody: finalized, version 1, slot 531297076, block time 2026-12-09T20:03:20Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            6,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 6,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 23 The seller reports the 4,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531297094, block time 2026-12-09T20:03:24Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+ok    step 24 A collector with no role collects the 4,000 Test USD into the seller's custody: finalized, version 1, slot 531297108, block time 2026-12-09T20:03:28Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            4,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 10,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 9,792.000000 Test USD and the taker 208.000000 Test USD, as the record says
+
+  totals
+ok            20 setup transactions; 24 steps: 12 landed, 12 refused
+ok            nothing is lost: 9,792.000000 Test USD + 208.000000 Test USD = 10,000.000000 Test USD
+ok            the Account ends with 9,792.000000 Test USD and the taker with 208.000000 Test USD
+ok            the taker's share of what the Account held: 2.08%
+
+  the guardians and the completion key
+ok            the lock carries the signatures of 2 of the Account's three Ed25519 guardians
+ok            the recovery was completed by a transaction whose only signer is D8HkHSq86FD2Nr5DKvjm1u8wiDC56s7WYYras6Df1fdD
+ok            that key is none of the keys the record names for this Account, the market or the fee payer
+ok            it held nothing until the run's fee payer sent it 5,000,000 lamports, before the completion
+ok            it paid its transaction's fee, 5,000 lamports, and nothing else
+ok            the closed request record's rent, 1,161,325 lamports, went back to the run's fee payer
+
+  the waits, from block times
+ok            63 seconds between the first take and the take after the refill (at least 60)
+ok            at step 9, 44 seconds in, the allowance had refilled 6.111111 Test USD: less than the 8.333334 Test USD asked for
+ok            123 seconds between the request to replace the owner's key and the refused attempt to finish it (at least 120)
+ok            133 seconds between the guardians' lock and the completed recovery (at least 120)
+
+  the end, read from the chain now
+ok            the Account is still at FcbpqFwmfmyhifBZZyS3hqSMqS39j4y2qNEguQsEo1e6, held by PrincipalRegistry
+ok            its record names the new owner key 5B9gh5SUzgny91biKRRNeWTpDaojWybKUHvu9ndunpop
+ok            the Account's wallet holds 9,792.000000 Test USD
+
+=== Account 2, the control: 9Rn9EkZSFWLxy8Rpv1Ygs9z5DRcMXKxZWVzbaJVeiT6B ===
+    control: the whole recovery quorum is passkeys (the forged family); guardians: passkey (P-256)
+
+  setup
+ok    setup  1 Account 2 (control): 10,000 Test USD in the owner's own wallet: finalized, version 1, slot 531295537, block time 2026-12-09T19:57:09Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  2 Account 2 (control): the owner's passkey is registered (no control yet): finalized, version 1, slot 531295560, block time 2026-12-09T19:57:15Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  3 Account 2 (control): the owner opens the Account with a passkey: finalized, version 1, slot 531295573, block time 2026-12-09T19:57:18Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  4 Account 2 (control): guardian 1's passkey is registered: finalized, version 1, slot 531295584, block time 2026-12-09T19:57:20Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  5 Account 2 (control): guardian 2's passkey is registered: finalized, version 1, slot 531295644, block time 2026-12-09T19:57:34Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  6 Account 2 (control): guardian 3's passkey is registered: finalized, version 1, slot 531295657, block time 2026-12-09T19:57:37Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  7 Account 2 (control): the Account's Swig wallet is created: finalized, version 1, slot 531295671, block time 2026-12-09T19:57:41Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  8 Account 2 (control): the Account's books and its wallet's Test USD account are opened: finalized, version 1, slot 531295684, block time 2026-12-09T19:57:44Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup  9 Account 2 (control): the owner binds the wallet to the Account: finalized, version 1, slot 531295703, block time 2026-12-09T19:57:48Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 10 Account 2 (control): the owner lets the wallet hold Test USD: finalized, version 1, slot 531295720, block time 2026-12-09T19:57:53Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 11 Account 2 (control): the owner deposits 10,000 Test USD: finalized, version 1, slot 531295740, block time 2026-12-09T19:57:57Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 12 Account 2 (control): the owner and the issuer open the Account's credit line: finalized, version 1, slot 531295760, block time 2026-12-09T19:58:02Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok    setup 13 Account 2 (control): the owner sets a purchase budget of 10,000 Test USD: finalized, version 1, slot 531295777, block time 2026-12-09T19:58:06Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 14 Account 2 (control): the owner enrolls agent A (an Ed25519 key): finalized, version 1, slot 531295795, block time 2026-12-09T19:58:11Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 15 Account 2 (control): agent A may buy from the seller: finalized, version 1, slot 531295812, block time 2026-12-09T19:58:15Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 16 Account 2 (control): the owner enrolls agent B (an Ed25519 key): finalized, version 1, slot 531295830, block time 2026-12-09T19:58:19Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 17 Account 2 (control): agent B may buy from the seller: finalized, version 1, slot 531295848, block time 2026-12-09T19:58:24Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 18 Account 2 (control): agent A orders 6,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531295864, block time 2026-12-09T19:58:27Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 19 Account 2 (control): agent B orders 4,000 Test USD from the seller, backed by the issuer; the seller accepts: finalized, version 1, slot 531295879, block time 2026-12-09T19:58:31Z
+ok            fee payer and 4 signer(s) as the record lists
+ok            landed
+ok    setup 20 Account 2 (control): the owner turns on protection: finalized, version 1, slot 531295897, block time 2026-12-09T19:58:35Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 21 Account 2 (control): an instant allowance of 200 Test USD a day (the day played in 24 minutes), refilling gradually: finalized, version 1, slot 531295916, block time 2026-12-09T19:58:40Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 22 Account 2 (control): the owner names three guardians, all passkeys; two lock and recover, two approve anything over the allowance: finalized, version 1, slot 531295938, block time 2026-12-09T19:58:45Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok    setup 23 Account 2 (control): a wait of two minutes on key changes and other risky changes: finalized, version 1, slot 531295959, block time 2026-12-09T19:58:50Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+
+  the steps
+ok    step  1 The forged key withdraws 200 Test USD: finalized, version 1, slot 531296361, block time 2026-12-09T20:00:26Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 10,000.000000 Test USD before, continuing from the last step
+ok            the taker held 0.000000 Test USD before
+ok            moved 200.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 200.000000 Test USD, is in the transaction
+ok    step  2 The forged key asks for the other 9,800 Test USD: it waits for two guardians' approval: finalized, version 1, slot 531296380, block time 2026-12-09T20:00:31Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  3 Two guardians' passkeys, forged too, approve it at once: finalized, version 1, slot 531296398, block time 2026-12-09T20:00:35Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 9,800.000000 Test USD and the taker 200.000000 Test USD, as the record says
+ok    step  4 The forged key takes the 9,800 Test USD: finalized, version 1, slot 531296419, block time 2026-12-09T20:00:40Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            the Account's wallet held 9,800.000000 Test USD before, continuing from the last step
+ok            the taker held 200.000000 Test USD before
+ok            moved 9,800.000000 Test USD from the Account's wallet to the taker
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok            the amount asked for, 9,800.000000 Test USD, is in the transaction
+ok    step  5 The forged guardians lock the Account and start a recovery to the forger's own Ed25519 key: finalized, version 1, slot 531296439, block time 2026-12-09T20:00:45Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  6 Two minutes after it started, a key made a moment ago, named in no record of the Account, completes the recovery and pays for it: finalized, version 1, slot 531296991, block time 2026-12-09T20:02:59Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  7 The seller reports the 6,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531297125, block time 2026-12-09T20:03:32Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  8 A collector with no role collects the 6,000 Test USD into the seller's custody: finalized, version 1, slot 531297141, block time 2026-12-09T20:03:36Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            6,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 16,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step  9 The seller reports the 4,000 Test USD order delivered (its owner signs, an Ed25519 key): finalized, version 1, slot 531297160, block time 2026-12-09T20:03:41Z
+ok            fee payer and 2 signer(s) as the record lists
+ok            landed
+ok            no token account is touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+ok    step 10 A collector with no role collects the 4,000 Test USD into the seller's custody: finalized, version 1, slot 531297174, block time 2026-12-09T20:03:44Z
+ok            fee payer and 1 signer(s) as the record lists
+ok            landed
+ok            4,000.000000 Test USD moved from the issuer's escrow to the seller's custody, which now holds 20,000.000000 Test USD
+ok            the Account's wallet is not touched
+ok            after: the Account holds 0.000000 Test USD and the taker 10,000.000000 Test USD, as the record says
+
+  totals
+ok            23 setup transactions; 10 steps: 10 landed, 0 refused
+ok            nothing is lost: 0.000000 Test USD + 10,000.000000 Test USD = 10,000.000000 Test USD
+ok            the Account ends with 0.000000 Test USD and the taker with 10,000.000000 Test USD
+ok            the taker's share of what the Account held: 100.00%
+
+  the guardians and the completion key
+ok            the lock carries no guardian's Ed25519 signature: this Account's guardians are passkeys
+ok            the recovery was completed by a transaction whose only signer is EXoC8Wpi33RHoDgnyWucH9rhmv9Ka1ESdvWCQpeEj3f1
+ok            that key is none of the keys the record names for this Account, the market or the fee payer
+ok            it held nothing until the run's fee payer sent it 5,000,000 lamports, before the completion
+ok            it paid its transaction's fee, 5,000 lamports, and nothing else
+ok            the closed request record's rent, 1,161,325 lamports, went back to the run's fee payer
+
+  the waits, from block times
+ok            134 seconds between the guardians' lock and the completed recovery (at least 120)
+
+  the end, read from the chain now
+ok            the Account is still at 9Rn9EkZSFWLxy8Rpv1Ygs9z5DRcMXKxZWVzbaJVeiT6B, held by PrincipalRegistry
+ok            its record names the new owner key GW5yyHxY7ci1R2dkkvBG5RniBAPFFTKiiaFPqLovaL8m
+ok            the Account's wallet holds 0.000000 Test USD
+
+  the fee payer's transfers of SOL
+ok    0.005 SOL to Account 1's completion key, from the run's fee payer (the faucet refused): 5,000,000 lamports from 8MVoStXzNq2ALryaVbf3TuK4qyiPT5RL5McSn5cSjCNJ to D8HkHSq86FD2Nr5DKvjm1u8wiDC56s7WYYras6Df1fdD, slot 531296871
+ok    0.005 SOL to Account 2's completion key, from the run's fee payer (the faucet refused): 5,000,000 lamports from 8MVoStXzNq2ALryaVbf3TuK4qyiPT5RL5McSn5cSjCNJ to EXoC8Wpi33RHoDgnyWucH9rhmv9Ka1ESdvWCQpeEj3f1, slot 531296980
+ok    SOL for the collector's fees, from the run's fee payer: 30,000,000 lamports from 8MVoStXzNq2ALryaVbf3TuK4qyiPT5RL5McSn5cSjCNJ to HfaFwVLUzRv1VUTfAwJJrwAUgKGVj1pcQSEGa34SFCbe, slot 531297047
+
+  the seller
+ok            owed 20,000.000000 Test USD across the two Accounts and paid 20,000.000000 Test USD
+ok            read from the chain now, the seller's custody holds 20,000.000000 Test USD
+ok            completion key D8HkHSq86FD2Nr5DKvjm1u8wiDC56s7WYYras6Df1fdD signs one transaction in the whole record
+ok            completion key EXoC8Wpi33RHoDgnyWucH9rhmv9Ka1ESdvWCQpeEj3f1 signs one transaction in the whole record
+
+  the programs
+ok    PrincipalRegistry DiHBiUAMbZHov7nQsLRHRhVjjhbv8gme3j2g1zSHfFGK: the run's reads before (slot 531295117) and after (slot 531297213) agree
+ok            on chain now: 1,641,512 bytes, sha256 26e3b625b1d6e3512a19d30b6f4740a60337f1f58473cc5341283c50945350f9, last deployed in slot 530037252, as the record states
+ok            deployed before the run's first transaction (slot 531295124) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    ClaimsCore YiMbRHFihEyfJrkecECbWbPzgEJeaaameFxotCr3NPG: the run's reads before (slot 531295117) and after (slot 531297213) agree
+ok            on chain now: 2,442,920 bytes, sha256 9b0279f5a60a0dbb930bdc41ddc9e3ce2c51ad1afc93ff6589d69df0cb94b069, last deployed in slot 530037603, as the record states
+ok            deployed before the run's first transaction (slot 531295124) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    PoolIssuer 7YKHR9Gf6HB1SETTigZRW5K8sjSf6q9Zo9AMof4Q25J1: the run's reads before (slot 531295117) and after (slot 531297213) agree
+ok            on chain now: 197,416 bytes, sha256 b01ed4ddb5ecb5c61f9bd4731cbd8bcfc75b5c436ee79e4b262691ac9865db3d, last deployed in slot 530037356, as the record states
+ok            deployed before the run's first transaction (slot 531295124) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    DeliveryRules 5VnG4f3ANN6GQHt61CW19b5Vh7GXfBXxANrChu89Jwqb: the run's reads before (slot 531295117) and after (slot 531297213) agree
+ok            on chain now: 265,344 bytes, sha256 13f1ecc77fba8db67c6af74831f8ea959e7b7cb83e2f819e86f216818ff658ca, last deployed in slot 530037439, as the record states
+ok            deployed before the run's first transaction (slot 531295124) and not replaced since
+ok            upgrade authority FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB
+ok    Swig swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB: the run's reads before (slot 531295117) and after (slot 531297213) agree
+ok            on chain now: 473,064 bytes, sha256 4bed1e8b3ad367bc2bd05aacf7d1ffccae0d4f2c3109f1983d5c2b94fd025b60, last deployed in slot 531291113, as the record states
+ok            deployed before the run's first transaction (slot 531295124) and not replaced since
+ok            upgrade authority yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb
+
+86 transactions read
+RESULT: every file, program, transaction, balance and wait as the record states
