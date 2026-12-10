@@ -17,6 +17,8 @@ Capital providers, coordinators and producers can operate through independently 
 <a id="featured-evidence--december-1-2026"></a>
 <a id="economic-organization-and-independent-financing"></a>
 
+**With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account.** On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner. [Every passkey forged, December 9](releases/2026-12-09/every-passkey-forged/README.md)
+
 **Fail small, three hours on Solana devnet.** On December 6 an Account held 10,000 Test USD with an instant allowance of 200 a day, three guardians and a two-hour wait on key changes. A stolen copy of the owner's passkey took the 200 and, an hour later, 8 of the refill. Its withdrawal of the other 9,800 was refused. Two guardians locked the Account and started a recovery to a new key, and the stolen key was then refused six times: lifting the lock, cancelling the recovery, collecting the 9,800, withdrawing 1, removing the guardians who voted, and finishing its own request to replace the owner's key. Two hours after the lock the recovery completed. The Account kept its address and 9,792 Test USD, and the old passkey is refused. 17 transactions, 9 of them refusals, each on Solana devnet and read back by the record's checker. [Fail-small record, December 6](releases/2026-12-06/fail-small/README.md)
 
 **Fail-small, the first round.** An Account held 10,000 Test USD with an instant allowance of 200 a day. A forged copy of the owner's passkey took the 200 and, after the refill, 8. Its withdrawal of the other 9,800 was refused, two guardians locked the Account and started a recovery to a new key, and six further attempts by the forged key were refused, the last its own request to replace the owner's key. The Account kept its address and 9,792, and the old passkey no longer acts. The same story ran with 1,000 shares: 21 were taken and the Account kept 979. Every step is a transaction on Solana devnet, and the record's checker reads each one back from a public RPC. [Fail-small record](releases/2026-12-05/fail-small/README.md)
@@ -78,6 +80,7 @@ The [claims map](releases/2026-12-05/CLAIMS.md) connects fifteen claims to their
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
+- [December 9](releases/2026-12-09/README.md) — With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account.
 - [December 6](releases/2026-12-06/README.md) — fail small over three hours on Solana devnet: a stolen key takes 208 of 10,000 Test USD, two guardians lock the Account, and the owner keeps it under a new key.
 - [December 5](releases/2026-12-05/README.md) — fail-small on Solana devnet: a forged key takes a capped amount and the owner keeps the Account; a supply chain whose reserves earn while they wait; and a lender collecting from a borrower that stops paying.
 - [December 3](releases/2026-12-03/README.md) — capital that earns while committed, credit repaid from income, a chain backed with less, and an owner changing its kind of key.
