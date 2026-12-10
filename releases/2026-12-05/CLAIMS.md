@@ -108,7 +108,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 - Record, December 9: [every passkey forged at once](../2026-12-09/every-passkey-forged/README.md), two runs on Solana devnet.
 - Record, December 6: [fail small, three hours on Solana devnet](../2026-12-06/fail-small/README.md), on the next build of the programs with a two-hour wait: the stolen key took 200 Test USD of 10,000 and, an hour later, 8 of the refill. Its 9,800 withdrawal was refused; two guardians locked the Account and started a recovery; the stolen key was refused when it tried to lift the lock, cancel the recovery, collect the 9,800, withdraw 1, remove the guardians who voted and finish replacing the owner's key; the recovery completed two hours after the lock. The Account kept its address and 9,792 Test USD. Seventeen transactions, nine of them refusals, each on chain.
 - Conventional alternative: a key that controls everything it touches until it is rotated, with the money moved to a new wallet afterwards if there is still money to move.
-- It would be false if: the forged key took more than the allowance, lifted the guardians' lock, stopped the recovery, or still acted after it; or the Account's address or balance changed in the recovery.
+- It would be false if: the forged key took more than the allowance and its refill, lifted the guardians' lock, stopped the recovery, or still acted after it; or the Account's address or balance changed in the recovery.
 
 ## 15. A lender collects what it is owed from a borrower that has the money and stops paying
 
