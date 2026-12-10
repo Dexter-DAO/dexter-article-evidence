@@ -5,7 +5,6 @@
  "scale": "a day is played in 24 minutes (1,440 seconds); the owner's wait is two minutes (120 seconds)",
  "onset": "2026-12-09T19:58:52Z",
  "what_ran": "Every passkey (P-256) credential on two Accounts was treated as forged at once: both owners' passkeys, and on Account 2 the three guardians' passkeys too. Account 1's guardians hold Ed25519 keys, a different kind of key. Both kinds are classical.",
- "custody": "One script on one machine held every key in this run: both owners' passkeys (which the forged steps sign with), all six guardians' keys, both new owner keys, the issuer, the seller, the agents, the collector, both completion keys and the fee payer.",
  "time_source": "each step's `at` is its transaction's block time (the cluster's), and `slot` the slot it landed in; neither is the driver's clock",
  "titles": {
   "wording": "amounts written as Test USD with no currency sign; nothing else in a title changed",
