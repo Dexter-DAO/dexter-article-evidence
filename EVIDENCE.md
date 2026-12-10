@@ -27,11 +27,11 @@ The release guides contain the detailed records. The research index connects all
 
 ## Independent authority and account continuity
 
-[Fail small, three hours on Solana devnet](releases/2026-12-06/fail-small/README.md) · [Fail-small on Solana devnet](releases/2026-12-05/fail-small/README.md) · [An owner changes its kind of key](releases/2026-12-03/owner-kinds/README.md) · [Permission rules](releases/2026-11-18/permission-rules/README.md) · [Pinned terms](releases/2026-11-18/pinned-terms/README.md) · [Pinned delivery](releases/2026-11-18/pinned-delivery/README.md) · [Pinned price](releases/2026-11-18/pinned-price/README.md) · [Revocation](releases/2026-11-18/revocation/README.md) · [Guardian recovery](releases/2026-11-06/recovery/README.md) · [Collection after revocation](excerpts/records.md#billing-after-revocation)
+[Every passkey forged at once, on Solana devnet](releases/2026-12-09/every-passkey-forged/README.md) · [Fail small, three hours on Solana devnet](releases/2026-12-06/fail-small/README.md) · [Fail-small on Solana devnet](releases/2026-12-05/fail-small/README.md) · [An owner changes its kind of key](releases/2026-12-03/owner-kinds/README.md) · [Permission rules](releases/2026-11-18/permission-rules/README.md) · [Pinned terms](releases/2026-11-18/pinned-terms/README.md) · [Pinned delivery](releases/2026-11-18/pinned-delivery/README.md) · [Pinned price](releases/2026-11-18/pinned-price/README.md) · [Revocation](releases/2026-11-18/revocation/README.md) · [Guardian recovery](releases/2026-11-06/recovery/README.md) · [Collection after revocation](excerpts/records.md#billing-after-revocation)
 
 ## Public-network Account verification
 
-[Fail small, three hours on devnet, December 6](releases/2026-12-06/fail-small/README.md) · [Fail-small on devnet, December 5](releases/2026-12-05/fail-small/README.md) · [November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
+[Every passkey forged at once, on devnet, December 9](releases/2026-12-09/every-passkey-forged/README.md) · [Fail small, three hours on devnet, December 6](releases/2026-12-06/fail-small/README.md) · [Fail-small on devnet, December 5](releases/2026-12-05/fail-small/README.md) · [November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
 
 ## What the programs refused
 

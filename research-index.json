@@ -2,8 +2,8 @@
   "schema": "dexter-research-evidence-catalog/v1",
   "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
   "latest_release": {
-    "date": "2026-12-06",
-    "guide": "releases/2026-12-06/README.md",
+    "date": "2026-12-09",
+    "guide": "releases/2026-12-09/README.md",
     "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip",
     "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS",
     "archive_covers": "2026-12-03"
@@ -358,6 +358,25 @@
     },
     {
       "topic": "Independent authority and account continuity",
+      "result": "With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account. On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner.",
+      "execution": "Solana devnet; Dec 9, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-09/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-09/every-passkey-forged/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-05/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
       "result": "Fail small over three hours on Solana devnet. An Account held 10,000 Test USD with an instant allowance of 200 a day, three guardians and a two-hour wait on key changes. A stolen copy of the owner's passkey took 200 and, an hour later, 8 of the refill; its 9,800 withdrawal was refused; two guardians locked the Account and started a recovery to a new key; the stolen key was refused when it tried to lift the lock, cancel the recovery, collect the 9,800, withdraw 1, remove the guardians who voted and finish replacing the owner's key; the recovery completed two hours after the lock. The Account kept its address and 9,792 Test USD and the old passkey was refused. Seventeen transactions, nine of them refusals, each read back by the record's checker from a public devnet endpoint. One script held every key and Test USD is a test token with no value.",
       "execution": "Solana devnet; Dec 6, 2026",
       "references": [
@@ -652,6 +671,17 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 9 — every passkey forged at once, on Solana devnet",
+      "title": "December 9 every-passkey-forged record",
+      "description": "With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account. On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-09/every-passkey-forged/README.md"
+        }
+      ]
+    },
     {
       "group": "December 6 — fail small, three hours on Solana devnet",
       "title": "December 6 fail-small record",
