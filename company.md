@@ -14,10 +14,11 @@ Identity signals help establish who acted or paid. Chargebacks give a cardholder
 
 ## What Dexter has demonstrated
 
-Records through December 9, 2026. Other public sources checked November 24, 2026.
+Records through December 15, 2026. Other public sources checked November 24, 2026.
 
 | Result | Where and when |
 | --- | --- |
+| Every classical key on an Account forged at once: across 1,915 finalized transactions (1,633 succeeded, 282 refused) in a seven-hour, two-hour real-wait post-quantum run on Solana devnet against fixed builds (29b76ec9), every outcome matched pre-run predictions hash-committed 221 seconds before launch, all 112 landed post-quantum approvals (69 ML-DSA-87 owner, 43 SLH-DSA-SHA2-128s guardian) verified off chain against NIST ACVP vectors, and all five protected Accounts kept 97.19% to 97.93% and recovered at fixed addresses while both unprotected controls lost 100% (restricted attacker model excluding upgrade and validator keys; pre-mainnet, unaudited builds). | Solana devnet, December 14-15, 2026. [Record](releases/2026-12-15/every-classical-key-forged/README.md) |
 | With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account. On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner. | Solana devnet, December 9, 2026. [Record](releases/2026-12-09/every-passkey-forged/README.md) |
 | Over three hours on Solana devnet, a stolen copy of an owner's passkey took 208 of an Account's 10,000 Test USD: the instant allowance and an hour's refill. Its larger withdrawal was refused, two guardians locked the Account, six further attempts by the stolen key were refused, and the recovery to a new key completed two hours after the lock. The Account kept its address and 9,792 Test USD. | Solana devnet, December 6, 2026. [Record](releases/2026-12-06/fail-small/README.md) |
 | A borrower holding 1,230,000 and owing 903,287 on a line secured by its own wallet stopped paying; the lender declared the default after the grace period and collected all 903,287 with only its own key, and the borrower kept the rest. | Local execution of the compiled Account programs, December 5, 2026. [Record](releases/2026-12-05/lender-remedy/README.md) |
@@ -113,6 +114,7 @@ Order-level controls tie funding and collection to the terms that were signed. T
 Dexter Labs Corporation builds Dexter Account. The public materials list Nick Sander as founder and diligence contact at [branch@dexter.cash](mailto:branch@dexter.cash).
 
 - [Latest company.md](https://raw.githubusercontent.com/Dexter-DAO/dexter-article-evidence/main/company.md)
+- [Public regulatory filings (SEC and CFTC)](https://dexter.cash/papers)
 - [Full company reference](https://dexter.cash/llms-full.txt) and [concise reference](https://dexter.cash/llms.txt)
 - [Documentation](https://docs.dexter.cash/docs/)
 - [Mainnet demonstration and verification](https://dexter.cash/mandate)

@@ -10,7 +10,7 @@ Dexter Labs Corporation is building a financial network around **principal-centr
 
 Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. This repository contains the execution records, program source and reproducible tests behind that architecture.
 
-[Company reference](https://dexter.cash/llms.txt) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-05/CLAIMS.md)
+[Company reference](https://dexter.cash/llms.txt) · [Public filings](https://dexter.cash/papers) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-05/CLAIMS.md)
 
 ## What the records show
 
@@ -82,6 +82,7 @@ The [claims map](releases/2026-12-05/CLAIMS.md) connects fifteen claims to their
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
+- [December 15](releases/2026-12-15/README.md) — every classical key on an Account forged at once: post-quantum devnet run with ML-DSA-87 owner keys and SLH-DSA-SHA2-128s guardians (1,915 transactions; all five protected Accounts retained 97.19% to 97.93% while both unprotected controls lost 100%).
 - [December 9](releases/2026-12-09/README.md) — With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account.
 - [December 6](releases/2026-12-06/README.md) — fail small over three hours on Solana devnet: a stolen key takes 208 of 10,000 Test USD, two guardians lock the Account, and the owner keeps it under a new key.
 - [December 5](releases/2026-12-05/README.md) — fail-small on Solana devnet: a forged key takes a capped amount and the owner keeps the Account; a supply chain whose reserves earn while they wait; and a lender collecting from a borrower that stops paying.
@@ -114,4 +115,4 @@ Each release guide identifies its source revision, execution environment and ver
 
 ---
 
-[Dexter](https://dexter.cash) · [Documentation](https://docs.dexter.cash) · [Dexter-DAO](https://github.com/Dexter-DAO)
+[Dexter](https://dexter.cash) · [Papers](https://dexter.cash/papers) · [Documentation](https://docs.dexter.cash) · [Dexter-DAO](https://github.com/Dexter-DAO)

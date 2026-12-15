@@ -2,8 +2,8 @@
   "schema": "dexter-research-evidence-catalog/v1",
   "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
   "latest_release": {
-    "date": "2026-12-09",
-    "guide": "releases/2026-12-09/README.md",
+    "date": "2026-12-15",
+    "guide": "releases/2026-12-15/README.md",
     "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip",
     "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS",
     "archive_covers": "2026-12-03"
@@ -358,6 +358,29 @@
     },
     {
       "topic": "Independent authority and account continuity",
+      "result": "Every classical key on an Account forged at once (post-quantum devnet run, December 14-15, 2026). Over seven hours with two-hour real waits (7,200 seconds) on public Solana devnet against fixed builds (29b76ec9), a scripted forger held classical signing capability across every classical key on each tested Account while defenders held ML-DSA-87 owner keys and SLH-DSA-SHA2-128s guardian keys. Across 1,915 finalized transactions (1,633 succeeded, 282 refused), every outcome matched pre-run predictions (commit 62f171e2, 38 addenda) hash-committed in the opening memo 221 seconds before launch, and all 112 landed post-quantum approvals (69 ML-DSA-87 owner, 43 SLH-DSA-SHA2-128s guardian) verified off chain via @noble/post-quantum 0.8.0 validated against NIST ACVP vectors. Under the restricted attacker model (excluding upgrade and validator keys; pre-mainnet, unaudited builds), all five protected Accounts retained 97.19% to 97.93% (206.62 to 280.96 of 10,000 Test USD taken) and recovered at fixed addresses while both unprotected classical controls lost 100%.",
+      "execution": "Solana devnet; Dec 14-15, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-15/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-15/every-classical-key-forged/README.md"
+        },
+        {
+          "label": "verifier",
+          "path": "releases/2026-12-15/every-classical-key-forged/verify_post_quantum_run.py"
+        },
+        {
+          "label": "claims",
+          "path": "releases/2026-12-05/CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
       "result": "With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account. On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner.",
       "execution": "Solana devnet; Dec 9, 2026",
       "references": [
@@ -671,6 +694,25 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 15 — every classical key on an Account forged at once, post-quantum Solana devnet",
+      "title": "December 14-15 every-classical-key-forged post-quantum record",
+      "description": "Seven-hour, two-hour real-wait post-quantum compromise run on public Solana devnet against fixed builds (29b76ec9). 1,915 finalized transactions (1,633 succeeded, 282 refused) matching hash-committed pre-run predictions (62f171e2, 38 addenda); 112 landed ML-DSA-87 and SLH-DSA-SHA2-128s approvals verified off chain against NIST ACVP vectors; all five protected Accounts kept 97.19% to 97.93% and recovered at fixed addresses while both unprotected controls lost 100%.",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-15/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-15/every-classical-key-forged/README.md"
+        },
+        {
+          "label": "verifier",
+          "path": "releases/2026-12-15/every-classical-key-forged/verify_post_quantum_run.py"
+        }
+      ]
+    },
     {
       "group": "December 9 — every passkey forged at once, on Solana devnet",
       "title": "December 9 every-passkey-forged record",
