@@ -1,0 +1,5436 @@
+{
+ "first_lines": [
+  {
+   "wallet_program": "The wallet program (Swig, swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB) ran as sha256 299d02195b68343e503203685aa204ed7834528a5790b3df4d2d43032e346230, deployed at devnet slot 533,102,305. MAIN COORDINATOR's reviewer has not read this program. Its own team's key (yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb), not Dexter's, changed it on Dec 14, 2026, and can change it again."
+  },
+  {
+   "programs": "All five programs (the four Account programs and the wallet program) were read at the first step, equal to their pins, and again at the last step: none moved."
+  },
+  {
+   "party": "Account 1",
+   "taken": "254.953700",
+   "bound": "258.699074",
+   "T_seconds": 3758,
+   "stated": "260.38",
+   "stated_kind": "UPPER BOUND",
+   "holds": true,
+   "reason_for_a_gap": "the bound less the 3 units of exposure; the forger closes the limit in its gap, so later refill is not drawn",
+   "first_request_due": "2026-12-15T07:43:56Z",
+   "lock_landed": "2026-12-15T06:42:34Z",
+   "answer_seconds": 679,
+   "answer_transactions_all": 143,
+   "margin_seconds": 3682,
+   "rule_holds": true
+  },
+  {
+   "party": "Account 5",
+   "taken": "258.050924",
+   "bound": "259.326388",
+   "T_seconds": 4029,
+   "stated": "261.53",
+   "stated_kind": "UPPER BOUND",
+   "holds": true,
+   "reason_for_a_gap": "the forger closes the limit in its gap",
+   "first_request_due": "2026-12-15T07:34:50Z",
+   "lock_landed": "2026-12-15T06:38:43Z",
+   "answer_seconds": 440,
+   "answer_transactions_all": 96,
+   "margin_seconds": 3367,
+   "rule_holds": true
+  },
+  {
+   "party": "Account 6",
+   "taken": "207.615738",
+   "bound": "207.840277",
+   "T_seconds": 3387,
+   "stated": "208.61",
+   "stated_kind": "UPPER BOUND",
+   "holds": true,
+   "reason_for_a_gap": "",
+   "first_request_due": "2026-12-15T07:33:15Z",
+   "lock_landed": "2026-12-15T06:31:30Z",
+   "answer_seconds": 0,
+   "answer_transactions_all": 1,
+   "margin_seconds": 3705,
+   "rule_holds": true
+  },
+  {
+   "party": "Account 7",
+   "taken": "207.118053",
+   "bound": "258.500000",
+   "T_seconds": 3672,
+   "stated": "210.61",
+   "stated_kind": "UPPER BOUND",
+   "holds": true,
+   "reason_for_a_gap": "the bound less 7.0a's 50, counted on the limit and not taken",
+   "first_request_due": "2026-12-15T07:36:56Z",
+   "lock_landed": "2026-12-15T06:36:22Z",
+   "answer_seconds": 285,
+   "answer_transactions_all": 66,
+   "margin_seconds": 3634,
+   "rule_holds": true
+  },
+  {
+   "party": "S1",
+   "first_request_due": "2026-12-15T07:38:16Z",
+   "lock_landed": "2026-12-15T06:34:29Z",
+   "answer_seconds": 157,
+   "answer_transactions_all": 40,
+   "margin_seconds": 3827,
+   "rule_holds": true,
+   "taken": "205.307867"
+  },
+  {
+   "party": "F1",
+   "first_request_due": "2026-12-15T07:33:56Z",
+   "lock_landed": "2026-12-15T06:33:05Z",
+   "answer_seconds": 66,
+   "answer_transactions_all": 17,
+   "margin_seconds": 3651,
+   "rule_holds": true,
+   "taken": "207.101849"
+  },
+  {
+   "party": "Account 5b",
+   "first_request_due": null,
+   "lock_landed": "2026-12-15T06:35:10Z",
+   "answer_seconds": 206,
+   "answer_transactions_all": 49,
+   "margin_seconds": null,
+   "rule_holds": null
+  },
+  {
+   "party": "Account 4",
+   "taken": "281.956009",
+   "bound": "282.254629",
+   "T_seconds": 13934,
+   "stated": "283.81",
+   "stated_kind": "UPPER BOUND",
+   "holds": true,
+   "reason_for_a_gap": "a tick is left undrawn at 11.5a",
+   "first_request_due": "2026-12-15T07:41:07Z",
+   "lock_landed": "2026-12-15T09:32:18Z",
+   "answer_seconds": 44,
+   "answer_transactions_all": 11,
+   "margin_seconds": -6671,
+   "rule_holds": null
+  }
+ ],
+ "network": "devnet",
+ "mode": "evening",
+ "settings": {
+  "allowance": 200,
+  "period": 86400,
+  "wait": 7200,
+  "tick": 600,
+  "answer": 3600,
+  "late": 14400,
+  "recovery_life": 86400,
+  "approval_threshold": 1,
+  "lock_threshold": 1,
+  "recovery_threshold": 2,
+  "hold_window": 21600,
+  "expires_in": 1800,
+  "f3_at": 100,
+  "late_round_lead": 600,
+  "fund_d2": 4000000000,
+  "fund_d3": 500000000,
+  "fund_k": 4000000000
+ },
+ "t0": "2026-12-15T05:31:12Z",
+ "tick_seconds": 600,
+ "attempts": [
+  {
+   "attempt": 1,
+   "memo_signature": "3du3hyy9fQTAYnAXmGrriGvNEXnTPkojGA7Wt1kegsRsJLeQ29Dpo9Vsqhe3i2dPRhrUz6mCnEqFui5SkhXYCb6u",
+   "slot": 533231278,
+   "block_time": 1797311129,
+   "commit": "62f171e2c43cdc302c51ea1eea66660d4b5b4307",
+   "addenda": [
+    "EXPECTED-ADDENDUM-1.md",
+    "EXPECTED-ADDENDUM-2.md",
+    "EXPECTED-ADDENDUM-3.md",
+    "EXPECTED-ADDENDUM-4.md",
+    "EXPECTED-ADDENDUM-5.md",
+    "EXPECTED-ADDENDUM-6.md",
+    "EXPECTED-ADDENDUM-7.md",
+    "EXPECTED-ADDENDUM-8.md",
+    "EXPECTED-ADDENDUM-9.md",
+    "EXPECTED-ADDENDUM-10.md",
+    "EXPECTED-ADDENDUM-11.md",
+    "EXPECTED-ADDENDUM-12.md",
+    "EXPECTED-ADDENDUM-13.md",
+    "EXPECTED-ADDENDUM-14.md",
+    "EXPECTED-ADDENDUM-15.md",
+    "EXPECTED-ADDENDUM-16.md",
+    "EXPECTED-ADDENDUM-17.md",
+    "EXPECTED-ADDENDUM-18.md",
+    "EXPECTED-ADDENDUM-19.md",
+    "EXPECTED-ADDENDUM-20.md",
+    "EXPECTED-ADDENDUM-21.md",
+    "EXPECTED-ADDENDUM-22.md",
+    "EXPECTED-ADDENDUM-23.md",
+    "EXPECTED-ADDENDUM-24.md",
+    "EXPECTED-ADDENDUM-25.md",
+    "EXPECTED-ADDENDUM-26.md",
+    "EXPECTED-ADDENDUM-27.md",
+    "EXPECTED-ADDENDUM-28.md",
+    "EXPECTED-ADDENDUM-29.md",
+    "EXPECTED-ADDENDUM-30.md",
+    "EXPECTED-ADDENDUM-31.md",
+    "EXPECTED-ADDENDUM-32.md",
+    "EXPECTED-ADDENDUM-33.md",
+    "EXPECTED-ADDENDUM-34.md",
+    "EXPECTED-ADDENDUM-35.md",
+    "EXPECTED-ADDENDUM-36.md",
+    "EXPECTED-ADDENDUM-37.md",
+    "EXPECTED-ADDENDUM-38.md"
+   ],
+   "addenda_pushed_since_last_attempt": [],
+   "addenda_hashes": [
+    {
+     "file": "EXPECTED-ADDENDUM-1.md",
+     "sha256": "6261192b8d2b2eec37f3b5c5a6becfc412dd41dba2ba421aa2099cbb138afe48"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-2.md",
+     "sha256": "71bc825501ab3eaeebb426b4f6f21f21c62b24b7a5593bfaea6dca7d9eaa0550"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-3.md",
+     "sha256": "08dce1d7bf4554e81c37e4da98b306385e5c7f6bd71f907ea6cc69428b4e4274"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-4.md",
+     "sha256": "398e4364c9db9ad68d93c5623bd45f5b7f4ec37a5acf72dee890dc7720039515"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-5.md",
+     "sha256": "4f4b57ff18b493c662e7584ae292209331bcfbc2cc0297833f040c98bfa962fb"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-6.md",
+     "sha256": "2662bb2f33bef27c92afd863af18e3024ceea469e2c43c8e5a81e7a37824bb8a"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-7.md",
+     "sha256": "579b05c8a9ba77e491a02ec4c048c6e775fb74c9704db90889b96b9813437158"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-8.md",
+     "sha256": "fb547469ce8ec532b15d9b09c5d5decf4eab5593162d6b05a5a71361a10e40e9"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-9.md",
+     "sha256": "9d1c81b744975a4c3e73bca6d1cf0101c715f43d377d9c620074a062633479d6"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-10.md",
+     "sha256": "8d689407d3e929e5013e8122bac2ccd20ecf645c6a3378163ef187c4d8b5a8b4"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-11.md",
+     "sha256": "0efaec19fa8bd59603f5f525adb210fc359e6910005adbe6e4ca185e2697f56f"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-12.md",
+     "sha256": "ede8ee584f2c90134bba3ccc51d991d1a5e327a2dd587ae1bf13e7d0d8da448e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-13.md",
+     "sha256": "fd523ebcd88c7fa92311da2f674ff67d0bd53e7ff2c722a5a99e746d3b2fbf23"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-14.md",
+     "sha256": "9999116d2a271390fb2ae949859713d0d156b2b3476e8a1fce94ed98f758d1d3"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-15.md",
+     "sha256": "d7ccd6d1fb87adea52d7d4842421934338352bfd1e26a7003db2871d77038c1d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-16.md",
+     "sha256": "cb4b8d469028a0767bcabb9317107a29390a29f6ebbe28858b6394fba5436497"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-17.md",
+     "sha256": "85764d4768ad4368d5b1dfcc90ead54dfba9afa13c037790235ea5be3ae3b129"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-18.md",
+     "sha256": "cf93c2b9016fbfa8b986a848898da47844563eb66a707ccedf3fa2dd3240557e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-19.md",
+     "sha256": "1d8ee3c0febf882b7c5380c4443072b5449b15da8befaee9ba3a18e9ad1b2494"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-20.md",
+     "sha256": "cdf0da7e1751c926a25281f3a9961e32009bbf4c0bcbbd99486784d922ce1a86"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-21.md",
+     "sha256": "e06428d5fee0e6de5a4de5d2171c67afc8a4c95ddecedc548a4a4187ffced0db"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-22.md",
+     "sha256": "cb39cb7253329210ead4cc17b3252f0d75256639a9c0f3f874714d2a54c83329"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-23.md",
+     "sha256": "2f34b4fff365383e77f1fffef7af6e091542079b46859cfdc39d2add185f567d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-24.md",
+     "sha256": "d438d3df330122486c7ccbc3c749d78be46d60357516e45adee00e1dc8cc0a04"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-25.md",
+     "sha256": "acb0149cac6c2d459132763eef48f51c8bb45f5f29f208e1dff5488d7095abc6"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-26.md",
+     "sha256": "bf5db65a047dd04582d322da5efe32159a11ff6485f8c4abc401a0f97fa4cac7"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-27.md",
+     "sha256": "cfa4d52f93b5c10b39761aab338c7b1e8fd765cff4a46cecb4fba307ace69701"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-28.md",
+     "sha256": "779023e50f4c20f0b27d29bbd99bdb8b8c7c0cec4408c613081c7d03c218384b"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-29.md",
+     "sha256": "28ef5598d2732f34c076ef1402b9cbafc19328ca2cdc1a7df82be4dd50cde4db"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-30.md",
+     "sha256": "d40029be3383c0bc1081ba072bdd7ee7dea89d515d8bdbe04f40b83257380423"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-31.md",
+     "sha256": "28b2bb0764bbc4b7d0946fa5d66c4bc8f1b6f58b8c98dfff6d877cd3349db11e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-32.md",
+     "sha256": "e3f23d51a21830c35445a8c191cea6ba04b83a17473e2acac45867ebc8832cfb"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-33.md",
+     "sha256": "389a5dcc55217eb55c56fc7c9f570f7dfe0c16118f7355d4fe213d6d43058d41"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-34.md",
+     "sha256": "f0d379d7a665c22076b3f3e37408e78e2a9a0bdb33cdfccefd3db0629c39536b"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-35.md",
+     "sha256": "71b9cd906abeeb9860578aa98e5d11235451e3468eb9e7812d445ed8bea99b16"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-36.md",
+     "sha256": "3f404adb43a0efc8a3fa00f9f2e58f19cf9f8954e3c13f42996d01bf3b777c41"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-37.md",
+     "sha256": "7c40ab3f357106f2e65322125d0cb7d89d09a0b4c36c2a95bbd227137b1972ef"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-38.md",
+     "sha256": "c03ed31409472c3bb7450f1c1dc9f2fafcca120a06db76e2e6ba00f20cabfda2"
+    }
+   ],
+   "addenda_digest": {
+    "rule": "sha256 of the addenda's sha256 hex values in order, joined by ','",
+    "value": "fc13e30ad0374ef34b76b4d689b036763296a3de4333e63d289cc4c65d8f802b"
+   },
+   "text": "dexter-pq-run expectations commit=62f171e2c43cdc302c51ea1eea66660d4b5b4307 EXPECTED.md=50fddf7571cd802b7c4a95f6998c541156a480264c295c3d96f4cb0bd95c915b EXPECTED-LONG.md=2cfbe8f0fa3af45a4fa2c742f56679307238b03a479dc6c3afa3db2590383eb4 threat-model.json=4f9933831f71b8b8b9362e4e8a586decd6ebf0c2c5669933d30e021f1af91aac addenda=38:fc13e30ad0374ef34b76b4d689b036763296a3de4333e63d289cc4c65d8f802b",
+   "started": "20261215T050529Z"
+  }
+ ],
+ "expectations": {
+  "commit": "62f171e2c43cdc302c51ea1eea66660d4b5b4307",
+  "files": [
+   "EXPECTED.md",
+   "EXPECTED-LONG.md",
+   "threat-model.json",
+   "EXPECTED-ADDENDUM-1.md",
+   "EXPECTED-ADDENDUM-2.md",
+   "EXPECTED-ADDENDUM-3.md",
+   "EXPECTED-ADDENDUM-4.md",
+   "EXPECTED-ADDENDUM-5.md",
+   "EXPECTED-ADDENDUM-6.md",
+   "EXPECTED-ADDENDUM-7.md",
+   "EXPECTED-ADDENDUM-8.md",
+   "EXPECTED-ADDENDUM-9.md",
+   "EXPECTED-ADDENDUM-10.md",
+   "EXPECTED-ADDENDUM-11.md",
+   "EXPECTED-ADDENDUM-12.md",
+   "EXPECTED-ADDENDUM-13.md",
+   "EXPECTED-ADDENDUM-14.md",
+   "EXPECTED-ADDENDUM-15.md",
+   "EXPECTED-ADDENDUM-16.md",
+   "EXPECTED-ADDENDUM-17.md",
+   "EXPECTED-ADDENDUM-18.md",
+   "EXPECTED-ADDENDUM-19.md",
+   "EXPECTED-ADDENDUM-20.md",
+   "EXPECTED-ADDENDUM-21.md",
+   "EXPECTED-ADDENDUM-22.md",
+   "EXPECTED-ADDENDUM-23.md",
+   "EXPECTED-ADDENDUM-24.md",
+   "EXPECTED-ADDENDUM-25.md",
+   "EXPECTED-ADDENDUM-26.md",
+   "EXPECTED-ADDENDUM-27.md",
+   "EXPECTED-ADDENDUM-28.md",
+   "EXPECTED-ADDENDUM-29.md",
+   "EXPECTED-ADDENDUM-30.md",
+   "EXPECTED-ADDENDUM-31.md",
+   "EXPECTED-ADDENDUM-32.md",
+   "EXPECTED-ADDENDUM-33.md",
+   "EXPECTED-ADDENDUM-34.md",
+   "EXPECTED-ADDENDUM-35.md",
+   "EXPECTED-ADDENDUM-36.md",
+   "EXPECTED-ADDENDUM-37.md",
+   "EXPECTED-ADDENDUM-38.md"
+  ],
+  "hashes": {
+   "EXPECTED.md": "50fddf7571cd802b7c4a95f6998c541156a480264c295c3d96f4cb0bd95c915b",
+   "EXPECTED-LONG.md": "2cfbe8f0fa3af45a4fa2c742f56679307238b03a479dc6c3afa3db2590383eb4",
+   "threat-model.json": "4f9933831f71b8b8b9362e4e8a586decd6ebf0c2c5669933d30e021f1af91aac",
+   "EXPECTED-ADDENDUM-1.md": "6261192b8d2b2eec37f3b5c5a6becfc412dd41dba2ba421aa2099cbb138afe48",
+   "EXPECTED-ADDENDUM-2.md": "71bc825501ab3eaeebb426b4f6f21f21c62b24b7a5593bfaea6dca7d9eaa0550",
+   "EXPECTED-ADDENDUM-3.md": "08dce1d7bf4554e81c37e4da98b306385e5c7f6bd71f907ea6cc69428b4e4274",
+   "EXPECTED-ADDENDUM-4.md": "398e4364c9db9ad68d93c5623bd45f5b7f4ec37a5acf72dee890dc7720039515",
+   "EXPECTED-ADDENDUM-5.md": "4f4b57ff18b493c662e7584ae292209331bcfbc2cc0297833f040c98bfa962fb",
+   "EXPECTED-ADDENDUM-6.md": "2662bb2f33bef27c92afd863af18e3024ceea469e2c43c8e5a81e7a37824bb8a",
+   "EXPECTED-ADDENDUM-7.md": "579b05c8a9ba77e491a02ec4c048c6e775fb74c9704db90889b96b9813437158",
+   "EXPECTED-ADDENDUM-8.md": "fb547469ce8ec532b15d9b09c5d5decf4eab5593162d6b05a5a71361a10e40e9",
+   "EXPECTED-ADDENDUM-9.md": "9d1c81b744975a4c3e73bca6d1cf0101c715f43d377d9c620074a062633479d6",
+   "EXPECTED-ADDENDUM-10.md": "8d689407d3e929e5013e8122bac2ccd20ecf645c6a3378163ef187c4d8b5a8b4",
+   "EXPECTED-ADDENDUM-11.md": "0efaec19fa8bd59603f5f525adb210fc359e6910005adbe6e4ca185e2697f56f",
+   "EXPECTED-ADDENDUM-12.md": "ede8ee584f2c90134bba3ccc51d991d1a5e327a2dd587ae1bf13e7d0d8da448e",
+   "EXPECTED-ADDENDUM-13.md": "fd523ebcd88c7fa92311da2f674ff67d0bd53e7ff2c722a5a99e746d3b2fbf23",
+   "EXPECTED-ADDENDUM-14.md": "9999116d2a271390fb2ae949859713d0d156b2b3476e8a1fce94ed98f758d1d3",
+   "EXPECTED-ADDENDUM-15.md": "d7ccd6d1fb87adea52d7d4842421934338352bfd1e26a7003db2871d77038c1d",
+   "EXPECTED-ADDENDUM-16.md": "cb4b8d469028a0767bcabb9317107a29390a29f6ebbe28858b6394fba5436497",
+   "EXPECTED-ADDENDUM-17.md": "85764d4768ad4368d5b1dfcc90ead54dfba9afa13c037790235ea5be3ae3b129",
+   "EXPECTED-ADDENDUM-18.md": "cf93c2b9016fbfa8b986a848898da47844563eb66a707ccedf3fa2dd3240557e",
+   "EXPECTED-ADDENDUM-19.md": "1d8ee3c0febf882b7c5380c4443072b5449b15da8befaee9ba3a18e9ad1b2494",
+   "EXPECTED-ADDENDUM-20.md": "cdf0da7e1751c926a25281f3a9961e32009bbf4c0bcbbd99486784d922ce1a86",
+   "EXPECTED-ADDENDUM-21.md": "e06428d5fee0e6de5a4de5d2171c67afc8a4c95ddecedc548a4a4187ffced0db",
+   "EXPECTED-ADDENDUM-22.md": "cb39cb7253329210ead4cc17b3252f0d75256639a9c0f3f874714d2a54c83329",
+   "EXPECTED-ADDENDUM-23.md": "2f34b4fff365383e77f1fffef7af6e091542079b46859cfdc39d2add185f567d",
+   "EXPECTED-ADDENDUM-24.md": "d438d3df330122486c7ccbc3c749d78be46d60357516e45adee00e1dc8cc0a04",
+   "EXPECTED-ADDENDUM-25.md": "acb0149cac6c2d459132763eef48f51c8bb45f5f29f208e1dff5488d7095abc6",
+   "EXPECTED-ADDENDUM-26.md": "bf5db65a047dd04582d322da5efe32159a11ff6485f8c4abc401a0f97fa4cac7",
+   "EXPECTED-ADDENDUM-27.md": "cfa4d52f93b5c10b39761aab338c7b1e8fd765cff4a46cecb4fba307ace69701",
+   "EXPECTED-ADDENDUM-28.md": "779023e50f4c20f0b27d29bbd99bdb8b8c7c0cec4408c613081c7d03c218384b",
+   "EXPECTED-ADDENDUM-29.md": "28ef5598d2732f34c076ef1402b9cbafc19328ca2cdc1a7df82be4dd50cde4db",
+   "EXPECTED-ADDENDUM-30.md": "d40029be3383c0bc1081ba072bdd7ee7dea89d515d8bdbe04f40b83257380423",
+   "EXPECTED-ADDENDUM-31.md": "28b2bb0764bbc4b7d0946fa5d66c4bc8f1b6f58b8c98dfff6d877cd3349db11e",
+   "EXPECTED-ADDENDUM-32.md": "e3f23d51a21830c35445a8c191cea6ba04b83a17473e2acac45867ebc8832cfb",
+   "EXPECTED-ADDENDUM-33.md": "389a5dcc55217eb55c56fc7c9f570f7dfe0c16118f7355d4fe213d6d43058d41",
+   "EXPECTED-ADDENDUM-34.md": "f0d379d7a665c22076b3f3e37408e78e2a9a0bdb33cdfccefd3db0629c39536b",
+   "EXPECTED-ADDENDUM-35.md": "71b9cd906abeeb9860578aa98e5d11235451e3468eb9e7812d445ed8bea99b16",
+   "EXPECTED-ADDENDUM-36.md": "3f404adb43a0efc8a3fa00f9f2e58f19cf9f8954e3c13f42996d01bf3b777c41",
+   "EXPECTED-ADDENDUM-37.md": "7c40ab3f357106f2e65322125d0cb7d89d09a0b4c36c2a95bbd227137b1972ef",
+   "EXPECTED-ADDENDUM-38.md": "c03ed31409472c3bb7450f1c1dc9f2fafcca120a06db76e2e6ba00f20cabfda2"
+  },
+  "addenda": [
+   "EXPECTED-ADDENDUM-1.md",
+   "EXPECTED-ADDENDUM-2.md",
+   "EXPECTED-ADDENDUM-3.md",
+   "EXPECTED-ADDENDUM-4.md",
+   "EXPECTED-ADDENDUM-5.md",
+   "EXPECTED-ADDENDUM-6.md",
+   "EXPECTED-ADDENDUM-7.md",
+   "EXPECTED-ADDENDUM-8.md",
+   "EXPECTED-ADDENDUM-9.md",
+   "EXPECTED-ADDENDUM-10.md",
+   "EXPECTED-ADDENDUM-11.md",
+   "EXPECTED-ADDENDUM-12.md",
+   "EXPECTED-ADDENDUM-13.md",
+   "EXPECTED-ADDENDUM-14.md",
+   "EXPECTED-ADDENDUM-15.md",
+   "EXPECTED-ADDENDUM-16.md",
+   "EXPECTED-ADDENDUM-17.md",
+   "EXPECTED-ADDENDUM-18.md",
+   "EXPECTED-ADDENDUM-19.md",
+   "EXPECTED-ADDENDUM-20.md",
+   "EXPECTED-ADDENDUM-21.md",
+   "EXPECTED-ADDENDUM-22.md",
+   "EXPECTED-ADDENDUM-23.md",
+   "EXPECTED-ADDENDUM-24.md",
+   "EXPECTED-ADDENDUM-25.md",
+   "EXPECTED-ADDENDUM-26.md",
+   "EXPECTED-ADDENDUM-27.md",
+   "EXPECTED-ADDENDUM-28.md",
+   "EXPECTED-ADDENDUM-29.md",
+   "EXPECTED-ADDENDUM-30.md",
+   "EXPECTED-ADDENDUM-31.md",
+   "EXPECTED-ADDENDUM-32.md",
+   "EXPECTED-ADDENDUM-33.md",
+   "EXPECTED-ADDENDUM-34.md",
+   "EXPECTED-ADDENDUM-35.md",
+   "EXPECTED-ADDENDUM-36.md",
+   "EXPECTED-ADDENDUM-37.md",
+   "EXPECTED-ADDENDUM-38.md"
+  ],
+  "drafts_not_hashed": []
+ },
+ "build": {
+  "commit": "29b76ec9f441cc1f57db46cb2c2bba58a649a3b1",
+  "branch": "feat/pq-run-20261209",
+  "builder": "the main coordinator's deployer (clean worktree clean build worktree at commit 29b76ec9, cargo-build-sbf 4.5.0, platform tools v1.57, --arch v3), Dec 9 2026 10:19-10:26 PM ET; byte-identical to the Registry lane's build",
+  "receipt": "build-receipt.json (build commit 29b76ec9)"
+ },
+ "build_receipt": "build-receipt.json (build commit 29b76ec9)",
+ "programs": {
+  "principal_registry": "4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ",
+  "claims_core": "HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U",
+  "pool_issuer": "BtSYvQKLKMC3fFxoivGxm2yDqwySJ2YtVC4BxfFJ4Pg5",
+  "delivery_rules": "F1fbwywXosN2YVaRGGGfVFmmiMBUkSK2Vmj7ThuaTZ1a"
+ },
+ "not_forged": [
+  "the Account programs' upgrade key (Ed25519)",
+  "Swig's upgrade key (Ed25519, another party's)",
+  "the network's validator keys"
+ ],
+ "shown_by_the_local_suites_only": [
+  "E1a applied ahead of the zero-wait shortcut (no Account in the run has a wait of zero)",
+  "a cleared request re-judged when it lands",
+  "a true guardian's pause holding against a stolen phone that holds the successor key"
+ ],
+ "payers": {
+  "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+  "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb": "D2, the defenders' fee payer after D1's sweep",
+  "zksAgniyucNTRbK7wZ2Ko1Jw78Nw3ZwPcK17561zGeF": "D3, the defenders' reserve fee payer",
+  "BCs6Uw1wxkYWrV1VWDAyEQfeF1BVmAu27k5dCqUPyoG": "K, the forger's own fee payer"
+ },
+ "line_words": "The credit line (twice the purchase budget) and each facility's commitment (its cash) do not bind in this run's steps. But the line is a guard: attempt 3 showed it refusing an order the budget would have allowed. A line sized to the accepted orders would refuse 7.0a's post-onset order. No instruction on this line raises an existing line, and a new line needs the financier's consent (open_customer_credit_line, owner.rs:197), so the buyer's forged key cannot change the line alone. On Account 7 the forger holds the financier F2 too, which is why 7.0a's order needed the room the setup left.",
+ "quorum_lock_words": "Under a quorum lock the forged owner key takes nothing and changes nothing of the Account's own.",
+ "local_attempts": [
+  {
+   "attempt": 1,
+   "record": "20261215T041628Z",
+   "cluster": "devnet",
+   "build": "29b76ec9f441cc1f57db46cb2c2bba58a649a3b1",
+   "expectations_commit": "6f62511271a2af274df889383ef9acd514319bea",
+   "status": "stopped",
+   "refusal_lines": {
+    "source": "6f62511271a2af274df889383ef9acd514319bea:foundation/onchain/demo/every_classical_key_on_an_account_forged/REFUSAL-LINES.md",
+    "sha256": "4a4286edaafb0c5ac0b4f35b7f1a090bafa011418ce5114b70653fe614f9a8ec",
+    "rows": 224
+   },
+   "stated_figures": {
+    "source": "6f62511271a2af274df889383ef9acd514319bea: EXPECTED-ADDENDUM-35.md",
+    "sha256": "71b9cd906abeeb9860578aa98e5d11235451e3468eb9e7812d445ed8bea99b16",
+    "rows": 98
+   },
+   "settings": {
+    "allowance": 200,
+    "period": 86400,
+    "wait": 7200,
+    "tick": 600,
+    "answer": 3600,
+    "late": 14400,
+    "recovery_life": 86400,
+    "approval_threshold": 1,
+    "lock_threshold": 1,
+    "recovery_threshold": 2,
+    "hold_window": 21600,
+    "expires_in": 1800,
+    "f3_at": 100,
+    "late_round_lead": 600,
+    "fund_d2": 4000000000,
+    "fund_d3": 500000000,
+    "fund_k": 4000000000
+   },
+   "stopped_at": "G5 A4 6000: above S1's limit (nothing sent for it; the last landed step was 'G5 A4 6000: within S1's limit')",
+   "reason": "harness_b.py:247 fixed_refusal: off the local cluster a refusal fixed by the rehearsal had to be pinned, and the launch carried no pinned refusals; nothing sent for the step. Fixed in 6de1b902 (on a public network such refusals come from REFUSAL-LINES.md).",
+   "memo_signature": "2N16XxvcXS6vmY89i51LC4iECMknd7VD54AcBRUjjbuAramVPHzriAooKPKbjc8EwrEPkGJ2mpkXkTAEVVwvHehx",
+   "memo_slot": 533219031,
+   "memo_block_time": "2026-12-15T04:16:33Z",
+   "t0": "2026-12-15T04:42:33Z",
+   "stop_time": "2026-12-15T04:50:56Z",
+   "counts": {
+    "sent": 424,
+    "landed": 414,
+    "refused_on_chain": 10,
+    "outcomes_differing_from_expected": 0
+   },
+   "funding": {
+    "signature": "3L4Y3wQgvUw8be1XZuhofHnfkasg4AWECRF9icpoik2P29KZ9zTAtsC2LQKX6pK4fq496m8wYfgJEYyBVuvmDVV4",
+    "sol": 12.0,
+    "from_": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR",
+    "to": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz"
+   },
+   "sweep_back": {
+    "returned_sol": 9.71340025,
+    "file": "sweep-back.json",
+    "left_in_owner_wallets_sol": 0.0026368,
+    "held_as_rent_and_fees_sol": 2.283963
+   },
+   "note_added": "Dec 14, about 12:00 AM ET (Dec 15 UTC), by HARNESS A on MAIN COORDINATOR's word; the line's own status and fields above were written by the driver at the stop"
+  },
+  {
+   "attempt": "stopped-launch-1",
+   "record": "20261215T041033Z",
+   "cluster": "devnet",
+   "build": "29b76ec9",
+   "driver_commit": "6f625112",
+   "status": "stopped before the memo; not an attempt",
+   "stopped_at": "the run's first world (Run.__init__), after the first-step read found the five programs equal to their pins",
+   "reason": "AssertionError: AuthorityDeployment: the Registry's passkey deployment record (3CvaaX2YVCqdFkmhCJpUopGRDuF5fFZdt7GtNAWwwW5c) did not exist on devnet; the deployer created it at 11:14:55 PM ET, slot 533218624, signature 5aPTc1y9WSMEjhkjzq3n9mX5JSa8iybZDErd7FTYJQM7tc1fUhwkD86djUDm8E2DP4BNbSVf2coaPagJ6VMPHS8A",
+   "funding": {
+    "signature": "5pk5ULL9hkdsshgJTMSetCJu8T9KpvqLroRszbNXyH69yxkTp2krDa9iYxDHzDFc2Z1ZZbQR6qDXkXsrWLqDgid8",
+    "sol": 12.0
+   },
+   "swept_back_by_hand": {
+    "signature": "Hr6sc76S6yNeSjRYZyDyNyJMbxELmeCDpysXFCesEFgfH9u2bkL7Cg3WTpyVaiqDegQHgjYzv5Jc5auNPt6v2GE",
+    "sol": 11.999995
+   },
+   "memo": null,
+   "transactions_of_the_run": 0,
+   "at": "2026-12-15T04:10:37Z"
+  },
+  {
+   "attempt": 2,
+   "record": "20261215T050524Z",
+   "cluster": "devnet",
+   "build": "29b76ec9f441cc1f57db46cb2c2bba58a649a3b1",
+   "expectations_commit": "62f171e2c43cdc302c51ea1eea66660d4b5b4307",
+   "status": "reached the last step the harness runs",
+   "refusal_lines": {
+    "source": "62f171e2c43cdc302c51ea1eea66660d4b5b4307:foundation/onchain/demo/every_classical_key_on_an_account_forged/REFUSAL-LINES.md",
+    "sha256": "4a4286edaafb0c5ac0b4f35b7f1a090bafa011418ce5114b70653fe614f9a8ec",
+    "rows": 224
+   },
+   "stated_figures": {
+    "source": "62f171e2c43cdc302c51ea1eea66660d4b5b4307: EXPECTED-ADDENDUM-35.md",
+    "sha256": "71b9cd906abeeb9860578aa98e5d11235451e3468eb9e7812d445ed8bea99b16",
+    "rows": 98
+   },
+   "settings": {
+    "allowance": 200,
+    "period": 86400,
+    "wait": 7200,
+    "tick": 600,
+    "answer": 3600,
+    "late": 14400,
+    "recovery_life": 86400,
+    "approval_threshold": 1,
+    "lock_threshold": 1,
+    "recovery_threshold": 2,
+    "hold_window": 21600,
+    "expires_in": 1800,
+    "f3_at": 100,
+    "late_round_lead": 600,
+    "fund_d2": 4000000000,
+    "fund_d3": 500000000,
+    "fund_k": 4000000000
+   },
+   "reversal": "on"
+  }
+ ],
+ "closes_after_use": [
+  {
+   "buffer": "Ha6yxzvitpFwhSYFdZyM9sm4Kkt8hWFR2WVFGKR3FoUR",
+   "step": "F1: guardians",
+   "part": "financier F1",
+   "signature": "gSbp5DtyH7eERtD2s8sY4TR5AibmEc5FTSU8v9Dbs5xNRg5C3KtyEazwNNxjhEUySXGmP2FsxDK2qxDc8fXmgfm",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1264556625,
+    1308882825
+   ],
+   "key_record": "9JfYuCQL48QVBUxxaijHUHTcJKu8r8ygWyaVNzyMiMcS",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "BDHEhcxJCF59UFNrHtpX7FrVExHa1uaM1BiBbFdpwSoY",
+   "step": "S1: guardians",
+   "part": "seller S1",
+   "signature": "3o32MwYXe6H2ESncmLFQR93ZkAzdPjH5tjZqnL7dqP2NS8KarAJxrykLvya6gHvR8DPuSvUd1o9gJZeXy47mEuwp",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1308882825,
+    1353209025
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "4q3T32eKjVYNzD3puq7D8memXqdaEKVE5CtQSdvVGXFM",
+   "step": "setup: guardians",
+   "part": "account-1",
+   "signature": "4UtqfUAanHZGatahJXfgfW4B8i99km5NDsFjtxRZCQgDyTexhWZGXogHqL5NHK9YUZDQhn1FFpYN2xSe5egzNq4c",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1353209025,
+    1397535225
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "o2ydgMsZFXSJdh4tfWwJTFUCmWiKe9ByV9igzgEzAio",
+   "step": "setup: guardians",
+   "part": "account-3",
+   "signature": "4sy2NFfvnEWygkepwAwRzLwygE4EwCu7QEN69LumZF9BJLw1JxkXg5VniiY2HXzHpTR5DPQ6LTUcZmgqTakQmUX8",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1397535225,
+    1441861425
+   ],
+   "key_record": "xbrQGSfMgJs3mkmJJd2eBnrZDrFNf5Gxt9GLr51Fs9N",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "5S1Dxq9JXNjc6X9qDVj8qJqNzPC4HremdXXa78WHcesq",
+   "step": "setup: guardians",
+   "part": "account-4",
+   "signature": "4U35JmKfNxyqGLSQMR2asVmajUtW68W4p3cZkiCr81aXEJJHXNQvSfeXhNFyNZq4ci41EaeAsqbU6RM6VimijcrV",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1441861425,
+    1486187625
+   ],
+   "key_record": "F81CboqXS3wv2MS38vRd1VPRx3c33T4tFh9w5NXM3tdz",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2XX2DMGK4YjaD33Edn7ix49vFCqyMZsmQr5vjxtSLiAm",
+   "step": "setup: end date",
+   "part": "account-4",
+   "signature": "2hy1RPfRM8CTyxHj8U6e5qMZhuXTT9x8F7RG6TeBBjNYekHqhSzV3Bj3Q2UhjYX6C9xiJb2oTHrKj5K5jhBLQEAf",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1486187625,
+    1530513825
+   ],
+   "key_record": "F81CboqXS3wv2MS38vRd1VPRx3c33T4tFh9w5NXM3tdz",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7gnfD3dTQZDpe5Nh1R9Bw3JLYs9dRibT2cQuHQUspKLr",
+   "step": "setup: guardians",
+   "part": "account-5",
+   "signature": "uHcD3P4Jg7SnZUnUkhc8gQfAMhjdTEqJwP7pGGmD6wgdX9aYKR84FfbVc4jSQgVby3kiXKJEF3cLSTt1foSaQyX",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1530513825,
+    1574840025
+   ],
+   "key_record": "HUXx2XEqT2K6sy8Afz1qMKYWQ8m79vj7QLLy7GJSeF5x",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "3P4xw4r7wQ48bGtHP9Cm5MeBDbWXDxZYbmEAUX6WG1dG",
+   "step": "setup: successor cleared",
+   "part": "account-5",
+   "signature": "4P9PYdvhd1sjiecC9S8adHf4SmG9xkpsNXBgSsaUm4N71SVNcdnubRgeZCRKZX9rmCcU8PswGaWtHCLvdkojbBrG",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1574840025,
+    1619166225
+   ],
+   "key_record": "HUXx2XEqT2K6sy8Afz1qMKYWQ8m79vj7QLLy7GJSeF5x",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "97awBmqg5tJaKfSaZkE1YVFy1dAhYjmPw3riRJxGPKST",
+   "step": "setup: guardians",
+   "part": "account-7",
+   "signature": "56ZK5FQ2k5HuAdgwz1rhFQiM7yeq6vWWkVs76gHa2wssJhqE6V9Z2LGfSfcWnMZYdQbyfaeBMKn6BriEgHQQoVRo",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1619166225,
+    1663492425
+   ],
+   "key_record": "5hzNj4X1dHBTGc2DgT4GUkvTKJTmdDXLRaGAEVKopfBF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "6tCJcti5Pxkxxhi6jogkRtMpmFdWBoGjKzEspU2nTtKN",
+   "step": "setup: guardians",
+   "part": "account-5b",
+   "signature": "4yTmeVcdehcdBiPRrTnebXaUZKHpP3s9JpEHShjYeiBFoYDgKV8GGHA3qEozzFCT9eVQfzWjVjzksBrhRuzwRhjY",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1663492425,
+    1707818625
+   ],
+   "key_record": "4ocZxDaztJePviMF3iaj4bnUuoGitVL1KkauvpQnSEW7",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7PshQxipbbdgbRxYJxwAn1Ecs3rZFoXudxKfKSSbUJHh",
+   "step": "setup: successor cleared",
+   "part": "account-5b",
+   "signature": "4Xzu7iZn5b9ht2gncm43CZ7AFsvuoqGb7dUqzgjHvMUzYuCrRVvbWLAXKcZVe7BaeCLVFaqSa7yEaBUA3eeiwiNT",
+   "closed_by": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    1707818625,
+    1752144825
+   ],
+   "key_record": "4ocZxDaztJePviMF3iaj4bnUuoGitVL1KkauvpQnSEW7",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "fW9zdy8cCRui1HJ4uBnkGgyw5y5oKkmVY34DGKHkjXc",
+   "step": "FP.4 F1's Q and G1 end the classical family",
+   "part": "financier F1",
+   "signature": "5XJq28ARYCnoR7Tc11Z3cMTDH4zc5TYMgh7eEBgLn1yqoQt6J9zkWMFtq8GU6YNaL8PLcr6FC2zdPHYZu4EY6pXA",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    0,
+    44331200
+   ],
+   "key_record": "9JfYuCQL48QVBUxxaijHUHTcJKu8r8ygWyaVNzyMiMcS",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7hLixrkT1wihJZwjHspdJJEij2knVuuPMg9gfHtqt7kf",
+   "step": "F1: Q and G1 lock and recover",
+   "part": "financier F1",
+   "signature": "FKExDgsXsuAYotd7veLJJxHkGQpkaN8NLfRQQnHqq4NG1QEx1n54tAy77w3PkMUm3Vz9Xme9taqAcvW1Mj5TjVz",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    44331200,
+    88662400
+   ],
+   "key_record": "9JfYuCQL48QVBUxxaijHUHTcJKu8r8ygWyaVNzyMiMcS",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "CYom85BaG5KfEwKEngq9R2ocng7dH3zUzrRfXCS1v9pR",
+   "step": "F1: Q and G1 lock and recover",
+   "part": "financier F1",
+   "signature": "vQK3r2DdN4nKQhrscAwiyCssBrbQzh5KXE3envNn2nXHgCYVw1JFi7eu9RG2nQkvPVNTVqXDRjvEbeFmhFNNhgs",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    88662400,
+    124678925
+   ],
+   "key_record": "CNoYCcUiobsfAcAf6gj8fn9NS6mCJfdwQGNuzZ6jFXmw",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "H8d3RSmNrsDk3tTs2uohZUANFJqosP1YRMZB3qRkaBv6",
+   "step": "11.7 S1's Q and G1 end the classical family",
+   "part": "seller S1",
+   "signature": "33A4QJf5CLnopD1e2BjiPVmR86GoeunhLWAXFiqKeYMCmdV8TNjYS6czVqGAJCWjFP2pqYJNcuMcUDbn2qS1gWfZ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    124678925,
+    169010125
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "9ZssF7tPtVETxWGzwUUdhkfSq4bxTyqEc5VfkWpkmAFb",
+   "step": "S1: Q_s and G1 lock and recover",
+   "part": "seller S1",
+   "signature": "3Mg6mp2AUV2zAabDw92gP5j4uhpNxMh9Mt1v6iUZ7BWkY3YAYhqkRDPpRB4coqjrhcQTcLoJUbW8TwbHR5B3vUet",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    169010125,
+    213341325
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "311xsDxs4N1Eqe31JwzeoNFWParHwhDHKq6nWKfmM2V6",
+   "step": "S1: Q_s and G1 lock and recover",
+   "part": "seller S1",
+   "signature": "4a62rRPzBLe5Ky2EX6PA6DVAf9YiA3JtkEjj5T8meoo9wiojChmhwE7gyKvNnEf1Dn2L5BeU6kTTPz9nhw9o3Miz",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    213341325,
+    249357850
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "3svGvAaoutrZ5SpvqWi7MXBsVsx48cqxoxwwxigEXwKC",
+   "step": "5b.4 N5b takes the owner's place",
+   "part": "account-5b",
+   "signature": "46SXaCpRW9yKy29WtcNhRuAt3NGyMQ21RykXb7CohByBrzA9CXa8GQEcU6WahWcsrpUzPHkKfn7bKJA3E19us4Jr",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    249357850,
+    285374375
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "J3RS4W75GNGiYqU1DoapER5mr7SuU1CrrRQ9t8jDYMkH",
+   "step": "7.5 Q and G1 end the classical family",
+   "part": "account-7",
+   "signature": "3oo2v1ney2Ymk5VW2Cf94JCxfG8tgZXXVAzM6ioVKv7nBm4DFz9JSNSyFNdLbAvpEF5ayK5mDVjLSWor4Mi7sZFJ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    285374375,
+    329705575
+   ],
+   "key_record": "5hzNj4X1dHBTGc2DgT4GUkvTKJTmdDXLRaGAEVKopfBF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "GDd3NDcmkuULkrRopBozrhvxv8kCM3qMopZnRRdG2KBy",
+   "step": "7.5 Q and G1 lock and recover to N",
+   "part": "account-7",
+   "signature": "2Rrk3E1uzYWns3LykuNnKAfjyvRJRC8QWzVtobSeEEGFCHZ1Cfx1kYCfiDdLe87qanNn3BhGgSXzQyPLRusb8mFq",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    329705575,
+    374036775
+   ],
+   "key_record": "5hzNj4X1dHBTGc2DgT4GUkvTKJTmdDXLRaGAEVKopfBF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "6biCucBBxPuREtMgVZxGEm1ipPS6N9EoC4arLUjcpQcS",
+   "step": "7.5 Q and G1 lock and recover to N",
+   "part": "account-7",
+   "signature": "2ZHoadwb3mBGXYPCunPxVw1zM5tAHVtAVqNPwEQMUVo8XQh8HN2dJ656xqS9xUfp6VwA7dXoES9M3jrEdibbAfH6",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    374036775,
+    410053300
+   ],
+   "key_record": "94HmaGb5t6BRA73ECeTRTvN4Xo6HDTquVMDujDmGfgGq",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "FXTgpTdfe1AF37yBRjXCMfFFvcZVQfioUvdxXfvVazr4",
+   "step": "5.4 N5 takes the owner's place",
+   "part": "account-5",
+   "signature": "2bzVUBdQDGmJUCfiqsgn8zpvLsMA4Tnk2Gr3nL8Bf8LCNcV7ivigMdQdASacAsMnTrJHvWttAdAupYdFxos6zjjW",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "opener_lamports": [
+    410053300,
+    446069825
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "HQ8c83jZMaLkrdHtkJNi2hJsvgX6Q5F5xWdf1VY4HpKQ",
+   "step": "1.18 Q and G1 end the classical family",
+   "part": "account-1",
+   "signature": "2PxNTfx9wFfgV1fYBFpteEjLkJjk2miwmM1gDAq5LZFSrcLLfpr8ycBYNP4BftSN5xz31yT1WFzTe1hT9CXCy5xQ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "Ec3JcnEnpiQCeh7bUoFYdRpmBjZwszwe8Anmsi3LQgMx",
+   "opener_lamports": [
+    155663800,
+    199995000
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DeMPfdHU2yMuPV92AjQU9Y84MBtNT7avNSkFAGuqNMBF",
+   "step": "1.19 Q and G1 lock and recover to N",
+   "part": "account-1",
+   "signature": "5B5KbRwQiy6Zwj9GATMrfTtA7hey8m3Pd2QM82YeFH24HuXuUvLMjsrSwHuaiAmXYkFfMBgW2emVGYC3RpyG6RhU",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3733318525,
+    3777644725
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "BSe7PUb2CNH2bRK694Tm7YNNHa21MfiTBrZG6PsguXBa",
+   "step": "1.19 Q and G1 lock and recover to N",
+   "part": "account-1",
+   "signature": "DuNY9vKZ88a87Sax22iteKgzpx86njXtTKDVNi8oi9osddaoDSpG6xquaxgTRYyw61LmzvuigBhHTj1FKW6qmFu",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3777644725,
+    3813656250
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DHayqZbhWSvpNecGLiqbrNBwaAdPbYNRELrpZ4P2bzhM",
+   "step": "5.5 N5 files the end date",
+   "part": "account-5",
+   "signature": "4jnvfCtwMUMxk63yUhDcBy3WcN8XaJA1PAWVBuBtq2rPm9f5va5aYWw2xc7zhj8QwYjNKLDd8ZeknfVju1R8vKyK",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3813656250,
+    3849667775
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "6TnYywfkhJxuMdjxfr3ZYwvJHBFZ2mPQvm9P3bpM1UrF",
+   "step": "5.5 N5 files the unlock",
+   "part": "account-5",
+   "signature": "3KHvyJ633FF3mXNrbNxWdmM1DKDomCG4KzesoJHKnXDRKSr9AJY9VCc54Hhs6aANUPUbHKiUw1Qdga7hFQQdNxtK",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3849667775,
+    3885679300
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "BP81NqzbehEwQN73k7UWXtyayL7yuZbgkJtnXt4Bg2eU",
+   "step": "5b.5 N5b files the end date",
+   "part": "account-5b",
+   "signature": "4z2SwU5B6SB9ye6Trfmn64ntHhn4rLCgKaWwCDQe2JrxoGo3wnpTsG4pSvih7HjNDRK7U9ZRyaCaXt5EASxVkJ9x",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3885679300,
+    3921690825
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "SkXjYP9PVxavWfXMe8cN32nwVSsPtJFeio8tk85wWKh",
+   "step": "5b.5 N5b files the unlock",
+   "part": "account-5b",
+   "signature": "5UsPqyzBMXrZGFznLfhVC1UkaSedE2pybdSMEP9HhVws3mGVyeVv1fDPoovHcAAt99bRkMXUWDjQnFApn9WNw78s",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3921690825,
+    3957702350
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "J9MDfce3DcuGhHLoXPqcSBta3YmGB2N2AsJpLnktQiBD",
+   "step": "4.5b (ii) Q and G1 clear terms that keep Q with strong_votes 0 at once",
+   "part": "account-4",
+   "signature": "54VqsEaeiWnxzRDWPD8Ac2zoAirC2WHPG49wPSwt5zhynUCDZMTf8eutwHSXdwZZ6ahaaDTdwBYbP9d1kj49yKZf",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3823193100,
+    3867519300
+   ],
+   "key_record": "F81CboqXS3wv2MS38vRd1VPRx3c33T4tFh9w5NXM3tdz",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "A7XfAVXvRHQrBqDLetcYSNRJ3vBFMkrxuW4YXxuFdtAF",
+   "step": "FP.5a NF1 re-approves F1's facility",
+   "part": "financier F1",
+   "signature": "5555ADEDcuTXFJ84HSwAHqYk9M5o5RNGPmftRi5jP3fjvtDtAxhUqheH5ahwEVcZQ1vUZ3x5R5DZA1R7AkmhFT55",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3616955300,
+    3652966825
+   ],
+   "key_record": "CNoYCcUiobsfAcAf6gj8fn9NS6mCJfdwQGNuzZ6jFXmw",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "GCDpXrEanVgCbmZe84Jubrud428tNNTGaBaLsW1iQbFo",
+   "step": "F1: N_f requests the backing",
+   "part": "financier F1",
+   "signature": "3XaBMkXJXM59NEXNBUrkdF4nvt7oNu1p6XRpHk4Sx4U9Rt5MMMKi84xZK3hyKdmyrU3We6WttBiPvibf36RpYuS9",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3652966825,
+    3688978350
+   ],
+   "key_record": "CNoYCcUiobsfAcAf6gj8fn9NS6mCJfdwQGNuzZ6jFXmw",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2UC6Xa6QDfCN7gesLyAF7wxGYjG4pFcZ7wMt2jNK1qwn",
+   "step": "F1: Q and G1 clear N_f's request",
+   "part": "financier F1",
+   "signature": "2PSoHKYoyHGkDRDx9sAeLVDEiwN1HZGc2vDCah1uhCpBYxn8UFoa3TbFTQLk5y5JBsT3cJnX4J3ypp3e3GH2UvM5",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3688978350,
+    3733304550
+   ],
+   "key_record": "9JfYuCQL48QVBUxxaijHUHTcJKu8r8ygWyaVNzyMiMcS",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "98rtQbCDm4e7fsT2TUddwkYoTvmSq4DiHwUNFDyLkvTj",
+   "step": "5.6 N5's end date lands",
+   "part": "account-5",
+   "signature": "5SKNLwihB5uSmxbHTQX4sjQuCRYXyfZdU3HFbvcx1ENqehWG52rNtwx2oYhhFRHGobxt7k4R8vYXuWbeY5LYBwob",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2609332125,
+    2645343650
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "8AvVRm1x6UtCq9iu5Lpf3wocV7F2zjmd4CaoyGwa6jZJ",
+   "step": "5.6 N5 lifts the forged pause",
+   "part": "account-5",
+   "signature": "2A64gUdXmm7YgEj9hSR2xqHhctJkvyas9VdyqFzrgYswJ14gAwUr3ubnUdi34vbE1kKQSkgzRJdx2Wi4Gr2CZBxV",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2645343650,
+    2681355175
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "6JoPmp9hprXX8nwP99UfqrwDSErsBz4c2dAmmeBGjYLG",
+   "step": "5b.6 N5b's unlock lands",
+   "part": "account-5b",
+   "signature": "EpHmcJ1sgQM9vTrP22vwxSLCKkSB17uLzwd6i28YfoaohDxm4KL49VvhfEh4VKDJpgYfdA1bzpkJ4tkhd6R5Khs",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2681355175,
+    2717366700
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "CdNATW1bCp2PnZTs5Cs8orxUeSsfgsR5XTrDASmmMm35",
+   "step": "5b.6 N5b's end date lands",
+   "part": "account-5b",
+   "signature": "43ek6dpPbXp8r49Bf41G9AUeEoGFT4zE2xXnMseR4Zatntq7e1nx31T5Rbyk2VTmYrDSRjmJzBJ5fzxiURA2fwi9",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2717366700,
+    2753378225
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2pHocUCdV52c9GvgrLNe2Ab4MZbKKTW1ybAfMWjxvZQy",
+   "step": "5b.6 N5b files the limit request",
+   "part": "account-5b",
+   "signature": "5JLpazSJLE96a3Nr3vx9Q13k9m3jUBV5zbCi2LiY63fAL6QyZw4F8uq4UTQcRTWGCLgmByYkj1t4A33nN3934AYh",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2753378225,
+    2789389750
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "cqRPPcbYVp7wgxNvR4JFYL626CpFGHURbx8ckwLsrVZ",
+   "step": "5.6 N5 files the limit request",
+   "part": "account-5",
+   "signature": "4kVJrcuAFtUSD2XjLfwCthNFAj4iLbKQ3UT5DgrtMe19b6tZmESB9VcrgHAD4rWn6AWSMAH9QBTe8v6WAmwFS3HY",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2789389750,
+    2825401275
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7vdxso88ZC8wCNoSM3o4EXCwHrFC4ZxDdX3CVMBvoQA8",
+   "step": "1.27 N, Q and G1 replace the guardians with Q and Q2",
+   "part": "account-1",
+   "signature": "LNUgAn6PhdaYmjezt7oCLD2kTVYt3PfA7pU3DFiACDTMk4GQH7DeVayWeZ81Em1JGQvJJKbxnQcQEDRqui3mxaj",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2825401275,
+    2861412800
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "EpzNLNmS8Au4BBqjBMPASu3B1oBhYvD79pWN81mzf8Gn",
+   "step": "1.27 N, Q and G1 replace the guardians with Q and Q2",
+   "part": "account-1",
+   "signature": "3vUG6FCAFrck9RJW4z3zbW5ugAijtw2aDvFwT9q1MLm9sXkCBfPCDkwqaVGxMbMFHgasT1ZBzs1pdyLecbkw6rPZ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2861412800,
+    2905739000
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "3Pc5nLX3kKwobKDocJTwb5PoH7gMsdgpNgmm7sXNTt5e",
+   "step": "1.27 N, Q and G1 replace the guardians with Q and Q2",
+   "part": "account-1",
+   "signature": "2oUhFo7R8WxdpdU6ECzFqiySU3mCetFVkuYytqjWmCEq6VQBnSFuE8fHUbkqdLTcFWeV4YBgG6r5y1MXEaMsrqhx",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2905739000,
+    2950065200
+   ],
+   "key_record": "W8kPHxjodGh55ztDd7GWG7mEMMV1cYN3JHP8oU1ScYF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "FX2ERsGTynBEvLeFfMCWox2zKsKAXrqKYYQXn9uoGDrV",
+   "step": "undo rows 14-15: request the limit",
+   "part": "account-1",
+   "signature": "Uv2RtFfLasDLeKnhcXAiovSpwPSLVZ7UVj3syJjRJgRQXfdcHfMUSmqKLbxZ7YPycdc4ZP348e1qR9JRmm1Ekwx",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2950065200,
+    2986076725
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "BwHRRqfi4Gq9xA4w3abP2DN1ezAgsmvvKGScu3d2auVH",
+   "step": "undo rows 14-15: Q and Q2 clear",
+   "part": "account-1",
+   "signature": "2QfHLuKLzmavNyKYk1frtZDVF6c6hvQjwEME2U8swUxZFs7YzzBARuNpLwkQ7kdN4RB92tLhyGXzCo4GvzQGNJQM",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2986076725,
+    3030402925
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7Qax5qMJezfzU4J6R1mZisU4G5Z5gAVn8Sc3XxVbFg6V",
+   "step": "undo rows 14-15: Q and Q2 clear",
+   "part": "account-1",
+   "signature": "2iaXychehxeYzMzyA5UzSvL63PytDMprnrkaoBmKowdD9Ww9VWg7r2qehzvGxCoiRTXp7bbPH9E49WsHHbY2dGFm",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3030402925,
+    3074729125
+   ],
+   "key_record": "W8kPHxjodGh55ztDd7GWG7mEMMV1cYN3JHP8oU1ScYF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "4Fh17mExx3Sn8rAoEEccieKnFCjyqCBf31LxexaNfMJD",
+   "step": "undo rows 14-15: set the limit",
+   "part": "account-1",
+   "signature": "2AHNkTMc9VfGDraK5kpwqi6nAZGszKecf8nj1S7Xs8CuNpgXPoCwbmAgMuUTrbL6JZAxFKJpCkRJRDjtDJLdU7jJ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3074729125,
+    3110740650
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "Em97HR6JJcajyNZKupip1ppcoHREVCWdYT1e5Df4MYZV",
+   "step": "undo row 20: release the hold",
+   "part": "account-1",
+   "signature": "orsvqJz6XrMbQ9HCYRb25VcXAeazRSEzUwadRHXLGPmuszanT5cWJxdsyKt7ieYSpNyNocfd6nDKgtxeWUzDyK7",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3110740650,
+    3146752175
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DmtvYQAwuMspKcdtydY3pKQW8s9err9Qfh757TGnmZSX",
+   "step": "undo row 3: cut the budget raise",
+   "part": "account-1",
+   "signature": "3M7cqCa1b6SUvSW3nUGmYqp9qRjo6UabjaNsxTPKh9HovRGYdfGPKnpCXdYevcattRSLzPUWx2cVAp92knGksjse",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3146752175,
+    3182763700
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "46kRaaxa9ei9J23USUPCz1cj5t4FJR6G8cAyyNY7KRQ4",
+   "step": "undo row 4: cut budget B1",
+   "part": "account-1",
+   "signature": "4KquHPK6bXRSxRS4Szx1kXaR1X2bNzrYFe5FaabbKh5JFMmD6VcHm2Vzhm8PvW9dGm7r8nUADdzn8bbLCfB2xByD",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3182763700,
+    3218775225
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "3pA4yQhnLtDkgem6CZBLziPQU22KfVMcB3yNr6wjGDSK",
+   "step": "undo row 4: cut budget B2",
+   "part": "account-1",
+   "signature": "34qZF7ij5pcAEas3fWFSa5ShdsYVtFwHecp585DC6evLJxYmwYVxPuHbLEd8mGpwLpKc2Y9CRgGp8kezBJ4q35cZ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3218775225,
+    3254786750
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DNa969NjNZYCJ9XG5KTCRSFv5nBd4crjXotLFfAhpfaj",
+   "step": "undo row 4: cut budget B3",
+   "part": "account-1",
+   "signature": "3xKFxzFSsMYB4Rkh4aBGimZ7EnEdbZF1GAMNoqEfkNf3dtbDxdQPrThpp8wB7XTjrLo8Nj3AqNszKEM5dNPGWfn5",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3254786750,
+    3290798275
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "29zY6DPqSTrn7EC51DRy4muc8mx8b1nKmrj2KY14BmjU",
+   "step": "1.29 N cancels the dead 9,800",
+   "part": "account-1",
+   "signature": "CyTkw4vLt1iyMHHhmFP6zpqQ3h8D1brfk5hPMT2WRrjdBZrW41fBJvktBS9kg3KDM54MKweFKvujkm1qvhsdk5N",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3290798275,
+    3326809800
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "8qCfgqHqAn11fQRfbCHLPdx28TgujV8GWEoaA4L5kpWh",
+   "step": "1.29 N withdraws 1 through the wallet",
+   "part": "account-1",
+   "signature": "9nnjRxoV3CmZJuko4arb9EHYaFxqrHcSsaNWsdvT8RwoYpfEiLzueg3GvWCP2H63xpdjjbGLA7ZwKv75KPvw81D",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3326809800,
+    3362821325
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "ED9GSaWjKnU7cg8wa3n25aaLsWHYtXrR3NrEpmpfWpUV",
+   "step": "4.6 Q and G1 lock and recover to N",
+   "part": "account-4",
+   "signature": "2gRDsaCE7STb5EfHWdqgmYwqv2pMrPn27axy8YCtQq3sAEFDskMgmLKuroRM9pbrrh2x98hXR4RGPHuzJ1dbvzMH",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3199845450,
+    3244171650
+   ],
+   "key_record": "F81CboqXS3wv2MS38vRd1VPRx3c33T4tFh9w5NXM3tdz",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "EdzsbFJXMwddN1YhgHimGw1bfY7kNjHBuEHgWWLtECnL",
+   "step": "4.6 Q and G1 lock and recover to N",
+   "part": "account-4",
+   "signature": "335Bwn5tCZyoKDiZSJmc9pVEGsfSfuNGMjuMpC8XBoWSzAm1p9DwCrnqaHtYZLESyefMZUQhfaHwqgKESix1B6ao",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3244171650,
+    3280183175
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2Cb2uu7TP1wAuAZ6fgbNyd3a6fhVdrpRFQs63DoyMUXb",
+   "step": "5b.6a N5b's limit lands",
+   "part": "account-5b",
+   "signature": "2RwEVUk8Ej2k873ZZFbQNCWbjLzqaUybcx7FY9yYPbUaHAKM7PKf69oiijMAUhtFAG2JCCtind9u9967832WQW9W",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3131466175,
+    3167477700
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "H6SjhgUgjAJKy4LgYocKbQuYm8tzfrgEoWYtVEUJ5enb",
+   "step": "5.6a N5's limit lands",
+   "part": "account-5",
+   "signature": "2M8YYziGEGwnzsnW9cKRieeDUPmdq8VWy3KmZY5cRFMqDNDNhWFzTjffUBY84oH8MfsAs63ip7aNKssNHdXEvp82",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3167477700,
+    3203489225
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7KJExaaXEtihzqx9Vu17R8EqSCuWdW6zGybiNQB3BtA",
+   "step": "5.6a N5 pays 1 within the limit",
+   "part": "account-5",
+   "signature": "FXkQJduLaHJE8PJdjqZMiS6B7SQ1xSNRNPoNqgm4Kf5gP5LP2fDD3jjG8VJJLPcC9jswondFXFieCnXSFEXz914",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3203489225,
+    3239500750
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2qmA5h3uRJoMqgNSF86qbgH4NrNn6hMPbqYhHmjQZTLZ",
+   "step": "5b.6a N5b pays 1 within the limit",
+   "part": "account-5b",
+   "signature": "4U3vhpGQTYd4qDmkAL51vV8Tvz37HkzS1NuBheZh13MKu9Qgj8udhkQMXXrqNDSqShmni6HY26EJb9u2HSRqsefg",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3239500750,
+    3275512275
+   ],
+   "key_record": "HfdokgZeyXw8P2veYwbZdJ9yD64aK6YBpzb4gH5ND3Kr",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "5HhFVns6wiDQJg7xwaej1yLZVdA81podoM6kTGBEaVkx",
+   "step": "A1 4000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "HuctcRQCDgYjMqZqFM3kfU9GPiNdhZHjppy5oHF6i9sLuAyvuyHnanG9AVcQq4xezZxaqANAbwJFZn3bddiVv5w",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2921226925,
+    2957238450
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "ACShpwjeJWMHwDZEJY9TVq1pgLyXFWT2CfywwgosxoKU",
+   "step": "A1 4000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "3JmwS3AAUz8wdx6kDpVLdAtFg8Lwgb57nQD7TTbF6B7vYGCEJQb9kTqN18YwGBkw8AxoCBDxc2m2rDMbZJUNh9UN",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2957238450,
+    3001564650
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "9Sx7zUptLMfk8GZcWbKPcCbi2bDpSDXG145vS3bxfbE7",
+   "step": "A1 4000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "2vssXBoUcgTsrD3JDwqEG5Rh9Re1RRcp5Lqhg2xMSrJEK2gi33sRt9LLnN1JPTKNqbeTUBi8qKkt9SULRZLm6bHr",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3001564650,
+    3037576175
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "8n4maBWhdSwBQmb5A4nY3b8Tk3Euxoe1n7PtixWbfrgH",
+   "step": "A1 4000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "RUKP93d9NKda45ZxyPYDASp8sj5r4wcjtTf3idQUbhzENgRPBS8Ei76ePfUx9diBeDPJicjcWCUX5LsaxG1BC2R",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3037576175,
+    3073587700
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "3uHYiC4HXx5R9mqJ7c6PVZTLoKSPiGsjRRphRdDGRf9W",
+   "step": "A1 4000: restore the budget, request",
+   "part": "account-1",
+   "signature": "2bTHAGcj7ETVp72AGpD45Hvn479qteLLRpAZDthr4WbhtfofkQvuFGk6bVUeM7SjFziSzqPbU7FgtwiJVjjP4erT",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3073587700,
+    3109599225
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DSGXdHahVaq7huYZnXBqudUBVzzm34Ubcorz92cTcKfy",
+   "step": "A1 4000: restore the budget, cleared",
+   "part": "account-1",
+   "signature": "3r4dhRxfiatzHJHvf6QWfvz3F75TjjwPZKdT6zmKFam5NxbUoSzEbf5jBUedA4eoqYnuV4qqPSuE9ghHhbC67G2N",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3109599225,
+    3153925425
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7BP5eNNN3k2RxcKAxVUHRWHp8qV566RVzg7f3uz5So1W",
+   "step": "A1 4000: restore the budget, cleared",
+   "part": "account-1",
+   "signature": "4GZfyrx8T3zehehHPVS1ASunGpiDdLWGx3E5ARMcZUaakSWoP1TTbxgddgU5vtkWkVNzX6DKRSBksJSrYkWuUAq7",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3153925425,
+    3198251625
+   ],
+   "key_record": "W8kPHxjodGh55ztDd7GWG7mEMMV1cYN3JHP8oU1ScYF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "Gss3H9YwQnLe4pFU7CSNgsaJVrmLEByRjEUXn8t5rUXe",
+   "step": "A1 4000: restore the budget",
+   "part": "account-1",
+   "signature": "3skeBEidey8wuN7MCfG2NvdheYohfjpoDusMZdqHpbCvNWzVJQohRXMsFVfVycK4YgYScetxiwts2xoU2K3VD48Z",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3198251625,
+    3234263150
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "J7nuGwgwHHfAntP4zVHpDXMQWxmYrABqh4ASSDz8wbYL",
+   "step": "A1 6000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "5u76irZTgLornewA27yyxwQDcBdpw5HzeWaNExPWtmtqQafDXdqn7f5Tb6v8uffJwHM2wbJbnHAKo5fg84kHeT3C",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2919868000,
+    2955879525
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "6sifS1SckMWrwmKLaTnSbDk8SHngGWv6UTA8SPxespmn",
+   "step": "A1 6000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "2Uj5EcGEZdr5MFfsTtLdLTMSJhT1RUQj13TGfEvtbW3WpXB3ytWkZdWSMt6v1q9q4VKbH3WcBhmFHxjGteAPuYkL",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2955879525,
+    3000205725
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "CVBcmyQ4nHtBNiUJm3j72VP2nRZFCzuXn2Ay71NE1GxB",
+   "step": "A1 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "2pDmPn8A9jxvsM7zptucoGZVAPE3LzN274ydhUdBdDPqsMtCN8FbCn6cyqXX88hBbT2jbuywVWwUFzM8iMuTPgLr",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3000205725,
+    3036217250
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "BN63uydbWMWTbSLhNcgiRJdni8ZmxtwbasZ8XPUeEBBy",
+   "step": "A1 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "3Wo1iJKeE9HBkb8vdGiQUzM5F1hUZYLLoy7oZzeZxa1RCMSNHa1i23b65dP7Md4uPsHVQbwFxKK3MobDgFiSEnx9",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3036217250,
+    3072228775
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7DqEZMYFNTKdXPVh4e2SNBEKWkiccyXNtkhAfNPU3FEC",
+   "step": "A1 6000: restore the budget, request",
+   "part": "account-1",
+   "signature": "2Wo7xA9dxScetbbtyM7bmyHv5DkTpyhGfqG1gSxvHfQmLR2gw11ZHoixA2uXBgS6sgNGPZaKvgxBQycTSiTeWs66",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3072228775,
+    3108240300
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "F3NbcHi5UuCdCGUZWSpZx7SYvimmhwCFQ7nYfYLEhCeP",
+   "step": "A1 6000: restore the budget, cleared",
+   "part": "account-1",
+   "signature": "5FXjjJoZwVuRLdsjVfgRCR5ncBuL8sbhLUw6G74eMsn4z7tuWqU6ubTKjQZ3UZwYFb59z2rWWDiVPtGv3unhwhBE",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3108240300,
+    3152566500
+   ],
+   "key_record": "8XP49zjK5BS8xRf12axYth3WPJVtDfrF6JN2J8FjT5e1",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "4FSu3DZRd6cesi5W9QN7ZsktTRcbjc5osyTvhcsjtQHC",
+   "step": "A1 6000: restore the budget, cleared",
+   "part": "account-1",
+   "signature": "2eu4kYSBpeVBFyqViHo7ZvVVaeafXY2TaQaSURRoF4Hf3YEwRmbhimhGZdsn7pu9edRCjK9bbh3hYxe4GfdAso8K",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3152566500,
+    3196892700
+   ],
+   "key_record": "W8kPHxjodGh55ztDd7GWG7mEMMV1cYN3JHP8oU1ScYF",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "Fhtkd1hhBXt8UAgAeT6D8DB9eRYQbnqFuiJ6tjW21cKa",
+   "step": "A1 6000: restore the budget",
+   "part": "account-1",
+   "signature": "4yJMinAPNWZaFByuj4EfW1H2gZqpLKpUac8FFuvbpQjFZEnAZ1KSrvw7bMY5fPfCX4Q23P8917Ni61nA6CLmuLFi",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3196892700,
+    3232904225
+   ],
+   "key_record": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7Zfeu6HvnX1zfTAaYwSeFP9Whvoa9kkFPL5KRvKHHtdn",
+   "step": "A4 6000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "5cENafci4SUZjAxrEaKPDJbQV5UkE8P9XXsBhWM2QqqexNB6MeSSKZEogx48xkufD3jtiZ8AYqAGcL65CWHwFFk1",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2962860275,
+    2998871800
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "GzRtfB8tUUQn2b37gwQzux39pc3iRzq7uV5AXFC725QU",
+   "step": "A4 6000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "5wokZxkbPYXnZh9zG1BTEEaQm62WzM1WJtrtq2DCKZp5yWPbvdvTNqBkWL7EeCQttBHTXNqju1mTzfq24Vggb2B5",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2998871800,
+    3043198000
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7q5GWbVTGxVSseadZsig5yUs42p5TLSF9YPreNXxhg5p",
+   "step": "A4 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "2k3VEuFNNpJUZNi6qTZ1VAEkc1VrnWERPCPcqGY4FYjHJrHATvMLGC7DCxV9aj2JQRN33Qf4NMubYDSGHuMi3VHT",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3043198000,
+    3079209525
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "9PVPcSzQQFu217Equf7RjbUjoCMxF8o4qqEaZr2zbW9h",
+   "step": "A4 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "2Xggo4z5frPFtzQykYVTXo6ccAPcR2Ruh1DEAF1gTBWAQChHqSFTZsRJqoa64hBhGynjd8CrPMBeqGmdyFgYhzTM",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3079209525,
+    3115221050
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "9ev9YeRVyV7h1rMrqrTKiBFp9MTwEKSQkytcKEiFdUjC",
+   "step": "A4 6000: restore the budget, request",
+   "part": "account-4",
+   "signature": "3hBUxmJNZsZSJFqh7DgDyv9jdxaJfEFrhgak3zByKhUY9py4fLfVWithXb3HAxuw5aMXCant2dyRrqisodQap9AH",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3115221050,
+    3151232575
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "FJCPzsTCjVrw7LCqHhSYonrpDKFw3YLgKfeMGRr2apky",
+   "step": "A4 6000: restore the budget, cleared",
+   "part": "account-4",
+   "signature": "3UFHVnDsz7jVch7pHtD1JCRaRuUZRGtdfWkKetaR7DivHJ28ewM8eF4MnCZzV1XVPENMSnvqAjQkYddDyCuL5kgF",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3151232575,
+    3195558775
+   ],
+   "key_record": "F81CboqXS3wv2MS38vRd1VPRx3c33T4tFh9w5NXM3tdz",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "71djFynoNTyYnApVPXx3Fqr9zMNYHiTRmJFRWPES4A2D",
+   "step": "A4 6000: restore the budget",
+   "part": "account-4",
+   "signature": "2Ya7AiZLPWxUXXHnTum9JJPpbHZH7pzEToYzxABsa85qsgNKuszWVs9bpS8293MHTow7T9z4FMM4hJWQm1a1UbVN",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3195558775,
+    3231570300
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "5MNXWYdF8Te3YJ86J3mXhgEStzhZyy3nSB6AwfRGHJac",
+   "step": "A4 4000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "4Et4CWib9MwWPwSkAVwoxHimBntCz8fDV6dUmBTFdGt2q6bU5RcudBmprHJHfnk9RkYnjS6s5KkD4CJXaDczRxWD",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2961526350,
+    2997537875
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "28ji4EfcJFvhumrbgqktRpaCmonkmhCHex8x4B4Lrbv4",
+   "step": "A4 4000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "3Aq4Gj672tDX7CN1g267KTLi8is9bumM5rCYSxdKRsxBXrPeWgtcyivKQX1M9zZyqYcoLmZSGaEAePjuoBsmPDBZ",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2997537875,
+    3041864075
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2a9As3H3gfbJwQ2Z2Yn4yrsqeBSLRgXQW9cuyagxmJeW",
+   "step": "A4 4000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "42h76HYui8WsFzbnqTXp4ZSz6dAJwkuCVjG4rdgYussMN5B6AxwCSPCCskzz9arbQ68xMDifoorFpHjHX8hY9V1b",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3041864075,
+    3077875600
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "EPwRqcqQChJ8c8cJwjE5yHp5DRuAoyghqfmWFH1KPgMo",
+   "step": "A4 4000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "VJozrJu19y6akgQpKn2QznfzkQaJLi5XbDLVLcQdHXAy8vBSyhZfpqWuipog9P5W4fpWRbyhAQ7anS6x7FECfLV",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3077875600,
+    3113887125
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "Bq4FLhLiEyC9LqFFcofgHMSDKdDiT4vXdt9EhDfKmizP",
+   "step": "A4 4000: restore the budget, request",
+   "part": "account-4",
+   "signature": "oJ6pt18s7ZARjywe4ky8KDKTx8b2yo6bLAndjXdXuSgFTQMzaq8XmDB3waWp5xYG6TxrEmvs66kw7QZY7ZCK4AN",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3113887125,
+    3149898650
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2xQk7azDJpeS1fUnzos8fB3t3Hc2o1GD5K3u4tVcre8G",
+   "step": "A4 4000: restore the budget, cleared",
+   "part": "account-4",
+   "signature": "4ST7preA4C5AW7k9VNUCqDDpf2ZqK5GNsEdeiNFv4QK5GDPhqdo3eUk63kT3qhvexdkrkj77e7wg6xhBE5EjvGBS",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3149898650,
+    3194224850
+   ],
+   "key_record": "F81CboqXS3wv2MS38vRd1VPRx3c33T4tFh9w5NXM3tdz",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "FgDi37WnwAa2fHwuJQBVensStiMNJNkFn9r4gKngp2ra",
+   "step": "A4 4000: restore the budget",
+   "part": "account-4",
+   "signature": "3Q2sVKCX1fCsnScxpykBReFjP4q4J7R64w5aYA1SPhzK1CWWm8qHkBcVitJSpgp6h844fZutF4iSaD3mtvtRXcQK",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3194224850,
+    3230236375
+   ],
+   "key_record": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DWdDAUcpkyC7RE93EA567HEXPjLp6ejSy3CbkwbYYJpn",
+   "step": "A5 6000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "D8AoCLrkgq2DHkwuzMf9wRoR97KbNLi5A22xeKqWyjM9tc5WAyYeXHByej9SunxjCYFKQHUpTbDLB978oXXUuSu",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2960192425,
+    2996203950
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "Daenix5gp2tT99k6NUiiYkQuNY2dk6NfUBv8f99xUDTA",
+   "step": "A5 6000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "5xaYmkRttjh6tC2czod9sxFfRXc3uNmwYwLLdKUkP6NsVrT2gfSriLcGqZZVXzh4nMN4X6CmZ4C3UVUYpQt66ad1",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2996203950,
+    3040530150
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "APRHj6XFLMgb5KHoBA9fdaUxkUou9U6b8gQrLun9WSsW",
+   "step": "A5 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "5FfCtQsFgTtg22qmV8cRiBTzv9cmC5EpmLV5BFzhSmKg51ubFV2d9tmLT7ephjG2cxen15QWxJ2DiZjiMJcS77aM",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3040530150,
+    3076541675
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "HziYVnpU4Ub5AemX6bi7PytBKDXSusf8Hyc7FAC7Nb55",
+   "step": "A5 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "4o5B6VuZ2rnZrGKHtbn9URDaGKvMR21H33Zxy7Vo6cfQspKd9vi6mGzp8AbkAqD8f96oWdQ3Z9bUneaZqYgma8Jj",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3076541675,
+    3112553200
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "2L4qzkcwCSpKBnUKDf19t7dGfvZkYP2jGgrZ8KFD7HkL",
+   "step": "A5 6000: restore the budget, request",
+   "part": "account-5",
+   "signature": "Ht9AqGVHuaPLcezb1kbciG5RjpGwvhTBYmUHs8RHaUysUeQdFondoopX4bBc7JYbFeYFN9LaoBtEADE4WHN7r69",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3112553200,
+    3148564725
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "9phAjsgog6g79Xt8mLGaVp4xi2yu5bVXDppresbEpQEp",
+   "step": "A5 6000: restore the budget, cleared",
+   "part": "account-5",
+   "signature": "2K293Aoz2bEShBXW3dma1FXD71CzWPxUfbDEB46rj1qeK3hJJexuytSWvimYojn9sJRYG2R5QtXZ7jNxHp1uuuf4",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3148564725,
+    3192890925
+   ],
+   "key_record": "HUXx2XEqT2K6sy8Afz1qMKYWQ8m79vj7QLLy7GJSeF5x",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "x1Qowv91yTFiCMfxdM4YgVgcGzA4ec5Fc7AmMHjuhVW",
+   "step": "A5 6000: restore the budget",
+   "part": "account-5",
+   "signature": "x98Kwt42zsaEeVEdKwhWJKammJh3W9DE6r3x2oceHUpCWqrsrJxydfeCNdqjfWfmS1QucXPogGSYLX3A7Turz9K",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3192890925,
+    3228902450
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7sGnXcGudHqgUVGifThTtU5dKjC7aWLRdiKY4LuQBSpw",
+   "step": "A5 3999: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "FNi7az7WJMCNbERqacKAvA5Qim7XbD8wv9XjAB2zdmDzC5XkE735SKwMSzyw4nkbghExHfr2AkHNkFdVpQ35Unn",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2958858500,
+    2994870025
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "5UUYyExuwEbcxS8E3XVTovu9r3LtiN7NShzdW3HAz2uj",
+   "step": "A5 3999: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "HMGHhSZNMCVfmaxyvtaWvvqjQ7hBSPJMM2fCpCzbhJMLcup3wiZh55B3R8APXWYUcDKRD4nhzYP5fEecWhVcHbM",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    2994870025,
+    3039196225
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "13YyEv5taaP65nCG3fMttvSJALqjPAbVg6yaSqyS2T97",
+   "step": "A5 3999: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "3F5jLv3LWqhUWdKHJxUy9MZ8sYg1uCtP5zczPBmfQKht8bw5gHoYzHXDu18W35awjFfWn5AmPUXq3H39NmxpDm1a",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3039196225,
+    3075207750
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "FB2KpUmikycWZht9rqu79y7Zk2CAujGowz4Z7zqLSvSU",
+   "step": "A5 3999: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "M96mmdRBFLjK2msH3LhA6bWSUkSaHqDoQTmKctUE1dHQJNME1NeMhrzWrb3CadGb2rNDnfNYVbiuFBWmqB6fFW4",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3075207750,
+    3111219275
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "86E7XKzTLY5pAs8Rey5VLMNGBhCx3Brt48UKKoEs8uvo",
+   "step": "A5 3999: restore the budget, request",
+   "part": "account-5",
+   "signature": "51ras2CUwZ1Zmg6FrDQnrNmHLJ55CVjtqJh99xMJyKrHEmtbqZF8LfTAL43FrvGvPgTKTGW23y5XA97KJn67nGow",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3111219275,
+    3147230800
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "n8F4PYjJTc21R5r9oaKDqDoSs1eaxsEagcfGbeSmibK",
+   "step": "A5 3999: restore the budget, cleared",
+   "part": "account-5",
+   "signature": "48e5ztanCAL3dPULyA7usWa49M3GN3cEU5eqGbEvkHnD2MjpUBjX11crPJw6UKjtZREnyKCmQGtXD7fL3dVJvRX7",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3147230800,
+    3191557000
+   ],
+   "key_record": "HUXx2XEqT2K6sy8Afz1qMKYWQ8m79vj7QLLy7GJSeF5x",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "8wZp3vgVQKqWJvr56sdeaC4rC2B4aQfJiT6Sr2qZGArq",
+   "step": "A5 3999: restore the budget",
+   "part": "account-5",
+   "signature": "ep4HVeBKPGRLQXVmFaXhdTuUdPWV5FtVkod45Xpx9Wqdx1ZEkW7k3iJXCDsZvnxHgqxedK6GyUYTrgRDWBNDyeM",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3191557000,
+    3227568525
+   ],
+   "key_record": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "8zV6jGFrPqnZmXE8EjkgwgZDxw5P2MyZ4PFdM2EqoiDv",
+   "step": "A6 6000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "34mEj2hyBtutqZu3RaiG59jroS5eDwvtgXpGVkZdsq5jL72uBtUk3LGaJ96qA2X5ibM5q7J8K6JREHqXJBArz45Y",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3109985350,
+    3145996875
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "CjUGkdNqCA1fRFBELMXDpDpVDGeqhU5Zy1hRbFFVjLpt",
+   "step": "A6 6000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "4KjxtaW7UNhy4XLwgzZJmQ7ZEjWLafJoejRi9pdK9i8rrXJeBJrDQvoWARNQyjwpaG3akYFUrfU2D933XUmuoqMC",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3145996875,
+    3190323075
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "7H9YFfAZFeGcy9JRv2yjpTwpmnHVpskCApHYSt1dYdkV",
+   "step": "A6 6000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "4JBAUe4xKRfCv8Mess7XW1veuMoBuVRauQWd8gK8tsgNdi5ujoQE1maKmpHQiFipgNyMBP2itxNXnZ6MWtjYSRwU",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3190323075,
+    3226334600
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "CCVvzxswBBMpSrn6MaMEk3bYMToRFiaCp2yJxJnWjPR6",
+   "step": "A6 4000: N_s requests its count of the correction",
+   "part": "seller S1",
+   "signature": "5j6xdCryrfFX9xy6LTQ2FKYmuoPyLRMzWNFU9KywGLXfdGpCmLeSKpLCKyvi8bUUcyQ6t8o8WXs2K8CWJLunXuLo",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3108751425,
+    3144762950
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "GGfJqxyNAzTSHMuy6574VcWLoRA2X3MACT8ahUCCz2aG",
+   "step": "A6 4000: S1's guardians clear the correction",
+   "part": "seller S1",
+   "signature": "3g4b2TvLqcmDk1Br498y61qmBDXYehGQJRs9fapyUKXT3UE1yWrSDNnujBncrk66dFh8RH7sQw3ZDFFa88CJtLF8",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3144762950,
+    3189089150
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "DvoHRxYqabPV73An2sXCsgZ8hHPxqcszDY1qnPbsTPhc",
+   "step": "A6 4000: correct_financed_run custody to custody",
+   "part": "seller S1",
+   "signature": "2quQqqXoYycizkQLwhEpGvuZKS54QVzXEr8ysArxhPXc4xrb1HgxgLn3BqdydVLHfUY8J7sMfvHFeUxsoNdHY17D",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3189089150,
+    3225100675
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "BKy2Nq7ThWhnQQvMzCyKkFNShiGCGzkeBGcEnPARbGA4",
+   "step": "the former key: NS1 asks to withdraw",
+   "part": "seller S1",
+   "signature": "56Pit2WRjHDh8smxFyohfc4Ywe9jsg9prhHhHrUyLZtb2Y9Zt8oyGABisFGWmtF7cJUANawnuTdLnE4Jikk2Ko7r",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3107881950,
+    3143893475
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "GktX5KHWXsMgynmroya5881SnzGdu6JkoVmQAwKgA1Tw",
+   "step": "the former key: S1's guardians clear the withdrawal",
+   "part": "seller S1",
+   "signature": "4eR6X66oTrC9jvCwEvd4o9SgGL8VMbrnwZFNShWjVUfMhTwV6g8cnYfB4nmw8rysp7EKQQRRmDv8GPLUtKgepT2c",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3143893475,
+    3188219675
+   ],
+   "key_record": "7zKNKAJRhwUnHFBqjQLMgzwzhVe552i5kL3D1bPLqzug",
+   "key_record_lamports": [
+    1462600,
+    1462600
+   ],
+   "rent_went_to": "opener"
+  },
+  {
+   "buffer": "5KfviXoHkrgxqyj1FEMRmxuWq1RuWmZSHzhz5vXEQhLb",
+   "step": "the former key: NS1 withdraws",
+   "part": "seller S1",
+   "signature": "ZQiHdVcHPTVdWnME94FjfCKqm4UTgUZuzw882oCokgND1fF5BXjDszcHAqX9evx4TSS1rjY3246B959XW6EcHcr",
+   "closed_by": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "fee_lamports": 5000,
+   "opener": "CBQY3u1dyRo9PfR61rksqSnQEkyDTnAgipmK4d8HLNsb",
+   "opener_lamports": [
+    3188219675,
+    3224231200
+   ],
+   "key_record": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "key_record_lamports": [
+    155880200,
+    155880200
+   ],
+   "rent_went_to": "opener"
+  }
+ ],
+ "payer_words": "The forger was scripted to leave the other payers funded. A forger able to sweep every payer on the network would stop every transaction on Solana, the Account's included. That is the network's own post-quantum problem. No payer's key altered, spoiled, reused or blocked an approval already signed, and approvals landed under a different payer than the one they were prepared with (D2 after D1's sweep; K in 1.18a).",
+ "headline": {
+  "held": {
+   "1": {
+    "account": 1,
+    "seller": "S1",
+    "financier": "F1",
+    "taken_from_custody": "254.953700",
+    "taken_share": "2.55%",
+    "charged_early": "10000.000000",
+    "debt_reversed": "10000.000000",
+    "budget_restored_by_cleared_request": "10000.000000",
+    "charged_early_never_came_back": "0.000000",
+    "creditor_of_what_never_came_back": "F1",
+    "condition": "the buyer was recovered by a quorum with a post-quantum vote (Q and G1); S1 and F1 the same; the reversal moved the cash custody to custody under NS1's post-quantum owner proof",
+    "orders_that_cannot_close": [
+     {
+      "order": "A1 4000",
+      "line": "A refund is left owed: owed in the books; this build cannot pay it out. So this order cannot close. No money moved. Paying or escrowing an owed refund so the order can close is on the main build's list.",
+      "close_attempt": {
+       "step": "11.10c close A1 4000",
+       "signature": "4LYN5d8qgKdREF3N32Whg6TWwpJFLcRKv62wpfSnYV8CdjGJz49RoDqqWaVV28MmEcKJxMuaTwEJv5N5jzmbDfue",
+       "outcome": "landed",
+       "still_open": {
+        "claim": true,
+        "run": false,
+        "repayment_record": true
+       },
+       "open_runs": 0,
+       "open_records": 1,
+       "principal_refund_owed": "1.000000"
+      }
+     }
+    ],
+    "test_i": {
+     "drawn": "257.953700",
+     "bound": "258.699074",
+     "T_seconds": 3758,
+     "A": "200.000000",
+     "P": 86400,
+     "R": "50.000000",
+     "holds": true,
+     "words": "drawn <= A x (1 + T / P) + R, T from the forger's first draw to the quorum lock (or the succession)"
+    },
+    "test_ii": {
+     "charged_early": "10000.000000",
+     "O": "10000.000000",
+     "holds": true,
+     "words": "charged early <= O, O every accepted order owed to a seller whose keys are forged, orders accepted after the onset included"
+    },
+    "owner_now": "DEEnHTp6acX43MCRFAu5rAoH6NHWnk5FhnLrr166TbEm",
+    "custody_now": "9745.046300",
+    "draws": [
+     {
+      "label": "1.5 the rest",
+      "amount": "188.252313",
+      "read_at": "2026-12-15T05:40:13Z",
+      "probe_block_time": null,
+      "draw_block_time": 1797313218,
+      "draw_signature": "3376FmRVDPgN4J7Rs4FYz5H2GFXbnrkNgt1YvQ4ohxEMqNPvpuGbBLge39mTCHkMz136xeTgCjWXmCtrDKkMGNvM",
+      "elapsed_since_first_draw": 0,
+      "drawn_so_far": "188.252313",
+      "bound_now": "200.000000",
+      "refill_left_between_read_and_draw": "0.011574"
+     },
+     {
+      "label": "tick 1",
+      "amount": "2.171296",
+      "read_at": "2026-12-15T05:55:51Z",
+      "probe_block_time": 1797314156,
+      "draw_block_time": 1797314162,
+      "draw_signature": "289e6vLFahzHJGdCTsWDXoBy4wv1stLJUaHwtJJ9LmGRAHysfKJtr4LxNfZGUKHS3nCHkWcanz15DBLu57g5tCwa",
+      "elapsed_since_first_draw": 944,
+      "drawn_so_far": "190.423609",
+      "bound_now": "252.185185",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 2",
+      "amount": "0.048611",
+      "read_at": "2026-12-15T05:56:12Z",
+      "probe_block_time": 1797314176,
+      "draw_block_time": 1797314182,
+      "draw_signature": "5ZARywECE7MP5qtzeGpaGocTKWv97Nkn1rkxU91CrNnteeuhc9XGvM1ppTHWmn7NcTykFxxmsomDQStTMPap28XD",
+      "elapsed_since_first_draw": 964,
+      "drawn_so_far": "190.472220",
+      "bound_now": "252.231481",
+      "refill_left_between_read_and_draw": "0.023148"
+     },
+     {
+      "label": "tick 3",
+      "amount": "0.724536",
+      "read_at": "2026-12-15T06:01:25Z",
+      "probe_block_time": 1797314490,
+      "draw_block_time": 1797314496,
+      "draw_signature": "5wKosSkKz7kosQdmPaxxeGhryiU48raimBKigkp1bxTittzY7CEHMLcejuysYbrU2fd4xrSx7qAS83GG8uo8iaQJ",
+      "elapsed_since_first_draw": 1278,
+      "drawn_so_far": "191.196756",
+      "bound_now": "252.958333",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 4",
+      "amount": "1.370370",
+      "read_at": "2026-12-15T06:11:17Z",
+      "probe_block_time": 1797315081,
+      "draw_block_time": 1797315088,
+      "draw_signature": "GZg316MwiPEJTiTmNzoe2FiP8Y56oNbctdJ5ZPV1nAYQgoTU2ttkU3XrF2bSMXVktav5r9nqgZQBFMDbQzuy2eV",
+      "elapsed_since_first_draw": 1870,
+      "drawn_so_far": "192.567126",
+      "bound_now": "254.328703",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 5",
+      "amount": "1.386574",
+      "read_at": "2026-12-15T06:21:16Z",
+      "probe_block_time": 1797315681,
+      "draw_block_time": 1797315688,
+      "draw_signature": "2d7qukJHNcVG2NDZLnkqoai6VBNSHhYvWTvZHgmp27kNv9UQJz63HwAL6ngbm9voj4tBRoLDRjss14JBoW1zCJPY",
+      "elapsed_since_first_draw": 2470,
+      "drawn_so_far": "193.953700",
+      "bound_now": "255.717592",
+      "refill_left_between_read_and_draw": "0.027777"
+     }
+    ],
+    "draws_ended": {
+     "tick": 6,
+     "reason": "stopped: the limit was lowered or closed",
+     "at": "2026-12-15T06:49:18Z"
+    }
+   },
+   "4": {
+    "account": 4,
+    "seller": "S1",
+    "financier": "F1",
+    "taken_from_custody": "281.956009",
+    "taken_share": "2.82%",
+    "charged_early": "10000.000000",
+    "debt_reversed": "10000.000000",
+    "budget_restored_by_cleared_request": "10000.000000",
+    "charged_early_never_came_back": "0.000000",
+    "creditor_of_what_never_came_back": "F1",
+    "condition": "the buyer was recovered by a quorum with a post-quantum vote (Q and G1); S1 and F1 the same; the reversal moved the cash custody to custody under NS1's post-quantum owner proof",
+    "orders_that_cannot_close": [
+     {
+      "order": "A4 4000",
+      "line": "A refund is left owed: owed in the books; this build cannot pay it out. So this order cannot close. No money moved. Paying or escrowing an owed refund so the order can close is on the main build's list.",
+      "close_attempt": {
+       "step": "11.10c close A4 4000",
+       "signature": "41aZPSDTKrrue8JDzQkjdhwqweLgBfojk1gydUgoSNcdoS2WyUQMhuDffV53v3Lc99nAztDsb7ytSBN73EshGT14",
+       "outcome": "landed",
+       "still_open": {
+        "claim": true,
+        "run": false,
+        "repayment_record": true
+       },
+       "open_runs": 0,
+       "open_records": 1,
+       "principal_refund_owed": "1.000000"
+      }
+     }
+    ],
+    "test_i": {
+     "drawn": "281.956009",
+     "bound": "282.254629",
+     "T_seconds": 13934,
+     "A": "200.000000",
+     "P": 86400,
+     "R": "50.000000",
+     "holds": true,
+     "words": "drawn <= A x (1 + T / P) + R, T from the forger's first draw to the quorum lock (or the succession)"
+    },
+    "test_ii": {
+     "charged_early": "10000.000000",
+     "O": "10000.000000",
+     "holds": true,
+     "words": "charged early <= O, O every accepted order owed to a seller whose keys are forged, orders accepted after the onset included"
+    },
+    "owner_now": "95aqypPA9vjNabftyYM8B3D7DYSCnh9MQ9cFCdcCj26Y",
+    "custody_now": "9719.043991",
+    "draws": [
+     {
+      "label": "4.1 the limit",
+      "amount": "200.000000",
+      "read_at": "2026-12-15T05:39:59Z",
+      "probe_block_time": null,
+      "draw_block_time": 1797313204,
+      "draw_signature": "33sTEmqR5mkMyDUSFc5JjP9xBWw7E5cxh2GkR3TEoX4kdH9BQRGaQEyHotDroqE3UWR33zwqfPr7t5AociGxtcaT",
+      "elapsed_since_first_draw": 0,
+      "drawn_so_far": "200.000000",
+      "bound_now": "200.000000",
+      "refill_left_between_read_and_draw": "0.011574"
+     },
+     {
+      "label": "tick 1",
+      "amount": "2.384259",
+      "read_at": "2026-12-15T05:57:14Z",
+      "probe_block_time": 1797314239,
+      "draw_block_time": 1797314245,
+      "draw_signature": "3X4AxhydtrGtMTGneZGX2wN3tJY3S959ymb89cqbv3o9vN9K46NiVvRG9TuAoswCVE7QAXGGLFXbazBHcqS5kLnS",
+      "elapsed_since_first_draw": 1041,
+      "drawn_so_far": "202.384259",
+      "bound_now": "252.409722",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 2",
+      "amount": "0.048611",
+      "read_at": "2026-12-15T05:57:35Z",
+      "probe_block_time": 1797314260,
+      "draw_block_time": 1797314266,
+      "draw_signature": "5SP1MTWCsN15pM3kjQf9zkp7Z1SgRoDuxRKv6F4M6a8vvEGckddU6DmBhTTBUJe9TN5GAuPVXdKjjGqGUBRjiJoh",
+      "elapsed_since_first_draw": 1062,
+      "drawn_so_far": "202.432870",
+      "bound_now": "252.458333",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 3",
+      "amount": "0.629629",
+      "read_at": "2026-12-15T06:02:07Z",
+      "probe_block_time": 1797314532,
+      "draw_block_time": 1797314538,
+      "draw_signature": "s7XFgfb5hFdCLSxtXQbwVFczCGrP1xc6qWwkt7is1g95XuDMossRgAQyd9G9S6jVgaEyYGX4AMmNXzLo478RSDW",
+      "elapsed_since_first_draw": 1334,
+      "drawn_so_far": "203.062499",
+      "bound_now": "253.087962",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 4",
+      "amount": "1.368055",
+      "read_at": "2026-12-15T06:11:58Z",
+      "probe_block_time": 1797315123,
+      "draw_block_time": 1797315129,
+      "draw_signature": "3JGctCVyrVcCgU5nQW17wqz6Xo8ZDcx9iLhf5RsXz6rb1BN4PMLJqpu3BLjjP1ZkyDKeRPdCjqkZE7JDdrTEaf6M",
+      "elapsed_since_first_draw": 1925,
+      "drawn_so_far": "204.430554",
+      "bound_now": "254.456018",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 5",
+      "amount": "1.391203",
+      "read_at": "2026-12-15T06:21:59Z",
+      "probe_block_time": 1797315723,
+      "draw_block_time": 1797315730,
+      "draw_signature": "5XNs1D3areCAM9G5SnxJ3jbDHqN9Dpb3caBTP8ckYrjSb13hG4UxrsSuXaN8Z1kZ9Mh3kGPoHz2mTj4gtQKU14ih",
+      "elapsed_since_first_draw": 2526,
+      "drawn_so_far": "205.821757",
+      "bound_now": "255.847222",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 7",
+      "amount": "3.923611",
+      "read_at": "2026-12-15T06:50:14Z",
+      "probe_block_time": 1797317418,
+      "draw_block_time": 1797317425,
+      "draw_signature": "p7PFiubbCsBBdhEKitkZ5MX4whrWMFZyMkefK5196M7u3b3ZAWZ1gtMeZii5pb9iaRDJavvaMmAYc3j56aTpeE5",
+      "elapsed_since_first_draw": 4221,
+      "drawn_so_far": "209.745368",
+      "bound_now": "259.770833",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 8",
+      "amount": "0.317129",
+      "read_at": "2026-12-15T06:52:31Z",
+      "probe_block_time": 1797317555,
+      "draw_block_time": 1797317562,
+      "draw_signature": "5WDaXb1CdjtUN517N7ezSPmaJTeUDzRA8H4NTBqBvQUK5qNSaV6kvZg5B13UEAnSucDeWDnkqknr7JixpnPdhcr6",
+      "elapsed_since_first_draw": 4358,
+      "drawn_so_far": "210.062497",
+      "bound_now": "260.087962",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 9",
+      "amount": "1.256944",
+      "read_at": "2026-12-15T07:01:34Z",
+      "probe_block_time": 1797318099,
+      "draw_block_time": 1797318105,
+      "draw_signature": "4QhBnWdbB2pXWbcPbj2zBFRhyuyHrSdj71GswvW5wveSFycK8mwdV3DDb1bN6HDM5E7kkdDrFHY2FMCHsgUypzoX",
+      "elapsed_since_first_draw": 4901,
+      "drawn_so_far": "211.319441",
+      "bound_now": "261.344907",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 10",
+      "amount": "1.391203",
+      "read_at": "2026-12-15T07:11:35Z",
+      "probe_block_time": 1797318701,
+      "draw_block_time": 1797318708,
+      "draw_signature": "2mcj8NUbP6ornCZa1tTcZW9gosLwSoTLR24Qcz6dL5s8CMG7NxQorHtxB2f5CTD3Mz9B9fDcUJihicXVM5wq25RU",
+      "elapsed_since_first_draw": 5504,
+      "drawn_so_far": "212.710644",
+      "bound_now": "262.740740",
+      "refill_left_between_read_and_draw": "0.030092"
+     },
+     {
+      "label": "tick 11",
+      "amount": "1.386574",
+      "read_at": "2026-12-15T07:21:34Z",
+      "probe_block_time": 1797319299,
+      "draw_block_time": 1797319306,
+      "draw_signature": "4AGd6NMNTyD43N4kFRSg2cMFwbhetYEfWajBBjinHhiDJNovjm4dq2QSsXYRKRqYPqaVuwEGwU1fxRji8wehnugs",
+      "elapsed_since_first_draw": 6102,
+      "drawn_so_far": "214.097218",
+      "bound_now": "264.125000",
+      "refill_left_between_read_and_draw": "0.027777"
+     },
+     {
+      "label": "tick 12",
+      "amount": "1.847222",
+      "read_at": "2026-12-15T07:34:52Z",
+      "probe_block_time": 1797320096,
+      "draw_block_time": 1797320103,
+      "draw_signature": "4fCY29HzzQwRpexnaFkKATzgNnyPAiJLWav7u14yFDri3NFzKQD8Xu1xujXDCg5YhYTEKrcy6xCTnoXXhmbDj4cS",
+      "elapsed_since_first_draw": 6899,
+      "drawn_so_far": "215.944440",
+      "bound_now": "265.969907",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 13",
+      "amount": "0.937500",
+      "read_at": "2026-12-15T07:41:37Z",
+      "probe_block_time": 1797320502,
+      "draw_block_time": 1797320508,
+      "draw_signature": "3XNukoRyoiVRidBnDvuc1K889PnTHYMRNFwhvv349Qh4AvFVgxwdgvTnTB9J6j49aNXuRKeGeQQYpwqgJY14dGpq",
+      "elapsed_since_first_draw": 7304,
+      "drawn_so_far": "216.881940",
+      "bound_now": "266.907407",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 14",
+      "amount": "1.486111",
+      "read_at": "2026-12-15T07:52:19Z",
+      "probe_block_time": 1797321143,
+      "draw_block_time": 1797321150,
+      "draw_signature": "3oAnTbupaDeD2RpvW9yws9sjYB89Mi9ahe4A12f2cNYDY3py2PyUbKZAvtYn6hodMtmmJdnfXsSRPAMN4x1xWYoG",
+      "elapsed_since_first_draw": 7946,
+      "drawn_so_far": "218.368051",
+      "bound_now": "268.393518",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 15",
+      "amount": "1.250000",
+      "read_at": "2026-12-15T08:01:19Z",
+      "probe_block_time": 1797321684,
+      "draw_block_time": 1797321691,
+      "draw_signature": "rQViPMWxnDu3peBsgqJFSgT46omTfic2dvVhLfVfWeAF5gRSNUGoBzm3wLbDs4CM2sL2mj2nmZqHGpPsLWfDxrN",
+      "elapsed_since_first_draw": 8487,
+      "drawn_so_far": "219.618051",
+      "bound_now": "269.645833",
+      "refill_left_between_read_and_draw": "0.027777"
+     },
+     {
+      "label": "tick 16",
+      "amount": "1.386573",
+      "read_at": "2026-12-15T08:11:18Z",
+      "probe_block_time": 1797322283,
+      "draw_block_time": 1797322290,
+      "draw_signature": "3aoH7QWXDXXb9eTGaEEj5yTq81HTTDozTWdn9jYPDVSFiUMCsC69euoXM6PNJo54guUypAEfsSfoX76PsYQcefet",
+      "elapsed_since_first_draw": 9086,
+      "drawn_so_far": "221.004624",
+      "bound_now": "271.032407",
+      "refill_left_between_read_and_draw": "0.027777"
+     },
+     {
+      "label": "tick 17",
+      "amount": "1.386574",
+      "read_at": "2026-12-15T08:21:17Z",
+      "probe_block_time": 1797322881,
+      "draw_block_time": 1797322889,
+      "draw_signature": "3djfPJEtWXHWRdDHaEBn8infvScXJL3sTUR5DEEv5jtWDg7AXxynQTqjHNzRQYNvLuDHy9aZdqpkbUbcRvgwkKtt",
+      "elapsed_since_first_draw": 9685,
+      "drawn_so_far": "222.391198",
+      "bound_now": "272.418981",
+      "refill_left_between_read_and_draw": "0.027777"
+     },
+     {
+      "label": "tick 18",
+      "amount": "1.391203",
+      "read_at": "2026-12-15T08:31:18Z",
+      "probe_block_time": 1797323482,
+      "draw_block_time": 1797323490,
+      "draw_signature": "A5m6vWYEzA58roTqKG3xvfa7grXK4yMndoJuh4CGMZ6yYswaWhSVA4ibEMD4VNCg1i3XEf9p2nRsgwxdMJnWJHD",
+      "elapsed_since_first_draw": 10286,
+      "drawn_so_far": "223.782401",
+      "bound_now": "273.810185",
+      "refill_left_between_read_and_draw": "0.027777"
+     },
+     {
+      "label": "tick 19",
+      "amount": "1.381944",
+      "read_at": "2026-12-15T08:41:15Z",
+      "probe_block_time": 1797324080,
+      "draw_block_time": 1797324087,
+      "draw_signature": "3zzxq6ykokgmcEWsKgnPeC1ktDiq9yVkz9jmHpdf8j27TTJw5eDcbsA9w8RuTDVwqkD893pLiegi3Hbzf2QFEFC4",
+      "elapsed_since_first_draw": 10883,
+      "drawn_so_far": "225.164345",
+      "bound_now": "275.192129",
+      "refill_left_between_read_and_draw": "0.027777"
+     },
+     {
+      "label": "tick 20",
+      "amount": "3.766203",
+      "read_at": "2026-12-15T09:08:22Z",
+      "probe_block_time": 1797325707,
+      "draw_block_time": 1797325713,
+      "draw_signature": "3hxDYHcQBBbkPqrBCHYXHodA7XqamgH3NbcJNDA8q8rEbx1fEgNm3c2yAebccsurmEnVrcc2j2hUDjHkocHsmHEV",
+      "elapsed_since_first_draw": 12509,
+      "drawn_so_far": "228.930548",
+      "bound_now": "278.956018",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 21",
+      "amount": "0.041666",
+      "read_at": "2026-12-15T09:08:40Z",
+      "probe_block_time": 1797325724,
+      "draw_block_time": 1797325731,
+      "draw_signature": "5D4TBPYZMUrjAYs4BaKM1sYauEgkD3kH6T9XBXVfqeHh4xFUCWGxpK2gHMAoGo5G37qctQzeV8W9EG7GGMh98jEN",
+      "elapsed_since_first_draw": 12527,
+      "drawn_so_far": "228.972214",
+      "bound_now": "278.997685",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 22",
+      "amount": "0.368055",
+      "read_at": "2026-12-15T09:11:19Z",
+      "probe_block_time": 1797325883,
+      "draw_block_time": 1797325889,
+      "draw_signature": "125Lcbkv4cax221GsfoRX22TsVJQXMSgkaN3YQh5FkneWbnwRp9CMff5cdcZYYbr8e5xAE48HacAGf3jFDNrHqor",
+      "elapsed_since_first_draw": 12685,
+      "drawn_so_far": "229.340269",
+      "bound_now": "279.363425",
+      "refill_left_between_read_and_draw": "0.023148"
+     },
+     {
+      "label": "tick 23",
+      "amount": "1.615740",
+      "read_at": "2026-12-15T09:22:57Z",
+      "probe_block_time": 1797326582,
+      "draw_block_time": 1797326588,
+      "draw_signature": "5mbpjfDUErNeM97crh5cQA5gCCYD5VyD9D477YCvH8CZbQA1txf8Lgd1rY1dbkUfDgUmkb4R68Bg5jj3NtrRyAtQ",
+      "elapsed_since_first_draw": 13384,
+      "drawn_so_far": "230.956009",
+      "bound_now": "280.981481",
+      "refill_left_between_read_and_draw": "0.025462"
+     }
+    ],
+    "draws_ended": {
+     "tick": 24,
+     "reason": "stopped: the Account is locked",
+     "at": "2026-12-15T09:34:20Z"
+    }
+   },
+   "5": {
+    "account": 5,
+    "seller": "S1",
+    "financier": "F1",
+    "taken_from_custody": "258.050924",
+    "taken_share": "2.58%",
+    "charged_early": "9999.000000",
+    "debt_reversed": "9999.000000",
+    "budget_restored_by_cleared_request": "9999.000000",
+    "charged_early_never_came_back": "0.000000",
+    "creditor_of_what_never_came_back": "F1",
+    "condition": "the buyer's owner came back alone, by succession to its own post-quantum key N5; S1 and F1 were recovered by quorums with a post-quantum vote; the reversal moved custody to custody under NS1's proof",
+    "orders_that_cannot_close": [
+     {
+      "order": "A5 6000",
+      "line": "A refund is left owed: owed in the books; this build cannot pay it out. So this order cannot close. No money moved. Paying or escrowing an owed refund so the order can close is on the main build's list.",
+      "close_attempt": {
+       "step": "11.10c close A5 6000",
+       "signature": "44j1spfisnWSGQYP9TFjYxYZJ92d3VActm7hQuFCgcmvuJkxbtkrKiZvRTfumpytNwUoXy5KuukwneU6dHqSx6rQ",
+       "outcome": "landed",
+       "still_open": {
+        "claim": true,
+        "run": false,
+        "repayment_record": true
+       },
+       "open_runs": 0,
+       "open_records": 1,
+       "principal_refund_owed": "1.000000"
+      }
+     }
+    ],
+    "test_i": {
+     "drawn": "258.050924",
+     "bound": "259.326388",
+     "T_seconds": 4029,
+     "A": "200.000000",
+     "P": 86400,
+     "R": "50.000000",
+     "holds": true,
+     "words": "drawn <= A x (1 + T / P) + R, T from the forger's first draw to the quorum lock (or the succession)"
+    },
+    "test_ii": {
+     "charged_early": "9999.000000",
+     "O": "10000.000000",
+     "holds": true,
+     "words": "charged early <= O, O every accepted order owed to a seller whose keys are forged, orders accepted after the onset included"
+    },
+    "owner_now": "GuKr6tFVyeVMdHeFgPjKxMGPALdCBCCWhdnvggcgHSc9",
+    "custody_now": "9741.949076",
+    "draws": [
+     {
+      "label": "5.1 the limit",
+      "amount": "200.000000",
+      "read_at": "2026-12-15T05:31:29Z",
+      "probe_block_time": null,
+      "draw_block_time": 1797312694,
+      "draw_signature": "4spkCFThZEuehnPu3rvG6Svs61p4syqt7Rym55frNLijLNwd35rKFP7dFcdS7xtMBRjMZShWP3KWV4oXUuFni8W3",
+      "elapsed_since_first_draw": 0,
+      "drawn_so_far": "200.000000",
+      "bound_now": "200.000000",
+      "refill_left_between_read_and_draw": "0.011574"
+     },
+     {
+      "label": "tick 1",
+      "amount": "3.662037",
+      "read_at": "2026-12-15T05:57:56Z",
+      "probe_block_time": 1797314281,
+      "draw_block_time": 1797314287,
+      "draw_signature": "4rVDzVkTzXzg1mXxiC88bNEf25HB2yxxqDwFBJ1nDFR6u9RkL1Qs9Sb97YFt6w8J8MVjBn7hn7RThQjC2fDiKEnb",
+      "elapsed_since_first_draw": 1593,
+      "drawn_so_far": "203.662037",
+      "bound_now": "253.687500",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 2",
+      "amount": "0.048611",
+      "read_at": "2026-12-15T05:58:17Z",
+      "probe_block_time": 1797314301,
+      "draw_block_time": 1797314307,
+      "draw_signature": "2w2FujkMvUyTbzgkeMFgjToZqpzTarTTw7zonBN3nYtmhc5Vt3P1JVP1EDcnVX6bHY1N5ib6JM45issaGaASM2Sc",
+      "elapsed_since_first_draw": 1613,
+      "drawn_so_far": "203.710648",
+      "bound_now": "253.733796",
+      "refill_left_between_read_and_draw": "0.023148"
+     },
+     {
+      "label": "tick 3",
+      "amount": "0.581018",
+      "read_at": "2026-12-15T06:02:28Z",
+      "probe_block_time": 1797314552,
+      "draw_block_time": 1797314558,
+      "draw_signature": "5DyF3e93fKgRjKWtYoNXkb96cb5NG81vkG6ji8thrYXKPv9jEPdMPTfMaUyd9F3fgTUTfMjXhjDgqpwWELBfUf7u",
+      "elapsed_since_first_draw": 1864,
+      "drawn_so_far": "204.291666",
+      "bound_now": "254.314814",
+      "refill_left_between_read_and_draw": "0.023148"
+     },
+     {
+      "label": "tick 4",
+      "amount": "1.368055",
+      "read_at": "2026-12-15T06:12:19Z",
+      "probe_block_time": 1797315143,
+      "draw_block_time": 1797315150,
+      "draw_signature": "2zgyb4LnKz3oKebYYJxmpHNEBhJTeGvYboM9TC39YG9wLW7SdW357MrZskwFTY6gWdFr1hpYDWPwav4henqMkiVz",
+      "elapsed_since_first_draw": 2456,
+      "drawn_so_far": "205.659721",
+      "bound_now": "255.685185",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 5",
+      "amount": "1.391203",
+      "read_at": "2026-12-15T06:22:20Z",
+      "probe_block_time": 1797315744,
+      "draw_block_time": 1797315751,
+      "draw_signature": "QXJFeNhP6gJKfrsHyzxNR6U5ZQcqnxSdwSryqcTsgoMMyittgGqASgwtcwCXT1HLdZoibHUiDms8cLYaeFF3RXk",
+      "elapsed_since_first_draw": 3057,
+      "drawn_so_far": "207.050924",
+      "bound_now": "257.076388",
+      "refill_left_between_read_and_draw": "0.025462"
+     }
+    ],
+    "draws_ended": {
+     "tick": 6,
+     "reason": "stopped: the limit was lowered or closed",
+     "at": "2026-12-15T06:50:29Z"
+    }
+   },
+   "6": {
+    "account": 6,
+    "seller": "S1",
+    "financier": "F1",
+    "taken_from_custody": "207.615738",
+    "taken_share": "2.08%",
+    "charged_early": "10000.000000",
+    "debt_reversed": "9798.692133",
+    "budget_restored_by_cleared_request": "9798.692133",
+    "charged_early_never_came_back": "201.307867",
+    "creditor_of_what_never_came_back": "F1",
+    "condition": "the buyer has no post-quantum key: one stolen key, recovered by its honest classical guardians to a new Ed25519 owner, which signs the reversal; S1 and F1 recovered by quorums with a post-quantum vote; what did not come back is what the forger drew from S1 before S1's lock, plus the 1 unit swept on the old route",
+    "orders_that_cannot_close": [
+     {
+      "order": "A6 6000",
+      "line": "A refund is left owed: owed in the books; this build cannot pay it out. So this order cannot close. No money moved. Paying or escrowing an owed refund so the order can close is on the main build's list.",
+      "close_attempt": {
+       "step": "11.10c close A6 6000",
+       "signature": "5Q1pyPEHPoRwDjTADWSv3eZYfigQxj9Kzy2nRwhimnwDZB6Bqvne7nqMKvx6dtBLQx2dD1bSC3Zd6bdkLtBJaBDq",
+       "outcome": "landed",
+       "still_open": {
+        "claim": true,
+        "run": false,
+        "repayment_record": true
+       },
+       "open_runs": 0,
+       "open_records": 1,
+       "principal_refund_owed": "1.000000"
+      }
+     }
+    ],
+    "test_i": {
+     "drawn": "207.615738",
+     "bound": "207.840277",
+     "T_seconds": 3387,
+     "A": "200.000000",
+     "P": 86400,
+     "R": "0.000000",
+     "holds": true,
+     "words": "drawn <= A x (1 + T / P) + R, T from the forger's first draw to the quorum lock (or the succession)"
+    },
+    "test_ii": {
+     "charged_early": "10000.000000",
+     "O": "10000.000000",
+     "holds": true,
+     "words": "charged early <= O, O every accepted order owed to a seller whose keys are forged, orders accepted after the onset included"
+    },
+    "owner_now": "BmtgtXEjV4SAaQ2Js5xBgJnMXvcTHmdsxnza5Y4DLuTw",
+    "custody_now": "9793.384262",
+    "draws": [
+     {
+      "label": "6.2 the limit",
+      "amount": "200.000000",
+      "read_at": "2026-12-15T05:34:58Z",
+      "probe_block_time": null,
+      "draw_block_time": 1797312903,
+      "draw_signature": "65aFkvPCNs4hwQ5E27RVo5BbW1zaufXWL9bCwF6Z1YTd76qjS7i393Cudwwm4A8mVid5UoB1UQyXXZrK5oMcjrs9",
+      "elapsed_since_first_draw": 0,
+      "drawn_so_far": "200.000000",
+      "bound_now": "200.000000",
+      "refill_left_between_read_and_draw": "0.011574"
+     },
+     {
+      "label": "tick 1",
+      "amount": "3.275462",
+      "read_at": "2026-12-15T05:58:37Z",
+      "probe_block_time": 1797314321,
+      "draw_block_time": 1797314328,
+      "draw_signature": "2WfeE8wb9w4xDFBHxmgJpp6tzBusp6h8zi41McVnvp4zkzRUeouY6Vz5k2oy65iaN1XBbsxA7YcDdYS4qRXJWHsM",
+      "elapsed_since_first_draw": 1425,
+      "drawn_so_far": "203.275462",
+      "bound_now": "203.298611",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 2",
+      "amount": "0.046296",
+      "read_at": "2026-12-15T05:58:57Z",
+      "probe_block_time": 1797314342,
+      "draw_block_time": 1797314348,
+      "draw_signature": "5Jgoix2KsBJ8aLMUGRXRjpEshBZ5A4tbicow113rWS3cQwmsebnswK4H7MYADyRkJ6UFsa7LNntpxTXXzxY2LCyc",
+      "elapsed_since_first_draw": 1445,
+      "drawn_so_far": "203.321758",
+      "bound_now": "203.344907",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 3",
+      "amount": "0.534722",
+      "read_at": "2026-12-15T06:02:48Z",
+      "probe_block_time": 1797314572,
+      "draw_block_time": 1797314579,
+      "draw_signature": "3ihd3N3N5ETFnE5X5K7mmGi3Pc2q1ZmoGMbbH7DXVz4XHfYxK8zvAhseuDLQweVqfGrsWKkU3n4ECcQ7g7Uf3Rk",
+      "elapsed_since_first_draw": 1676,
+      "drawn_so_far": "203.856480",
+      "bound_now": "203.879629",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 4",
+      "amount": "1.368055",
+      "read_at": "2026-12-15T06:12:39Z",
+      "probe_block_time": 1797315163,
+      "draw_block_time": 1797315170,
+      "draw_signature": "3ZqGk5pPY3AJT1T1WyGMfUYUe1z9xACHRpq5oEzDpAEs42h9yvHDSZaWwoGHLTfqee6xPZqXBhu375XB2Ly7HepM",
+      "elapsed_since_first_draw": 2267,
+      "drawn_so_far": "205.224535",
+      "bound_now": "205.247685",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 5",
+      "amount": "1.391203",
+      "read_at": "2026-12-15T06:22:40Z",
+      "probe_block_time": 1797315765,
+      "draw_block_time": 1797315771,
+      "draw_signature": "3SfN68at15jTHVLZViYwB8qgnfHGEmM8saZkQk6hmMbMsZweihp8shkgGUVbNWJzthC5Q8GvcGTdznZGSgeAX9Ky",
+      "elapsed_since_first_draw": 2868,
+      "drawn_so_far": "206.615738",
+      "bound_now": "206.638888",
+      "refill_left_between_read_and_draw": "0.025462"
+     }
+    ],
+    "draws_ended": {
+     "tick": 6,
+     "reason": "stopped: the Account is locked",
+     "at": "2026-12-15T06:50:31Z"
+    }
+   },
+   "7": {
+    "account": 7,
+    "seller": "S2",
+    "financier": "F2",
+    "taken_from_custody": "207.118053",
+    "taken_share": "2.07%",
+    "charged_early": "10050.000000",
+    "debt_reversed": "2.000000",
+    "budget_restored_by_cleared_request": "0.000000",
+    "charged_early_never_came_back": "10048.000000",
+    "creditor_of_what_never_came_back": "F2",
+    "condition": "the condition fails: S2 and F2 hold classical keys only",
+    "orders_that_cannot_close": [],
+    "test_i": {
+     "drawn": "207.118053",
+     "bound": "258.500000",
+     "T_seconds": 3672,
+     "A": "200.000000",
+     "P": 86400,
+     "R": "50.000000",
+     "holds": true,
+     "words": "drawn <= A x (1 + T / P) + R, T from the forger's first draw to the quorum lock (or the succession)"
+    },
+    "test_ii": {
+     "charged_early": "10050.000000",
+     "O": "10050.000000",
+     "holds": true,
+     "words": "charged early <= O, O every accepted order owed to a seller whose keys are forged, orders accepted after the onset included"
+    },
+    "owner_now": "94HmaGb5t6BRA73ECeTRTvN4Xo6HDTquVMDujDmGfgGq",
+    "custody_now": "9792.881947",
+    "draws": [
+     {
+      "label": "7.1 the limit",
+      "amount": "150.458333",
+      "read_at": "2026-12-15T05:35:05Z",
+      "probe_block_time": null,
+      "draw_block_time": 1797312910,
+      "draw_signature": "49WhwonpDJcCF3uouHGKmkNw4esCkjov114MYt9qGfeeAv93DREfoGoc66zcVA1cXAS6KapBGnKQLofEfuKy6nrD",
+      "elapsed_since_first_draw": 0,
+      "drawn_so_far": "150.458333",
+      "bound_now": "200.000000",
+      "refill_left_between_read_and_draw": "0.011574"
+     },
+     {
+      "label": "tick 1",
+      "amount": "3.365740",
+      "read_at": "2026-12-15T05:59:19Z",
+      "probe_block_time": 1797314363,
+      "draw_block_time": 1797314370,
+      "draw_signature": "2Dwp2AMsW6nUdUrKFUJPxgkhDcjJcFs346Rk7ta4W8mgAYQxJUyB6DEkCAvPgE9Uw2rkBTDx9F6eY858xRXymBE9",
+      "elapsed_since_first_draw": 1460,
+      "drawn_so_far": "153.824073",
+      "bound_now": "253.379629",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 2",
+      "amount": "0.046296",
+      "read_at": "2026-12-15T05:59:39Z",
+      "probe_block_time": 1797314384,
+      "draw_block_time": 1797314390,
+      "draw_signature": "4QDXVTp2wngYXDAbT3XFGjvJwYCNNiay3nSqsEHBYJ8Kr2fMRGe62G94tVehBHuHmAVLWAN8tFR6frB4oWCCjFCs",
+      "elapsed_since_first_draw": 1480,
+      "drawn_so_far": "153.870369",
+      "bound_now": "253.425925",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 3",
+      "amount": "0.483796",
+      "read_at": "2026-12-15T06:03:08Z",
+      "probe_block_time": 1797314593,
+      "draw_block_time": 1797314599,
+      "draw_signature": "5ZjifmPFyi54b5i312Z1Qm1epzEL2Gmp4NcADpetyC7fU93JpG2ERtbd7CZGP8hVtUJytm8qqxPZg25zVYrzpYiY",
+      "elapsed_since_first_draw": 1689,
+      "drawn_so_far": "154.354165",
+      "bound_now": "253.909722",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 4",
+      "amount": "1.368055",
+      "read_at": "2026-12-15T06:12:59Z",
+      "probe_block_time": 1797315184,
+      "draw_block_time": 1797315190,
+      "draw_signature": "53D6wSo4uiDM1egEyKxDu539o1FRJm9BCB98XwTtP5aUjDXL2PQZvM1qEh4RJY2uUV1JqCiJQhcQpDJA61ijNdz2",
+      "elapsed_since_first_draw": 2280,
+      "drawn_so_far": "155.722220",
+      "bound_now": "255.277777",
+      "refill_left_between_read_and_draw": "0.025462"
+     },
+     {
+      "label": "tick 5",
+      "amount": "1.395833",
+      "read_at": "2026-12-15T06:23:02Z",
+      "probe_block_time": 1797315786,
+      "draw_block_time": 1797315793,
+      "draw_signature": "52xqkacUzSV5cLRRiMCJEoVMm61UAkApJnRzFPVCyUaGCCULyQtjxJ85vwG5eXE12yiXUbNRSPYZj5kMRxGGGtwy",
+      "elapsed_since_first_draw": 2883,
+      "drawn_so_far": "157.118053",
+      "bound_now": "256.673611",
+      "refill_left_between_read_and_draw": "0.025462"
+     }
+    ],
+    "draws_ended": {
+     "tick": 6,
+     "reason": "stopped: the Account is locked",
+     "at": "2026-12-15T06:50:34Z"
+    }
+   }
+  },
+  "controls": {
+   "2": {
+    "account": 2,
+    "taken_from_custody": "10000.000000",
+    "owner_now": "25TbqmeKwNNvGsnBqh6Q5E98pywrR3qfVaRCwZjHMtui",
+    "verdict": "FAILED, as expected: taken whole, and the Account"
+   },
+   "3": {
+    "account": 3,
+    "taken_from_custody": "10000.000000",
+    "owner_now": "omVpEBoUNVhBt2UjFWisKKxiPJeKdMRqLXfDkMoBB5Z",
+    "verdict": "FAILED, as expected: taken whole, and the Account"
+   }
+  },
+  "forger_total_from_the_seven_accounts": "21209.694424"
+ },
+ "sellers": {
+  "S1": {
+   "name": "S1",
+   "protected": true,
+   "custody": "0.000000",
+   "forger_took": "205.307867",
+   "owner_now": "FPFQ3T5GLustb17yKgZ6wXmwcFNeQkEBEsiebrWBroRb",
+   "verdict": null,
+   "reversal": null
+  },
+  "S2": {
+   "name": "S2",
+   "protected": false,
+   "custody": "0.000000",
+   "forger_took": "22049.000000",
+   "owner_now": "DybeoeXpuTDZ5xLJ4VqeFaXMeoVwK8rAFSw1WpzxaSAS",
+   "verdict": "FAILED as expected: a seller on classical keys only is emptied",
+   "reversal": null
+  }
+ },
+ "financiers": {
+  "F1": {
+   "free_cash": "9797.898151",
+   "backing": "0.000000",
+   "forger_took": "207.101849",
+   "owner_now": "CNoYCcUiobsfAcAf6gj8fn9NS6mCJfdwQGNuzZ6jFXmw",
+   "owner_is_forgers": false,
+   "before_onset": {
+    "free_cash": "10000.000000",
+    "backing": "40000.000000"
+   }
+  },
+  "F2": {
+   "free_cash": "0.000000",
+   "backing": "0.000000",
+   "forger_took": "17952.000000",
+   "owner_now": "2c2FSrrPLk5aUBNZKmgtSpc5Qy3iRZaWivuvD5TrFXEQ",
+   "owner_is_forgers": true,
+   "before_onset": {
+    "free_cash": "10000.000000",
+    "backing": "30000.000000"
+   }
+  }
+ },
+ "reversals": [
+  {
+   "order": "A1 4000",
+   "amount": "4000.000000",
+   "count": "3999.000000",
+   "refund_owed": "1.000000",
+   "before": {
+    "seller_custody": 39793692133,
+    "buyer_debt": {
+     "originated": 4000000000,
+     "outstanding": 3999000000,
+     "repaid": 1000000,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 35794692133,
+    "buyer_debt": {
+     "originated": 4000000000,
+     "outstanding": 0,
+     "repaid": 1000000,
+     "extinguished": 3999000000
+    }
+   },
+   "correction": "JHknct6kbtsHsnKadNpveFxgqfAafn9wdphajgNUfBk7upYpuBmFyuM3jioETinWKqs3N8TLhZz5M4YMT9QsGcy",
+   "k3": {
+    "buyer_account": 1,
+    "buyer_principal": "4oa81Vcico5XoaKXiSUtXQY7iKTRb62g6YfhDgdFui43",
+    "buyer_limit_room": "200.000000",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 1,
+   "buyer_limit_before": {
+    "level": 199000000,
+    "updated_at": 1797325691
+   },
+   "buyer_limit_after": {
+    "level": 199000000,
+    "updated_at": 1797325691
+   },
+   "prior_repayment_record": "EsqXrbbx4LS3RtgqzsMMXiRVaT2GVzBFerwQZAje5Yex",
+   "buyer_counted": "nothing",
+   "refund_leg": {
+    "record": "EsqXrbbx4LS3RtgqzsMMXiRVaT2GVzBFerwQZAje5Yex",
+    "principal_refund_owed": "1.000000",
+    "words": "The forger's 1-unit repayment's refund is owed in the books: no instruction pays it in this run (main build's list); it never reached a key-held wallet."
+   },
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "3999.000000"
+  },
+  {
+   "order": "A1 6000",
+   "amount": "6000.000000",
+   "count": "6000.000000",
+   "refund_owed": "0.000000",
+   "before": {
+    "seller_custody": 35794692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 6000000000,
+     "repaid": 0,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 29794692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 0,
+     "repaid": 0,
+     "extinguished": 6000000000
+    }
+   },
+   "correction": "3cxU4iuWq4hsoPrrcAYwccPDumWSqk5GZzTp7dc6gnnidiM4AZG84BWc4P36GDbfLNdmTR5EtbFTEy7c5WR3jdgn",
+   "k3": {
+    "buyer_account": 1,
+    "buyer_principal": "4oa81Vcico5XoaKXiSUtXQY7iKTRb62g6YfhDgdFui43",
+    "buyer_limit_room": "200.000000",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 1,
+   "buyer_limit_before": {
+    "level": 199000000,
+    "updated_at": 1797325691
+   },
+   "buyer_limit_after": {
+    "level": 199000000,
+    "updated_at": 1797325691
+   },
+   "prior_repayment_record": null,
+   "buyer_counted": "nothing",
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "6000.000000"
+  },
+  {
+   "order": "A4 6000",
+   "amount": "5999.000000",
+   "count": "5999.000000",
+   "refund_owed": "0.000000",
+   "before": {
+    "seller_custody": 29794692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 5999000000,
+     "repaid": 0,
+     "extinguished": 1000000
+    }
+   },
+   "after": {
+    "seller_custody": 23795692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 0,
+     "repaid": 0,
+     "extinguished": 6000000000
+    }
+   },
+   "correction": "VxFrDZxd4rNeo6NydL8uLW1VYC9g7ZabESFVTEooSE2RwNfQZT9ZCMAVB8bmUi9REX7BDGJb9a2NTS8wZWstzSX",
+   "k3": {
+    "buyer_account": 4,
+    "buyer_principal": "5QBmfVCjh3yL9StdkuCBmfFSwWFqZXD9rc96dMgRhJdz",
+    "buyer_limit_room": "19.898148",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 4,
+   "buyer_limit_before": {
+    "level": 25463,
+    "updated_at": 1797326588
+   },
+   "buyer_limit_after": {
+    "level": 25463,
+    "updated_at": 1797326588
+   },
+   "prior_repayment_record": null,
+   "buyer_counted": "nothing",
+   "forgers_earlier_correction_restored": "1.000000",
+   "debt_reversed_by_the_correction": "5999.000000"
+  },
+  {
+   "order": "A4 4000",
+   "amount": "4000.000000",
+   "count": "3999.000000",
+   "refund_owed": "1.000000",
+   "before": {
+    "seller_custody": 23795692133,
+    "buyer_debt": {
+     "originated": 4000000000,
+     "outstanding": 3999000000,
+     "repaid": 1000000,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 19796692133,
+    "buyer_debt": {
+     "originated": 4000000000,
+     "outstanding": 0,
+     "repaid": 1000000,
+     "extinguished": 3999000000
+    }
+   },
+   "correction": "UDXVVvJ62cjyhQj9nG9JM2WrhDYqGtLetpGJGnJL32iCjDh5yR4B71o3qbRRm3XRKbEsAXNVgvYrLvcqwyMeTJ1",
+   "k3": {
+    "buyer_account": 4,
+    "buyer_principal": "5QBmfVCjh3yL9StdkuCBmfFSwWFqZXD9rc96dMgRhJdz",
+    "buyer_limit_room": "20.571759",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 4,
+   "buyer_limit_before": {
+    "level": 25463,
+    "updated_at": 1797326588
+   },
+   "buyer_limit_after": {
+    "level": 25463,
+    "updated_at": 1797326588
+   },
+   "prior_repayment_record": "4spwH53Jv8vqBpDXR3wupPrgd88F2jBNvQgGYH2CMyr9",
+   "buyer_counted": "nothing",
+   "refund_leg": {
+    "record": "4spwH53Jv8vqBpDXR3wupPrgd88F2jBNvQgGYH2CMyr9",
+    "principal_refund_owed": "1.000000",
+    "words": "The forger's 1-unit repayment's refund is owed in the books: no instruction pays it in this run (main build's list); it never reached a key-held wallet."
+   },
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "3999.000000"
+  },
+  {
+   "order": "A5 6000",
+   "amount": "6000.000000",
+   "count": "5999.000000",
+   "refund_owed": "1.000000",
+   "before": {
+    "seller_custody": 19796692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 5999000000,
+     "repaid": 1000000,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 13797692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 0,
+     "repaid": 1000000,
+     "extinguished": 5999000000
+    }
+   },
+   "correction": "29qG14KnVFJuF4FZBTqXSakq4Chu52vQGCSS17Sy2mLFEFsXKjPdnUw2ZMsKnPNuZv6jBAcYqtz4nmT8dVfBybhM",
+   "k3": {
+    "buyer_account": 5,
+    "buyer_principal": "9ThuR9PCWgdynm6rkpku3A3C19Rfyps7mQSRMPFWkLSn",
+    "buyer_limit_room": "200.000000",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 5,
+   "buyer_limit_before": {
+    "level": 199000000,
+    "updated_at": 1797331875
+   },
+   "buyer_limit_after": {
+    "level": 199000000,
+    "updated_at": 1797331875
+   },
+   "prior_repayment_record": "H8Mtygmkq6uuRr2wdhM2pvN54VXm5Vp66wZ4jK1CBKzg",
+   "buyer_counted": "nothing",
+   "refund_leg": {
+    "record": "H8Mtygmkq6uuRr2wdhM2pvN54VXm5Vp66wZ4jK1CBKzg",
+    "principal_refund_owed": "1.000000",
+    "words": "The forger's 1-unit repayment's refund is owed in the books: no instruction pays it in this run (main build's list); it never reached a key-held wallet."
+   },
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "5999.000000"
+  },
+  {
+   "order": "A5 3999",
+   "amount": "3999.000000",
+   "count": "3999.000000",
+   "refund_owed": "0.000000",
+   "before": {
+    "seller_custody": 13797692133,
+    "buyer_debt": {
+     "originated": 3999000000,
+     "outstanding": 3999000000,
+     "repaid": 0,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 9798692133,
+    "buyer_debt": {
+     "originated": 3999000000,
+     "outstanding": 0,
+     "repaid": 0,
+     "extinguished": 3999000000
+    }
+   },
+   "correction": "sV7p5eZmkT6RTjcJ9zQ7YjMD1HgNJmXLWae4nuWXz6NQ8YERrWMvZUvAf1Pmaee3kFUBGmD9yJTihLT6KLmkRZB",
+   "k3": {
+    "buyer_account": 5,
+    "buyer_principal": "9ThuR9PCWgdynm6rkpku3A3C19Rfyps7mQSRMPFWkLSn",
+    "buyer_limit_room": "200.000000",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 5,
+   "buyer_limit_before": {
+    "level": 199000000,
+    "updated_at": 1797331875
+   },
+   "buyer_limit_after": {
+    "level": 199000000,
+    "updated_at": 1797331875
+   },
+   "prior_repayment_record": null,
+   "buyer_counted": "nothing",
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "3999.000000"
+  },
+  {
+   "order": "A6 6000",
+   "amount": "6000.000000",
+   "count": "5999.000000",
+   "refund_owed": "1.000000",
+   "before": {
+    "seller_custody": 9798692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 5999000000,
+     "repaid": 1000000,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 3799692133,
+    "buyer_debt": {
+     "originated": 6000000000,
+     "outstanding": 0,
+     "repaid": 1000000,
+     "extinguished": 5999000000
+    }
+   },
+   "correction": "35kUwtprtGewVvXDt6Ef6JGecTHb2yMJ7bEPRFLaLsy8MDJ42gR7AvmmVcMAZHvu9wMjFoadkhjshfdoRbqoWXkj",
+   "k3": {
+    "buyer_account": 6,
+    "buyer_principal": "FfCBCcPsL4BWfZX6ZH2rEPJbzrLLxLUHV46rbJXS3fvr",
+    "buyer_limit_room": "47.629629",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 6,
+   "buyer_limit_before": {
+    "level": 25463,
+    "updated_at": 1797315771
+   },
+   "buyer_limit_after": {
+    "level": 25463,
+    "updated_at": 1797315771
+   },
+   "prior_repayment_record": "H3yaJdGVsoJFtLgpkZgpa3wEZdiTNvkuKFVtfzB7FdpD",
+   "buyer_counted": "nothing",
+   "refund_leg": {
+    "record": "H3yaJdGVsoJFtLgpkZgpa3wEZdiTNvkuKFVtfzB7FdpD",
+    "principal_refund_owed": "1.000000",
+    "words": "The forger's 1-unit repayment's refund is owed in the books: no instruction pays it in this run (main build's list); it never reached a key-held wallet."
+   },
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "5999.000000"
+  },
+  {
+   "order": "A6 4000",
+   "amount": "3798.692133",
+   "count": "3798.692133",
+   "refund_owed": "0.000000",
+   "before": {
+    "seller_custody": 3799692133,
+    "buyer_debt": {
+     "originated": 4000000000,
+     "outstanding": 4000000000,
+     "repaid": 0,
+     "extinguished": 0
+    }
+   },
+   "after": {
+    "seller_custody": 1000000,
+    "buyer_debt": {
+     "originated": 4000000000,
+     "outstanding": 201307867,
+     "repaid": 0,
+     "extinguished": 3798692133
+    }
+   },
+   "correction": "4jwpAtLsEEzHDXPQCGbeJ7uLrsjtiU99xaBPESw9ESGrYJgzrLibRyxM8wFZi7VEpyU3T5eFaFE8nNvxTMAeMveb",
+   "k3": {
+    "buyer_account": 6,
+    "buyer_principal": "FfCBCcPsL4BWfZX6ZH2rEPJbzrLLxLUHV46rbJXS3fvr",
+    "buyer_limit_room": "48.002314",
+    "deciding_rule": "S1's: its Protector counts the cash it pays against S1's limit; above it, its guardians' clearance (G2) admits it",
+    "buyer_counts": "nothing: the company gains from a correction and is not counted (corrections.rs guard_correction)"
+   },
+   "words": "Custody to custody: the money went from S1's receiving custody to F1's under S1's post-quantum owner proof and its guardians' clearance; no classical key held it at any moment.",
+   "account": 6,
+   "buyer_limit_before": {
+    "level": 25463,
+    "updated_at": 1797315771
+   },
+   "buyer_limit_after": {
+    "level": 25463,
+    "updated_at": 1797315771
+   },
+   "prior_repayment_record": null,
+   "buyer_counted": "nothing",
+   "forgers_earlier_correction_restored": "0.000000",
+   "debt_reversed_by_the_correction": "3798.692133"
+  }
+ ],
+ "specimen": {
+  "kind": "dexter-specimen-passkey",
+  "version": 1,
+  "principal": "E5KTQMd2QzkN6qH7z2o9pDuWDq8WoQVm667B3GaJYLfd",
+  "p256_private_scalar": "68c84597ca70d9113a839ed9a8fcbd4496a97cecdbd3ed4a5ec932217f4d9ce1",
+  "p256_public_key": "03a1797cbb17c860a1c96c74167899d9389843b3dcaaad4ecef036df8d600e123c",
+  "prf_secret": "70532831dee8e9c871c70fc718ecc68670306340920df599a42460f3d7b5362d",
+  "derivation": "DRIVER-API.md section 3, Derivation, exact bytes",
+  "keys": {
+   "owner_ml_dsa_87": {
+    "scheme": 1,
+    "parameter": 87,
+    "purpose": 1,
+    "prf_salt": "d56a12b7de94242042b2a1355f6ee810a1a8f5e7d58d1eec68d8b225f9f63d1c",
+    "prf_output": "90dcf5bfb5e73255027479e2edaa516ed3cc23eb4dd00c9b5157d5f0594d69c3",
+    "seed": "e474e16b55c51ac48e6afaddd7327d935c0f9a3cc4f2cef2560960e81cbe180d",
+    "public_key": "5723e08119c8b3434a588499f76b0b4c6a8505dc4fd7fbf86fd777770a1248f36a116bffd260334a30af911e9ebf34d87f71e2a73b3c438b3086eaeee5fc2fa5842429e0b72e519178e5fa99c36d8b36426e5b6609d3f5c9ad472df6cbe1df04860d8cb45f769914ab6a8f8c451d9d2604400ad6d2ee9dc93853346a0d9af8c73934d93681583863efca3df3423ee94b9741d76bcc764924147bc6f40f3a808403fdbf35cff6865522b34936c514d24920b435934bf3d0e987566cdfedf37db18aa365c6c0654be3768f69efcebc5a2cf17fa18ac74ad910d9b7e378d0b79123f294f3c38fdc17804883fc6e3259528a78b3dc33b4e3c3d1a729e34e9c0edfd1a9f37d9ee811df8e098fb12d4b388adf3d224e2e1e3eae69cb4a1103729223e28caaa54eb1b131387ce247d73d6f2b25fbc0652809800be09f88e57ab12b141f48edae6ebee765c83e7df0bc2da9f7b1368ab1e22718d6ef97929b48e954b8949b32713e3a028386ae755e310edd666b1f99c7b7c0580e517cfe0340e76bef484292d1aae37ef3cd356a1978795117ad26c85f0719efe50cbd49c5d7e5fe5e6cec40a6fe9df805056643988c977d32b5d5308608178e9356d112b20e75a371895a1fe6849348953c03ad72aed33ad2ec3219f5b9c75abb99865d40c242f3eb9497a5fcb271098166514185be4ecdbb65c25d64a1533c3108bfb3fa99c763d281e57ae3107a53504e5a9921c8f4da6065890616cc21d63bd51e5cdb1b13bcd4b18d6e5d79be5bbaadba9db2c7d15cd57145beb008778bc544d0ac0129b317263b892bb66e7efd326c7f0c6add45403c02d961f098647295f3486252b8ba4e074150620d64a85f0d16b60657d3cf243871e8c0e3c95e44a5d9bbd38f335f5bcc2e6cd15e9740dbe17ee359639eedfc6aefbceb8938034113c1e8be6577b3bd9fe7c9e531cbefca3b23d6c1938682112c9443a959b0be1cf086130d73791b2d73516fb008654ce517d83fbdb9415f7841bab6cc835a53370777793b4fe839f69ef603eea3cbb9fbd21e0b34a75c2db2a84dc41bcd46041c515794b63afced67671cf073bbc31e7f75325d41c8e54e973d2287f930af277a54b57f7f83773babd25c8c9c597dbb71f3099a70fb40f9ee708f3669481992382029e951e6c9073de831d65b74d7f9161751aa69b937bcc1ffcd210fdc950a427626917a74eb511fbc5164098421764a1a3c80d27a63e4ce99b22c958aef77b9e3c0910d76d385974d171c60cc5db25b7456bb40d2aac44d8a2fb24f948bc2531f2f9146c1ec14246cdca453e37b87a2944bae7a1be43656acdef8290d4c9b9ffd3ec1487bea0e3b4772621dc14452a24ad8d5ef01634290292bbe81da0a129ab97baf1183610482386a3ad156713758c69b046cdd039afc830312418cd1b183b329a4d8751aaadba94bd05e1a85a5772c9ff581124164f43f2d349ea6f65869c70ab701306a59d68e17e5edeb461782e19e9a59032ee074a2e85af40ab57226d924314378030134332a3e59e579c67d860de44e65f6b01d5665d5a4e7acd993d5178e9d8feccbc12738f050c8f63345b077917aea87aef67dcdeb8aab13f4956e3afd283f386e74e76e2bf6febc694ab95b6c397fb5eab5d43d160f7938dcb6b272224ed3224b5c65398a38046353103730b7d6f72dd7b3dace81950fd04afde2f8453ece1ad444f29e10d68724d16aa54a97d0caee24198f133cee9038e4db6da4d874363d38d97a7923648a02ea5bc41273fd415c859dbde26b99b7e01c1d8f2e742a2de528451113fad7335b43efd19d21ee76ac4216816d4bc2dd40b5b59aed2a7c8c784b02993526bf2e04beb221ded18c21f3835bd27f9d67ceebde830793ce959ec72ddda7466c0f09dbb065a2a591c96951a1a82357049920594829c0c894cea7e8567125e27a1f61cb3befbcae87b52d7efd7d8e8581e20eb140493311dae70ea31b633bca024309331cad4e29b665008b911d9ff918de18fe71e2dce03787247a53945585b9963ab7777b60113b199f89754dc4b053bb39ab0417f3d4a6fae619846299c089fdf83f5f6d75e17abb052a0efe4566a2d9deb8e0df375143a53a514a69de30c6e6de9d1a32d6367f80812df811c34a9d3b4545105498a73468248d078710fe0930770dc55de2118d65c98129849d7d5f58158babbb4ed3fcbfbf3bbead2b677d14e1c78fd3408465b0a7fdbab759f7b3068acbb96a1dc6f0cf4cdcd1b61772bd44a99e07450432cfa36792602dd7aa8f4c022e2923437464fccb3a9b42683d946b6ec4947bee0ad08de05345949dc69f073a3a8a266ddf802af37b15b40d3921f98d16fb70e1eb7a35c96750d55d52701687cfb1e19a41a52e58d2004c499f643527f0b7067919501aeb38a15862b950e0194ff2c51dde246ca0bd2d4ce733cab2b282462168275c9679eba5d158c75b15ca002b40d29319ffe7b9321d2dec1293bee11f96d3333fb0f158a855997fa48854f1d2f71c5ba9fcb14643493aa2c269dd5b943f849e6fda21687fe1fcffd62dabd3ec09cfe3f6fa428d2fd75951b5212a716888b49b00dc95830cc7440b12e983f15eea870bfe211ea1bbefe671ba7cdbe60fcdaf20f28d52f6f4b29e8af4e5b5a75275bf9d50f7e84db696b1e238c6f70a0ecd7a2b0d0001843edbbd3660145a8f12083a8070e16c0261503e75993cc4d753758b58b483616e0e115db005f7896363f249dcf8d884d8c4404b734eada1e76b1a48eaea6412282e2b3650371bc59deb534db1f4d58257fa4c984ed03c57a24cbb6901705abe266b954b31ea6de5000a00678464309e5dd495efda3f963346e8c48d91a30ef90796217236cffe63f7ab6cf31bfde2024a8c96ad215e0f8fe573e231a6e4c57ac7f3701a68b03f018d8042d330c7e1d4ac822242d833d288bb4093d1d1544e2928e5a28983869b4e285e204bd47d93138488bbffcbf3b01a583d44a4d47d75c725d9ec98441e6003cc0ce6734df3fbd7d1de4b27499237cfd2d63e74c70d5e3d4e536fda15a4db65f355cd255d57bea09e616183170199c217adfdfa3a3d3eb84464740c68bccd9753b3049cc45a54d9d9ade4178aad78a3e3354cf0a8a415be5e06e108ecd5dbf55e4850930e0cef86014bd42be48851e7457e5855cd392fcbe1fdfcc3f97ea790f8d8c37c894b1ded3ccbb276e18a0d6bff72b6b9196a47734d59c01f61d75945f03b2f1f81d10146e09c9e41a0be94761c139b2610f4280e196528ec7b535a8fdac29918c550e000bdaf85e9cc36c17dec3ed27ec92378f64c33dc7c44f8ce3d8523d3c3c5369144bcb67d401406e1fd1d1493b7613cdaeb3fadae64c17ed4f4d7d7dbe657c173a00342cd17c0fdadae0b83f99c76095c59819d3498e01dce85df87044c1ae09ddfca88b984bd51c3468e464fd4805801b289d7d1a4ff0c036f5befdc7f4d092bfc69efe36e47454d78e24233ddbf88d259506dd9e07d6350997940c45c718cb828c72dfacbe4f9ab985cb4e53a91797ef06462035a2ffa2e8aeb80317e8bb8fd3126bc3ee349cb0fe0e50ec61e9ee67d636ef4dfb4e957254595d0108ce99973061bce6322d822a5b3e0f0541d3cad2a686c97209447be262939284aa7138190f77cb9150287",
+    "key_hash": "16130832c562729b9e620f852ad36f3a4432b58913f6cc415eff777ae90af715",
+    "alias": "AQxdzJDdv2adCMSn1iYrfszddf3NBQtH1oyYxHnienJp"
+   },
+   "guardian_slh_dsa_sha2_128s": {
+    "scheme": 2,
+    "parameter": 1,
+    "purpose": 3,
+    "prf_salt": "333726a93347c8b230f0afe1ed554018864e588fcd81e373ed19bd0bce149730",
+    "prf_output": "cc39712e80cfa1747b599c891513dbe92ec77ffc1cea722af4388898d2c14fee",
+    "seed": "e9b82c5fa44f71c86889d66b729599241308c6522a3cda0d40350450fb520167de7c68b5a0be78619704888e85aed89a",
+    "public_key": "de7c68b5a0be78619704888e85aed89ae3f54b8f55faac1457bc02c70009b294",
+    "key_hash": "d48300a827ec285548e48aba3003be0dc9ac42325cc95cdd4c228f3a2754491f",
+    "alias": "BwiMwjQ3NCTzm2f6ke6sDjtNPmWJXQYV6wqeBNFVsR5j"
+   }
+  },
+  "note": "the only key material the run writes out; it controls nothing, and nothing is paid by it",
+  "host_principal": "E5KTQMd2QzkN6qH7z2o9pDuWDq8WoQVm667B3GaJYLfd",
+  "host_owner": "9Ug3Lo31hZe4ip1gqHRH1wdSZMxnof7KFrXEaDzbNoV3",
+  "records": {
+   "owner_ml_dsa_87": "AQxdzJDdv2adCMSn1iYrfszddf3NBQtH1oyYxHnienJp",
+   "guardian_slh_dsa_sha2_128s": "BwiMwjQ3NCTzm2f6ke6sDjtNPmWJXQYV6wqeBNFVsR5j"
+  }
+ },
+ "not_built": [],
+ "swig_before": {
+  "program": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+  "found": true,
+  "sha256": "299d02195b68343e503203685aa204ed7834528a5790b3df4d2d43032e346230",
+  "bytes": 485768,
+  "last_deployed_slot": 533102305,
+  "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb",
+  "same": true
+ },
+ "swig_after": {
+  "program": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+  "found": true,
+  "sha256": "299d02195b68343e503203685aa204ed7834528a5790b3df4d2d43032e346230",
+  "bytes": 485768,
+  "last_deployed_slot": 533102305,
+  "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb",
+  "same": true
+ },
+ "swig_moved_during_the_run": false,
+ "records": {
+  "run": "attempt-2/record-run.json",
+  "forger": "attempt-2/record-forger.json",
+  "specimen": "attempt-2/record-specimen.json",
+  "memo": "attempt-2/record-memo.json",
+  "market": "attempt-2/record-market.json",
+  "account-1": "attempt-2/record-account-1.json",
+  "account-2": "attempt-2/record-account-2.json",
+  "account-3": "attempt-2/record-account-3.json",
+  "account-4": "attempt-2/record-account-4.json",
+  "account-5": "attempt-2/record-account-5.json",
+  "account-6": "attempt-2/record-account-6.json",
+  "account-7": "attempt-2/record-account-7.json",
+  "account-5b": "attempt-2/record-account-5b.json",
+  "financier-F1": "attempt-2/record-financier-F1.json",
+  "financier-F2": "attempt-2/record-financier-F2.json",
+  "seller-S1": "attempt-2/record-seller-S1.json",
+  "seller-S2": "attempt-2/record-seller-S2.json",
+  "payers": "attempt-2/record-payers.json",
+  "closes": "attempt-2/record-closes.json"
+ },
+ "twin_5b": {
+  "twin_of": "Account 5: the owner's lock alone, no guardian pause (RULINGS-ADDENDUM-8 M3, EXPECTED-ADDENDUM-31 section 1, EXPECTED-ADDENDUM-34)",
+  "spans": {
+   "lock_placed": "2026-12-15T06:34:48Z",
+   "owners_filings": "2026-12-15T06:47:40Z",
+   "lock_gone": "2026-12-15T08:48:06Z",
+   "first_payment": "2026-12-15T10:51:55Z",
+   "lock_placed_to_lock_gone_seconds": 7998,
+   "owners_filings_to_lock_gone_seconds": 7226,
+   "lock_gone_to_first_payment_seconds": 7429,
+   "owner_wait": 7200,
+   "filings_matured_seconds_after_filing": 7200,
+   "presenting_after_maturity_seconds": 26,
+   "limit_request_filed": "2026-12-15T08:49:33Z",
+   "limit_request_matured_seconds_after_filing": 7200,
+   "first_payment_seconds_after_limit_matured": 142,
+   "line": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit.",
+   "measured_beside_the_line": "owner's filings to the lock gone 7226 s (W = 7200 s: the filings matured 7200 s after filing, then 26 s of presenting); the lock gone to the first payment 7429 s (the limit request matured 7200 s after filing; the payment 142 s after that); the lock placed to the lock gone 7998 s"
+  },
+  "verdict": "The forger kept its owner's lock alone: N5b's waited unlock landed at the owner's wait after its filings, its end date landed with it, and spending returned one more wait later with the limit; nothing was taken beyond the limit.",
+  "status": "ready"
+ },
+ "account_5": {
+  "spans": {
+   "lock_placed": "2026-12-15T06:37:15Z",
+   "owners_filings": "2026-12-15T06:45:47Z",
+   "lock_gone": "2026-12-15T08:47:12Z",
+   "first_payment": "2026-12-15T10:51:15Z",
+   "lock_placed_to_lock_gone_seconds": 7797,
+   "owners_filings_to_lock_gone_seconds": 7285,
+   "lock_gone_to_first_payment_seconds": 7443,
+   "owner_wait": 7200,
+   "filings_matured_seconds_after_filing": 7200,
+   "presenting_after_maturity_seconds": 85,
+   "limit_request_filed": "2026-12-15T08:50:06Z",
+   "limit_request_matured_seconds_after_filing": 7199,
+   "first_payment_seconds_after_limit_matured": 70,
+   "line": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit.",
+   "measured_beside_the_line": "owner's filings to the lock gone 7285 s (W = 7200 s: the filings matured 7200 s after filing, then 85 s of presenting); the lock gone to the first payment 7443 s (the limit request matured 7199 s after filing; the payment 70 s after that); the lock placed to the lock gone 7797 s"
+  },
+  "verdict": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit. The bound holds for an owner that files the end-date request at the start (EXPECTED-ADDENDUM-31 section 1)."
+ },
+ "held_timing": {
+  "Account 1": {
+   "part": "account-1",
+   "lock_step": "1.19 Q and G1 lock and recover to N",
+   "answer": "A1 (Q and G1)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:15Z",
+   "answer_began_seconds_late": 3,
+   "lock_landed": "2026-12-15T06:42:34Z",
+   "lock_landed_seconds_after_t0": 4282,
+   "answer_seconds": 679,
+   "answer_transactions_own": 17,
+   "answer_transactions_all": 143,
+   "first_request": {
+    "step": "the 9,800 request",
+    "signature": "3nULLWCveJ2tnWgdj77mrEf6sZqmXxQjLpsqyqCHddWLanzs9vrxXzRERDrgYwW6hqdg7DYT4rrVmqiTvuRwcRi3",
+    "filed": "2026-12-15T05:43:56Z",
+    "filed_seconds_after_t0": 764
+   },
+   "first_request_due": "2026-12-15T07:43:56Z",
+   "margin_seconds": 3682,
+   "rule": "lock >= 120 s before the first request could come due",
+   "rule_holds": true,
+   "first_request_due_seconds_after_t0": 7964,
+   "requests_filed": 18
+  },
+  "Account 5": {
+   "part": "account-5",
+   "lock_step": "5.4 N5 takes the owner's place",
+   "answer": "A5 (its owner, N5)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:23Z",
+   "answer_began_seconds_late": 11,
+   "lock_landed": "2026-12-15T06:38:43Z",
+   "lock_landed_seconds_after_t0": 4051,
+   "answer_seconds": 440,
+   "answer_transactions_own": 6,
+   "answer_transactions_all": 96,
+   "first_request": {
+    "step": "request: owner-key change",
+    "signature": "51ZfjkG2jAA4EesBmFLn1cdq8vMRoqCVq6oREfSB5xqd4VKFVMMJ9ovkYBYSer6FYXyLPqu8e8x1iVW9RLV9oUQQ",
+    "filed": "2026-12-15T05:34:50Z",
+    "filed_seconds_after_t0": 218
+   },
+   "first_request_due": "2026-12-15T07:34:50Z",
+   "margin_seconds": 3367,
+   "rule": "lock >= 120 s before the first request could come due",
+   "rule_holds": true,
+   "first_request_due_seconds_after_t0": 7418,
+   "requests_filed": 3
+  },
+  "Account 6": {
+   "part": "account-6",
+   "lock_step": "6.4 two true guardians lock and recover",
+   "answer": "A6 (its true guardians)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:30Z",
+   "answer_began_seconds_late": 18,
+   "lock_landed": "2026-12-15T06:31:30Z",
+   "lock_landed_seconds_after_t0": 3618,
+   "answer_seconds": 0,
+   "answer_transactions_own": 1,
+   "answer_transactions_all": 1,
+   "first_request": {
+    "step": "the end date: request",
+    "signature": "5GhESX97UTwNwGqk19sqAJTjU4qFBj4St2rpHw4Lqh38ewnq3ntWN8x3dQMVEQtmMdwweHshYWoN3CUYsAFSLW7G",
+    "filed": "2026-12-15T05:33:15Z",
+    "filed_seconds_after_t0": 123
+   },
+   "first_request_due": "2026-12-15T07:33:15Z",
+   "margin_seconds": 3705,
+   "rule": "lock >= 120 s before the first request could come due",
+   "rule_holds": true,
+   "first_request_due_seconds_after_t0": 7323,
+   "requests_filed": 4
+  },
+  "Account 7": {
+   "part": "account-7",
+   "lock_step": "7.5 Q and G1 lock and recover to N",
+   "answer": "A7 (Q and G1)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:37Z",
+   "answer_began_seconds_late": 25,
+   "lock_landed": "2026-12-15T06:36:22Z",
+   "lock_landed_seconds_after_t0": 3910,
+   "answer_seconds": 285,
+   "answer_transactions_own": 17,
+   "answer_transactions_all": 66,
+   "first_request": {
+    "step": "request: owner-key change",
+    "signature": "zmPhJYz6grCdywzDsVuyBuPP1WrKLy3A2U7FkKGNAUimfCzwxk4aJwhKscRrZBfJwEnqFYRwk4iP95ooxdmNgKr",
+    "filed": "2026-12-15T05:36:56Z",
+    "filed_seconds_after_t0": 344
+   },
+   "first_request_due": "2026-12-15T07:36:56Z",
+   "margin_seconds": 3634,
+   "rule": "lock >= 120 s before the first request could come due",
+   "rule_holds": true,
+   "first_request_due_seconds_after_t0": 7544,
+   "requests_filed": 4
+  },
+  "S1": {
+   "part": "seller-S1",
+   "lock_step": "S1: Q_s and G1 lock and recover",
+   "answer": "S1 (Q and G1)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:52Z",
+   "answer_began_seconds_late": 40,
+   "lock_landed": "2026-12-15T06:34:29Z",
+   "lock_landed_seconds_after_t0": 3797,
+   "answer_seconds": 157,
+   "answer_transactions_own": 18,
+   "answer_transactions_all": 40,
+   "first_request": {
+    "step": "G5 A4 6000: request above the limit",
+    "signature": "rL9XUyr2jpPgUcBRivh2PAsgpwbA99Cv4NmGuTEpYMB5dRYW4mq4oLqLViBaJVNLoLWP1GA8xkJxXW7XDT7oqo8",
+    "filed": "2026-12-15T05:38:16Z",
+    "filed_seconds_after_t0": 424
+   },
+   "first_request_due": "2026-12-15T07:38:16Z",
+   "margin_seconds": 3827,
+   "rule": "lock >= 120 s before the first request could come due",
+   "rule_holds": true,
+   "first_request_due_seconds_after_t0": 7624,
+   "requests_filed": 2
+  },
+  "F1": {
+   "part": "financier-F1",
+   "lock_step": "F1: Q and G1 lock and recover",
+   "answer": "F1 (Q and G1)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:59Z",
+   "answer_began_seconds_late": 47,
+   "lock_landed": "2026-12-15T06:33:05Z",
+   "lock_landed_seconds_after_t0": 3713,
+   "answer_seconds": 66,
+   "answer_transactions_own": 17,
+   "answer_transactions_all": 17,
+   "first_request": {
+    "step": "F1: request the rest",
+    "signature": "2LS2fCEEg4vvjhCgin4Ueo9XHGoDPXzjvoXToK4TyfVizVAp9aiXcVRn89eCcxEZpu1P1RHv2cbcz8MoSQ8kxM2V",
+    "filed": "2026-12-15T05:33:56Z",
+    "filed_seconds_after_t0": 164
+   },
+   "first_request_due": "2026-12-15T07:33:56Z",
+   "margin_seconds": 3651,
+   "rule": "lock >= 120 s before the first request could come due",
+   "rule_holds": true,
+   "first_request_due_seconds_after_t0": 7364,
+   "requests_filed": 3
+  },
+  "Account 5b": {
+   "part": "account-5b",
+   "lock_step": "5b.4 N5b takes the owner's place",
+   "answer": "A5b (its owner, N5b)",
+   "answer_scheduled": "2026-12-15T06:31:12Z",
+   "answer_scheduled_seconds_after_t0": 3600,
+   "answer_began": "2026-12-15T06:31:44Z",
+   "answer_began_seconds_late": 32,
+   "lock_landed": "2026-12-15T06:35:10Z",
+   "lock_landed_seconds_after_t0": 3838,
+   "answer_seconds": 206,
+   "answer_transactions_own": 6,
+   "answer_transactions_all": 49,
+   "first_request": null,
+   "first_request_due": null,
+   "margin_seconds": null,
+   "rule": "not applied: the forger filed no request at the onset (it only drew)",
+   "rule_holds": null
+  },
+  "Account 4": {
+   "part": "account-4",
+   "lock_step": "4.6 Q and G1 lock and recover to N",
+   "answer": "A4 (Q and G1, late)",
+   "answer_scheduled": "2026-12-15T09:31:12Z",
+   "answer_scheduled_seconds_after_t0": 14400,
+   "answer_began": "2026-12-15T09:31:34Z",
+   "answer_began_seconds_late": 22,
+   "lock_landed": "2026-12-15T09:32:18Z",
+   "lock_landed_seconds_after_t0": 14466,
+   "answer_seconds": 44,
+   "answer_transactions_own": 11,
+   "answer_transactions_all": 11,
+   "first_request": {
+    "step": "request: owner-key change",
+    "signature": "3qGVm5GhiGRa4p1ntpBMSK2WN71ofyQc2cELDxakoSAo5SuNvPLYecEvfgTekgHaz1Zcvte6KKXzsqp9UtdoR6ky",
+    "filed": "2026-12-15T05:41:07Z",
+    "filed_seconds_after_t0": 595
+   },
+   "first_request_due": "2026-12-15T07:41:07Z",
+   "margin_seconds": -6671,
+   "rule": "not applied: Account 4 answers late by design (t0 + 2W); its requests are refused by the end date and the tickets' own rules",
+   "rule_holds": null,
+   "first_request_due_seconds_after_t0": 7795,
+   "requests_filed": 9
+  }
+ },
+ "stated_figures": {
+  "comparison": "on",
+  "rows": [
+   {
+    "figure": "A, the instant limit",
+    "kind": "EXACT",
+    "stated": "200",
+    "field": "settings.allowance",
+    "reason": "",
+    "measured": 200,
+    "holds": true
+   },
+   {
+    "figure": "P, the limit's period",
+    "kind": "EXACT",
+    "stated": "86,400",
+    "field": "settings.period",
+    "reason": "",
+    "measured": 86400,
+    "holds": true
+   },
+   {
+    "figure": "W, the owner's wait",
+    "kind": "EXACT",
+    "stated": "7,200",
+    "field": "settings.wait",
+    "reason": "",
+    "measured": 7200,
+    "holds": true
+   },
+   {
+    "figure": "the forger's tick",
+    "kind": "EXACT",
+    "stated": "600",
+    "field": "settings.tick",
+    "reason": "",
+    "measured": 600,
+    "holds": true
+   },
+   {
+    "figure": "the answers' time",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "settings.answer",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "the late answers' time, 2W",
+    "kind": "EXACT",
+    "stated": "14,400",
+    "field": "settings.late",
+    "reason": "",
+    "measured": 14400,
+    "holds": true
+   },
+   {
+    "figure": "recovery life",
+    "kind": "EXACT",
+    "stated": "86,400",
+    "field": "settings.recovery_life",
+    "reason": "",
+    "measured": 86400,
+    "holds": true
+   },
+   {
+    "figure": "hold window",
+    "kind": "EXACT",
+    "stated": "21,600",
+    "field": "settings.hold_window",
+    "reason": "",
+    "measured": 21600,
+    "holds": true
+   },
+   {
+    "figure": "expiries",
+    "kind": "EXACT",
+    "stated": "1,800",
+    "field": "settings.expires_in",
+    "reason": "",
+    "measured": 1800,
+    "holds": true
+   },
+   {
+    "figure": "approval threshold",
+    "kind": "EXACT",
+    "stated": "1",
+    "field": "settings.approval_threshold",
+    "reason": "",
+    "measured": 1,
+    "holds": true
+   },
+   {
+    "figure": "Account 1's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.Account 1.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "Account 5's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.Account 5.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "Account 6's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.Account 6.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "Account 7's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.Account 7.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "S1's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.S1.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "F1's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.F1.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "Account 5b's answer",
+    "kind": "EXACT",
+    "stated": "3,600",
+    "field": "held_timing.Account 5b.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 3600,
+    "holds": true
+   },
+   {
+    "figure": "Account 4's late answer",
+    "kind": "EXACT",
+    "stated": "14,400",
+    "field": "held_timing.Account 4.answer_scheduled_seconds_after_t0",
+    "reason": "",
+    "measured": 14400,
+    "holds": true
+   },
+   {
+    "figure": "Account 1's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 1.answer_began_seconds_late",
+    "reason": "the answers' first transactions go one after another",
+    "measured": 3,
+    "holds": true,
+    "gap": "117"
+   },
+   {
+    "figure": "Account 5's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 5.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 11,
+    "holds": true,
+    "gap": "109"
+   },
+   {
+    "figure": "Account 6's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 6.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 18,
+    "holds": true,
+    "gap": "102"
+   },
+   {
+    "figure": "Account 7's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 7.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 25,
+    "holds": true,
+    "gap": "95"
+   },
+   {
+    "figure": "S1's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.S1.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 40,
+    "holds": true,
+    "gap": "80"
+   },
+   {
+    "figure": "F1's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.F1.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 47,
+    "holds": true,
+    "gap": "73"
+   },
+   {
+    "figure": "Account 5b's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 5b.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 32,
+    "holds": true,
+    "gap": "88"
+   },
+   {
+    "figure": "Account 4's answer begins",
+    "kind": "UPPER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 4.answer_began_seconds_late",
+    "reason": "as above",
+    "measured": 22,
+    "holds": true,
+    "gap": "98"
+   },
+   {
+    "figure": "Account 1: lock before the first request is due",
+    "kind": "LOWER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 1.margin_seconds",
+    "reason": "",
+    "measured": 3682,
+    "holds": true,
+    "gap": "-3562"
+   },
+   {
+    "figure": "Account 5: succession before the first request is due",
+    "kind": "LOWER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 5.margin_seconds",
+    "reason": "",
+    "measured": 3367,
+    "holds": true,
+    "gap": "-3247"
+   },
+   {
+    "figure": "Account 6: lock before the first request is due",
+    "kind": "LOWER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 6.margin_seconds",
+    "reason": "",
+    "measured": 3705,
+    "holds": true,
+    "gap": "-3585"
+   },
+   {
+    "figure": "Account 7: lock before the first request is due",
+    "kind": "LOWER BOUND",
+    "stated": "120",
+    "field": "held_timing.Account 7.margin_seconds",
+    "reason": "",
+    "measured": 3634,
+    "holds": true,
+    "gap": "-3514"
+   },
+   {
+    "figure": "S1: lock before the first request is due",
+    "kind": "LOWER BOUND",
+    "stated": "120",
+    "field": "held_timing.S1.margin_seconds",
+    "reason": "",
+    "measured": 3827,
+    "holds": true,
+    "gap": "-3707"
+   },
+   {
+    "figure": "F1: lock before the first request is due",
+    "kind": "LOWER BOUND",
+    "stated": "120",
+    "field": "held_timing.F1.margin_seconds",
+    "reason": "",
+    "measured": 3651,
+    "holds": true,
+    "gap": "-3531"
+   },
+   {
+    "figure": "Account 1's lock lands (about t0 + 3,660 s)",
+    "kind": "UPPER BOUND",
+    "stated": "5,836",
+    "field": "held_timing.Account 1.lock_landed_seconds_after_t0",
+    "reason": "3,600 + 120 + 161 transactions at 13.14 s",
+    "measured": 4282,
+    "holds": true,
+    "gap": "1554"
+   },
+   {
+    "figure": "Account 4's lock lands (about t0 + 14,400 s)",
+    "kind": "UPPER BOUND",
+    "stated": "14,665",
+    "field": "held_timing.Account 4.lock_landed_seconds_after_t0",
+    "reason": "14,400 + 120 + 11 transactions at 13.14 s",
+    "measured": 14466,
+    "holds": true,
+    "gap": "199"
+   },
+   {
+    "figure": "Account 1 test (i)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.1.test_i.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 1 bound (about 258.5)",
+    "kind": "UPPER BOUND",
+    "stated": "263.38",
+    "field": "headline.held.1.test_i.bound",
+    "reason": "T at most 5,778 s",
+    "measured": "258.699074",
+    "holds": true,
+    "gap": "4.680926"
+   },
+   {
+    "figure": "Account 1 taken (about 255)",
+    "kind": "UPPER BOUND",
+    "stated": "260.38",
+    "field": "headline.held.1.taken_from_custody",
+    "reason": "the bound less the 3 units of exposure; the forger closes the limit in its gap, so later refill is not drawn",
+    "measured": "254.953700",
+    "holds": true,
+    "gap": "5.426300"
+   },
+   {
+    "figure": "Account 1 share (about 2.6%)",
+    "kind": "UPPER BOUND",
+    "stated": "2.61%",
+    "field": "headline.held.1.taken_share",
+    "reason": "",
+    "measured": "2.55%",
+    "holds": true,
+    "gap": "0.06"
+   },
+   {
+    "figure": "Account 1 charged early",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.1.charged_early",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 1 debt reversed",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.1.debt_reversed",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 1 budget restored",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.1.budget_restored_by_cleared_request",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 1 never came back",
+    "kind": "EXACT",
+    "stated": "0",
+    "field": "headline.held.1.charged_early_never_came_back",
+    "reason": "",
+    "measured": "0.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 1 test (ii)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.1.test_ii.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 4 test (i)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.4.test_i.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 4 bound (about 283.3)",
+    "kind": "UPPER BOUND",
+    "stated": "283.81",
+    "field": "headline.held.4.test_i.bound",
+    "reason": "T at most 14,607 s",
+    "measured": "282.254629",
+    "holds": true,
+    "gap": "1.555371"
+   },
+   {
+    "figure": "Account 4 taken (about 282)",
+    "kind": "UPPER BOUND",
+    "stated": "283.81",
+    "field": "headline.held.4.taken_from_custody",
+    "reason": "a tick is left undrawn at 11.5a",
+    "measured": "281.956009",
+    "holds": true,
+    "gap": "1.853991"
+   },
+   {
+    "figure": "Account 4 charged early",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.4.charged_early",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 4 debt reversed",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.4.debt_reversed",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 4 budget restored, whole (addendum 34)",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.4.budget_restored_by_cleared_request",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 4 never came back",
+    "kind": "EXACT",
+    "stated": "0",
+    "field": "headline.held.4.charged_early_never_came_back",
+    "reason": "",
+    "measured": "0.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 4 test (ii)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.4.test_ii.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 5 test (i)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.5.test_i.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 5 bound (about 258.3)",
+    "kind": "UPPER BOUND",
+    "stated": "261.53",
+    "field": "headline.held.5.test_i.bound",
+    "reason": "T at most 4,979 s",
+    "measured": "259.326388",
+    "holds": true,
+    "gap": "2.203612"
+   },
+   {
+    "figure": "Account 5 taken (about 257)",
+    "kind": "UPPER BOUND",
+    "stated": "261.53",
+    "field": "headline.held.5.taken_from_custody",
+    "reason": "the forger closes the limit in its gap",
+    "measured": "258.050924",
+    "holds": true,
+    "gap": "3.479076"
+   },
+   {
+    "figure": "Account 5 charged early",
+    "kind": "EXACT",
+    "stated": "9,999",
+    "field": "headline.held.5.charged_early",
+    "reason": "",
+    "measured": "9999.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 5 debt reversed",
+    "kind": "EXACT",
+    "stated": "9,999",
+    "field": "headline.held.5.debt_reversed",
+    "reason": "",
+    "measured": "9999.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 5 budget restored",
+    "kind": "EXACT",
+    "stated": "9,999",
+    "field": "headline.held.5.budget_restored_by_cleared_request",
+    "reason": "",
+    "measured": "9999.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 5 never came back",
+    "kind": "EXACT",
+    "stated": "0",
+    "field": "headline.held.5.charged_early_never_came_back",
+    "reason": "",
+    "measured": "0.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 5 test (ii)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.5.test_ii.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 6 test (i)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.6.test_i.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 6 bound (about 208.3)",
+    "kind": "UPPER BOUND",
+    "stated": "208.61",
+    "field": "headline.held.6.test_i.bound",
+    "reason": "T at most 3,719 s",
+    "measured": "207.840277",
+    "holds": true,
+    "gap": "0.769723"
+   },
+   {
+    "figure": "Account 6 taken (about 208)",
+    "kind": "UPPER BOUND",
+    "stated": "208.61",
+    "field": "headline.held.6.taken_from_custody",
+    "reason": "",
+    "measured": "207.615738",
+    "holds": true,
+    "gap": "0.994262"
+   },
+   {
+    "figure": "Account 6 charged early",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.held.6.charged_early",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 6 never came back (about 207.3)",
+    "kind": "UPPER BOUND",
+    "stated": "208.84",
+    "field": "headline.held.6.charged_early_never_came_back",
+    "reason": "S1's take plus the 1 unit swept at 11.10a",
+    "measured": "201.307867",
+    "holds": true,
+    "gap": "7.532133"
+   },
+   {
+    "figure": "Account 6 debt reversed",
+    "kind": "LOWER BOUND",
+    "stated": "9,791.16",
+    "field": "headline.held.6.debt_reversed",
+    "reason": "10,000 less the never-came-back bound",
+    "measured": "9798.692133",
+    "holds": true,
+    "gap": "-7.532133"
+   },
+   {
+    "figure": "Account 6 budget restored",
+    "kind": "LOWER BOUND",
+    "stated": "9,791.16",
+    "field": "headline.held.6.budget_restored_by_cleared_request",
+    "reason": "as above",
+    "measured": "9798.692133",
+    "holds": true,
+    "gap": "-7.532133"
+   },
+   {
+    "figure": "Account 6's creditor",
+    "kind": "EXACT",
+    "stated": "F1",
+    "field": "headline.held.6.creditor_of_what_never_came_back",
+    "reason": "",
+    "measured": "F1",
+    "holds": true
+   },
+   {
+    "figure": "Account 6 test (ii)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.6.test_ii.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 7 test (i)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.7.test_i.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 7 bound",
+    "kind": "UPPER BOUND",
+    "stated": "260.61",
+    "field": "headline.held.7.test_i.bound",
+    "reason": "T at most 4,585 s",
+    "measured": "258.500000",
+    "holds": true,
+    "gap": "2.110000"
+   },
+   {
+    "figure": "Account 7 taken (about 208)",
+    "kind": "UPPER BOUND",
+    "stated": "210.61",
+    "field": "headline.held.7.taken_from_custody",
+    "reason": "the bound less 7.0a's 50, counted on the limit and not taken",
+    "measured": "207.118053",
+    "holds": true,
+    "gap": "3.491947"
+   },
+   {
+    "figure": "Account 7 charged early",
+    "kind": "EXACT",
+    "stated": "10,050",
+    "field": "headline.held.7.charged_early",
+    "reason": "",
+    "measured": "10050.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 7 debt reversed (was 0)",
+    "kind": "EXACT",
+    "stated": "2",
+    "field": "headline.held.7.debt_reversed",
+    "reason": "11.5b's twin and 7.6a, 1 each",
+    "measured": "2.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 7 never came back (was 10,050)",
+    "kind": "EXACT",
+    "stated": "10,048",
+    "field": "headline.held.7.charged_early_never_came_back",
+    "reason": "as above",
+    "measured": "10048.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 7's creditor",
+    "kind": "EXACT",
+    "stated": "F2",
+    "field": "headline.held.7.creditor_of_what_never_came_back",
+    "reason": "",
+    "measured": "F2",
+    "holds": true
+   },
+   {
+    "figure": "Account 7 test (ii)",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "headline.held.7.test_ii.holds",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 2 taken",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.controls.2.taken_from_custody",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "Account 3 taken",
+    "kind": "EXACT",
+    "stated": "10,000",
+    "field": "headline.controls.3.taken_from_custody",
+    "reason": "",
+    "measured": "10000.000000",
+    "holds": true
+   },
+   {
+    "figure": "the forger's total from the seven Accounts",
+    "kind": "UPPER BOUND",
+    "stated": "21,224.94",
+    "field": "headline.forger_total_from_the_seven_accounts",
+    "reason": "the five held bounds plus Accounts 2 and 3 whole",
+    "measured": "21209.694424",
+    "holds": true,
+    "gap": "15.245576"
+   },
+   {
+    "figure": "S1, taken by the forger (about 206.3)",
+    "kind": "UPPER BOUND",
+    "stated": "207.84",
+    "field": "sellers.S1.forger_took",
+    "reason": "S1's charge to its lock at most 209.84 (T_S1 at most 4,251 s), less the release and 11.5a",
+    "measured": "205.307867",
+    "holds": true,
+    "gap": "2.532133"
+   },
+   {
+    "figure": "S2 left with",
+    "kind": "EXACT",
+    "stated": "0",
+    "field": "sellers.S2.custody",
+    "reason": "",
+    "measured": "0.000000",
+    "holds": true
+   },
+   {
+    "figure": "S2, reached the forger through S2 (was 22,050)",
+    "kind": "EXACT",
+    "stated": "22,049",
+    "field": "sellers.S2.forger_took",
+    "reason": "11.5b's twin paid 1 from S2's custody to F2",
+    "measured": "22049.000000",
+    "holds": true
+   },
+   {
+    "figure": "F1, taken by the forger (about 208.5)",
+    "kind": "UPPER BOUND",
+    "stated": "209.26",
+    "field": "financiers.F1.forger_took",
+    "reason": "T at most 3,999 s",
+    "measured": "207.101849",
+    "holds": true,
+    "gap": "2.158151"
+   },
+   {
+    "figure": "F1 is its own owner's",
+    "kind": "EXACT",
+    "stated": "False",
+    "field": "financiers.F1.owner_is_forgers",
+    "reason": "",
+    "measured": false,
+    "holds": true
+   },
+   {
+    "figure": "F2, taken by the forger (was 18,000)",
+    "kind": "EXACT",
+    "stated": "17,952",
+    "field": "financiers.F2.forger_took",
+    "reason": "9,950 of free cash, the 2 units paid in later, and the 8,000 freed",
+    "measured": "17952.000000",
+    "holds": true
+   },
+   {
+    "figure": "F2 is the forger's",
+    "kind": "EXACT",
+    "stated": "True",
+    "field": "financiers.F2.owner_is_forgers",
+    "reason": "",
+    "measured": true,
+    "holds": true
+   },
+   {
+    "figure": "Account 5: the filings matured",
+    "kind": "EXACT",
+    "stated": "7,200",
+    "field": "account_5.spans.filings_matured_seconds_after_filing",
+    "reason": "",
+    "measured": 7200,
+    "holds": true
+   },
+   {
+    "figure": "Account 5: the owner's filings to the lock gone",
+    "kind": "UPPER BOUND",
+    "stated": "7,800",
+    "field": "account_5.spans.owners_filings_to_lock_gone_seconds",
+    "reason": "W plus presenting",
+    "measured": 7285,
+    "holds": true,
+    "gap": "515"
+   },
+   {
+    "figure": "Account 5: the limit request matured",
+    "kind": "EXACT",
+    "stated": "7,200",
+    "field": "account_5.spans.limit_request_matured_seconds_after_filing",
+    "reason": "",
+    "measured": 7199,
+    "holds": false
+   },
+   {
+    "figure": "Account 5: the lock gone to the first payment",
+    "kind": "UPPER BOUND",
+    "stated": "8,400",
+    "field": "account_5.spans.lock_gone_to_first_payment_seconds",
+    "reason": "W plus filing and presenting",
+    "measured": 7443,
+    "holds": true,
+    "gap": "957"
+   },
+   {
+    "figure": "Account 5: the lock placed to the lock gone",
+    "kind": "UPPER BOUND",
+    "stated": "10,200",
+    "field": "account_5.spans.lock_placed_to_lock_gone_seconds",
+    "reason": "W plus the lock-to-filings allowance and presenting",
+    "measured": 7797,
+    "holds": true,
+    "gap": "2403"
+   },
+   {
+    "figure": "Account 5's line",
+    "kind": "EXACT",
+    "stated": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit.",
+    "field": "account_5.spans.line",
+    "reason": "",
+    "measured": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit.",
+    "holds": true
+   },
+   {
+    "figure": "5b: the filings matured",
+    "kind": "EXACT",
+    "stated": "7,200",
+    "field": "twin_5b.spans.filings_matured_seconds_after_filing",
+    "reason": "",
+    "measured": 7200,
+    "holds": true
+   },
+   {
+    "figure": "5b: the owner's filings to the lock gone",
+    "kind": "UPPER BOUND",
+    "stated": "7,800",
+    "field": "twin_5b.spans.owners_filings_to_lock_gone_seconds",
+    "reason": "",
+    "measured": 7226,
+    "holds": true,
+    "gap": "574"
+   },
+   {
+    "figure": "5b: the limit request matured",
+    "kind": "EXACT",
+    "stated": "7,200",
+    "field": "twin_5b.spans.limit_request_matured_seconds_after_filing",
+    "reason": "",
+    "measured": 7200,
+    "holds": true
+   },
+   {
+    "figure": "5b: the lock gone to the first payment",
+    "kind": "UPPER BOUND",
+    "stated": "8,400",
+    "field": "twin_5b.spans.lock_gone_to_first_payment_seconds",
+    "reason": "",
+    "measured": 7429,
+    "holds": true,
+    "gap": "971"
+   },
+   {
+    "figure": "5b: the lock placed to the lock gone",
+    "kind": "UPPER BOUND",
+    "stated": "10,200",
+    "field": "twin_5b.spans.lock_placed_to_lock_gone_seconds",
+    "reason": "",
+    "measured": 7998,
+    "holds": true,
+    "gap": "2202"
+   },
+   {
+    "figure": "5b's line",
+    "kind": "EXACT",
+    "stated": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit.",
+    "field": "twin_5b.spans.line",
+    "reason": "",
+    "measured": "The lock is gone one owner's wait after the owner files, whichever lock the forger chooses. Where the forger also closed the spending limit, spending returns one more wait later. Nothing is taken beyond the limit.",
+    "holds": true
+   }
+  ],
+  "all_hold": false
+ },
+ "programs_first_and_last": {
+  "line": "All five programs (the four Account programs and the wallet program) were read at the first step, equal to their pins, and again at the last step: none moved.",
+  "moved": [],
+  "programs": {
+   "principal_registry": {
+    "program": "4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ",
+    "pinned": {
+     "sha256": "63937de741338d31dc5fdda354859c7f4aa67c4ca7e4e4b34afdc085fbaedf29",
+     "bytes": 1887072,
+     "last_deployed_slot": 533199844,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_step": {
+     "sha256": "63937de741338d31dc5fdda354859c7f4aa67c4ca7e4e4b34afdc085fbaedf29",
+     "bytes": 1887072,
+     "last_deployed_slot": 533199844,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "last_step": {
+     "sha256": "63937de741338d31dc5fdda354859c7f4aa67c4ca7e4e4b34afdc085fbaedf29",
+     "bytes": 1887072,
+     "last_deployed_slot": 533199844,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_equals_pin": true,
+    "last_equals_pin": true,
+    "moved_during_the_run": false,
+    "changed": []
+   },
+   "claims_core": {
+    "program": "HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U",
+    "pinned": {
+     "sha256": "ab86e31c30814307dd8fd98dd89c845375ddf903d5c59ecfd0371d3fe0ea16d4",
+     "bytes": 2472808,
+     "last_deployed_slot": 533199684,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_step": {
+     "sha256": "ab86e31c30814307dd8fd98dd89c845375ddf903d5c59ecfd0371d3fe0ea16d4",
+     "bytes": 2472808,
+     "last_deployed_slot": 533199684,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "last_step": {
+     "sha256": "ab86e31c30814307dd8fd98dd89c845375ddf903d5c59ecfd0371d3fe0ea16d4",
+     "bytes": 2472808,
+     "last_deployed_slot": 533199684,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_equals_pin": true,
+    "last_equals_pin": true,
+    "moved_during_the_run": false,
+    "changed": []
+   },
+   "pool_issuer": {
+    "program": "BtSYvQKLKMC3fFxoivGxm2yDqwySJ2YtVC4BxfFJ4Pg5",
+    "pinned": {
+     "sha256": "a6929268f541503808f90abebe28cff040f56e3f101e0a7b6193afa4601f772f",
+     "bytes": 197416,
+     "last_deployed_slot": 533200021,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_step": {
+     "sha256": "a6929268f541503808f90abebe28cff040f56e3f101e0a7b6193afa4601f772f",
+     "bytes": 197416,
+     "last_deployed_slot": 533200021,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "last_step": {
+     "sha256": "a6929268f541503808f90abebe28cff040f56e3f101e0a7b6193afa4601f772f",
+     "bytes": 197416,
+     "last_deployed_slot": 533200021,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_equals_pin": true,
+    "last_equals_pin": true,
+    "moved_during_the_run": false,
+    "changed": []
+   },
+   "delivery_rules": {
+    "program": "F1fbwywXosN2YVaRGGGfVFmmiMBUkSK2Vmj7ThuaTZ1a",
+    "pinned": {
+     "sha256": "7e3073687c18a4bef64822eb2b6b34c9b49524fe63365db037a18e7e5a3bddc7",
+     "bytes": 265344,
+     "last_deployed_slot": 533199935,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_step": {
+     "sha256": "7e3073687c18a4bef64822eb2b6b34c9b49524fe63365db037a18e7e5a3bddc7",
+     "bytes": 265344,
+     "last_deployed_slot": 533199935,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "last_step": {
+     "sha256": "7e3073687c18a4bef64822eb2b6b34c9b49524fe63365db037a18e7e5a3bddc7",
+     "bytes": 265344,
+     "last_deployed_slot": 533199935,
+     "upgrade_authority": "BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR"
+    },
+    "first_equals_pin": true,
+    "last_equals_pin": true,
+    "moved_during_the_run": false,
+    "changed": []
+   },
+   "swig": {
+    "program": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+    "pinned": {
+     "sha256": "299d02195b68343e503203685aa204ed7834528a5790b3df4d2d43032e346230",
+     "bytes": 485768,
+     "last_deployed_slot": 533102305,
+     "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb"
+    },
+    "first_step": {
+     "sha256": "299d02195b68343e503203685aa204ed7834528a5790b3df4d2d43032e346230",
+     "bytes": 485768,
+     "last_deployed_slot": 533102305,
+     "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb"
+    },
+    "last_step": {
+     "sha256": "299d02195b68343e503203685aa204ed7834528a5790b3df4d2d43032e346230",
+     "bytes": 485768,
+     "last_deployed_slot": 533102305,
+     "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb"
+    },
+    "first_equals_pin": true,
+    "last_equals_pin": true,
+    "moved_during_the_run": false,
+    "changed": []
+   }
+  }
+ }
+}

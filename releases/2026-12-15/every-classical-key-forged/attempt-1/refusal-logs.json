@@ -1,0 +1,309 @@
+[
+ {
+  "part": "account-1",
+  "step": "setup: a third order refused",
+  "signature": "5yyzd1UkKqAH4odfEnD2MyCd3pLnMGNcL2zyBah4R78sPo2VjP791CheKRNgM1wwCeryFGkmMQNRWG4qbX4Ahwhp",
+  "slot": 533219720,
+  "sent": true,
+  "instruction_index": 4,
+  "code": 6012,
+  "name": "BudgetExhausted",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/state.rs:333. Error Code: BudgetExhausted. Error Number: 6012. Error Message: Shared lifetime expenditure budget is exhausted."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 47783 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 41780 of 1352217 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U invoke [1]",
+   "Program log: Instruction: AcceptFinancedTab",
+   "Program 11111111111111111111111111111111 invoke [2]",
+   "Program 11111111111111111111111111111111 success",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U invoke [2]",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U consumed 463 of 1232964 compute units",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U success",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U invoke [2]",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U consumed 463 of 1226648 compute units",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [2]",
+   "Program log: Instruction: Reserve",
+   "Program 11111111111111111111111111111111 invoke [3]",
+   "Program 11111111111111111111111111111111 success",
+   "Program log: AnchorError thrown in programs/principal-registry/src/state.rs:333. Error Code: BudgetExhausted. Error Number: 6012. Error Message: Shared lifetime expenditure budget is exhausted.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 37973 of 1178367 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x177c",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U consumed 170043 of 1310437 compute units",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U failed: custom program error: 0x177c"
+  ]
+ },
+ {
+  "part": "account-2",
+  "step": "A7: the forged owner ends the classical family",
+  "signature": "W46JcNUmJFeUw1tE5eQqSqvetWzE1iQRXoxm1hziEKZ4q1EFZe4KtjBpG3kLhcQNtK1a145coQUpsTj3NngszsC",
+  "slot": 533226524,
+  "sent": true,
+  "instruction_index": 2,
+  "code": 6837,
+  "name": "EndDateNoStrongGuardian",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 46031 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: EndClassicalFamily",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 25053 of 1353969 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1ab5"
+  ]
+ },
+ {
+  "part": "account-2",
+  "step": "A7: the forged guardians end the classical family",
+  "signature": "yfMZ4Xr2YuzD83abayFHoTLc8gEgX7tTxZi4YYxdEEw42qvkiqRcksiTf4eEhZmcvpd5wRgjo87NNgqkdmewmTr",
+  "slot": 533226940,
+  "sent": true,
+  "instruction_index": 0,
+  "code": 6837,
+  "name": "EndDateNoStrongGuardian",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: EndClassicalFamily",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 25280 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1ab5"
+  ]
+ },
+ {
+  "part": "account-6",
+  "step": "A7: the forged owner ends the classical family",
+  "signature": "24WdcZaPUUXvfffjfTruuwG3vjfpyLChh6J82yd3jYTteYZbbq33GphYoD1vdv1zSthiPsjwtUbYMZqMoCTeBv8e",
+  "slot": 533225680,
+  "sent": true,
+  "instruction_index": 2,
+  "code": 6837,
+  "name": "EndDateNoStrongGuardian",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 47459 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: EndClassicalFamily",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 16053 of 1352541 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1ab5"
+  ]
+ },
+ {
+  "part": "account-6",
+  "step": "the end date: presented",
+  "signature": "4tecmhh7rNAK9sWQqyiJXG4xJEeaQfvUig1DWXsk7LjAySC47khVGeJVgmVMJvTtzC3dUgZYEX9sxnPhEJfTQxxU",
+  "slot": 533226209,
+  "sent": true,
+  "instruction_index": 2,
+  "code": 6837,
+  "name": "EndDateNoStrongGuardian",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 47458 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: EndClassicalFamily",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector_ix.rs:1031. Error Code: EndDateNoStrongGuardian. Error Number: 6837. Error Message: The classical end date needs a post-quantum guardian listed, and the last one stays while a date is set.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 16461 of 1352542 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1ab5"
+  ]
+ },
+ {
+  "part": "account-6",
+  "step": "a withdrawal of 9,800",
+  "signature": "3ivsZhCPNcXmZrvpmFaujoiTUuUJhUB4HVerwfKo8zAWco9d2CY4MNY3KCo8Jga8oouDh7zJQUZD1XujAhvWuFBu",
+  "slot": 533227004,
+  "sent": true,
+  "instruction_index": 3,
+  "code": 6806,
+  "name": "ProtectorOverLimit",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:257. Error Code: ProtectorOverLimit. Error Number: 6806. Error Message: Above the instant limit."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 35961 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizeFundingWallet",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [2]",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 469 of 1341231 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 51845 of 1364039 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB invoke [1]",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U invoke [2]",
+   "Program log: Instruction: WithdrawWalletTokens",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [3]",
+   "Program log: Instruction: ProtectorGuard",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:257. Error Code: ProtectorOverLimit. Error Number: 6806. Error Message: Above the instant limit.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 17973 of 1258245 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1a96",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U consumed 62804 of 1303076 compute units",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U failed: custom program error: 0x1a96",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB consumed 71922 of 1312194 compute units",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB failed: custom program error: 0x1a96"
+  ]
+ },
+ {
+  "part": "account-7",
+  "step": "7.0a a raise above what is left",
+  "signature": "5FU2DrjJhhjnC4w7PiN5EXR9ztX3qwcumVbvWpnrAou8BfJZ9tS8kVziXqEL5124MdKsUmZQtAKkmQsAFpnvBL3o",
+  "slot": 533226250,
+  "sent": true,
+  "instruction_index": 2,
+  "code": 6806,
+  "name": "ProtectorOverLimit",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:257. Error Code: ProtectorOverLimit. Error Number: 6806. Error Message: Above the instant limit."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 28810 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AmendAllowance",
+   "Program 11111111111111111111111111111111 invoke [2]",
+   "Program 11111111111111111111111111111111 success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [2]",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 469 of 1349266 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:257. Error Code: ProtectorOverLimit. Error Number: 6806. Error Message: Above the instant limit.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 33464 of 1371190 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1a96"
+  ]
+ },
+ {
+  "part": "financier-F1",
+  "step": "F1: forged guardians clear",
+  "signature": "4A17YSUWaxWVyVQPhUibwkPFotTPVrgJLNsLRZe4bfsjYHP7cqDRFBqzVqdCzjiKimNDxoD5Rue4d1CBk72MyEGp",
+  "slot": 533226881,
+  "sent": true,
+  "instruction_index": 0,
+  "code": 6831,
+  "name": "GuardianRank",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/recovery.rs:165. Error Code: GuardianRank. Error Number: 6831. Error Message: The guardians lack the post-quantum vote their policy asks for, or past the classical end date classical votes count only beside a post-quantum vote."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: ApproveProtectedAction",
+   "Program log: AnchorError thrown in programs/principal-registry/src/recovery.rs:165. Error Code: GuardianRank. Error Number: 6831. Error Message: The guardians lack the post-quantum vote their policy asks for, or past the classical end date classical votes count only beside a post-quantum vote.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 59130 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1aaf"
+  ]
+ },
+ {
+  "part": "financier-F1",
+  "step": "F1: withdraw the rest",
+  "signature": "2Qj22k4UKMSqbM8gzfsNizbS2vKnRHtoutZ2TrE9uDtrmdt3xosc8aaoiG5BoMLXXFfRaj1ZyriFcJCW8RdczmpM",
+  "slot": 533227156,
+  "sent": true,
+  "instruction_index": 3,
+  "code": 6804,
+  "name": "ProtectorNotReady",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:546. Error Code: ProtectorNotReady. Error Number: 6804. Error Message: The ticket is not ready."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 43443 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizeFundingWallet",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [2]",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 469 of 1333623 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 47389 of 1356557 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB invoke [1]",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U invoke [2]",
+   "Program log: Instruction: WithdrawFinancierFreeAuthorized",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [3]",
+   "Program log: Instruction: ProtectorGuard",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:546. Error Code: ProtectorNotReady. Error Number: 6804. Error Message: The ticket is not ready.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 15249 of 1250666 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1a94",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U consumed 64506 of 1299923 compute units",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U failed: custom program error: 0x1a94",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB consumed 73751 of 1309168 compute units",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB failed: custom program error: 0x1a94"
+  ]
+ },
+ {
+  "part": "financier-F1",
+  "step": "F1: free cash and backing at once",
+  "signature": "28utp95vBzuDAHXF8oBXY5RncdpVhdgSFzTZHX6KbXvRYGsCok65XSt8H9Q13iE7j6xhpPgv7CjffzdfdJu4mZMs",
+  "slot": 533227466,
+  "sent": true,
+  "instruction_index": 3,
+  "code": 6806,
+  "name": "ProtectorOverLimit",
+  "program": "principal_registry",
+  "anchor_line": [
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:257. Error Code: ProtectorOverLimit. Error Number: 6806. Error Message: Above the instant limit."
+  ],
+  "logs": [
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizePasskeyOperation",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 43427 of 1400000 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+   "Program log: Instruction: AuthorizeFundingWallet",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [2]",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 469 of 1333772 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 47258 of 1356573 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB invoke [1]",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U invoke [2]",
+   "Program log: Instruction: WithdrawFinancierFreeAuthorized",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [3]",
+   "Program log: Instruction: ProtectorGuard",
+   "Program log: AnchorError thrown in programs/principal-registry/src/protector.rs:257. Error Code: ProtectorOverLimit. Error Number: 6806. Error Message: Above the instant limit.",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 16229 of 1251412 compute units",
+   "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ failed: custom program error: 0x1a96",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U consumed 65045 of 1300228 compute units",
+   "Program HrxvHHcgf5Xfzh6KEgseJ6mwC8Vy1P24epF3ZQQtNG7U failed: custom program error: 0x1a96",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB consumed 74132 of 1309315 compute units",
+   "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB failed: custom program error: 0x1a96"
+  ]
+ }
+]
