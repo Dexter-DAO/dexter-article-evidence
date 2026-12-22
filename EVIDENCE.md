@@ -35,6 +35,8 @@ The release guides contain the detailed records. The research index connects all
 
 ## Sealed information: confidentiality after every classical key is forged
 
+Whether designated information stays closed, and its owners in control, after every classical key has been forged.
+
 [Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md) · [December 22 reader's guide](releases/2026-12-22/README.md) · [Comparison script](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py)
 
 ## What the programs refused
