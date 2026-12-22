@@ -2,8 +2,8 @@
   "schema": "dexter-research-evidence-catalog/v1",
   "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
   "latest_release": {
-    "date": "2026-12-21",
-    "guide": "releases/2026-12-21/README.md",
+    "date": "2026-12-22",
+    "guide": "releases/2026-12-22/README.md",
     "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip",
     "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS",
     "archive_covers": "2026-12-03"
@@ -353,6 +353,25 @@
         {
           "label": "Purchase record",
           "path": "excerpts/records.md#one-purchase-from-admission-to-collection"
+        }
+      ]
+    },
+    {
+      "topic": "Sealed information: confidentiality after every classical key is forged",
+      "result": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026): Under an off-chain post-quantum sealing design (ML-KEM-1024, ML-DSA-87, AES-256-GCM), an attacker given every classical private key a person holds, the storage server with its disk, the key service's unseal shares and revoked root token, and a relay on every connection that crosses the network, where it reads, drops, replays, alters and injects, opened none of the protected information (configuration A2). In separate wider configurations, adding the key service's token, every key share, and the gatekeeper server's two private keys, table of objects and request counters (X2) opened none; adding the keys of a removed reader and of a fenced reader and a copy of a current reader's key (A1) opened none; and adding one stolen post-quantum guardian key and then the new owner's key (P1) opened none and added no reader. All 1,401 scripted steps across 26 configurations matched expectations stamped by DigiCert before the first step, and an AI reviewer inside Dexter that wrote none of the test ran all 26 configurations again on fresh values with the same result (1,401 of 1,401). (Limits: one machine, off chain, synthetic content; the reviewer is an AI agent inside Dexter, not an outside audit; every case that opened was declared before the run and is in the record; the test does not claim that what a reader reads is what the gatekeeper accepted, nothing is disclosed by that, and a further run is being prepared.)",
+      "execution": "One machine, off chain; Dec 22, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-22/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md"
+        },
+        {
+          "label": "verifier",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py"
         }
       ]
     },
@@ -717,6 +736,25 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 22 — Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
+      "title": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
+      "description": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026): Under an off-chain post-quantum sealing design (ML-KEM-1024, ML-DSA-87, AES-256-GCM), an attacker given every classical private key a person holds, the storage server with its disk, the key service's unseal shares and revoked root token, and a relay on every connection that crosses the network, where it reads, drops, replays, alters and injects, opened none of the protected information (configuration A2). In separate wider configurations, adding the key service's token, every key share, and the gatekeeper server's two private keys, table of objects and request counters (X2) opened none; adding the keys of a removed reader and of a fenced reader and a copy of a current reader's key (A1) opened none; and adding one stolen post-quantum guardian key and then the new owner's key (P1) opened none and added no reader. All 1,401 scripted steps across 26 configurations matched expectations stamped by DigiCert before the first step, and an AI reviewer inside Dexter that wrote none of the test ran all 26 configurations again on fresh values with the same result (1,401 of 1,401). (Limits: one machine, off chain, synthetic content; the reviewer is an AI agent inside Dexter, not an outside audit; every case that opened was declared before the run and is in the record; the test does not claim that what a reader reads is what the gatekeeper accepted, nothing is disclosed by that, and a further run is being prepared.)",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-22/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md"
+        },
+        {
+          "label": "verifier",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py"
+        }
+      ]
+    },
     {
       "group": "December 21 — Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
       "title": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",

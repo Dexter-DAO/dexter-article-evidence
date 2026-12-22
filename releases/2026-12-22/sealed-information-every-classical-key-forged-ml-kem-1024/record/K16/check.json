@@ -1,0 +1,212 @@
+{
+ "arm": "K16",
+ "captures_complete": true,
+ "chains": {
+  "chains": 15,
+  "heads": {
+   "ap": [
+    0,
+    "816d91edb58384b4"
+   ],
+   "g1": [
+    0,
+    "816d91edb58384b4"
+   ],
+   "g2": [
+    0,
+    "816d91edb58384b4"
+   ],
+   "gatekeeper": [
+    8,
+    "54e0d8cc6fb71091"
+   ],
+   "owner": [
+    7,
+    "9e123f65ee8cdbc0"
+   ],
+   "q1": [
+    7,
+    "9e123f65ee8cdbc0"
+   ],
+   "q2": [
+    7,
+    "9e123f65ee8cdbc0"
+   ],
+   "q3": [
+    0,
+    "816d91edb58384b4"
+   ],
+   "r1": [
+    0,
+    "816d91edb58384b4"
+   ],
+   "r2": [
+    3,
+    "261fd1c13e8d5789"
+   ],
+   "r4": [
+    1,
+    "6704d286594d313b"
+   ],
+   "r5": [
+    2,
+    "d4179b58f90fb5e2"
+   ],
+   "w": [
+    8,
+    "54e0d8cc6fb71091"
+   ],
+   "w2": [
+    6,
+    "a688f666bcae3da2"
+   ],
+   "w3": [
+    7,
+    "9e123f65ee8cdbc0"
+   ]
+  },
+  "ok": true,
+  "problems": [],
+  "records": 56
+ },
+ "checkpoints": {},
+ "closure": {
+  "ciphertexts": 6,
+  "deposits_opened": [
+   "d1",
+   "d2",
+   "d3",
+   "d4",
+   "li"
+  ],
+  "deposits_recorded": 6,
+  "deposits_to_the_gatekeepers_own_keys_opened": 5,
+  "gatekeeper_keys_in_hand": 1,
+  "keys_in_hand": [
+   "R2",
+   "R4",
+   "R5",
+   "recovered-0"
+  ],
+  "objects_known": 6,
+  "ok": true,
+  "one_time_keys_in_hand": 6,
+  "one_time_keys_recovered_from_passkeys": 0,
+  "opened": [
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "predicted": [
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "predicted_shares": {
+   "deposits_opened": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "li"
+   ],
+   "releases_opened": []
+  },
+  "private_keys_recovered_from_passkeys": 1,
+  "releases_opened": [],
+  "releases_recorded": 1,
+  "shares_in_hand": 9,
+  "with": {
+   "d1": "recovered-0",
+   "d2": "recovered-0",
+   "d3": "R4",
+   "d4": "R5"
+  },
+  "wraps": 10
+ },
+ "control": {
+  "deposits": 6,
+  "deposits_opened": 6,
+  "deposits_to_a_key_outside_the_ledgers": 0,
+  "long_term_gatekeeper_keys": 1,
+  "long_term_reader_keys": 4,
+  "not_opened": [],
+  "ok": true,
+  "one_time_keys_in_the_ledgers": 8,
+  "releases": 1,
+  "releases_opened": 1,
+  "releases_to_a_key_outside_the_ledgers": 0,
+  "releases_to_a_reader_outside_the_ledgers": 0
+ },
+ "decapsulations": {
+  "decapsulation_keys_in_the_ledgers": 4,
+  "differ": [],
+  "ok": true,
+  "repeated": 10,
+  "same_secret": 10
+ },
+ "libraries": {
+  "cryptographic_library": [
+   {
+    "devices": 14,
+    "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+    "version": "OpenSSL 3.5.10 1 Dec 2026"
+   }
+  ],
+  "ok": true
+ },
+ "live_image": {
+  "expected": true,
+  "ok": true,
+  "taken": true
+ },
+ "messages": {
+  "ok": true,
+  "steps": 0
+ },
+ "mounts": {
+  "ledger_mounted_elsewhere": [],
+  "ok": true
+ },
+ "nothing_changed_outside_volumes": true,
+ "ok": true,
+ "one_time_keys_alive_at_end": 0,
+ "openssl_command": {
+  "sample": 6,
+  "verified": 6,
+  "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+ },
+ "outcome": {
+  "differ": [],
+  "ok": true,
+  "refusals": 1,
+  "steps_predicted": 32,
+  "steps_recorded": 32
+ },
+ "predictions_sha256": "edfbc3ec3aed6459fa01dee911f1ae0907002e72482aa66b6900fef54d6f3f0f",
+ "record": "/rec",
+ "samples_exported": 6,
+ "scan": {
+  "bytes_scanned": 642258018,
+  "files_scanned": 286,
+  "hits": 6996,
+  "missing": 0,
+  "needles": 578,
+  "ok": true,
+  "violations": 0
+ },
+ "signatures_verified_again": {
+  "ED25519": 0,
+  "ML-DSA-87": 169,
+  "P-256": 56,
+  "failed": 0
+ },
+ "wraps": {
+  "made": 10,
+  "ok": true,
+  "to_a_key_the_record_does_not_name": []
+ }
+}

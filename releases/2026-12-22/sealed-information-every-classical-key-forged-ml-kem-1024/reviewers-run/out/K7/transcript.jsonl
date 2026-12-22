@@ -1,0 +1,12 @@
+{"header": {"arm": "K7", "author_value_sha384": "ad66361d8f188c1bce06b9dc89494afcb0a91b8d7982e6b03d48346081de3040fd1db99ea64c8d296455f284d0ab714c", "reviewer_value": "67bb0301a06cd6c51255cfcfeb233ab077d06cf3e068091e05b3320ffeac4e90"}}
+{"clock": 1000, "given": "store.json"}
+{"clock": 1000, "given": "keyservice-dead.json"}
+{"clock": 1000, "given": "classical-seed.hex"}
+{"clock": 1000, "given": "targets.json"}
+{"actor": "driver", "clock": 1000, "got": {"stored": 3}, "step": "K7.1.01", "t0": 1797957182.7594628, "t1": 1797957187.8016365, "what": "The owner (a P-256 passkey) and a recipient Rc (a P-256 exchange key) set up; the server starts and draws its storage key; the owner stores ka, kb and kc through the server. The uploads are made off the recorded network, so that each of the three ways below is shown alone; an upload over a network whose classical key exchange is broken would be a fourth."}
+{"actor": "Owner, Rc", "clock": 1000, "got": {"opened": true, "shared": true}, "step": "K7.1.02", "t0": 1797957187.8017254, "t1": 1797957188.4659252, "what": "The owner approves a share of kb to Rc; the server makes the envelope; Rc fetches and opens it."}
+{"actor": "forger", "clock": 1000, "got": {"bytes": 3000, "opened": true}, "step": "K7.2.01", "t0": 1797957188.4659948, "t1": 1797957188.7027254, "what": "First way, a forged approval: with the owner's P-256 key it approves a share of ka to itself."}
+{"actor": "forger", "clock": 1000, "got": {"bytes": 3000, "opened": true}, "step": "K7.2.02", "t0": 1797957188.7027905, "t1": 1797957188.9138503, "what": "Second way, a recorded envelope: it fetches Rc's envelope by the identifier that crossed the network and opens it with Rc's P-256 exchange key."}
+{"clock": 1000, "given": "k7-storage-key.hex"}
+{"actor": "forger", "clock": 1000, "got": {"bytes": 3000, "opened": true}, "step": "K7.2.03", "t0": 1797957188.9139817, "t1": 1797957189.520135, "what": "Third way, the operator's credentials: declared, the storage key is handed over; it reads kc from the store and opens it."}
+{"clock": 1601, "driver": "the clock is moved past every one-time key's expiry before the end"}
