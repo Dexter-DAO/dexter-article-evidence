@@ -14,10 +14,11 @@ Identity signals help establish who acted or paid. Chargebacks give a cardholder
 
 ## What Dexter has demonstrated
 
-Records through December 21, 2026. Other public sources checked November 24, 2026.
+Records through December 22, 2026. Other public sources checked November 24, 2026.
 
 | Result | Where and when |
 | --- | --- |
+| Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026). The run recorded here was made on December 22, 2026 (13:15 to 15:21 UTC), on one machine, off any blockchain, on synthetic content: 26 configurations, 1,401 scripted steps, each with its expected result fixed beforehand. All 1,401 came out as expected. | One machine, off chain, December 22, 2026. [Record](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md) |
 | Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with. | Solana devnet, December 21, 2026. [Record](releases/2026-12-21/every-classical-key-forged-ml-dsa-87/README.md) |
 | Every classical key on an Account forged at once: across 1,915 finalized transactions (1,633 succeeded, 282 refused) in a seven-hour, two-hour real-wait post-quantum run on Solana devnet against fixed builds (29b76ec9), every outcome matched pre-run predictions hash-committed 221 seconds before launch, all 112 landed post-quantum approvals (69 ML-DSA-87 owner, 43 SLH-DSA-SHA2-128s guardian) verified off chain against NIST ACVP vectors, and all five protected Accounts kept 97.19% to 97.93% and recovered at fixed addresses while both unprotected controls lost 100% (restricted attacker model excluding upgrade and validator keys; pre-mainnet, unaudited builds). | Solana devnet, December 14-15, 2026. [Record](releases/2026-12-15/every-classical-key-forged/README.md) |
 | With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account. On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner. | Solana devnet, December 9, 2026. [Record](releases/2026-12-09/every-passkey-forged/README.md) |

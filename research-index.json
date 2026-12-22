@@ -2,8 +2,8 @@
   "schema": "dexter-research-evidence-catalog/v1",
   "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
   "latest_release": {
-    "date": "2026-12-21",
-    "guide": "releases/2026-12-21/README.md",
+    "date": "2026-12-22",
+    "guide": "releases/2026-12-22/README.md",
     "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip",
     "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS",
     "archive_covers": "2026-12-03"
@@ -353,6 +353,25 @@
         {
           "label": "Purchase record",
           "path": "excerpts/records.md#one-purchase-from-admission-to-collection"
+        }
+      ]
+    },
+    {
+      "topic": "Sealed information: confidentiality after every classical key is forged",
+      "result": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026).",
+      "execution": "One machine, off chain; Dec 22, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-22/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md"
+        },
+        {
+          "label": "verifier",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py"
         }
       ]
     },
@@ -717,6 +736,25 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 22 — Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
+      "title": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
+      "description": "Critical information sealed against an attacker who holds every classical key.",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-22/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md"
+        },
+        {
+          "label": "verifier",
+          "path": "releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py"
+        }
+      ]
+    },
     {
       "group": "December 21 — Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
       "title": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
