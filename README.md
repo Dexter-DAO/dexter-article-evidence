@@ -82,6 +82,7 @@ The [claims map](releases/2026-12-05/CLAIMS.md) connects fifteen claims to their
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
+- [December 21](releases/2026-12-21/README.md) — Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with.
 - [December 15](releases/2026-12-15/README.md) — every classical key on an Account forged at once: post-quantum devnet run with ML-DSA-87 owner keys and SLH-DSA-SHA2-128s guardians (1,915 transactions; all five protected Accounts retained 97.19% to 97.93% while both unprotected controls lost 100%).
 - [December 9](releases/2026-12-09/README.md) — With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account.
 - [December 6](releases/2026-12-06/README.md) — fail small over three hours on Solana devnet: a stolen key takes 208 of 10,000 Test USD, two guardians lock the Account, and the owner keeps it under a new key.
