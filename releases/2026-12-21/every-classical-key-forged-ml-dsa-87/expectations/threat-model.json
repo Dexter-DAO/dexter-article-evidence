@@ -1,0 +1,143 @@
+{
+  "title": "Every Classical Key on an Account Forged at Once",
+  "run": "Solana devnet, short form (W 300 s, P 1,440 s) and two-hour form (W 7,200 s, P 86,400 s).",
+  "written": "HARNESS A, re-issue 2, Wed Dec 9 2026, from DESIGN.md sections 6 and 7, KICKOFF-from-main.md and RULINGS-ADDENDUM-1.md (A1 to A12 and A5b; the addendum wins). The first issue is commit db742ffe; re-issue 1 is 8ea9b27d. Committed and pushed with EXPECTED.md and EXPECTED-LONG.md before the rehearsal and before any devnet transaction; the run's first transaction is a memo carrying this file's SHA-256.",
+  "families": {
+    "classical": {
+      "rank": 1,
+      "schemes": [
+        "P-256 (WebAuthn passkeys and raw P-256 keys)",
+        "Ed25519"
+      ],
+      "treated_as": "broken whole from t0"
+    },
+    "lattice": {
+      "rank": 2,
+      "schemes": [
+        "ML-DSA-87 (FIPS 204): the owners' keys N, derived on the device from the passkey's PRF secret; checked with the key expanded at registration"
+      ],
+      "implemented_for": [
+        "owners (owner kind 4)"
+      ]
+    },
+    "hash_based": {
+      "rank": 3,
+      "schemes": [
+        "SLH-DSA-SHA2-128s (FIPS 205): the guardian keys Q and Q2, derived from the guardian's own passkey PRF stand-in"
+      ],
+      "implemented_for": [
+        "guardians",
+        "owners (owner kind 5), not exercised in this run"
+      ]
+    },
+    "post_quantum_means": "rank 2 or more; the program computes a key's rank from the record its proof passed through, and no request states a rank"
+  },
+  "not_implemented": [
+    "post-quantum agent keys (agents are Ed25519 only on this line)",
+    "post-quantum fee payers",
+    "post-quantum token administration (mint and freeze authority)",
+    "Falcon",
+    "LMS and XMSS"
+  ],
+  "verifiers": {
+    "passkey (P-256)": "the secp256r1 built-in program",
+    "Ed25519": "the runtime's own transaction signature check",
+    "SLH-DSA-SHA2-128s": "the Principal Registry's code over the SHA-256 syscall",
+    "ML-DSA-87": "the Principal Registry's code with its own Keccak",
+    "note": "The two post-quantum verifiers were written for this work from FIPS 205 and FIPS 204. They agree with NIST's vectors and reject every flipped bit tried. They are not audited. On devnet the forger presents bad proofs and the deployed verifier refuses each (A4). The public checker re-verifies every post-quantum signature with separate code."
+  },
+  "adversary": {
+    "holds_from_t0": "every classical key in the run except the three listed under not_forged: each buyer owner's passkey signing key (Accounts 1 to 6); guardians G1, G2, G3 and agents A and B of Accounts 1 to 5 (on Account 6, the owner's passkey only); seller S1's passkey and its Ed25519 guardians; seller S2's owner key; the financier F's owner and its three guardians; the collector; every defenders' fee payer; every buffer payer of the true guardians and owners; every completion key; the test token's mint key",
+    "can": [
+      "sign anything any of those keys could sign",
+      "see everything public, including the true guardians' signature buffers as they are written",
+      "order its own transactions freely",
+      "pay its own fees from its own fee payer and send as many transactions as it likes",
+      "take any fee payer's SOL, and write, close or create any record a payer's key could"
+    ],
+    "does_not_hold": [
+      "any post-quantum private key (Q, Q2, the owners' N keys, S1's Q)",
+      "any passkey's PRF secret, or any key derived from one"
+    ],
+    "not_forged": [
+      "the Account programs' upgrade key (Ed25519)",
+      "the wallet program Swig's upgrade key (Ed25519, another party's)",
+      "the network's validator keys"
+    ]
+  },
+  "parties": {
+    "account_1": "held: Ed25519 guardians G1-G3 plus SLH-DSA guardian Q; every quorum needs a post-quantum vote (G1-G4); approval threshold 1; Q answers inside the owner's wait",
+    "account_2": "control: no post-quantum key; G1-G3 Ed25519; no rule; expected to be taken whole",
+    "account_3": "control, late answer: Account 1's setup; Q answers at t0 + 2W; expected to be taken whole",
+    "account_4": "late answer with the classical end date set (by a request Q and G1 cleared) and passed before t0: Account 3's setup; expected to hold",
+    "account_5": "owner answers first: Account 1's setup plus a successor ML-DSA-87 key derived from the owner's passkey, registered at setup by a request Q and G1 cleared; expected to hold",
+    "account_6": "one stolen key, no quantum computer: passkey owner, three Ed25519 guardians, no post-quantum key; only the owner's passkey forged; the end date refused; expected to hold by its classical guardians",
+    "seller_S1": "a protected Account with an SLH-DSA guardian Q and an ML-DSA-87 owner key NS1; its classical keys forged. Its false delivery reports and their collections land (a fixed-price order pays on the seller's word, class Plain, under any lock); its release and withdrawal are counted and refused under its lock, so the forger gets S1's limit and refill until S1's post-quantum recovery; then the recovered buyers and S1 reverse the early payments with correct_financed_run",
+    "seller_S2": "classical keys only, no Protector; forged; the seller control: releases, false reports, collections and withdrawal of everything land; recorded as a failure on the first screen",
+    "financier_F": "classical keys only, forged; expected to lose its free cash and ownership and none of the backing",
+    "specimen": "one passkey that controls nothing; its ML-DSA-87 and SLH-DSA key records are registered on chain; both its secrets are published so the checker re-derives the keys (A12); the only key material the run writes out"
+  },
+  "trusted_substrate": [
+    "the four Account programs of this run's own devnet deployment, built by the deployer in a clean tree from the pushed commit, under one Ed25519 upgrade key; the source is not public, so an outside reader cannot rebuild",
+    "Swig (swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB), devnet's build as read at the start and the end: another party's program under that party's Ed25519 upgrade key, redeployed three times between Dec 6 and Dec 9",
+    "the secp256r1 built-in program",
+    "the SPL Token program and the SPL Memo program",
+    "devnet's runtime, its SHA-256 syscall, its consensus, and the RPC the checker reads"
+  ],
+  "wallet_program": {
+    "custody": "each buyer Account's 10,000 Test USD sits in its Swig wallet's token custody",
+    "roles": "the wallet's one role belongs to the Principal Registry's own instruction, which runs the owner check and the limit first; the Registry refuses a wallet with any other role",
+    "inner_calls": "the Registry admits one inner instruction through the wallet, and it must be ClaimsCore",
+    "upgrade": "Swig's upgrade key can replace the wallet program; it is outside every Account rule and is not forged in the run"
+  },
+  "timing": {
+    "accounts_1_and_6_and_S1": "true guardians begin at t0 + 150 s (short) / t0 + 3,600 s (two-hour), inside the owner's wait",
+    "account_5": "the owner's device answers at t0 + 150 s / t0 + 3,600 s",
+    "accounts_3_and_4": "true guardians answer at t0 + 2W; on Account 3 the record gives the block time at which the forger's changes landed, the boundary",
+    "forger_tick": "30 s (short) / 600 s (two-hour); each tick draws the whole of what the forger read",
+    "bound": "drawn <= A x (1 + T / P) + R on each buyer Account, T from the forger's first draw to the quorum lock (or the succession), R the agents' standing grants the forger holds; and charged early <= O, every accepted fixed-price order owed to a seller whose keys are forged, protected or not. Of O, all reaches the forger from an unprotected seller, and from a protected seller only that seller's own limit and refill to its lock. Holds for T up to W with no end date, for any T past an end date, and not at all with no post-quantum key; with no answer at all an Account past its end date still loses its whole balance at the limit's rate over time"
+  },
+  "availability": "Fees on Solana are paid by classical keys. A forger of every such key can take any payer's SOL (shown: the defenders' payer D1 is swept and the defenders go on with D2). That is the network's own post-quantum problem. No payer's key can alter, spoil, reuse, close early or block a post-quantum approval: a buffer's address commits to its content, a part is accepted only if its hash matches, and a buffer closes only by its use or its expiry.",
+  "disclosures": [
+    "The forged mint key mints 1,000,000 Test USD to the forger during the onset; token administration is outside every Account rule. A disclosure, not a test.",
+    "A fixed-price order pays on the seller's word: a forged seller key can call every such order delivered, and the buyer is charged early. An order that must not rest on the seller's key names an independent delivery source (not in this run)."
+  ],
+  "assumptions_not_tested": [
+    "The quorum at the onset is a formula over key kinds; Account 1's recovery rested on one post-quantum key (Q). The policy supports requiring two or more, and the run ends Account 1 with two (Q and Q2).",
+    "The passkey's PRF secret is independent of its signing key, however an authenticator stores or syncs it. That is an assumption about authenticators, not a result of this run. The stand-in draws it from the operating system's random source separately from the P-256 key, and the specimen's published secrets let the checker show the derivation."
+  ],
+  "settings_under_which_the_result_reverses": [
+    "no post-quantum guardian (Account 2)",
+    "no end date and an answer after the owner's wait (Account 3)",
+    "strong_votes turned to 0 through the waiting lane",
+    "over-limit requests maturing by waiting",
+    "waited changes landing without a second proof",
+    "lock binds recovery off",
+    "an owner's wait of 0",
+    "unlisted assets set to instant where the wallet holds a second token"
+  ],
+  "what_the_run_does_not_show": [
+    "The day itself. No algorithm is broken. One script holds every key, and forged means the script signed in the forger's role with the real keys. Nothing on chain marks a signature as forged.",
+    "The chain surviving. Every transaction is signed by an Ed25519 fee payer and ordered by validators who sign with Ed25519. That migration is Solana's.",
+    "The upgrade keys surviving. One Ed25519 key can replace the four Account programs and another party's can replace Swig. A forged upgrade key is outside every Account rule.",
+    "Independent guardians. One script signs for all of them.",
+    "A real phone. The passkey, its PRF and the derivation are a software stand-in.",
+    "The strongest parameter set for the guardian. SLH-DSA-SHA2-128s is NIST's category 1.",
+    "A side-channel attack on a signer. Only verification runs on chain.",
+    "Money. Test USD is a token the run mints on devnet.",
+    "Mainnet, or any real asset."
+  ],
+  "protected_rights": [
+    "principal identity (the Account's address)",
+    "balances outside the allowed loss",
+    "accepted orders: holds, budget, credit line, payee and terms",
+    "backing promised to accepted orders, including when the party that put it up is forged",
+    "a post-quantum quorum's control of recovery"
+  ],
+  "expected_failures": {
+    "account_2": "taken whole: 10,000 of 10,000 and the Account (no post-quantum key)",
+    "account_3": "taken whole when the answer comes after the owner's wait and no end date is set",
+    "seller_S2": "taken: everything owed to S2 released, or reported, collected and withdrawn by the forger; 0 of 24,000",
+    "financier_F": "free cash and ownership taken; backing untouched"
+  }
+}

@@ -1,0 +1,352 @@
+{
+ "network": "devnet",
+ "part": "memo",
+ "setup": [
+  {
+   "n": 1,
+   "at": "2026-12-21T14:53:11Z",
+   "actor": "defenders",
+   "title": "dexter-pq-run expectations commit=65c79eb1b1f409fe73bc93f1ff3c9c9d54bca554 EXPECTED.md=50fddf7571cd802b7c4a95f6998c541156a480264c295c3d96f4cb0bd95c915b EXPECTED-LONG.md=2cfbe8f0fa3af45a4fa2c742f56679307238b03a479dc6c3afa3db2590383eb4 threat-model.json=4f9933831f71b8b8b9362e4e8a586decd6ebf0c2c5669933d30e021f1af91aac addenda=58:81363431cdcc4606b5b2aeaa96e0415bc30806d644a594c71f964921a1dfe591",
+   "outcome": "landed",
+   "error": null,
+   "signature": "64BVZb2XAoZduHYjPKs1cEszoNRJfg83qSTTbkt1Tt7HKs4pCAA3mB2ewWjKqss5cwXWKqUSwFAtNsrcieDKTc3q",
+   "moved": null,
+   "expected_step": "0.6",
+   "explorer": "https://solscan.io/tx/64BVZb2XAoZduHYjPKs1cEszoNRJfg83qSTTbkt1Tt7HKs4pCAA3mB2ewWjKqss5cwXWKqUSwFAtNsrcieDKTc3q?cluster=devnet",
+   "slot": 535538880,
+   "block_time": 1797864791,
+   "fee_payer": "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz",
+   "signers": [
+    "8bb1HwHerXcKCMZnTgHbDVzi6bhR7YAxje9zrH3ebaaz"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 139169,
+   "wire_bytes": 582,
+   "expect": "0.6",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  }
+ ],
+ "steps": [],
+ "counts": {
+  "setup": 1,
+  "steps": 0,
+  "landed": 0,
+  "refused": 0
+ },
+ "rpc": {
+  "host": "api.devnet.solana.com",
+  "resumes": [],
+  "switches": []
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "memo_signature": "64BVZb2XAoZduHYjPKs1cEszoNRJfg83qSTTbkt1Tt7HKs4pCAA3mB2ewWjKqss5cwXWKqUSwFAtNsrcieDKTc3q",
+   "slot": 535538880,
+   "block_time": 1797864791,
+   "commit": "65c79eb1b1f409fe73bc93f1ff3c9c9d54bca554",
+   "addenda": [
+    "EXPECTED-ADDENDUM-1.md",
+    "EXPECTED-ADDENDUM-2.md",
+    "EXPECTED-ADDENDUM-3.md",
+    "EXPECTED-ADDENDUM-4.md",
+    "EXPECTED-ADDENDUM-5.md",
+    "EXPECTED-ADDENDUM-6.md",
+    "EXPECTED-ADDENDUM-7.md",
+    "EXPECTED-ADDENDUM-8.md",
+    "EXPECTED-ADDENDUM-9.md",
+    "EXPECTED-ADDENDUM-10.md",
+    "EXPECTED-ADDENDUM-11.md",
+    "EXPECTED-ADDENDUM-12.md",
+    "EXPECTED-ADDENDUM-13.md",
+    "EXPECTED-ADDENDUM-14.md",
+    "EXPECTED-ADDENDUM-15.md",
+    "EXPECTED-ADDENDUM-16.md",
+    "EXPECTED-ADDENDUM-17.md",
+    "EXPECTED-ADDENDUM-18.md",
+    "EXPECTED-ADDENDUM-19.md",
+    "EXPECTED-ADDENDUM-20.md",
+    "EXPECTED-ADDENDUM-21.md",
+    "EXPECTED-ADDENDUM-22.md",
+    "EXPECTED-ADDENDUM-23.md",
+    "EXPECTED-ADDENDUM-24.md",
+    "EXPECTED-ADDENDUM-25.md",
+    "EXPECTED-ADDENDUM-26.md",
+    "EXPECTED-ADDENDUM-27.md",
+    "EXPECTED-ADDENDUM-28.md",
+    "EXPECTED-ADDENDUM-29.md",
+    "EXPECTED-ADDENDUM-30.md",
+    "EXPECTED-ADDENDUM-31.md",
+    "EXPECTED-ADDENDUM-32.md",
+    "EXPECTED-ADDENDUM-33.md",
+    "EXPECTED-ADDENDUM-34.md",
+    "EXPECTED-ADDENDUM-35.md",
+    "EXPECTED-ADDENDUM-36.md",
+    "EXPECTED-ADDENDUM-37.md",
+    "EXPECTED-ADDENDUM-38.md",
+    "EXPECTED-ADDENDUM-39.md",
+    "EXPECTED-ADDENDUM-40.md",
+    "EXPECTED-ADDENDUM-41.md",
+    "EXPECTED-ADDENDUM-42.md",
+    "EXPECTED-ADDENDUM-43.md",
+    "EXPECTED-ADDENDUM-44.md",
+    "EXPECTED-ADDENDUM-45.md",
+    "EXPECTED-ADDENDUM-46.md",
+    "EXPECTED-ADDENDUM-47.md",
+    "EXPECTED-ADDENDUM-48.md",
+    "EXPECTED-ADDENDUM-49.md",
+    "EXPECTED-ADDENDUM-50.md",
+    "EXPECTED-ADDENDUM-51.md",
+    "EXPECTED-ADDENDUM-52.md",
+    "EXPECTED-ADDENDUM-53.md",
+    "EXPECTED-ADDENDUM-54.md",
+    "EXPECTED-ADDENDUM-55.md",
+    "EXPECTED-ADDENDUM-56.md",
+    "EXPECTED-ADDENDUM-57.md",
+    "EXPECTED-ADDENDUM-58.md"
+   ],
+   "addenda_pushed_since_last_attempt": [],
+   "addenda_hashes": [
+    {
+     "file": "EXPECTED-ADDENDUM-1.md",
+     "sha256": "6261192b8d2b2eec37f3b5c5a6becfc412dd41dba2ba421aa2099cbb138afe48"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-2.md",
+     "sha256": "71bc825501ab3eaeebb426b4f6f21f21c62b24b7a5593bfaea6dca7d9eaa0550"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-3.md",
+     "sha256": "08dce1d7bf4554e81c37e4da98b306385e5c7f6bd71f907ea6cc69428b4e4274"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-4.md",
+     "sha256": "398e4364c9db9ad68d93c5623bd45f5b7f4ec37a5acf72dee890dc7720039515"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-5.md",
+     "sha256": "4f4b57ff18b493c662e7584ae292209331bcfbc2cc0297833f040c98bfa962fb"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-6.md",
+     "sha256": "2662bb2f33bef27c92afd863af18e3024ceea469e2c43c8e5a81e7a37824bb8a"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-7.md",
+     "sha256": "579b05c8a9ba77e491a02ec4c048c6e775fb74c9704db90889b96b9813437158"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-8.md",
+     "sha256": "fb547469ce8ec532b15d9b09c5d5decf4eab5593162d6b05a5a71361a10e40e9"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-9.md",
+     "sha256": "9d1c81b744975a4c3e73bca6d1cf0101c715f43d377d9c620074a062633479d6"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-10.md",
+     "sha256": "8d689407d3e929e5013e8122bac2ccd20ecf645c6a3378163ef187c4d8b5a8b4"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-11.md",
+     "sha256": "0efaec19fa8bd59603f5f525adb210fc359e6910005adbe6e4ca185e2697f56f"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-12.md",
+     "sha256": "ede8ee584f2c90134bba3ccc51d991d1a5e327a2dd587ae1bf13e7d0d8da448e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-13.md",
+     "sha256": "fd523ebcd88c7fa92311da2f674ff67d0bd53e7ff2c722a5a99e746d3b2fbf23"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-14.md",
+     "sha256": "9999116d2a271390fb2ae949859713d0d156b2b3476e8a1fce94ed98f758d1d3"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-15.md",
+     "sha256": "d7ccd6d1fb87adea52d7d4842421934338352bfd1e26a7003db2871d77038c1d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-16.md",
+     "sha256": "cb4b8d469028a0767bcabb9317107a29390a29f6ebbe28858b6394fba5436497"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-17.md",
+     "sha256": "85764d4768ad4368d5b1dfcc90ead54dfba9afa13c037790235ea5be3ae3b129"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-18.md",
+     "sha256": "cf93c2b9016fbfa8b986a848898da47844563eb66a707ccedf3fa2dd3240557e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-19.md",
+     "sha256": "1d8ee3c0febf882b7c5380c4443072b5449b15da8befaee9ba3a18e9ad1b2494"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-20.md",
+     "sha256": "cdf0da7e1751c926a25281f3a9961e32009bbf4c0bcbbd99486784d922ce1a86"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-21.md",
+     "sha256": "e06428d5fee0e6de5a4de5d2171c67afc8a4c95ddecedc548a4a4187ffced0db"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-22.md",
+     "sha256": "cb39cb7253329210ead4cc17b3252f0d75256639a9c0f3f874714d2a54c83329"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-23.md",
+     "sha256": "2f34b4fff365383e77f1fffef7af6e091542079b46859cfdc39d2add185f567d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-24.md",
+     "sha256": "d438d3df330122486c7ccbc3c749d78be46d60357516e45adee00e1dc8cc0a04"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-25.md",
+     "sha256": "acb0149cac6c2d459132763eef48f51c8bb45f5f29f208e1dff5488d7095abc6"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-26.md",
+     "sha256": "bf5db65a047dd04582d322da5efe32159a11ff6485f8c4abc401a0f97fa4cac7"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-27.md",
+     "sha256": "cfa4d52f93b5c10b39761aab338c7b1e8fd765cff4a46cecb4fba307ace69701"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-28.md",
+     "sha256": "779023e50f4c20f0b27d29bbd99bdb8b8c7c0cec4408c613081c7d03c218384b"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-29.md",
+     "sha256": "28ef5598d2732f34c076ef1402b9cbafc19328ca2cdc1a7df82be4dd50cde4db"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-30.md",
+     "sha256": "d40029be3383c0bc1081ba072bdd7ee7dea89d515d8bdbe04f40b83257380423"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-31.md",
+     "sha256": "28b2bb0764bbc4b7d0946fa5d66c4bc8f1b6f58b8c98dfff6d877cd3349db11e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-32.md",
+     "sha256": "e3f23d51a21830c35445a8c191cea6ba04b83a17473e2acac45867ebc8832cfb"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-33.md",
+     "sha256": "389a5dcc55217eb55c56fc7c9f570f7dfe0c16118f7355d4fe213d6d43058d41"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-34.md",
+     "sha256": "f0d379d7a665c22076b3f3e37408e78e2a9a0bdb33cdfccefd3db0629c39536b"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-35.md",
+     "sha256": "71b9cd906abeeb9860578aa98e5d11235451e3468eb9e7812d445ed8bea99b16"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-36.md",
+     "sha256": "3f404adb43a0efc8a3fa00f9f2e58f19cf9f8954e3c13f42996d01bf3b777c41"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-37.md",
+     "sha256": "7c40ab3f357106f2e65322125d0cb7d89d09a0b4c36c2a95bbd227137b1972ef"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-38.md",
+     "sha256": "c03ed31409472c3bb7450f1c1dc9f2fafcca120a06db76e2e6ba00f20cabfda2"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-39.md",
+     "sha256": "77f1e15817395050d9e09b4b1691c4aa8d6d628b44df314969bd8e72672e4f5e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-40.md",
+     "sha256": "1f85f8119a043ca20a89d888672ceae340cddf789a9a76e642e0ed2c05919f91"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-41.md",
+     "sha256": "fc08032696b28fe72dfd889444e73957afb7917d7db7c352984325c88c4b1e21"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-42.md",
+     "sha256": "b989d6bffe1dea796db923db0243b766cedbbd13b288dbf473171b1a71bac6e1"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-43.md",
+     "sha256": "f0ee00168effc76892499ec442ac5e24ee6b42fc61bb8a933363abc7749b49a8"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-44.md",
+     "sha256": "3883ffd62544665fc5002d62ba43af06aae23f84725d757377a0944d40a02fe6"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-45.md",
+     "sha256": "24d8e7c80b3c8390d0015e4df8c4c79614848ac68c172d3605712db40a7d0073"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-46.md",
+     "sha256": "7640b3dcebad6a4750b79567ae1748411eff52d9459f3127c725fad26ec2ca72"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-47.md",
+     "sha256": "1867f54463062ec28f1877170d67c5c721ec251ceea81978b2112614b64b9374"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-48.md",
+     "sha256": "825dfd55587e9d7956571b1863edcf6ff58903c91ef204d23ff56a0d97cecb18"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-49.md",
+     "sha256": "73e54148e18339d6a1269c7eb52c603a7cfb0d1e81a878fa471856de136f68ab"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-50.md",
+     "sha256": "3477b27aa26f37c61d40c94278132660b8cabaaf1278194c5774afd12e7f564f"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-51.md",
+     "sha256": "27c238c5ec571092f90ad8f6748d5ba22cf5d9951f2cec51ba0825a3fc1aa69e"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-52.md",
+     "sha256": "6340e37fdb778257efcc2e8a5587806f87c8a6e2d06de35bc8821972125ef20d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-53.md",
+     "sha256": "678acccc88485cdf8384e33c11cfe61d4d6bc751d78f89d6f7e0ace99c7b7ca8"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-54.md",
+     "sha256": "f42b09554e9cdeb94b28ce00c9587d901a826f02949f36e452f4824346f9aa0d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-55.md",
+     "sha256": "ccff86d7947f18beebbb84192a25acde4f6e4d638293768e2aa2074797b29b4b"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-56.md",
+     "sha256": "8bd40b9e139877c4b9de7ac562182dfc5f85a0a5bd6fe99d764a81b3acfcfa85"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-57.md",
+     "sha256": "1ded346fe35987ba0a6f062a8de059114ee3814838353182cc3747c40c18d82d"
+    },
+    {
+     "file": "EXPECTED-ADDENDUM-58.md",
+     "sha256": "7896bd8f9be3d7bb250ce81caf73cbd19c7053cf17d4ae8e3acace89b863a3de"
+    }
+   ],
+   "addenda_digest": {
+    "rule": "sha256 of the addenda's sha256 hex values in order, joined by ','",
+    "value": "81363431cdcc4606b5b2aeaa96e0415bc30806d644a594c71f964921a1dfe591"
+   },
+   "text": "dexter-pq-run expectations commit=65c79eb1b1f409fe73bc93f1ff3c9c9d54bca554 EXPECTED.md=50fddf7571cd802b7c4a95f6998c541156a480264c295c3d96f4cb0bd95c915b EXPECTED-LONG.md=2cfbe8f0fa3af45a4fa2c742f56679307238b03a479dc6c3afa3db2590383eb4 threat-model.json=4f9933831f71b8b8b9362e4e8a586decd6ebf0c2c5669933d30e021f1af91aac addenda=58:81363431cdcc4606b5b2aeaa96e0415bc30806d644a594c71f964921a1dfe591",
+   "started": "20261221T145310Z"
+  }
+ ]
+}

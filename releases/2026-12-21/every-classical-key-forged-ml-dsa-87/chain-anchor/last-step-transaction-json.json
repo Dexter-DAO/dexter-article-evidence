@@ -1,0 +1,82 @@
+{
+ "jsonrpc": "2.0",
+ "result": {
+  "blockTime": 1797890850,
+  "meta": {
+   "computeUnitsConsumed": 4314,
+   "costUnits": 6416,
+   "err": null,
+   "fee": 5000,
+   "innerInstructions": [],
+   "loadedAddresses": {
+    "readonly": [],
+    "writable": []
+   },
+   "logMessages": [
+    "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ invoke [1]",
+    "Program log: Instruction: ClosePqProof",
+    "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ consumed 4314 of 1400000 compute units",
+    "Program 4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ success"
+   ],
+   "postBalances": [
+    1506970100,
+    0,
+    155880200,
+    422300
+   ],
+   "postTokenBalances": [],
+   "preBalances": [
+    1470958575,
+    36016525,
+    155880200,
+    422300
+   ],
+   "preTokenBalances": [],
+   "rewards": [],
+   "status": {
+    "Ok": null
+   }
+  },
+  "slot": 535647835,
+  "transaction": {
+   "message": {
+    "accountKeys": [
+     "Dzboqu36yaekN9ProBZrkDi99nf1jGFmYZhGfzpzwogh",
+     "78aAtuPMsp7qKQmdhvoPHfspP9mjYZ1pVVnXYsMmrQpA",
+     "873nrmkgVDU5MnXn8USx1NvsaKtk1GPvcwWp2yQAoXFS",
+     "4ikc5Menb2RUKLxiQLT67dRD5QW2YGseWHpkAvFzXaUQ"
+    ],
+    "header": {
+     "numReadonlySignedAccounts": 0,
+     "numReadonlyUnsignedAccounts": 1,
+     "numRequiredSignatures": 1
+    },
+    "instructions": [
+     {
+      "accounts": [
+       1,
+       0,
+       2
+      ],
+      "data": "EJkwr7EsdVb",
+      "programIdIndex": 3,
+      "stackHeight": 1
+     }
+    ],
+    "recentBlockhash": "EmUzTTUVSAX2JL4kFGksA3j9qNg6F8GED9mCTDNKFU92",
+    "transactionConfig": {
+     "computeUnitLimit": 1400000,
+     "heapSize": null,
+     "loadedAccountsDataSizeLimit": 67108864,
+     "priorityFee": 0
+    }
+   },
+   "signatures": [
+    "4mmm7f2CzLcKKQuWM92zSvnnnR4hZp9jGPa1aMuA5AenV3sNoPW7mTi6JYZPY9ndPtxkj75SSt9HJpJ8wNg1YbkD"
+   ]
+  },
+  "transactionIndex": 29,
+  "version": 1
+ },
+ "id": 1
+}
