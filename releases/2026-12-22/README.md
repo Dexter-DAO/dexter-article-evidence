@@ -15,3 +15,5 @@ cd sealed-information-every-classical-key-forged-ml-kem-1024 && sha256sum -c --q
 ```
 
 It prints `1401 steps expected; 1401 came out as expected; 0 things wrong`. The record's [guide](sealed-information-every-classical-key-forged-ml-kem-1024/GUIDE.md) gives every other check.
+
+The record's Bitcoin timestamp proof was completed at 18:55:25 UTC on December 22, 2026, after the record's folder had been listed and stamped. It is in [a folder beside the record](sealed-information-every-classical-key-forged-ml-kem-1024-bitcoin-proof/README.md); the record's own folder is unchanged.
