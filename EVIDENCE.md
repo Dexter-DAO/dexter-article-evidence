@@ -33,6 +33,10 @@ The release guides contain the detailed records. The research index connects all
 
 [Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)](releases/2026-12-21/every-classical-key-forged-ml-dsa-87/README.md) · [Every classical key forged at once, post-quantum devnet, December 14-15](releases/2026-12-15/every-classical-key-forged/README.md) · [Every passkey forged at once, on devnet, December 9](releases/2026-12-09/every-passkey-forged/README.md) · [Fail small, three hours on devnet, December 6](releases/2026-12-06/fail-small/README.md) · [Fail-small on devnet, December 5](releases/2026-12-05/fail-small/README.md) · [November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
 
+## Sealed information: confidentiality after every classical key is forged
+
+[Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md) · [December 22 reader's guide](releases/2026-12-22/README.md) · [Comparison script](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py)
+
 ## What the programs refused
 
 [Commit refusals](releases/2026-11-18/README.md) · [Refused wallet operations](excerpts/records.md#twelve-refused-wallet-operations) · [Source excerpts](excerpts/account-programs.md) · [Full negative-test index](research-index.json)
