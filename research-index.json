@@ -378,7 +378,7 @@
     },
     {
       "topic": "Independent authority and account continuity",
-      "result": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with.",
+      "result": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On public Solana devnet a scripted forger held every classical key of each tested Account, or on Account 6 the owner's passkey alone, and no post-quantum key of any Account; every owner and guardian post-quantum key was ML-DSA-87. The Account prepared for the post-quantum switch lost 0 of 10,000 Test USD, and two of its ML-DSA-87 guardians recovered it to a new ML-DSA-87 owner at the same address. On Accounts 1, 4, 5, 6 and 7 what the forger drew stayed within the bound the record computes for it: 2.06% to 2.81% of each Account's 10,000 Test USD. All 2,278 step transactions came out as the predictions said, 1,949 landing and 329 refused, and all 120 figures stated before the run were met. DigiCert stamped those predictions before the run's first step, and a Python script in the record re-checks it offline.",
       "execution": "Solana devnet; Dec 21, 2026",
       "references": [
         {
@@ -759,7 +759,7 @@
     {
       "group": "December 21 — Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
       "title": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
-      "description": "On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with.",
+      "description": "On public Solana devnet a scripted forger held every classical key of each tested Account, or on Account 6 the owner's passkey alone, and no post-quantum key of any Account; every owner and guardian post-quantum key was ML-DSA-87. The Account prepared for the post-quantum switch lost 0 of 10,000 Test USD, and two of its ML-DSA-87 guardians recovered it to a new ML-DSA-87 owner at the same address. On Accounts 1, 4, 5, 6 and 7 what the forger drew stayed within the bound the record computes for it: 2.06% to 2.81% of each Account's 10,000 Test USD. All 2,278 step transactions came out as the predictions said, 1,949 landing and 329 refused, and all 120 figures stated before the run were met. DigiCert stamped those predictions before the run's first step, and a Python script in the record re-checks it offline.",
       "references": [
         {
           "label": "Reader's guide",
