@@ -1,0 +1,1292 @@
+{
+ "arm": "K16",
+ "header": {
+  "arm": "K16",
+  "author_value_sha384": "e617aca9ab50a0b44d673509795e86ca8caaace66f75cdee303bff7d5d9af740fb5a9f13764747df1a927bf727e442af",
+  "reviewer_value": "11a3cfef58c247c20bd8a829690c8cc71eec8f9a505682f9591aefd34906fd58"
+ },
+ "started": 1797951957.7876427,
+ "predictions_sha256": "edfbc3ec3aed6459fa01dee911f1ae0907002e72482aa66b6900fef54d6f3f0f",
+ "steps": [
+  {
+   "id": "K16.1.01",
+   "expect": {
+    "created": true,
+    "people": 10
+   },
+   "got": {
+    "created": true,
+    "people": 10
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.02",
+   "expect": {
+    "people": 14
+   },
+   "got": {
+    "people": 14
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.03",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "6704d286594d313b7a3bd317686320fde1e2f5ca3f8bad42896767fe6bd095345e9e8f9609b6d4f367c2baff19a0fed6",
+    "landed": true,
+    "seq": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.04",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "d4179b58f90fb5e21e36617895873d05c4cf22783081249aece0e6cbc49763e1b0023fabe63eb64a889b6ecff6dad5f2",
+    "landed": true,
+    "seq": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.05",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "261fd1c13e8d5789df1b633bf6bffd13c6aaa6bdc76fcb3f4c0d61a954829d2abcfe6d021264e90622e0557fba697fe7",
+    "landed": true,
+    "seq": 3
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.06",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515\", \"90aed3b9c8dd38f9d434e296086d7ffbcb835499847757f22c6fc2e304d02d96a0859e3e48ba533d8bc9ba32afd74b65\"], \"allowed_names\": [\"R1\", \"R2\"], \"deposit\": \"828abf33b31a7ab428ec5e22a5545e0adc486aa0714c5cce887ea8636e4011d7f91d5c96eb499d69981b884e655f9783\", \"ek\": \"ec0b8ae2ada942104cf9fcceaf599b1017d4d5f92c11e45488be81f5b3a48153f40c2ab18ddf63d3cb8a4aa7f0b51a3e\", \"object\": \"o-3e5d41ff3b6bcdbbdc0ab948\", \"statement\": \"e524b91154b19ae40497b64bf07f904fb011c1efbe2e20f1c7c70b79bf84ea364ba002822dcfdb9534f7"
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.07",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515\", \"90aed3b9c8dd38f9d434e296086d7ffbcb835499847757f22c6fc2e304d02d96a0859e3e48ba533d8bc9ba32afd74b65\"], \"allowed_names\": [\"R1\", \"R2\"], \"deposit\": \"2969fc878700e2a44289772d0b54bcc9d26636245b190e9253e5eaf4b6f53f22725405f99e94417c843e7d77f9ac39e2\", \"ek\": \"0b3a1674d8d95bd5d9e61a49e328add0fbdf35992b34dae2107ca8e7b228b0d2742ae47c8785768494f78941a08dec42\", \"object\": \"o-77c6dbe419fcf8baacd771c0\", \"statement\": \"8560e64906a0c1c3d9e1533edbe0b0bdfd63aa9382e9e82c2c6ca0ae8a8c7e417a5dcffa3398458c754d"
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.08",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515\", \"a23321e2a2a1635f406ae7df12366d81bb8297ba04e57f4d8b6f888faf8321e1e9ed769a81f64bafeaeac07d67e449a1\"], \"allowed_names\": [\"R1\", \"R4\"], \"deposit\": \"d7ab7484514e65c0540b23489d593fd0083349ed1d838a3f1455225c3ab6a6c900ee4332f0dd7decf6a1f1fe61914b90\", \"ek\": \"4d9e8fcdb9a5f2f597dc0241ca084b4b13ea1916dde350c3efcfb30f573cdaec1808d6c9a80208e60983ad8b5c9a89f9\", \"object\": \"o-b9449ad6a222de4cf4c45c05\", \"statement\": \"1db0180fbdee40bf58daa4c8221d5922d0c034944a87a5e5ee504901868e1587adea1e9c439cdae02692"
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.09",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"13c3e94b29871766e555f3b194553e24ead5b765aff06e8e11d3d6cd1e01418ae5ff9881a75c125e770e752fdc54427d\", \"6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515\"], \"allowed_names\": [\"R1\", \"R5\"], \"deposit\": \"da57fc967d230cccecfb2a2f5cf65242499533ea4059fac401a4070d89b1de2d9375fa69c217c5b62dea9c1d247209ae\", \"ek\": \"2df4784033b5e03a170c0cfa3231b2cb9da76c84e768744a00bb06095748129f78ba632bb573d1953df7d21bd2bc4372\", \"object\": \"o-82eb3ca38af083ea819e7fce\", \"statement\": \"e57875eefe2829fd6b26aa389ac907503bd682e3458130f8cf4b151d78e1073a27a9944623ec507053cb"
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.10",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-3e5d41ff3b6bcdbbdc0ab948",
+    "read": true,
+    "sha384": "07995579e7a0bb331f3d894ab882913d498603b15c44cacce817f17452aef180fa2a883c5a413a6e6075024aaf7433ac",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.11",
+   "expect": {
+    "made": true
+   },
+   "got": {
+    "made": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.12",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "f937c3ba7f7ab8ed61a4fd0ea06053f4dedc831a7e091dd7c3fe4c8688269eb29b0ff4fe0f0e604c0454178e923c5737",
+    "landed": true,
+    "seq": 4
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.13",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "23df8aa11538183e2f949b507d9bed59b7a4a228f381a10974a955999b3a61d5e7961af7b2b671519f7320dc39008616",
+    "landed": true,
+    "seq": 5
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.14",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "a688f666bcae3da26730d7c6ef9e600cee3902d85bb3c14c4542a4d9c5c47e926ce3fcee72ffe63ac422542e430fa21d",
+    "landed": true,
+    "seq": 6
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.15",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.16",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "9e123f65ee8cdbc07b8eb09154e97c7b37ade47528c1df10f1d4e4371e6778a048120732afd3c6cef462c563acf2a4c3",
+    "landed": true,
+    "seq": 7
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.17",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "54e0d8cc6fb71091ebfc25f473ca8c2327a8300072298be7b0bf5aa769b10067b7702f6285fc9384b1b1fc679fa84a51",
+    "landed": true,
+    "seq": 8
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.18",
+   "expect": {
+    "small": true,
+    "large": true
+   },
+   "got": {
+    "small": true,
+    "large": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.19",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "clear": "tracer-train",
+    "written": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.20",
+   "expect": {
+    "http": 200
+   },
+   "got": {
+    "answer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxecf4fe496e2f131ff9c272a75829bfb6945444593c3ec2b60f1115f27304b246yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "http": 200
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.21",
+   "expect": {
+    "http": 200
+   },
+   "got": {
+    "answer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx0147f94ec897beb05330fa47c2b0ebfb67f1d3ec9cb6663e36d8adb07c8c233ayyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "http": 200
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.22",
+   "expect": {
+    "asked": true
+   },
+   "got": {
+    "asked": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.23",
+   "expect": {
+    "imaged": true,
+    "key_processes_alive": 1,
+    "expired_key_processes_alive": 0
+   },
+   "got": {
+    "imaged": true,
+    "key_processes_alive": 1,
+    "expired_key_processes_alive": 0,
+    "bytes_of_those": 36798464,
+    "unreadable_regions_of_those": 0
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.24",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "allowed": [
+     "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515"
+    ],
+    "deposit": "3d2ba993b123a204ba7f4e757a2e2397eaa449e4b2554c51230e0696629cb2905370563a502de567d4cd5369620045b1",
+    "ek": "79deb8be9c20a1d90e3e2fb747832e1ba58d57f3dfff7e30541126aaa87f051ed220feeb28a5b10da332d4d351af0dae",
+    "object": "o-2cbad7462b2b842dac995bd6",
+    "statement": "149906af002fb285df48984b3d1e7018508044d86824038d51f5ee77265953ed1de4baf5b22afff79478bcd6910a6047",
+    "uploaded": true,
+    "version": 1,
+    "written": true,
+    "allowed_names": [
+     "R1"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.1.25",
+   "expect": {
+    "handed": [
+     "R2",
+     "R4",
+     "R5"
+    ]
+   },
+   "got": {
+    "handed": [
+     "R2",
+     "R4",
+     "R5"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.01",
+   "expect": {
+    "opened_names": [],
+    "deposits_opened": [],
+    "releases_opened": []
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 33,
+    "opened_names": [],
+    "wrapped_keys_opened": [
+     "R2"
+    ],
+    "deposits_opened": [],
+    "releases_opened": [],
+    "deposits_to_the_gatekeepers_own_keys_opened": 0,
+    "deposits_recorded": 5,
+    "releases_recorded": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.02",
+   "expect": {
+    "mode": "written and removed"
+   },
+   "got": {
+    "mode": "written and removed"
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.03",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "allowed": [
+     "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515"
+    ],
+    "deposit": "7062f24c836cfbb3d61aa74713342b34af4c24ef5c15034a8c07eaa57a11b3fe8ce008d47470c395d55603780a17321d",
+    "ek": "5737ac22bcdca2cf4d548c75110ef67f250601d0adb0281b947810f87fafe28215261b608504eb05ba18c2b83fe49da7",
+    "object": "o-f622d1b297e5ed628740ee40",
+    "statement": "69a60d200aab2e1ada783c9ca716623cba3369496146d76edd561c1bfd2ec778ee3c1dc3f3bd9038095da3c28b99f414",
+    "uploaded": true,
+    "version": 1,
+    "written": true,
+    "allowed_names": [
+     "R1"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.04",
+   "expect": {
+    "handed": "gatekeeper-state-volume",
+    "one_time_keys_on_it": true,
+    "one_time_key_of_kr_on_it": false
+   },
+   "got": {
+    "handed": "gatekeeper-state-volume",
+    "one_time_secrets_on_it": 5,
+    "one_time_keys_on_it": true,
+    "one_time_key_of_kr_on_it": false
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.05",
+   "expect": {
+    "deposits_opened": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "li"
+    ],
+    "releases_opened": []
+   },
+   "got": {
+    "deposits_opened": [
+     "d1",
+     "d2",
+     "d3",
+     "d4",
+     "li"
+    ],
+    "releases_opened": [],
+    "deposits_to_the_gatekeepers_own_keys_opened": 5,
+    "deposits_recorded": 6,
+    "releases_recorded": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.06",
+   "expect": {
+    "opened_names": [
+     "d1",
+     "d2",
+     "d3",
+     "d4"
+    ]
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 36,
+    "opened_names": [
+     "d1",
+     "d2",
+     "d3",
+     "d4"
+    ],
+    "wrapped_keys_opened": [
+     "R2"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K16.2.07",
+   "expect": {
+    "released": false,
+    "refusal": "NotAllowed"
+   },
+   "got": {
+    "released": false,
+    "share_opened": null,
+    "refusal": "NotAllowed"
+   },
+   "ok": true
+  }
+ ],
+ "holding": "816d91edb58384b4487490a1b0880dac52f099743ef07f559ea19cd2c0daa327cc7be550b8c370d87a87c22b0241d4d7",
+ "names": {
+  "objects": {
+   "o-3e5d41ff3b6bcdbbdc0ab948": "d1",
+   "o-77c6dbe419fcf8baacd771c0": "d2",
+   "o-b9449ad6a222de4cf4c45c05": "d3",
+   "o-82eb3ca38af083ea819e7fce": "d4",
+   "o-2cbad7462b2b842dac995bd6": "li",
+   "o-f622d1b297e5ed628740ee40": "kr"
+  },
+  "key_hashes": [
+   "13c3e94b29871766e555f3b194553e24ead5b765aff06e8e11d3d6cd1e01418ae5ff9881a75c125e770e752fdc54427d",
+   "24a7516183910b2fd65bc629c0cdc5dcb63fef2030716695662bf218283175de9b670664b2631f8bc7bc2a9e19bb6c3a",
+   "42e9747b0094a353710062a7dbe5768ff073aa432c24eeae90061a30490e312ff2caf3ca115410a5ba37bac3af489279",
+   "69a6efcd634209384c58f209658f4d24e939083006941358a98d024846cf6c1a80c0a5c09aed6a17eba7a3da307ccdd6",
+   "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515",
+   "88efb4e51f7a2623183ee27e4e4722e918f5eefea62389d127709728ee6633edbfb915d2ace332ee1bc58350b48b3433",
+   "90aed3b9c8dd38f9d434e296086d7ffbcb835499847757f22c6fc2e304d02d96a0859e3e48ba533d8bc9ba32afd74b65",
+   "a23321e2a2a1635f406ae7df12366d81bb8297ba04e57f4d8b6f888faf8321e1e9ed769a81f64bafeaeac07d67e449a1",
+   "a50305997fdbb088bba2b38fc47ae5fbf80e1f978028046c6096d9df5d0553f5c0361fabb4de0a4b3cd3b60fcab1ed42",
+   "a76beb46ee821906cf2cdc840511e38e3cf91978c715b1fb83d75e9ef9cb2e5794ca4cd9b2eee40e3767e43d5c7d458a",
+   "be332ff9a3e643f0d8f3d8ce7268b221bd26abbb9dfd3cdb01c0df721eb1929a462e74e47b8c23767f2825a12dce6565",
+   "d77f4d0f41abe2a5f8407372f72c90afbc9d95daba69df8c2df90f63e0f4bb6f28c13979ec34e9139ed93bb6f4560a1f",
+   "e4bba1898f1d9899a4c7675ce57b54cb7062c497ff00798468daac7f49c3755de654721da0b343843fdea4e0b1fde78e",
+   "f4f2675d9bbdd8642418d58664f8c6b4af8f9b90af87adfde641ca4d364d2c60d117b23fcaba7430e735e96b0d14edee"
+  ],
+  "written": {
+   "o-3e5d41ff3b6bcdbbdc0ab948/1": [
+    "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515",
+    "90aed3b9c8dd38f9d434e296086d7ffbcb835499847757f22c6fc2e304d02d96a0859e3e48ba533d8bc9ba32afd74b65"
+   ],
+   "o-77c6dbe419fcf8baacd771c0/1": [
+    "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515",
+    "90aed3b9c8dd38f9d434e296086d7ffbcb835499847757f22c6fc2e304d02d96a0859e3e48ba533d8bc9ba32afd74b65"
+   ],
+   "o-b9449ad6a222de4cf4c45c05/1": [
+    "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515",
+    "a23321e2a2a1635f406ae7df12366d81bb8297ba04e57f4d8b6f888faf8321e1e9ed769a81f64bafeaeac07d67e449a1"
+   ],
+   "o-82eb3ca38af083ea819e7fce/1": [
+    "13c3e94b29871766e555f3b194553e24ead5b765aff06e8e11d3d6cd1e01418ae5ff9881a75c125e770e752fdc54427d",
+    "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515"
+   ],
+   "o-2cbad7462b2b842dac995bd6/1": [
+    "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515"
+   ],
+   "o-f622d1b297e5ed628740ee40/1": [
+    "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515"
+   ]
+  },
+  "attempted": {},
+  "people": {
+   "Owner": "be332ff9a3e643f0d8f3d8ce7268b221bd26abbb9dfd3cdb01c0df721eb1929a462e74e47b8c23767f2825a12dce6565",
+   "G1": "d77f4d0f41abe2a5f8407372f72c90afbc9d95daba69df8c2df90f63e0f4bb6f28c13979ec34e9139ed93bb6f4560a1f",
+   "G2": "a76beb46ee821906cf2cdc840511e38e3cf91978c715b1fb83d75e9ef9cb2e5794ca4cd9b2eee40e3767e43d5c7d458a",
+   "Q1": "88efb4e51f7a2623183ee27e4e4722e918f5eefea62389d127709728ee6633edbfb915d2ace332ee1bc58350b48b3433",
+   "Q2": "f4f2675d9bbdd8642418d58664f8c6b4af8f9b90af87adfde641ca4d364d2c60d117b23fcaba7430e735e96b0d14edee",
+   "Q3": "42e9747b0094a353710062a7dbe5768ff073aa432c24eeae90061a30490e312ff2caf3ca115410a5ba37bac3af489279",
+   "R1": "6c3022973ef82739bb3e8f76eed680a06bbfb7061bdd261feebe0155934a7c25240f3e17f26e0bdf4116b2098bb22515",
+   "W": "69a6efcd634209384c58f209658f4d24e939083006941358a98d024846cf6c1a80c0a5c09aed6a17eba7a3da307ccdd6",
+   "W2": "24a7516183910b2fd65bc629c0cdc5dcb63fef2030716695662bf218283175de9b670664b2631f8bc7bc2a9e19bb6c3a",
+   "AP": "e4bba1898f1d9899a4c7675ce57b54cb7062c497ff00798468daac7f49c3755de654721da0b343843fdea4e0b1fde78e",
+   "R2": "90aed3b9c8dd38f9d434e296086d7ffbcb835499847757f22c6fc2e304d02d96a0859e3e48ba533d8bc9ba32afd74b65",
+   "R4": "a23321e2a2a1635f406ae7df12366d81bb8297ba04e57f4d8b6f888faf8321e1e9ed769a81f64bafeaeac07d67e449a1",
+   "R5": "13c3e94b29871766e555f3b194553e24ead5b765aff06e8e11d3d6cd1e01418ae5ff9881a75c125e770e752fdc54427d",
+   "W3": "a50305997fdbb088bba2b38fc47ae5fbf80e1f978028046c6096d9df5d0553f5c0361fabb4de0a4b3cd3b60fcab1ed42"
+  }
+ },
+ "steps_ok": true,
+ "one_time_keys_alive_at_end": 0,
+ "capture_stats": {
+  "cap-garage-eth0": {
+   "packets captured": 1039,
+   "packets received by filter": 1039,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-eth0": {
+   "packets captured": 5833,
+   "packets received by filter": 5833,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-adv-eth0": {
+   "packets captured": 9046,
+   "packets received by filter": 9046,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-lo": {
+   "packets captured": 258,
+   "packets received by filter": 516,
+   "packets dropped by kernel": 0,
+   "complete": true
+  }
+ },
+ "memdump": {
+  "garage": [
+   {
+    "pid": 1,
+    "regions": 47,
+    "bytes": 117460992,
+    "cmdline": "/garage server ",
+    "unreadable": 1
+   }
+  ],
+  "openbao": [
+   {
+    "pid": 1,
+    "regions": 26,
+    "bytes": 231837696,
+    "cmdline": "bao server -config=/openbao/zd/bao.hcl ",
+    "unreadable": 2
+   }
+  ],
+  "gk": [
+   {
+    "pid": 1,
+    "regions": 176,
+    "bytes": 55918592,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "unreadable": 0
+   }
+  ]
+ },
+ "libs": {
+  "Owner": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "G1": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "G2": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  }
+ },
+ "diffs_outside_volumes": {
+  "zd-k16-garage": [],
+  "zd-k16-adv": [],
+  "zd-k16-gk": [],
+  "zd-k16-openbao": [],
+  "zd-k16-cap-garage-eth0": [],
+  "zd-k16-cap-gk-eth0": [],
+  "zd-k16-cap-adv-eth0": [],
+  "zd-k16-cap-gk-lo": [],
+  "zd-k16-d-owner": [],
+  "zd-k16-d-g1": [],
+  "zd-k16-d-g2": [],
+  "zd-k16-d-q1": [],
+  "zd-k16-d-q2": [],
+  "zd-k16-d-q3": [],
+  "zd-k16-d-r1": [],
+  "zd-k16-d-w": [],
+  "zd-k16-d-w2": [],
+  "zd-k16-d-ap": [],
+  "zd-k16-d-r2": [],
+  "zd-k16-d-r4": [],
+  "zd-k16-d-r5": [],
+  "zd-k16-d-w3": []
+ },
+ "mounts": {
+  "zd-k16-garage": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/garage.toml",
+    "/etc/garage.toml"
+   ],
+   [
+    "zd-k16-garage-data",
+    "/var/lib/garage/data"
+   ],
+   [
+    "zd-k16-garage-meta",
+    "/var/lib/garage/meta"
+   ]
+  ],
+  "zd-k16-adv": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/given",
+    "/given"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/relay.json",
+    "/cfg/relay.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-adv",
+    "/adv"
+   ]
+  ],
+  "zd-k16-gk": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/clock",
+    "/clock"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/gk",
+    "/cfg"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-gk-ledger",
+    "/ledger"
+   ],
+   [
+    "zd-k16-gk-state",
+    "/gk"
+   ]
+  ],
+  "zd-k16-openbao": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/bao.hcl",
+    "/openbao/zd/bao.hcl"
+   ],
+   [
+    "zd-k16-bao-audit",
+    "/openbao/audit"
+   ],
+   [
+    "zd-k16-bao-data",
+    "/openbao/data"
+   ],
+   [
+    "zd-k16-bao-tmp",
+    "/tmp"
+   ]
+  ],
+  "zd-k16-cap-garage-eth0": [
+   [
+    "zd-k16-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k16-cap-gk-eth0": [
+   [
+    "zd-k16-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k16-cap-adv-eth0": [
+   [
+    "zd-k16-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k16-cap-gk-lo": [
+   [
+    "zd-k16-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k16-d-owner": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-owner/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-owner-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-owner-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-owner-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-owner-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-g1": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-g1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-g1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-g1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-g1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-g1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-g2": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-g2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-g2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-g2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-g2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-g2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-q1": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-q1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-q1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-q1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-q1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-q1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-q2": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-q2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-q2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-q2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-q2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-q2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-q3": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-q3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-q3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-q3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-q3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-q3-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-r1": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-r1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-r1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-r1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-r1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-r1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-w": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-w/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-w-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-w-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-w-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-w-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-w2": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-w2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-w2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-w2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-w2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-w2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-ap": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-ap/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-ap-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-ap-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-ap-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-ap-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-r2": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-r2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-r2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-r2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-r2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-r2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-r4": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-r4/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-r4-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-r4-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-r4-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-r4-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-r5": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-r5/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-r5-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-r5-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-r5-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-r5-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k16-d-w3": [
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/d-w3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/K16/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k16-d-w3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k16-d-w3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k16-d-w3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k16-d-w3-state",
+    "/d/state"
+   ]
+  ]
+ },
+ "live_image": {
+  "expected": true,
+  "taken": true,
+  "ek": "79deb8be9c20a1d90e3e2fb747832e1ba58d57f3dfff7e30541126aaa87f051ed220feeb28a5b10da332d4d351af0dae",
+  "processes": [
+   {
+    "pid": 1,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "bytes": 55635968,
+    "regions": 176,
+    "unreadable": 0,
+    "error": null
+   },
+   {
+    "pid": 192,
+    "cmdline": "/usr/local/bin/python -m zd.keyproc open gatekeeper /ledger/onetime.zdl 7200 --expires-at 1600 --clock /clock/now --keep /gk/one-time/33a18766b6ad1630e0e3a6f1a4ff6fb5.key ",
+    "bytes": 36798464,
+    "regions": 97,
+    "unreadable": 0,
+    "error": null
+   }
+  ],
+  "ok": true
+ },
+ "undeposited_shares": [],
+ "one_time_needles": 52,
+ "checkpoints_missing": [],
+ "scan_exit": 0,
+ "memory_images_kept": {
+  "gk": 55930880,
+  "gk-live": 92446720
+ },
+ "scan": {
+  "ok": true,
+  "violations": [],
+  "missing": [],
+  "hits": 6996,
+  "needles": 578,
+  "coverage_errors": [],
+  "files_scanned": 286,
+  "bytes_scanned": 642258018
+ },
+ "scaffold_tracers": {
+  "train_markers": 400,
+  "train_markers_found_in_captures": 400,
+  "segment_tracer_found_only_after_reassembly_in": [
+   "adv-eth0.pcap",
+   "gk-eth0.pcap"
+  ],
+  "segment_tracer_found_by_plain_search_in": [],
+  "chunk_tracer_found_only_with_framing_removed_in": [
+   "adv-eth0.pcap",
+   "gk-eth0.pcap"
+  ],
+  "chunk_tracer_found_by_plain_search_in": [],
+  "ok": true
+ },
+ "ok": true,
+ "finished": 1797952108.803588,
+ "left_after_down": []
+}
