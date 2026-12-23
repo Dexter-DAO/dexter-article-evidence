@@ -1,26 +1,10 @@
 # Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)
 
-## Check it yourself
-```bash
-git clone --depth 1 https://github.com/Dexter-DAO/dexter-article-evidence
-cd dexter-article-evidence/releases/2026-12-21/every-classical-key-forged-ml-dsa-87
-python3 verify_post_quantum_run.py --rpc https://api.devnet.solana.com
-python3 -c "import json; s=json.load(open('attempt-4/summary.json')); [print(f'Account {n}:', s[f'account_{n}']['line']['taken_from_custody'], 'taken,', s[f'account_{n}']['line']['taken_share']) for n in (9, 8)]"
-```
-You need Python 3 and `openssl`. The check took about 12 seconds on a Mac, and the last three lines should read:
-```text
-Every check above passed.
-Account 9: 0.000000 taken, 0.00%
-Account 8: 10000.000000 taken, 100.00%
-```
-Scope: this is one devnet run with test tokens, on unaudited, upgradeable programs. Dexter ran both sides, and this build's source isn't published.
-Limits: the forger held classical keys only, never an owner's or guardian's post-quantum key, an upgrade key or a validator key. Account 9's zero comes from its setup, described below.
-
 On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with. Two of its post-quantum guardians then moved it to an ML-DSA-87 owner at the same address. Other public tests, among them QoreChain's Q-Day Drill (November 18, 2026, ML-DSA-87), the Q-Day Challenge on QMS Testnet (ML-DSA-44) and the Mythos Challenge (Falcon), have given an attacker, or published, the one classical key of an account or vault that also needs a post-quantum signature. We found no other public record of an account whose only owner key was a classical key when an attacker held every classical key it had, that lost none of its assets, and that its post-quantum guardians then moved to a post-quantum owner at the same address (searched December 22, 2026; the other public tests we found are described under "Other public tests").
 
 On December 21, 2026, Dexter ran its post-quantum follow-up on public Solana devnet. A script held every classical key of each tested Account, except on Account 6, where it held only the owner's passkey. Every owner's and guardian's post-quantum key was an ML-DSA-87 key. The run sent 2,278 step transactions: 1,949 landed and 329 were refused, as the predictions committed before the run said. Each refusal came from the program, error code, instruction index and source line its predicted row names. All 120 figures stated before the run were met, with none off and none left unread. Accounts 1, 4, 5, 6 and 7 lost between 2.06% and 2.81% of their custody. Accounts 2, 3 and 8, seller S2 and financier F2 were emptied, as their stated figures predicted.
 
-An outside service stamped the predictions before the run's first step. DigiCert's RFC 3161 time-stamping service stamped the memo's line at 14:53:07 UTC and the list of every prediction file with its sha256 at 14:53:09 UTC. The memo that carries the predictions' hashes is in a devnet block whose time is 14:53:11 UTC, and the run's first refusal came 2 minutes 17 seconds after the later stamp. "The script and its checks" below gives the commands, and "The outside stamps" what each stamp proves.
+An outside service stamped the predictions before the run's first step. DigiCert's RFC 3161 time-stamping service stamped the memo's line at 14:53:07 UTC and the list of every prediction file with its sha256 at 14:53:09 UTC. The memo that carries the predictions' hashes is in a devnet block whose time is 14:53:11 UTC, and the run's first refusal came 2 minutes 17 seconds after the later stamp. "How to check it" below gives the commands, and "The outside stamps" what each stamp proves.
 
 This is the follow-up that the [December 15 release](https://github.com/Dexter-DAO/dexter-article-evidence/tree/main/releases/2026-12-15/every-classical-key-forged) named as planned next. That run's guardians used SLH-DSA-SHA2-128s keys. In this run all 35 post-quantum key records the record lists are ML-DSA-87 (`attempt-4/key-records.json`, the record's list, not a chain read). Four of them are left incomplete on purpose, two unsealed (never given the Registry's seal on chain, the mark that all of a key record's parts are written and that it may be used) and two partly expanded, for refusals the predictions describe, such as "A4 N: unsealed key record" and "1.17 a check against N's unexpanded record".
 
@@ -48,9 +32,7 @@ The prediction files in `expectations/` are the working documents as they were c
 
 Addendum 14 line 7 says that "a Solana transaction holds 1,232 bytes in all". On devnet, where this run was, that has been the limit of the legacy and version 0 formats only since September 3, 2026, when SIMD-0385 (version 1 transactions, which may hold 4,096 bytes) was activated there: its feature account, `txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL` (`enable_tx_v1` in Agave 4.4.0), records activation at devnet slot 492,480,000, whose block time is 11:38:04 UTC that day (read from devnet with `getAccountInfo` and `getBlockTime` on December 22, UTC). This run's transactions are version 1: its memo transaction, saved in `chain-anchor/`, is a version 1 transaction of 582 bytes.
 
-<a id="what-the-forger-took-party-by-party"></a>
-
-## Taken by the forger, party by party
+## What the forger took, party by party
 
 Every buyer Account started with 10,000 Test USD, the run's devnet test token. "Taken" is `taken_from_custody` in `attempt-4/summary.json`: how far the Account's custody fell from the onset to the end, less the owner's own payments. Each Account's guardian rule is given beside its result as the record states it.
 
@@ -94,9 +76,7 @@ Account 8 lists one post-quantum guardian, Q, under the rule (2, 1). It has no c
 
 Account 8 is the comparison: the same forger, but an Account with one post-quantum guardian, no end date for its classical keys, and nobody locking it during the two-hour wait. The forger swapped in its own guardians and took all 10,000. Nobody locked Account 9 during its wait either. The setup is the difference between that and zero.
 
-<a id="what-was-predicted-and-on-what-basis"></a>
-
-## The predictions and their basis
+## What was predicted, and on what basis
 
 The predictions are the files in `expectations/`, copied byte for byte from commit `65c79eb1b1f409fe73bc93f1ff3c9c9d54bca554` of Dexter's private run branch. That commit holds the base files and 58 addenda. Git dates it 14:38:25 UTC on December 21. A committer sets that date, so the evidence of order is the outside stamps and the chain instead.
 
@@ -120,9 +100,7 @@ The stated figures are 143 named figures in the addenda's tables. Later addenda 
 
 The refusal rows are 279 rows in five files, `REFUSAL-LINES.md` and its four later companions, each giving the program, error, code, instruction index and source line of one predicted refusal. A row's instruction column gives the last instruction the programs logged before the error; in 4 of the 270 rows used (two on financier F2, one on financier F1 and step 2.4 on Account 2) that is the Registry's `ProtectorGuard`, an inner call that had already returned, and ClaimsCore's own instruction refused. The run's 329 refusals match 270 of them. A row whose step reads "draw tick <k>" stands for every tick of the forger's probe on its party, and EXPECTED-LONG.md line 11 says that probe is refused at each tick. The other 9 rows are for steps the run does not send, as addendum 45 line 12 and REFUSAL-LINES-45.md line 8 say. No prediction file lists the steps expected to land. REFUSAL-LINES.md line 8 says the rows are every step the run sends expecting a refusal, so the prediction for each of the 1,949 landed steps is that it has no row, and none has one.
 
-<a id="how-to-check-it"></a>
-
-## The script and its checks
+## How to check it
 
 Run the script in this folder with Python 3; it needs nothing outside the standard library:
 
@@ -245,9 +223,7 @@ The four Dexter programs are the same builds as on December 15, from commit `29b
 
 The Accounts hold tokens in Swig, a third-party wallet program, [`swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB`](https://solscan.io/account/swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB?cluster=devnet). Addendum 58 pins its build: sha256 `536ca747a38d2f50b82422c4b5eabd6eb75473bdb1c16797bdac5825e56a3405`, 485,680 bytes, last deployed at slot 533,459,968 by its upgrade authority `yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb`, a key that is not Dexter's. EXPECTED.md 0.2 and 0.4 say that if Swig differs from its pin at the start of the run, nothing is sent. The run used that build, and it did not change during the run. In the record's words, "Its code was not reviewed for this run."
 
-<a id="what-this-run-does-not-show"></a>
-
-## Limits of this run
+## What this run does not show
 
 - It is one run on devnet, with unaudited programs that are upgradeable on devnet and test tokens of no value. One script held every key in the run, the defenders' and the forger's.
 - The attacker model is restricted. The forger held classical keys only: every classical key on each tested Account, or on Account 6 the owner's passkey alone. It held no owner's or guardian's post-quantum key, neither upgrade key and no validator key. The predictions state that the forger holds, of each passkey, the P-256 signing key and not the passkey's PRF secret, which "never appears on chain" and from which the key that seals the owner's post-quantum seed is derived (EXPECTED.md lines 23 and 48; addendum 49 sections 1 and 3). No file in this release measures what the forger held, and the predictions list the secret's independence of the signing key, "however an authenticator stores or syncs it", as an assumption the run cannot test (EXPECTED.md 8.7). What the record shows, and check (n) checks: of the 48 post-quantum approval instructions in transactions the forger's own fee payer paid, 5 landed: 4 by the forger's own two keys on Account 8, and Q's approval ending Account 1's classical family, which the forger sent with its own fee payer and which landed exactly as Q signed, the payer outside the instruction Q approved (1.18). The other 43 were refused: 11 by the forger's own keys; the 28 doors on Account 1 and seller S1, each a signature that does not verify under its key record, the forger's own key's buffer, or a genuine signature put before another target, index or role, or presented expired or twice; and S1's and F1's own consents to the forger's agent X1's order, refused under Account 1's lock and after its recovery (1.20 and 1.23). The post-quantum keys it used, among them the two it put on Account 8's list, were its own.
@@ -271,13 +247,9 @@ Related public work that is not an attack test. On Solana, the Solana Foundation
 
 The search used web search, GitHub's repository search, the projects' own pages, READMEs, documentation and release notes, and news pages that quote them. It did not search posts on X, Discord or Telegram (the one X post quoted above is quoted as Solana Compass gives it), videos, anything not in English, the Q-Day Drill's attack log, which its organisers have not published, or every team's entry in QoreChain's drill: eight were read.
 
-<a id="what-was-changed-for-this-release"></a>
-
-## Changed for this release
+## What was changed for this release
 
 Nothing that was copied. Every copied file is byte for byte its source, and each of the 13 record files matches its line in the record's stamped fingerprint. Written for this release: this README, `attempt-4/stamps/README.md`, `chain-anchor/README.md`, `HELD.txt`, `.gitattributes`, `verify_post_quantum_run.py`, `funding-anchor/SHA256SUMS` and `SHA256SUMS`. `funding-anchor/funding-transaction-json.json` was saved for this release, as devnet returned it on December 21, 2026 at 22:50 UTC (`getTransaction`, commitment `finalized`), and `funding-anchor/SHA256SUMS.tsq` and `.tsr` are a DigiCert stamp of its sha256 made for this release. The launch's stamps in `attempt-4/launch-stamps/` are its own files, byte for byte. `check_48_against_41.py` and `attempt-4/stamps/digicert-trusted-root-g4.pem` come from the run's branch, byte for byte. `specimen/specimen.json` was written for this release from the run's private state, and `specimen/key-record-account.json` was saved for it from devnet (`getAccountInfo`, commitment `finalized`, on December 21, 2026 at 23:33 UTC); their `.tsq` and `.tsr` files are DigiCert stamps of their sha256 made for this release. The seven `specimen/setup-*-base64.json` files were saved for it from devnet (`getTransaction`, encoding `base64`, commitment `finalized`, on December 22, 2026 from 00:11:55 to 00:12:05 UTC). In `nist-vectors/`, the keyGen and sigGen files come from the run's branch byte for byte, and the sigVer file is cut from the branch's as "The specimen" says. The 1,267 files in `approvals/transactions/` were saved for it from devnet (`getTransaction`, encoding `base64`, commitment `confirmed`, on December 22, 2026 from 04:41:20 to 05:10:21 UTC), and `approvals/MANIFEST.tsv` was written for it.
-
-Since the release, on December 23, 2026: this README gained the check under its title, and five of its headings were reworded, with their old anchors kept. Its line in `SHA256SUMS` was updated to match. No other file of the release changed.
 
 ## Folder contents
 
