@@ -1,5 +1,7 @@
 # The Account programs on Solana devnet, November 19, 2026
 
+December 23, 2026: the programs at these four devnet addresses were upgraded with different bytes on December 22 and 23, 2026 (UTC), so a program dumped from devnet now differs from the hashes on this page. All 74 transactions of the November 19 run still read back from devnet by signature: on December 23 each was finalized at the slot the record gives, 62 accepted and 12 refused. [The programs](#the-programs) gives the new slots and the upgrade transactions.
+
 On November 19, 2026 the four Account programs were deployed to Solana devnet (genesis `EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG`) and a sequence of 74 transactions was sent to them over public JSON-RPC between 4:02 and 4:10 PM Eastern. The programs accepted 62 and refused 12. Each refusal is the error the sequence named before sending. 447 checks on the resulting state passed. The same sequence on a local validator with the same build gave the same counts.
 
 ## The programs
@@ -11,7 +13,9 @@ Each program's bytes were read back from devnet after the deploy and equal the b
 - PoolIssuer, `DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x`, 197,432 bytes, sha256 `97d95b58df5c6fc60f92adfb1ca6a0e31be119f50d3a5b2564b50d6a05473119`, deployed in slot 524119584.
 - DeliveryRules, `DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt`, 276,224 bytes, sha256 `55a6792033e1e29f4d898b0a12e3a66b46eae6b8990b2eaca2853e51456c61c2`, deployed in slot 524119613.
 
-On December 6, 2026, between 1:34 and 1:36 AM Eastern, each of the four programs was upgraded with its own bytes. Devnet had halved the rent an account must hold, and an upgrade returns the surplus. No byte changed: every sha256 and every length above is the same on chain today. The slot each program reports as last deployed moved, because a same-bytes upgrade counts as a deployment. The slots are now 530015039 for ClaimsCore, 530014850 for PrincipalRegistry, 530014573 for PoolIssuer and 530014691 for DeliveryRules. The four upgrade transactions: [ClaimsCore](https://solscan.io/tx/3qXmhPPeJootBK3fBeJEFzB2CKHmAocivFJVVx2kyMsDn81nfD2oP4o3m4Da6oqAZjbJhAHMX8Sufao6yAqVvnnv?cluster=devnet), [PrincipalRegistry](https://solscan.io/tx/4arcYDZ4U9XyJ59nJ7WoaNjYaCnBpxMkwPijVArWHBig81s3YH4uqBbPia37Ujf4hei3hBAbiTRtTkLoMFdbHWFc?cluster=devnet), [PoolIssuer](https://solscan.io/tx/5VobwjBSaPsd47Urq35UGNBVCb1pwRE4tNj1xGjpA96JCnMncywHBoMi21uunvsHP4SMeJaqjdPwT27p7GDSihKS?cluster=devnet), [DeliveryRules](https://solscan.io/tx/3A2BKpsQQcPpQLqjR4kNfeGCJxvPdUwCGNuSVNbrEVWsyQLj2PUBTgqYHkC7BEcjai86zkXmsykVVgecu9wG3uWa?cluster=devnet).
+On December 6, 2026, between 1:34 and 1:36 AM Eastern, each of the four programs was upgraded with its own bytes. Devnet had halved the rent an account must hold, and an upgrade returns the surplus. No byte changed: every sha256 and every length above was the same on chain after it. The slot each program reports as last deployed moved, because a same-bytes upgrade counts as a deployment. The slots became 530015039 for ClaimsCore, 530014850 for PrincipalRegistry, 530014573 for PoolIssuer and 530014691 for DeliveryRules. The four upgrade transactions: [ClaimsCore](https://solscan.io/tx/3qXmhPPeJootBK3fBeJEFzB2CKHmAocivFJVVx2kyMsDn81nfD2oP4o3m4Da6oqAZjbJhAHMX8Sufao6yAqVvnnv?cluster=devnet), [PrincipalRegistry](https://solscan.io/tx/4arcYDZ4U9XyJ59nJ7WoaNjYaCnBpxMkwPijVArWHBig81s3YH4uqBbPia37Ujf4hei3hBAbiTRtTkLoMFdbHWFc?cluster=devnet), [PoolIssuer](https://solscan.io/tx/5VobwjBSaPsd47Urq35UGNBVCb1pwRE4tNj1xGjpA96JCnMncywHBoMi21uunvsHP4SMeJaqjdPwT27p7GDSihKS?cluster=devnet), [DeliveryRules](https://solscan.io/tx/3A2BKpsQQcPpQLqjR4kNfeGCJxvPdUwCGNuSVNbrEVWsyQLj2PUBTgqYHkC7BEcjai86zkXmsykVVgecu9wG3uWa?cluster=devnet).
+
+On December 22, 2026, between 20:42 and 20:52 UTC, the upgrade key the record names, `FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB`, upgraded all four programs with different bytes. It upgraded ClaimsCore and PrincipalRegistry again on December 23, at 06:23 and 06:24 UTC. The hashes and lengths above are those of the November 19 build, which the run used and the record read back that day, and a program dumped from devnet now returns the later bytes. Read on December 23, 2026 at 20:25 UTC, the last-deployed slots were 536132957 for ClaimsCore, 536133338 for PrincipalRegistry, 535989023 for PoolIssuer and 535989740 for DeliveryRules. The upgrade transactions that set them: [ClaimsCore](https://solscan.io/tx/3kzXkG27utJxKAHvctC55fv5QyhpNFSakwz4mXw9ZJLcsp8Jg8cTFFqCmkSEkjRPCjDQPkJodbdQDGmw8LUf1jMP?cluster=devnet), [PrincipalRegistry](https://solscan.io/tx/3rCUoB2FU7CxpGgJsYDCoDbJoYXBisX1foBwBmgJCrt5SzzRK4mYuFNQd2VDaDDpsT56TDb5kUcJLfyBggCMv7j7?cluster=devnet), [PoolIssuer](https://solscan.io/tx/4Zd6Y5MNoHA4WPTB78mXHYkxVsDhNr6xcCLwvnsWcAsfUMkeNwRwBvDAumtxHbNbAeBJN1ZPUq25t5cWc53deLxc?cluster=devnet), [DeliveryRules](https://solscan.io/tx/2mUyjE4ymYEfYQ7LUraqthcp4UZKqUXvVPXyXdYfPhoKmgPBD1uct1opR7J8HbpGmKf1VkKsv6XUq7JuFpbyLEyC?cluster=devnet).
 
 These are devnet deployments. Nothing is deployed on mainnet. On devnet all four programs are upgradeable by one key, and ClaimsCore accepts an upgradeable rules program only when it shares ClaimsCore's own upgrade authority.
 
@@ -101,13 +105,13 @@ Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]
 Program log: Instruction: AcceptFinancedTab
 ```
 
-For the repayment sent again with a used number, `5BLCGGtPyfyegcPyGYXAyfFgmU4HojGksLYDd1LwYYkNx1hMSjX6N8ZdEYLrfb6uR3aNp9y7SmYhPP2DKMEFJoSy`, the record gives slot 524120780 and the error `{'InstructionError': [0, {'Custom': 6092}]}`. To check a program against its hash, dump it with the Solana CLI and hash the file:
+For the repayment sent again with a used number, `5BLCGGtPyfyegcPyGYXAyfFgmU4HojGksLYDd1LwYYkNx1hMSjX6N8ZdEYLrfb6uR3aNp9y7SmYhPP2DKMEFJoSy`, the record gives slot 524120780 and the error `{'InstructionError': [0, {'Custom': 6092}]}`. To read the bytes a program address holds, dump it with the Solana CLI and hash the file:
 
 ```sh
 solana program dump DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu claims_core.so --url https://api.devnet.solana.com
 sha256sum claims_core.so
 ```
 
-The record's hash for ClaimsCore is `6144105bd973f843080e9eb15013cc8ab20069608e35ea46627e9ccdfcb98e0a`. To check the files against their hashes, run `sha256sum -c SHA256SUMS` in this folder.
+The record's hash for ClaimsCore is `6144105bd973f843080e9eb15013cc8ab20069608e35ea46627e9ccdfcb98e0a`. Since the upgrade of December 22, 2026 the dump returns the later bytes, so its hash differs from the record's. To check the files against their hashes, run `sha256sum -c SHA256SUMS` in this folder.
 
 The [Tab receipt book record](../tab-receipt-book/README.md) holds the local runs of the closes and of the numbered payments, with every refusal by row. The [November 18 devnet run](../../2026-11-18/devnet/README.md) is the earlier build at its earlier addresses.
