@@ -43,6 +43,12 @@ Whether designated information stays closed, and its owners in control, after ev
 
 [Commit refusals](releases/2026-11-18/README.md) · [Refused wallet operations](excerpts/records.md#twelve-refused-wallet-operations) · [Source excerpts](excerpts/account-programs.md) · [Full negative-test index](research-index.json)
 
+## On the public record
+
+Filings with two regulators, two Internet-Drafts on the IETF datatracker, a draft in Solana's sRFC forum and a pull request the x402 maintainers merged.
+
+[SEC comment letter, File No. S7-2026-30, December 15, 2026](https://dexter.cash/papers/sec-transfer-agent-rules) · [CFTC comment letter, RIN 3038-AF80, December 14, 2026](https://dexter.cash/papers/cftc-crypto-asset-markets) · [Open Tabs Internet-Draft](https://datatracker.ietf.org/doc/draft-sander-open-tabs/) · [Open Tabs passkey Internet-Draft](https://datatracker.ietf.org/doc/draft-sander-open-tabs-passkey/) · [Solana sRFC #18](https://github.com/solana-foundation/SRFCs/discussions/18) · [x402 PR #1527](https://github.com/x402-foundation/x402/pull/1527)
+
 ## Evidence library
 
 <a id="december-1--enterprise-and-credit"></a>
@@ -50,7 +56,7 @@ Whether designated information stays closed, and its owners in control, after ev
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
-[All release guides](README.md#evidence-library) · [Record excerpts](excerpts/records.md) · [World Chain bridge](https://github.com/Dexter-DAO/world-chain-bridge) (separate research repository)
+[All twelve release guides, November 6 to December 22, 2026](README.md#evidence-library) · [Record excerpts](excerpts/records.md) · [World Chain bridge](https://github.com/Dexter-DAO/world-chain-bridge) (separate research repository)
 
 ## Articles
 
@@ -58,4 +64,4 @@ Whether designated information stays closed, and its owners in control, after ev
 
 ## Check them yourself
 
-[Downloads, checksum and reproduction](README.md#check-them-yourself)
+[The 30-second check of the December 21 and December 22 records, and the archived December 3 package](README.md#check-them-yourself) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)
