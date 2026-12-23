@@ -1,5 +1,21 @@
 # Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)
 
+## Check it yourself
+```bash
+git clone --depth 1 https://github.com/Dexter-DAO/dexter-article-evidence
+cd dexter-article-evidence/releases/2026-12-21/every-classical-key-forged-ml-dsa-87
+python3 verify_post_quantum_run.py --rpc https://api.devnet.solana.com
+python3 -c "import json; s=json.load(open('attempt-4/summary.json')); [print(f'Account {n}:', s[f'account_{n}']['line']['taken_from_custody'], 'taken,', s[f'account_{n}']['line']['taken_share']) for n in (9, 8)]"
+```
+You need Python 3 and `openssl`. The check took about 12 seconds on a Mac, and the last three lines should read:
+```text
+Every check above passed.
+Account 9: 0.000000 taken, 0.00%
+Account 8: 10000.000000 taken, 100.00%
+```
+Scope: this is one devnet run with test tokens, on unaudited, upgradeable programs. Dexter ran both sides, and this build's source isn't published.
+Limits: the forger held classical keys only, never an owner's or guardian's post-quantum key, an upgrade key or a validator key. Account 9's zero comes from its setup, described below.
+
 On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with. Two of its post-quantum guardians then moved it to an ML-DSA-87 owner at the same address. Other public tests, among them QoreChain's Q-Day Drill (November 18, 2026, ML-DSA-87), the Q-Day Challenge on QMS Testnet (ML-DSA-44) and the Mythos Challenge (Falcon), have given an attacker, or published, the one classical key of an account or vault that also needs a post-quantum signature. We found no other public record of an account whose only owner key was a classical key when an attacker held every classical key it had, that lost none of its assets, and that its post-quantum guardians then moved to a post-quantum owner at the same address (searched December 22, 2026; the other public tests we found are described under "Other public tests").
 
 On December 21, 2026, Dexter ran its post-quantum follow-up on public Solana devnet. A script held every classical key of each tested Account, except on Account 6, where it held only the owner's passkey. Every owner's and guardian's post-quantum key was an ML-DSA-87 key. The run sent 2,278 step transactions: 1,949 landed and 329 were refused, as the predictions committed before the run said. Each refusal came from the program, error code, instruction index and source line its predicted row names. All 120 figures stated before the run were met, with none off and none left unread. Accounts 1, 4, 5, 6 and 7 lost between 2.06% and 2.81% of their custody. Accounts 2, 3 and 8, seller S2 and financier F2 were emptied, as their stated figures predicted.
