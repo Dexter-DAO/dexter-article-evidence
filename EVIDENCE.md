@@ -37,7 +37,7 @@ The release guides contain the detailed records. The research index connects all
 
 Whether designated information stays closed, and its owners in control, after every classical key has been forged.
 
-[Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md) · [December 22 reader's guide](releases/2026-12-22/README.md) · [Comparison script](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py)
+[Critical information sealed against an attacker who holds every classical key, with readers' devices that take only the record the gatekeeper server accepted (off-chain test, December 23, 2026)](releases/2026-12-23/sealed-information-every-classical-key-forged-reader-check-ml-kem-1024/FIRST-SCREEN.md) · [December 23 reader's guide](releases/2026-12-23/README.md) · [Comparison script](releases/2026-12-23/sealed-information-every-classical-key-forged-reader-check-ml-kem-1024/compare.py) · [Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/FIRST-SCREEN.md) · [December 22 reader's guide](releases/2026-12-22/README.md) · [Comparison script](releases/2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024/compare.py)
 
 ## What the programs refused
 
@@ -56,7 +56,7 @@ Filings with two regulators, two Internet-Drafts on the IETF datatracker, a draf
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
-[All twelve release guides, November 6 to December 22, 2026](README.md#evidence-library) · [Record excerpts](excerpts/records.md) · [World Chain bridge](https://github.com/Dexter-DAO/world-chain-bridge) (separate research repository)
+[All thirteen release guides, November 6 to December 23, 2026](README.md#evidence-library) · [Record excerpts](excerpts/records.md) · [World Chain bridge](https://github.com/Dexter-DAO/world-chain-bridge) (separate research repository)
 
 ## Articles
 
@@ -64,4 +64,4 @@ Filings with two regulators, two Internet-Drafts on the IETF datatracker, a draf
 
 ## Check them yourself
 
-[The 30-second check of the December 21 and December 22 records, and the archived December 3 package](README.md#check-them-yourself) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)
+[The 30-second check of the December 21 and December 23 records, and the archived December 3 package](README.md#check-them-yourself) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)
