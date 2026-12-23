@@ -1,0 +1,215 @@
+{
+ "arm": "K11",
+ "captures_complete": true,
+ "chains": {
+  "chains": 15,
+  "heads": {
+   "ap": [
+    0,
+    "cc07be05761c4b9c"
+   ],
+   "g1": [
+    0,
+    "cc07be05761c4b9c"
+   ],
+   "g2": [
+    0,
+    "cc07be05761c4b9c"
+   ],
+   "gatekeeper": [
+    9,
+    "8e35991ea2dcf276"
+   ],
+   "owner": [
+    7,
+    "b6cb659f15198766"
+   ],
+   "q1": [
+    7,
+    "b6cb659f15198766"
+   ],
+   "q2": [
+    7,
+    "b6cb659f15198766"
+   ],
+   "q3": [
+    0,
+    "cc07be05761c4b9c"
+   ],
+   "r1": [
+    0,
+    "cc07be05761c4b9c"
+   ],
+   "r2": [
+    3,
+    "d1ea2207eac53d98"
+   ],
+   "r4": [
+    1,
+    "49eb416e7c42a928"
+   ],
+   "r5": [
+    2,
+    "b85149c876926417"
+   ],
+   "w": [
+    8,
+    "5fdb0fdf64ea823d"
+   ],
+   "w2": [
+    6,
+    "0a28a80929902a98"
+   ],
+   "w3": [
+    7,
+    "b6cb659f15198766"
+   ]
+  },
+  "ok": true,
+  "problems": [],
+  "records": 57
+ },
+ "checkpoints": {},
+ "closure": {
+  "ciphertexts": 5,
+  "deposits_opened": [],
+  "deposits_recorded": 5,
+  "deposits_to_the_gatekeepers_own_keys_opened": 0,
+  "gatekeeper_keys_in_hand": 0,
+  "keys_in_hand": [
+   "R2",
+   "R4",
+   "R5",
+   "recovered-0"
+  ],
+  "objects_known": 5,
+  "ok": true,
+  "one_time_keys_in_hand": 2,
+  "one_time_keys_recovered_from_passkeys": 0,
+  "opened": [
+   "d3"
+  ],
+  "predicted": [
+   "d3"
+  ],
+  "private_keys_recovered_from_passkeys": 1,
+  "releases_opened": [],
+  "releases_recorded": 1,
+  "shares_in_hand": 1,
+  "with": {
+   "d3": "R4"
+  },
+  "wraps": 9
+ },
+ "control": {
+  "deposits": 5,
+  "deposits_opened": 5,
+  "deposits_to_a_key_outside_the_ledgers": 0,
+  "long_term_gatekeeper_keys": 1,
+  "long_term_reader_keys": 4,
+  "not_opened": [],
+  "ok": true,
+  "one_time_keys_in_the_ledgers": 7,
+  "releases": 1,
+  "releases_opened": 1,
+  "releases_to_a_key_outside_the_ledgers": 0,
+  "releases_to_a_reader_outside_the_ledgers": 0
+ },
+ "decapsulations": {
+  "decapsulation_keys_in_the_ledgers": 4,
+  "differ": [],
+  "ok": true,
+  "repeated": 9,
+  "same_secret": 9
+ },
+ "libraries": {
+  "cryptographic_library": [
+   {
+    "devices": 14,
+    "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+    "version": "OpenSSL 3.5.10 1 Dec 2026"
+   }
+  ],
+  "ok": true
+ },
+ "live_image": {
+  "expected": true,
+  "ok": true,
+  "taken": true
+ },
+ "messages": {
+  "ok": true,
+  "steps": 0
+ },
+ "mounts": {
+  "ledger_mounted_elsewhere": [],
+  "ok": true
+ },
+ "nothing_changed_outside_volumes": true,
+ "ok": true,
+ "one_time_keys_alive_at_end": 0,
+ "openssl_command": {
+  "sample": 6,
+  "verified": 6,
+  "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+ },
+ "outcome": {
+  "differ": [],
+  "ok": true,
+  "refusals": 1,
+  "steps_predicted": 30,
+  "steps_recorded": 30
+ },
+ "predictions_sha256": "f0bd23501c00ef9fce5f5009cda87de1603159d6a68f9df21b9763f8a588e0d3",
+ "reads": {
+  "expected_to_be_the_forgers": [],
+  "held_against_what_was_written": 1,
+  "no_written_hash_for": [],
+  "not_the_written_content": [],
+  "ok": true,
+  "reads": 1
+ },
+ "record": "/rec",
+ "samples_exported": 6,
+ "scan": {
+  "bytes_scanned": 646410875,
+  "files_scanned": 267,
+  "hits": 6954,
+  "missing": 0,
+  "needles": 565,
+  "ok": true,
+  "violations": 0
+ },
+ "signatures_verified_again": {
+  "ED25519": 0,
+  "ML-DSA-87": 173,
+  "P-256": 57,
+  "failed": 0
+ },
+ "spent": {
+  "answered_to_a_devices_request": 1,
+  "from": "the relay's log and the devices' ledgers of one-time keys, by the wall-clock times of each step",
+  "not_opened": {},
+  "ok": true,
+  "opened_by_that_device": 1
+ },
+ "statements": {
+  "gatekeeper_keys_in_the_chains": 1,
+  "releases_answered": 1,
+  "signed_by_a_gatekeeper_key_of_the_chain": 1,
+  "signed_by_another_listed_key": 0,
+  "signed_by_no_key_of_the_chain": 0,
+  "with_a_statement": 1
+ },
+ "unforeseen": {
+  "in_steps": [],
+  "in_the_runs_own_list": 0,
+  "ok": true
+ },
+ "wraps": {
+  "made": 9,
+  "ok": true,
+  "to_a_key_the_record_does_not_name": []
+ }
+}
