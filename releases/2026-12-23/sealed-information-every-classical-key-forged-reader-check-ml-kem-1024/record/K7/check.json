@@ -1,0 +1,104 @@
+{
+ "arm": "K7",
+ "captures_complete": true,
+ "chains": {
+  "chains": 0,
+  "heads": {},
+  "ok": true,
+  "problems": [],
+  "records": 0
+ },
+ "closure": {
+  "skipped": "no holding in this arm: K7 is another arrangement, opened three ways by its script"
+ },
+ "libraries": {
+  "cryptographic_library": [
+   {
+    "devices": 2,
+    "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+    "version": "OpenSSL 3.5.10 1 Dec 2026"
+   }
+  ],
+  "ok": true
+ },
+ "live_image": {
+  "expected": false,
+  "ok": true,
+  "taken": false
+ },
+ "messages": {
+  "ok": true,
+  "steps": 0
+ },
+ "mounts": {
+  "ledger_mounted_elsewhere": [],
+  "ok": true
+ },
+ "nothing_changed_outside_volumes": true,
+ "ok": true,
+ "one_time_keys_alive_at_end": 0,
+ "openssl_command": {
+  "sample": 0,
+  "verified": 0,
+  "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+ },
+ "outcome": {
+  "differ": [],
+  "ok": true,
+  "refusals": 0,
+  "steps_predicted": 5,
+  "steps_recorded": 5
+ },
+ "predictions_sha256": "88c5097da36f5aa2569ec97cb1efd74e1a4c628ec35102fb037cfbb1b377194d",
+ "reads": {
+  "expected_to_be_the_forgers": [],
+  "held_against_what_was_written": 0,
+  "no_written_hash_for": [],
+  "not_the_written_content": [],
+  "ok": true,
+  "reads": 0
+ },
+ "record": "/rec",
+ "samples_exported": 0,
+ "scan": {
+  "bytes_scanned": 452987839,
+  "files_scanned": 73,
+  "hits": 61,
+  "missing": 0,
+  "needles": 10,
+  "ok": true,
+  "violations": 0
+ },
+ "signatures_verified_again": {
+  "ED25519": 0,
+  "ML-DSA-87": 0,
+  "P-256": 0,
+  "failed": 0
+ },
+ "spent": {
+  "answered_to_a_devices_request": 0,
+  "from": "the relay's log and the devices' ledgers of one-time keys, by the wall-clock times of each step",
+  "not_opened": {},
+  "ok": true,
+  "opened_by_that_device": 0
+ },
+ "statements": {
+  "gatekeeper_keys_in_the_chains": 0,
+  "releases_answered": 0,
+  "signed_by_a_gatekeeper_key_of_the_chain": 0,
+  "signed_by_another_listed_key": 0,
+  "signed_by_no_key_of_the_chain": 0,
+  "with_a_statement": 0
+ },
+ "unforeseen": {
+  "in_steps": [],
+  "in_the_runs_own_list": 0,
+  "ok": true
+ },
+ "wraps": {
+  "made": 0,
+  "ok": true,
+  "to_a_key_the_record_does_not_name": []
+ }
+}
