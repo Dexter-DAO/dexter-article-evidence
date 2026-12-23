@@ -3,14 +3,53 @@
 </p>
 
 <a id="dexter--research--evidence"></a>
+<a id="dexter-research-and-evidence"></a>
 
-# Dexter research and evidence
+# The first to split the account from the key.
 
-Dexter Labs Corporation is building a financial network around **principal-centric accounting**: a financial architecture that organizes capital, economic authority, commitments and earned claims around the economic principal rather than the institution administering its account.
+Keys come and go. The account address and its commitments stay put. A Dexter Account keeps its address when guardians chosen in advance replace a stolen owner key, and an outside lender can lock credit to a single order. The architecture behind the split is **principal-centric accounting**: it organizes capital, economic authority, commitments and earned claims around the economic principal rather than the institution administering its account.
 
-Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. This repository contains the execution records, program source and reproducible tests behind that architecture.
+Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. This repository holds Dexter Labs Corporation's research and evidence for that architecture: the execution records, program source and reproducible tests, in twelve dated releases from November 6 to December 22, 2026. The Account programs run on Solana devnet with test tokens, and their code is unaudited. The two mainnet records below ran the earlier Vault program.
 
 [Company reference](https://dexter.cash/llms.txt) · [Public filings](https://dexter.cash/papers) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-05/CLAIMS.md)
+
+## Check them yourself
+
+Both of the newest records check from a fresh clone in about 30 seconds. You need Python 3 and `openssl`.
+
+```bash
+git clone --depth 1 https://github.com/Dexter-DAO/dexter-article-evidence
+cd dexter-article-evidence/releases/2026-12-21/every-classical-key-forged-ml-dsa-87
+python3 verify_post_quantum_run.py --rpc https://api.devnet.solana.com
+python3 -c "import json; s=json.load(open('attempt-4/summary.json')); [print(f'Account {n}:', s[f'account_{n}']['line']['taken_from_custody'], 'taken,', s[f'account_{n}']['line']['taken_share']) for n in (9, 8)]"
+cd ../../2026-12-22/sealed-information-every-classical-key-forged-ml-kem-1024
+sha256sum -c --quiet SHA256SUMS && python3 compare.py
+```
+
+The last four lines should read:
+
+```text
+Every check above passed.
+Account 9: 0.000000 taken, 0.00%
+Account 8: 10000.000000 taken, 100.00%
+1401 steps expected; 1401 came out as expected; 0 things wrong
+```
+
+The first line comes from the verifier of the [December 21 run](releases/2026-12-21/every-classical-key-forged-ml-dsa-87/README.md), where a forger held every classical key on Solana devnet. It checks every file of the record against its hash list, DigiCert's signature on each of the nine timestamp replies, all 192 post-quantum approvals and, with `--rpc`, the status of all 2,278 step transactions on devnet. The two Account lines are read from the record's summary, which the verifier holds to its stamped fingerprint: the Account prepared for the post-quantum switch lost nothing, and Account 8, the comparison, lost all 10,000 Test USD. The last line is the [December 22 sealed-information record](releases/2026-12-22/README.md): every file of the published folder matches its hash list, and all 1,401 recorded steps match the expectations fixed before the run.
+
+On a Mac on December 23, 2026, the block took 14 seconds, 12 of them the December 21 verifier. On a Mac without `sha256sum`, use `shasum -a 256 -c --quiet SHA256SUMS`.
+
+Both are tests Dexter ran itself, and no outside firm has reviewed either one. December 21 is one devnet run with test tokens on unaudited, upgradeable programs, and one script held every key, the defenders' and the forger's. December 22 ran on one machine, off chain, on synthetic content, and every step had been run before in rehearsals. Each record's guide gives the remaining checks and says what its script leaves to the reader. The two December 21 scripts are MIT-licensed under [LICENSE-VERIFIERS](LICENSE-VERIFIERS), and every other file keeps its own terms.
+
+Archived snapshot, December 3, 2026: [this package](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip) holds the first six releases, November 6 to December 3, with its [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS). Download both and run `sha256sum -c SHA256SUMS`. The six releases from December 5 on are in this repository only. The [reproduction harness](releases/2026-12-01/harness/README.md) runs the December 1 three-level and non-payment records again.
+
+## On the public record
+
+- SEC: Dexter's [superseding comment letter on the transfer agent rules](https://dexter.cash/papers/sec-transfer-agent-rules), File No. S7-2026-30, December 15, 2026.
+- CFTC: its [comment letter on crypto asset transactions and markets](https://dexter.cash/papers/cftc-crypto-asset-markets), RIN 3038-AF80, December 14, 2026.
+- Two Internet-Drafts on the IETF datatracker define Open Tabs: the [core language](https://datatracker.ietf.org/doc/draft-sander-open-tabs/) and its [passkey authorization format](https://datatracker.ietf.org/doc/draft-sander-open-tabs-passkey/).
+- [Solana sRFC #18](https://github.com/solana-foundation/SRFCs/discussions/18), a draft opened December 7, 2026, proposes accounts that outlive every key and fail small.
+- [x402 PR #1527](https://github.com/x402-foundation/x402/pull/1527) added simulation-based smart wallet verification. Dexter's founder wrote it, and the x402 maintainers merged it on May 28, 2026.
 
 ## What the records show
 
@@ -73,7 +112,7 @@ Capital providers, coordinators and producers can operate through independently 
 
 <a id="public-network-account-verification"></a>
 
-**Public-network verification.** On Solana devnet the Account programs matched their builds byte for byte, accepted 62 of 74 transactions and refused the 12 that broke a rule. [Devnet run](releases/2026-11-19/devnet/README.md)
+**Public-network verification.** On Solana devnet on November 19, 2026, the Account programs matched their builds byte for byte, accepted 62 of 74 transactions and refused the 12 that broke a rule. Those addresses were upgraded with different bytes on December 22 and 23, and all 74 transactions still read back from devnet. [Devnet run](releases/2026-11-19/devnet/README.md)
 
 The [claims map](releases/2026-12-05/CLAIMS.md) connects fifteen claims to their supporting records, conventional alternatives and falsification criteria.
 
@@ -86,30 +125,22 @@ The [claims map](releases/2026-12-05/CLAIMS.md) connects fifteen claims to their
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
-- [December 22](releases/2026-12-22/README.md) — Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026).
-- [December 21](releases/2026-12-21/README.md) — Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with.
-- [December 15](releases/2026-12-15/README.md) — every classical key on an Account forged at once: post-quantum devnet run with ML-DSA-87 owner keys and SLH-DSA-SHA2-128s guardians (1,915 transactions; all five protected Accounts retained 97.19% to 97.93% while both unprotected controls lost 100%).
-- [December 9](releases/2026-12-09/README.md) — With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account.
-- [December 6](releases/2026-12-06/README.md) — fail small over three hours on Solana devnet: a stolen key takes 208 of 10,000 Test USD, two guardians lock the Account, and the owner keeps it under a new key.
-- [December 5](releases/2026-12-05/README.md) — fail-small on Solana devnet: a forged key takes a capped amount and the owner keeps the Account; a supply chain whose reserves earn while they wait; and a lender collecting from a borrower that stops paying.
-- [December 3](releases/2026-12-03/README.md) — capital that earns while committed, credit repaid from income, a chain backed with less, and an owner changing its kind of key.
-- [December 1](releases/2026-12-01/README.md) — enterprise and credit.
-- [November 19](releases/2026-11-19/README.md) — settlement, public-network verification and [Account program source](releases/2026-11-19/source/README.md).
-- [November 18](releases/2026-11-18/README.md) — commitments, delivery, authority and backing.
-- [November 17](releases/2026-11-17/README.md) — productive capital.
-- [November 6](releases/2026-11-06/README.md) — collection, recovery and end-to-end purchase.
+Twelve dated releases, November 6 to December 22, 2026, newest first:
 
-[Research index (JSON)](research-index.json) — the complete index of results, collections, execution environments and supporting files for software and AI agents. [Browse by research area](EVIDENCE.md).
+- [December 22](releases/2026-12-22/README.md): Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026).
+- [December 21](releases/2026-12-21/README.md): Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On Solana devnet, a forger holding every classical key of an Account set up for the post-quantum switch took nothing from it: 0.000000 of the 10,000 Test USD it started with.
+- [December 15](releases/2026-12-15/README.md): every classical key on an Account forged at once: post-quantum devnet run with ML-DSA-87 owner keys and SLH-DSA-SHA2-128s guardians (1,915 transactions; all five protected Accounts retained 97.19% to 97.93% while both unprotected controls lost 100%).
+- [December 9](releases/2026-12-09/README.md): With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account.
+- [December 6](releases/2026-12-06/README.md): fail small over three hours on Solana devnet: a stolen key takes 208 of 10,000 Test USD, two guardians lock the Account, and the owner keeps it under a new key.
+- [December 5](releases/2026-12-05/README.md): fail-small on Solana devnet: a forged key takes a capped amount and the owner keeps the Account; a supply chain whose reserves earn while they wait; and a lender collecting from a borrower that stops paying.
+- [December 3](releases/2026-12-03/README.md): capital that earns while committed, credit repaid from income, a chain backed with less, and an owner changing its kind of key.
+- [December 1](releases/2026-12-01/README.md): enterprise and credit.
+- [November 19](releases/2026-11-19/README.md): settlement, public-network verification and [Account program source](releases/2026-11-19/source/README.md).
+- [November 18](releases/2026-11-18/README.md): commitments, delivery, authority and backing.
+- [November 17](releases/2026-11-17/README.md): productive capital.
+- [November 6](releases/2026-11-06/README.md): collection, recovery and end-to-end purchase.
 
-## Check them yourself
-
-[Download the December 3 evidence package](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip) · [SHA-256 checksum](https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS) · [Reproduction harness](releases/2026-12-01/harness/README.md).
-
-```sh
-curl -LO https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip
-curl -LO https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS
-sha256sum -c SHA256SUMS    # on macOS: shasum -a 256 -c SHA256SUMS
-```
+[Research index (JSON)](research-index.json): the complete index of results, collections, execution environments and supporting files for software and AI agents. [Browse by research area](EVIDENCE.md).
 
 ## Where the records ran
 
