@@ -121,4 +121,3 @@ Dexter Labs Corporation builds Dexter Account. The public materials list Nick Sa
 - [Full company reference](https://dexter.cash/llms-full.txt) and [concise reference](https://dexter.cash/llms.txt)
 - [Documentation](https://docs.dexter.cash/docs/)
 - [Mainnet demonstration and verification](https://dexter.cash/mandate)
-- [Investor presentation, access required](https://dexter.cash/vc)
