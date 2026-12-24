@@ -11,7 +11,7 @@ Keys come and go. The account address and its commitments stay put. A Dexter Acc
 
 Capital providers, coordinators and producers can operate through independently controlled accounts while entering commitments that remain enforceable across changes in operational authority. This repository holds Dexter Labs Corporation's research and evidence for that architecture: the execution records, program source and reproducible tests, in fourteen dated releases from November 6 to December 24, 2026. The Account programs run on Solana devnet with test tokens, and their code is unaudited. The two mainnet records below ran the earlier Vault program.
 
-[Company reference](https://dexter.cash/llms.txt) · [Public filings](https://dexter.cash/papers) · [Evidence index](research-index.json) · [Claims and evidence](releases/2026-12-05/CLAIMS.md)
+[Company reference](https://dexter.cash/llms.txt) · [Public filings](https://dexter.cash/papers) · [Evidence index](research-index.json) · [Claims and evidence](CLAIMS.md)
 
 ## Check them yourself
 
@@ -118,7 +118,7 @@ Archived snapshot, December 3, 2026: [this package](https://github.com/Dexter-DA
 
 **Public-network verification.** On Solana devnet on November 19, 2026, the Account programs matched their builds byte for byte, accepted 62 of 74 transactions and refused the 12 that broke a rule. Those addresses were upgraded with different bytes on December 22 and 23, and all 74 transactions still read back from devnet. [Devnet run](releases/2026-11-19/devnet/README.md)
 
-The [claims map](releases/2026-12-05/CLAIMS.md) connects fifteen claims to their supporting records, conventional alternatives and falsification criteria.
+The [claims map](CLAIMS.md) connects sixteen claims to their supporting records, conventional alternatives and falsification criteria.
 
 ## Evidence library
 
@@ -150,7 +150,7 @@ Fourteen dated releases, November 6 to December 24, 2026, newest first:
 
 ## Where the records ran
 
-Each release guide identifies its source revision, execution environment and verification instructions. The enterprise and non-payment records ran the November 19 Account binaries in a local Solana virtual machine with synthetic tokens. Amounts in those records are synthetic token units. The public devnet executions used the Account programs; the December 14-15 and December 21 post-quantum runs used the four Dexter programs built from commit `29b76ec9`, upgradeable on devnet under the key `BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR`, which both records name. The mainnet records used the earlier Vault program. The earlier devnet deployment's upgrade authority and other execution details are documented in the [claims map](releases/2026-12-05/CLAIMS.md). The December 22 sealed-information record ran off chain on one machine on synthetic content under an ML-KEM-1024, ML-DSA-87 and AES-256-GCM sealing design; its limits and timestamps are documented in the [December 22 reader's guide](releases/2026-12-22/README.md). The December 23 sealed-information record ran the same way; its limits and timestamps are documented in the [December 23 reader's guide](releases/2026-12-23/README.md). The December 24 sealed-information record ran the same way; its limits and timestamps are documented in the [December 24 reader's guide](releases/2026-12-24/README.md).
+Each release guide identifies its source revision, execution environment and verification instructions. The enterprise and non-payment records ran the November 19 Account binaries in a local Solana virtual machine with synthetic tokens. Amounts in those records are synthetic token units. The public devnet executions used the Account programs; the December 14-15 and December 21 post-quantum runs used the four Dexter programs built from commit `29b76ec9`, upgradeable on devnet under the key `BKsJXQSk58AXDXtgz8bnmWp51QDRA6AJsqCZd6TNiEdR`, which both records name. The mainnet records used the earlier Vault program. The earlier devnet deployment's upgrade authority and other execution details are documented in the [claims map](CLAIMS.md). The December 22 sealed-information record ran off chain on one machine on synthetic content under an ML-KEM-1024, ML-DSA-87 and AES-256-GCM sealing design; its limits and timestamps are documented in the [December 22 reader's guide](releases/2026-12-22/README.md). The December 23 sealed-information record ran the same way; its limits and timestamps are documented in the [December 23 reader's guide](releases/2026-12-23/README.md). The December 24 sealed-information record ran the same way; its limits and timestamps are documented in the [December 24 reader's guide](releases/2026-12-24/README.md).
 
 ## Articles
 

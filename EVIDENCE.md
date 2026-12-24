@@ -2,7 +2,7 @@
 
 # Research areas
 
-[Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](releases/2026-12-05/CLAIMS.md)
+[Repository overview](README.md) · [Complete research index (JSON)](research-index.json) · [Claims and evidence map](CLAIMS.md)
 
 The release guides contain the detailed records. The research index connects all demonstrated results and evidence collections to their execution environments and source files.
 
