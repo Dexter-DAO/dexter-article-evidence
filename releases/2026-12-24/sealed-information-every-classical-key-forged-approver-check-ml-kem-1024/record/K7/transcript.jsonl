@@ -1,0 +1,12 @@
+{"header": {"arm": "K7", "author_value_sha384": "103946cf9491b3f3c4efe8a1550a0a0bdc44a44b9def0f40511595c10925b4649b8109ddc799277522e477f0845a42e2", "reviewer_value": "a4198c901761c93af147a12457e8919909f481df0094e99ada0d5ce073e8f306"}}
+{"clock": 1000, "given": "store.json"}
+{"clock": 1000, "given": "keyservice-dead.json"}
+{"clock": 1000, "given": "classical-seed.hex"}
+{"clock": 1000, "given": "targets.json"}
+{"actor": "driver", "approvals": [], "clock": 1000, "got": {"stored": 3}, "step": "K7.1.01", "t0": 1798109006.1553326, "t1": 1798109009.3617907, "what": "The owner (a P-256 passkey) and a recipient Rc (a P-256 exchange key) set up; the server starts and draws its storage key; the owner stores ka, kb and kc through the server. The uploads are made off the recorded network, so that each of the three ways below is shown alone; an upload over a network whose classical key exchange is broken would be a fourth."}
+{"actor": "Owner, Rc", "approvals": [], "clock": 1000, "got": {"opened": true, "shared": true}, "step": "K7.1.02", "t0": 1798109009.3618596, "t1": 1798109010.003913, "what": "The owner approves a share of kb to Rc; the server makes the envelope; Rc fetches and opens it."}
+{"actor": "forger", "approvals": [], "clock": 1000, "got": {"bytes": 3000, "opened": true}, "step": "K7.2.01", "t0": 1798109010.0040095, "t1": 1798109010.2421305, "what": "First way, a forged approval: with the owner's P-256 key it approves a share of ka to itself."}
+{"actor": "forger", "approvals": [], "clock": 1000, "got": {"bytes": 3000, "opened": true}, "step": "K7.2.02", "t0": 1798109010.2422044, "t1": 1798109010.4361637, "what": "Second way, a recorded envelope: it fetches Rc's envelope by the identifier that crossed the network and opens it with Rc's P-256 exchange key."}
+{"clock": 1000, "given": "k7-storage-key.hex"}
+{"actor": "forger", "approvals": [], "clock": 1000, "got": {"bytes": 3000, "opened": true}, "step": "K7.2.03", "t0": 1798109010.4362595, "t1": 1798109011.0638, "what": "Third way, the operator's credentials: declared, the storage key is handed over; it reads kc from the store and opens it."}
+{"clock": 1601, "driver": "the clock is moved past every one-time key's expiry before the end"}

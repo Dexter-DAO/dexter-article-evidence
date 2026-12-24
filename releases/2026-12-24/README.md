@@ -1,0 +1,17 @@
+# December 24, 2026: critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted
+
+The attacker was given every person's classical private keys, the whole storage server and every byte that crossed the network. With those, it opened nothing the design had sealed (A2). New in this run: an approver's device makes the check a reader's device makes. Before it approves another person's request it asks the gatekeeper server which record it accepted, and approves on that record's lists and no others. In the 24 steps where an approval should not be given or its ground could not be checked, the device signed none; it gave all nine that should be given (W1). With that one check switched off, it approved in 19 of the same 24, eight of them on a forged list, and the gatekeeper released nothing on any of the eight (K21). All 1,887 scripted steps across 29 configurations matched expectations stamped by DigiCert before the first step. The list of the record's 17,058 files is stamped by DigiCert and proved in Bitcoin block 981434. An AI reviewer inside Dexter that wrote none of the test ran all 29 again on fresh values with the same result (1,887 of 1,887). (Limits: the expectations are not blind: every step had been run before, in rehearsals; one machine, off chain, synthetic content; the reviewer is an AI agent inside Dexter, not an outside audit; every case that opened was declared before the run and is in the record; whoever holds both a signing key a device takes as the gatekeeper's, which is not a classical key, and any key ever listed as a writer can make a reader's or an approver's device take a forged record for an object or version it has not read or approved on before, declared before the run, and the gatekeeper released nothing on either such approval.)
+
+[Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted](sealed-information-every-classical-key-forged-approver-check-ml-kem-1024/FIRST-SCREEN.md)
+
+The run recorded here was made on December 24, 2026 (09:32 to 12:00 UTC), on one machine, off any blockchain, on synthetic content: 29 configurations, 1,887 scripted steps, each with its expected result fixed beforehand. All 1,887 came out as expected. Of them, 1,401 steps in 26 configurations are the steps of [the record published on December 22, 2026](../2026-12-22/README.md). The other 486 are three configurations of 162 steps each: W1, and its two controls K20 and K21. W1 and K20 stood in [the record of December 23](../2026-12-23/README.md) with 122 steps each. Both earlier records stand as published.
+
+An outside service stamped the expectations, the code and the job at 07:01:35 UTC on December 24, 2026, before the first step. An outside service stamped the list of this record's hashes at 12:01:17 UTC, within a minute of the run's end. The Bitcoin proof of that list is in the record's folder.
+
+## Check it
+
+```sh
+cd sealed-information-every-classical-key-forged-approver-check-ml-kem-1024 && sha256sum -c --quiet SHA256SUMS && python3 compare.py && cd ..
+```
+
+It prints `1887 steps expected; 1887 came out as expected; 0 things wrong`. The record's [guide](sealed-information-every-classical-key-forged-approver-check-ml-kem-1024/GUIDE.md) gives every other check.

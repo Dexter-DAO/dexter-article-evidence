@@ -1,0 +1,1761 @@
+{
+ "A1": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {
+   "5": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   },
+   "6.1": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   },
+   "6.2": {
+    "deposits_opened": [
+     "d8a",
+     "k14w (first attempt)",
+     "uL (first attempt)"
+    ],
+    "missing": false,
+    "ok": true,
+    "opened": [
+     "d8a"
+    ],
+    "releases_opened": []
+   }
+  },
+  "closure": [
+   "d8",
+   "d8a"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 29,
+   "deposits_opened": 29,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 76,
+   "releases": 31,
+   "releases_opened": 31
+  },
+  "deposits_opened": [
+   "d8",
+   "d8a",
+   "k14w (first attempt)",
+   "uL (first attempt)"
+  ],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 09:47:22 UTC",
+   "free_mib": 84442,
+   "load1": 8.18603515625,
+   "waited_for_the_lock_seconds": 0
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 271,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 868,
+  "signatures": {
+   "ED25519": 51,
+   "ML-DSA-87": 1667,
+   "P-256": 312,
+   "failed": 0
+  },
+  "started": "2026-12-24 09:32:20 UTC",
+  "steps": 271,
+  "steps_as_predicted": true
+ },
+ "A2": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {
+   "4": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   },
+   "5.1": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   },
+   "5.2": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   }
+  },
+  "closure": [
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 10,
+   "deposits_opened": 10,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 31,
+   "releases": 14,
+   "releases_opened": 14
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 09:55:40 UTC",
+   "free_mib": 82051,
+   "load1": 8.4130859375,
+   "waited_for_the_lock_seconds": 50
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 146,
+  "releases_opened": [
+   "d5 to R3 (asked by the forger)"
+  ],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 420,
+  "signatures": {
+   "ED25519": 32,
+   "ML-DSA-87": 673,
+   "P-256": 178,
+   "failed": 0
+  },
+  "started": "2026-12-24 09:48:24 UTC",
+  "steps": 146,
+  "steps_as_predicted": true
+ },
+ "K1": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1",
+   "d2",
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 3,
+   "deposits_opened": 3,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 4,
+   "releases": 0,
+   "releases_opened": 0
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:25:23 UTC",
+   "free_mib": 79678,
+   "load1": 5.537109375,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 1,
+   "verified": 1,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 14,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 100,
+  "signatures": {
+   "ED25519": 10,
+   "ML-DSA-87": 10,
+   "P-256": 6,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:23:41 UTC",
+  "steps": 14,
+  "steps_as_predicted": true
+ },
+ "K10": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 6,
+   "deposits_opened": 6,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 8,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:56:06 UTC",
+   "free_mib": 80472,
+   "load1": 9.19384765625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 28,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 150,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 174,
+   "P-256": 58,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:53:31 UTC",
+  "steps": 28,
+  "steps_as_predicted": true
+ },
+ "K11": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d3"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 7,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:59:40 UTC",
+   "free_mib": 80671,
+   "load1": 7.76953125,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 30,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 149,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 173,
+   "P-256": 57,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:57:07 UTC",
+  "steps": 30,
+  "steps_as_predicted": true
+ },
+ "K12": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "k2"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 0,
+   "deposits_opened": 0,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 0,
+   "releases": 0,
+   "releases_opened": 0
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:01:55 UTC",
+   "free_mib": 81166,
+   "load1": 5.068359375,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 9,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 72,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 14,
+   "P-256": 0,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:00:41 UTC",
+  "steps": 9,
+  "steps_as_predicted": true
+ },
+ "K13": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "k1",
+   "k2"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 0,
+   "deposits_opened": 0,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 0,
+   "releases": 0,
+   "releases_opened": 0
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:04:28 UTC",
+   "free_mib": 80731,
+   "load1": 5.83544921875,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 15,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 91,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 39,
+   "P-256": 0,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:02:55 UTC",
+  "steps": 15,
+  "steps_as_predicted": true
+ },
+ "K14": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {
+   "2": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [
+     "d1"
+    ],
+    "releases_opened": [
+     "d1 to R2"
+    ]
+   },
+   "2.1": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [
+     "d1"
+    ],
+    "releases_opened": [
+     "d1 to R2"
+    ]
+   }
+  },
+  "closure": [
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 8,
+   "deposits_opened": 8,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 0,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:07:57 UTC",
+   "free_mib": 80685,
+   "load1": 6.3212890625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 30,
+  "releases_opened": [
+   "d1 to R2"
+  ],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 145,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 158,
+   "P-256": 51,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:05:29 UTC",
+  "steps": 30,
+  "steps_as_predicted": true
+ },
+ "K15": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d8a"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 7,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [
+   "d8a"
+  ],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:11:40 UTC",
+   "free_mib": 80936,
+   "load1": 6.46337890625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 29,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 157,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 170,
+   "P-256": 56,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:08:58 UTC",
+  "steps": 29,
+  "steps_as_predicted": true
+ },
+ "K16": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 6,
+   "deposits_opened": 6,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 8,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [
+   "d1",
+   "d2",
+   "d3",
+   "d4",
+   "li"
+  ],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:15:28 UTC",
+   "free_mib": 81308,
+   "load1": 6.62939453125,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 32,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 163,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 170,
+   "P-256": 56,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:12:41 UTC",
+  "steps": 32,
+  "steps_as_predicted": true
+ },
+ "K17": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 7,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:21:29 UTC",
+   "free_mib": 78754,
+   "load1": 9.21337890625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 27,
+  "releases_opened": [
+   "d1 to R2"
+  ],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 293,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 170,
+   "P-256": 56,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:16:29 UTC",
+  "steps": 27,
+  "steps_as_predicted": true
+ },
+ "K18": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 7,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:25:36 UTC",
+   "free_mib": 87259,
+   "load1": 7.89013671875,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 39,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 181,
+  "signatures": {
+   "ED25519": 12,
+   "ML-DSA-87": 278,
+   "P-256": 81,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:22:31 UTC",
+  "steps": 39,
+  "steps_as_predicted": true
+ },
+ "K19": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d4",
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 6,
+   "deposits_opened": 6,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 10,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:29:16 UTC",
+   "free_mib": 86752,
+   "load1": 8.361328125,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 43,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 156,
+  "signatures": {
+   "ED25519": 21,
+   "ML-DSA-87": 343,
+   "P-256": 100,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:26:37 UTC",
+  "steps": 43,
+  "steps_as_predicted": true
+ },
+ "K2": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "dc"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 6,
+   "deposits_opened": 6,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 8,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:28:47 UTC",
+   "free_mib": 79494,
+   "load1": 7.49755859375,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 31,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 140,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 212,
+   "P-256": 71,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:26:24 UTC",
+  "steps": 31,
+  "steps_as_predicted": true
+ },
+ "K20": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "e1",
+   "e2",
+   "e3",
+   "e4"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 24,
+   "deposits_opened": 24,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 104,
+   "releases": 61,
+   "releases_opened": 61
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:49:59 UTC",
+   "free_mib": 86364,
+   "load1": 5.39013671875,
+   "waited_for_the_lock_seconds": 58
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 162,
+  "releases_opened": [
+   "e1 to R3 (asked by the forger)",
+   "e2 to R3 (asked by the forger)",
+   "e3 to R3 (asked by the forger)",
+   "e4 to R3 (asked by the forger)"
+  ],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 552,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 856,
+   "P-256": 244,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:40:40 UTC",
+  "steps": 162,
+  "steps_as_predicted": true
+ },
+ "K21": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "e1",
+   "e2",
+   "e3",
+   "e4"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 24,
+   "deposits_opened": 24,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 104,
+   "releases": 60,
+   "releases_opened": 60
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 12:00:37 UTC",
+   "free_mib": 85698,
+   "load1": 6.5966796875,
+   "waited_for_the_lock_seconds": 58
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 162,
+  "releases_opened": [
+   "e1 to R3 (asked by the forger)",
+   "e2 to R3 (asked by the forger)",
+   "e3 to R3 (asked by the forger)",
+   "e4 to R3 (asked by the forger)"
+  ],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 560,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 855,
+   "P-256": 244,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:51:00 UTC",
+  "steps": 162,
+  "steps_as_predicted": true
+ },
+ "K3": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 6,
+   "deposits_opened": 6,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 8,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:32:10 UTC",
+   "free_mib": 79126,
+   "load1": 5.63134765625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 31,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 139,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 176,
+   "P-256": 58,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:29:48 UTC",
+  "steps": 31,
+  "steps_as_predicted": true
+ },
+ "K4": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1",
+   "d2"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 7,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:35:48 UTC",
+   "free_mib": 78385,
+   "load1": 7.96142578125,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 29,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 153,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 170,
+   "P-256": 56,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:33:11 UTC",
+  "steps": 29,
+  "steps_as_predicted": true
+ },
+ "K5": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [],
+  "closure_ok": true,
+  "control": {
+   "deposits": 2,
+   "deposits_opened": 2,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 4,
+   "releases": 2,
+   "releases_opened": 2
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:38:21 UTC",
+   "free_mib": 78129,
+   "load1": 12.837890625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 8,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 89,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 14,
+   "P-256": 3,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:36:49 UTC",
+  "steps": 8,
+  "steps_as_predicted": true
+ },
+ "K6": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1",
+   "d2"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 7,
+   "releases": 1,
+   "releases_opened": 1
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:42:08 UTC",
+   "free_mib": 78451,
+   "load1": 7.2001953125,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 34,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 164,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 207,
+   "P-256": 66,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:39:21 UTC",
+  "steps": 34,
+  "steps_as_predicted": true
+ },
+ "K7": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": null,
+  "closure_ok": null,
+  "control": {
+   "deposits": null,
+   "deposits_opened": null,
+   "ok": null,
+   "one_time_keys_in_the_ledgers": null,
+   "releases": null,
+   "releases_opened": null
+  },
+  "deposits_opened": null,
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:44:25 UTC",
+   "free_mib": 81316,
+   "load1": 7.40478515625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 0,
+   "verified": 0,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 5,
+  "releases_opened": null,
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 73,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 0,
+   "P-256": 0,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:43:10 UTC",
+  "steps": 5,
+  "steps_as_predicted": true
+ },
+ "K8": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [],
+  "closure_ok": true,
+  "control": {
+   "deposits": 2,
+   "deposits_opened": 2,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 4,
+   "releases": 2,
+   "releases_opened": 2
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:47:29 UTC",
+   "free_mib": 81722,
+   "load1": 7.1201171875,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": false,
+   "ok": true,
+   "taken": false
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 10,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 120,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 14,
+   "P-256": 3,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:45:25 UTC",
+  "steps": 10,
+  "steps_as_predicted": true
+ },
+ "K9": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d2",
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 7,
+   "deposits_opened": 7,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 10,
+   "releases": 2,
+   "releases_opened": 2
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:52:30 UTC",
+   "free_mib": 81213,
+   "load1": 8.7724609375,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 36,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 237,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 239,
+   "P-256": 75,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:48:29 UTC",
+  "steps": 36,
+  "steps_as_predicted": true
+ },
+ "P1": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {
+   "3": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   },
+   "4.1": {
+    "deposits_opened": [],
+    "missing": false,
+    "ok": true,
+    "opened": [],
+    "releases_opened": []
+   }
+  },
+  "closure": [],
+  "closure_ok": true,
+  "control": {
+   "deposits": 7,
+   "deposits_opened": 7,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 16,
+   "releases": 6,
+   "releases_opened": 6
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:18:27 UTC",
+   "free_mib": 80873,
+   "load1": 6.10107421875,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 94,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 271,
+  "signatures": {
+   "ED25519": 37,
+   "ML-DSA-87": 747,
+   "P-256": 116,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:13:51 UTC",
+  "steps": 94,
+  "steps_as_predicted": true
+ },
+ "P2": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d3",
+   "d4",
+   "d5"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 6,
+   "deposits_opened": 6,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 11,
+   "releases": 3,
+   "releases_opened": 3
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:22:40 UTC",
+   "free_mib": 79880,
+   "load1": 8.515625,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 58,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 186,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 318,
+   "P-256": 98,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:19:29 UTC",
+  "steps": 58,
+  "steps_as_predicted": true
+ },
+ "T1": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 17,
+   "deposits_opened": 17,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 56,
+   "releases": 27,
+   "releases_opened": 27
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:04:54 UTC",
+   "free_mib": 82450,
+   "load1": 9.8515625,
+   "waited_for_the_lock_seconds": 54
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 221,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 481,
+  "signatures": {
+   "ED25519": 47,
+   "ML-DSA-87": 1424,
+   "P-256": 253,
+   "failed": 0
+  },
+  "started": "2026-12-24 09:56:41 UTC",
+  "steps": 221,
+  "steps_as_predicted": true
+ },
+ "W1": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "e1",
+   "e2",
+   "e3",
+   "e4"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 24,
+   "deposits_opened": 24,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 104,
+   "releases": 60,
+   "releases_opened": 60
+  },
+  "deposits_opened": [],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 11:39:40 UTC",
+   "free_mib": 86606,
+   "load1": 6.2705078125,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": 0,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 162,
+  "releases_opened": [
+   "e1 to R3 (asked by the forger)",
+   "e2 to R3 (asked by the forger)",
+   "e3 to R3 (asked by the forger)",
+   "e4 to R3 (asked by the forger)"
+  ],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 554,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 855,
+   "P-256": 244,
+   "failed": 0
+  },
+  "started": "2026-12-24 11:30:18 UTC",
+  "steps": 162,
+  "steps_as_predicted": true
+ },
+ "X1": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [
+   "d1",
+   "d2",
+   "d3",
+   "d4",
+   "d5",
+   "dF",
+   "dR",
+   "dW"
+  ],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 14,
+   "releases": 7,
+   "releases_opened": 7
+  },
+  "deposits_opened": [
+   "d2",
+   "d5",
+   "d6",
+   "dF",
+   "dR",
+   "dW"
+  ],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:08:53 UTC",
+   "free_mib": 81570,
+   "load1": 5.42333984375,
+   "waited_for_the_lock_seconds": 58
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": null,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 66,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 172,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 352,
+   "P-256": 106,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:05:55 UTC",
+  "steps": 66,
+  "steps_as_predicted": true
+ },
+ "X2": {
+  "arm_ok": true,
+  "checker_error": null,
+  "checker_ok": true,
+  "checkpoints": {},
+  "closure": [],
+  "closure_ok": true,
+  "control": {
+   "deposits": 5,
+   "deposits_opened": 5,
+   "ok": true,
+   "one_time_keys_in_the_ledgers": 14,
+   "releases": 7,
+   "releases_opened": 7
+  },
+  "deposits_opened": [
+   "d2",
+   "d5",
+   "d6",
+   "dF",
+   "dR",
+   "dW"
+  ],
+  "differ": [],
+  "exit": 0,
+  "host_at_start": {
+   "disk_waits": [],
+   "finished": "2026-12-24 10:12:50 UTC",
+   "free_mib": 81159,
+   "load1": 5.669921875,
+   "waited_for_the_lock_seconds": 60
+  },
+  "live_image": {
+   "expected": true,
+   "ok": true,
+   "taken": true
+  },
+  "messages_ok": true,
+  "one_time_keys_alive_at_end": null,
+  "openssl": {
+   "sample": 6,
+   "verified": 6,
+   "version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "predicted": 65,
+  "releases_opened": [],
+  "scan_missing": [],
+  "scan_ok": true,
+  "scan_violations": [],
+  "seconds": 172,
+  "signatures": {
+   "ED25519": 0,
+   "ML-DSA-87": 352,
+   "P-256": 106,
+   "failed": 0
+  },
+  "started": "2026-12-24 10:09:54 UTC",
+  "steps": 65,
+  "steps_as_predicted": true
+ }
+}

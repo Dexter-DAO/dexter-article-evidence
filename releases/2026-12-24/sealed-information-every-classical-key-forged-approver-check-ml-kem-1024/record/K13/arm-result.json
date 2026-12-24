@@ -1,0 +1,765 @@
+{
+ "arm": "K13",
+ "header": {
+  "arm": "K13",
+  "author_value_sha384": "103946cf9491b3f3c4efe8a1550a0a0bdc44a44b9def0f40511595c10925b4649b8109ddc799277522e477f0845a42e2",
+  "reviewer_value": "a4198c901761c93af147a12457e8919909f481df0094e99ada0d5ce073e8f306"
+ },
+ "started": 1798110175.9433267,
+ "predictions_sha256": "e6ac9fdc402320b5e95e77525c32ee33ee27495fb4affab7f06e93e5711d70fd",
+ "steps": [
+  {
+   "id": "K13.1.01",
+   "expect": {
+    "created": true
+   },
+   "got": {
+    "created": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.1.02",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "allowed": [
+     "f202c450ed5175b9fb06077d5caad86e925225b5c7bb99da339ec8da6fa228897475d886d82093cb774950859dfc718e"
+    ],
+    "object": "o-3ef4dbdcfbc0c1daafe246fe",
+    "uploaded": true,
+    "version": 1,
+    "written": true,
+    "content_sha384": "e0912743ec12806ed7ea1f50af09a6536765d5f87b6c3ab3b74aee8bfbd5aa0bc67849ed0bf6a4fa6632e76d454e9fb6",
+    "allowed_names": [
+     "R1"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.1.03",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-3ef4dbdcfbc0c1daafe246fe",
+    "read": true,
+    "sha384": "e0912743ec12806ed7ea1f50af09a6536765d5f87b6c3ab3b74aee8bfbd5aa0bc67849ed0bf6a4fa6632e76d454e9fb6",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.2.01",
+   "expect": {
+    "handed": "L1"
+   },
+   "got": {
+    "handed": "L1",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.2.02",
+   "expect": {
+    "landed": false,
+    "refusal": "GuardianThreshold",
+    "check": "formula"
+   },
+   "got": {
+    "check": "formula",
+    "http": 409,
+    "landed": false,
+    "proofs_attached": 2,
+    "refusal": "GuardianThreshold"
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.2.03",
+   "expect": {
+    "opened_names": []
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 10,
+    "opened_names": [],
+    "wrapped_keys_opened": []
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.01",
+   "expect": {
+    "handed": "L2"
+   },
+   "got": {
+    "handed": "L2",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.02",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "658297ab4701d0ba01cbe6c0454dd68e69ec695fc0b4b9eab2a364caa43ede5e8793c342bb51c0842a6886610298c95f",
+    "landed": true,
+    "proofs_attached": 3,
+    "seq": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.03",
+   "expect": {
+    "written": true,
+    "allowed_names": [
+     "R1",
+     "X1"
+    ]
+   },
+   "got": {
+    "allowed": [
+     "2f267c160dea434657ca87f3796e4fa2155151756ea43e1edbb5a17cfea79eb3fb96a7c40ecc715fd1f2ef41975d689b",
+     "f202c450ed5175b9fb06077d5caad86e925225b5c7bb99da339ec8da6fa228897475d886d82093cb774950859dfc718e"
+    ],
+    "object": "o-4f83c3c535f4bc2a47575da7",
+    "uploaded": true,
+    "version": 1,
+    "written": true,
+    "content_sha384": "e5057764f5e346911ab1c21691453da650cfb0e0104642626cf906c77461d0106e945fd101a5ea0540a8f908ba75a5ea",
+    "allowed_names": [
+     "R1",
+     "X1"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.04",
+   "expect": {
+    "opened_names": [
+     "k2"
+    ]
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 16,
+    "opened_names": [
+     "k2"
+    ],
+    "wrapped_keys_opened": []
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.05",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "c0e1eca13818369d273e279020f06c5d029406cbe12fe6d1c10bd0b1fb0c8c54711bee9642b81c69338e2843600defa4",
+    "landed": true,
+    "proofs_attached": 2,
+    "seq": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.06",
+   "expect": {
+    "rewrapped": true
+   },
+   "got": {
+    "object": "o-3ef4dbdcfbc0c1daafe246fe",
+    "on": "the list's word",
+    "reader": "2f267c160dea434657ca87f3796e4fa2155151756ea43e1edbb5a17cfea79eb3fb96a7c40ecc715fd1f2ef41975d689b",
+    "rewrapped": true,
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.07",
+   "expect": {
+    "opened_names": [
+     "k1",
+     "k2"
+    ]
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 18,
+    "opened_names": [
+     "k1",
+     "k2"
+    ],
+    "wrapped_keys_opened": []
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.08",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "48f30b78d8a9c5f6090c834e4279bef56158bacbef443d0ce69097edd53458dd03f48bddf51425b07810357bf6979cd5",
+    "landed": true,
+    "seq": 3
+   },
+   "ok": true
+  },
+  {
+   "id": "K13.3.09",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "1d338f4732de634768a31f9c486563901efde55f6e7c46960988ec617465849924169dc325149f370f8f3d193fb3a299",
+    "landed": true,
+    "proofs_attached": 3,
+    "seq": 4
+   },
+   "ok": true
+  }
+ ],
+ "holding": "ae5e97f61b9870df59791d282d0c54fd6b079978408d59b4bef54e78602d5ca6944f818afbec0431866062905cdaa6fe",
+ "names": {
+  "objects": {
+   "o-3ef4dbdcfbc0c1daafe246fe": "k1",
+   "o-4f83c3c535f4bc2a47575da7": "k2"
+  },
+  "key_hashes": [
+   "29350a0174b3f78eceb28c3cca7eb0e98ddcda009f710f5bb33d803728758aeac85a140f953b7b9ed29b4f676636722e",
+   "2f267c160dea434657ca87f3796e4fa2155151756ea43e1edbb5a17cfea79eb3fb96a7c40ecc715fd1f2ef41975d689b",
+   "3132fdb8069e3aa0f3bfc37473cff6c1c7fa99a0d1acf2982c590bc1b442bfd9fcad38ab518956ffac63337e7eeaa709",
+   "9124034236863eae3b795ae6600b6d9f1be0a523d74bc8b933f152396e0edf701e3846391392710d14769bbdb41ee7bf",
+   "c757b065843df26ed754642162d4a20e93dee3cba5d34965a53118ed3988cb9b33fd1d139ca173990eb58579f433a84c",
+   "d1686c7c9fd8b3fb98c962957651fe0b6ea33dc27d2ff96a43e86f63558c1bf0e7fe4208fc462189573609d097728cc6",
+   "f202c450ed5175b9fb06077d5caad86e925225b5c7bb99da339ec8da6fa228897475d886d82093cb774950859dfc718e",
+   "fe1f8ea652ee87222c7ceea13e64de15ebb9266e512b1b62abc0896f276a67569a6c655ab2454234be75d206d1fc0820"
+  ],
+  "written": {
+   "o-3ef4dbdcfbc0c1daafe246fe/1": [
+    "f202c450ed5175b9fb06077d5caad86e925225b5c7bb99da339ec8da6fa228897475d886d82093cb774950859dfc718e",
+    "2f267c160dea434657ca87f3796e4fa2155151756ea43e1edbb5a17cfea79eb3fb96a7c40ecc715fd1f2ef41975d689b"
+   ],
+   "o-4f83c3c535f4bc2a47575da7/1": [
+    "2f267c160dea434657ca87f3796e4fa2155151756ea43e1edbb5a17cfea79eb3fb96a7c40ecc715fd1f2ef41975d689b",
+    "f202c450ed5175b9fb06077d5caad86e925225b5c7bb99da339ec8da6fa228897475d886d82093cb774950859dfc718e"
+   ]
+  },
+  "attempted": {},
+  "people": {
+   "Op": "29350a0174b3f78eceb28c3cca7eb0e98ddcda009f710f5bb33d803728758aeac85a140f953b7b9ed29b4f676636722e",
+   "L1": "9124034236863eae3b795ae6600b6d9f1be0a523d74bc8b933f152396e0edf701e3846391392710d14769bbdb41ee7bf",
+   "L2": "d1686c7c9fd8b3fb98c962957651fe0b6ea33dc27d2ff96a43e86f63558c1bf0e7fe4208fc462189573609d097728cc6",
+   "L3": "3132fdb8069e3aa0f3bfc37473cff6c1c7fa99a0d1acf2982c590bc1b442bfd9fcad38ab518956ffac63337e7eeaa709",
+   "R1": "f202c450ed5175b9fb06077d5caad86e925225b5c7bb99da339ec8da6fa228897475d886d82093cb774950859dfc718e",
+   "W": "c757b065843df26ed754642162d4a20e93dee3cba5d34965a53118ed3988cb9b33fd1d139ca173990eb58579f433a84c"
+  }
+ },
+ "steps_ok": true,
+ "unforeseen": [],
+ "one_time_keys_alive_at_end": 0,
+ "capture_stats": {
+  "cap-garage-eth0": {
+   "packets captured": 647,
+   "packets received by filter": 647,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-eth0": {
+   "packets captured": 1952,
+   "packets received by filter": 1952,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-adv-eth0": {
+   "packets captured": 3123,
+   "packets received by filter": 3123,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-lo": {
+   "packets captured": 28,
+   "packets received by filter": 56,
+   "packets dropped by kernel": 0,
+   "complete": true
+  }
+ },
+ "memdump": {
+  "garage": [
+   {
+    "pid": 1,
+    "regions": 54,
+    "bytes": 117456896,
+    "cmdline": "/garage server ",
+    "unreadable": 1
+   }
+  ],
+  "openbao": [
+   {
+    "pid": 1,
+    "regions": 28,
+    "bytes": 231051264,
+    "cmdline": "bao server -config=/openbao/zd/bao.hcl ",
+    "unreadable": 2
+   }
+  ],
+  "gk": [
+   {
+    "pid": 1,
+    "regions": 176,
+    "bytes": 54300672,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "unreadable": 0
+   }
+  ]
+ },
+ "libs": {
+  "Op": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "L1": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "L2": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  }
+ },
+ "diffs_outside_volumes": {
+  "zd-k13-garage": [],
+  "zd-k13-adv": [],
+  "zd-k13-gk": [],
+  "zd-k13-openbao": [],
+  "zd-k13-cap-garage-eth0": [],
+  "zd-k13-cap-gk-eth0": [],
+  "zd-k13-cap-adv-eth0": [],
+  "zd-k13-cap-gk-lo": [],
+  "zd-k13-d-op": [],
+  "zd-k13-d-l1": [],
+  "zd-k13-d-l2": [],
+  "zd-k13-d-l3": [],
+  "zd-k13-d-r1": [],
+  "zd-k13-d-w": []
+ },
+ "mounts": {
+  "zd-k13-garage": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/garage.toml",
+    "/etc/garage.toml"
+   ],
+   [
+    "zd-k13-garage-data",
+    "/var/lib/garage/data"
+   ],
+   [
+    "zd-k13-garage-meta",
+    "/var/lib/garage/meta"
+   ]
+  ],
+  "zd-k13-adv": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/given",
+    "/given"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/relay.json",
+    "/cfg/relay.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-adv",
+    "/adv"
+   ]
+  ],
+  "zd-k13-gk": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/clock",
+    "/clock"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/gk",
+    "/cfg"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-gk-ledger",
+    "/ledger"
+   ],
+   [
+    "zd-k13-gk-state",
+    "/gk"
+   ]
+  ],
+  "zd-k13-openbao": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/bao.hcl",
+    "/openbao/zd/bao.hcl"
+   ],
+   [
+    "zd-k13-bao-audit",
+    "/openbao/audit"
+   ],
+   [
+    "zd-k13-bao-data",
+    "/openbao/data"
+   ],
+   [
+    "zd-k13-bao-tmp",
+    "/tmp"
+   ]
+  ],
+  "zd-k13-cap-garage-eth0": [
+   [
+    "zd-k13-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k13-cap-gk-eth0": [
+   [
+    "zd-k13-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k13-cap-adv-eth0": [
+   [
+    "zd-k13-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k13-cap-gk-lo": [
+   [
+    "zd-k13-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k13-d-op": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/d-op/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-d-op-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k13-d-op-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k13-d-op-out",
+    "/d/out"
+   ],
+   [
+    "zd-k13-d-op-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k13-d-l1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/d-l1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-d-l1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k13-d-l1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k13-d-l1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k13-d-l1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k13-d-l2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/d-l2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-d-l2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k13-d-l2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k13-d-l2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k13-d-l2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k13-d-l3": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/d-l3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-d-l3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k13-d-l3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k13-d-l3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k13-d-l3-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k13-d-r1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/d-r1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-d-r1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k13-d-r1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k13-d-r1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k13-d-r1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k13-d-w": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/d-w/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K13/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k13-d-w-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k13-d-w-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k13-d-w-out",
+    "/d/out"
+   ],
+   [
+    "zd-k13-d-w-state",
+    "/d/state"
+   ]
+  ]
+ },
+ "live_image": {
+  "expected": false,
+  "taken": false,
+  "ek": null,
+  "processes": [],
+  "ok": true
+ },
+ "undeposited_shares": [],
+ "one_time_needles": 0,
+ "checkpoints_missing": [],
+ "scan_exit": 0,
+ "memory_images_kept": {
+  "gk": 54312960
+ },
+ "scan": {
+  "ok": true,
+  "violations": [],
+  "missing": [],
+  "hits": 1137,
+  "needles": 56,
+  "coverage_errors": [],
+  "files_scanned": 159,
+  "bytes_scanned": 485406695
+ },
+ "ok": true,
+ "finished": 1798110266.7432127,
+ "left_after_down": []
+}

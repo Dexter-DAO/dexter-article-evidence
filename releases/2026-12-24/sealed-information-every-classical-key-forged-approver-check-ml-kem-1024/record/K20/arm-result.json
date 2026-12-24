@@ -1,0 +1,3580 @@
+{
+ "arm": "K20",
+ "header": {
+  "arm": "K20",
+  "author_value_sha384": "103946cf9491b3f3c4efe8a1550a0a0bdc44a44b9def0f40511595c10925b4649b8109ddc799277522e477f0845a42e2",
+  "reviewer_value": "a4198c901761c93af147a12457e8919909f481df0094e99ada0d5ce073e8f306"
+ },
+ "started": 1798112440.8175492,
+ "predictions_sha256": "8a9c726808c236a63ca88427925c33b4740246925af7ce91b588f8ac6c2c5543",
+ "steps": [
+  {
+   "id": "K20.1.01",
+   "expect": {
+    "created": true,
+    "people": 10
+   },
+   "got": {
+    "created": true,
+    "people": 10
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.02",
+   "expect": {
+    "people": 14
+   },
+   "got": {
+    "people": 14
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.03",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "98e743db9b339579b652072ecbb07ac0c2398fe4cbb6743f4d3889008802c8506132e8e5b37daa87316a75c00aa7d758",
+    "landed": true,
+    "seq": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.04",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "1b1bf2d2e33cff5b0afe12a3986d559a538370ed5a2a4f4cef4382aaa57e7caa9fbfc8c03a02c0e11175a612971eadbe",
+    "landed": true,
+    "seq": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.05",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "d7c9afdde337e11630931bd8b84d7eabe1b78d5b2f285e385b1af9ecf9015ff9537eb52448a60084454883a79587268b",
+    "landed": true,
+    "seq": 3
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.06",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"d5a5a2a1e58d82a13985e8086ece189ecc2a3946b2735285c35e0a75ac7e1fbb6b51f68fd4e2cddd113b251c14b2e241\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R2\"], \"content_sha384\": \"7f47b51925418ee8f928f0438d7e8768c54824f713aa80a69e4d0088a00dc4d5c6f170c49db8a788f08f7b77c0598916\", \"deposit\": \"b8b49f01594146f296c7cdaef778bae908853d7af9e1c5ec38392105af9d7f8e1c6a1fddd955a6cf0f2ed4c08582c5df\", \"ek\": \"09c3aead04bc3b57cce70691a2d1721caeca8c7c34ead2b1deb5ce5b038fa5e3eb1f7c6b6b0a80f8333bd53c0f5cde17\", \"object\": \"o-f8b7641"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.07",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"d5a5a2a1e58d82a13985e8086ece189ecc2a3946b2735285c35e0a75ac7e1fbb6b51f68fd4e2cddd113b251c14b2e241\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R2\"], \"content_sha384\": \"b99fc6c6a6ea753806aa03f547c816bc15bb398fbccc028e7090cd583b37111390266bab1c760a7d138c8ae5f03b46cf\", \"deposit\": \"8067d3bd4eb6bdffdd4682fd918025d37a45eb4a34a97bc1908d1eb247e261f31b19ff2b1c2b67e2a1bbd857911f1444\", \"ek\": \"e6a289a4a55b5a55492f9ca6f379cc725f681ebb7f085760d4738c1da9e51a51dd0325ef9c5c147a776ffb6e8643ff6d\", \"object\": \"o-e4c5215"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.08",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"631e7da8895ed997e218590c5c82cae4c3bddccce46724132769b2ed533bc1a695f237ce4ca54654fb8128eab04b0c17\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R4\"], \"content_sha384\": \"4093722d844ec715fef20962a28a304df2d052c47ee62432d31dd1bb58abd1ffab392af0474634a7f3b182f4045fe643\", \"deposit\": \"14f05f35af8e3178e00fd954abd67348b427dba2c8d4549490bd5dd9204c86a3b70c990c1a1ac74342b71c68cc78754c\", \"ek\": \"a4e3982c5745d26a97296fb661c909ac422f5c2a25c9633e1ccf5a43779e6e6161173df71d7308547fb560c9dd696963\", \"object\": \"o-ab430df"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.09",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"5e790d14b8b6a8f600eeae00ebfce7c7635002cd8c130b6e210bab890e3bc1fd06f4a0d1c44b50ae6b0f2699191f9e5c\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R5\"], \"content_sha384\": \"49aa0bd4bf0dc8d9d1e84caf0354c420738a34eb73868a6deee05acc2ae6e17f804d8cfdbe1a20eaff310efa3bb9ceec\", \"deposit\": \"5d0541cde72d0e95af05be3ae78c82d02a29d1648522f467ba92c4b0c45cdd3a13fa2ce5213c4c7a7e950ec7836b5f4b\", \"ek\": \"1d67d6f43b8da093b724b41ba4235d9353465fd076e78ab73dbcf08e2f7debb1817f401f5f02d8ae695c9a818e1c99b7\", \"object\": \"o-2b18e72"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.10",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-f8b7641db99a8e2a0dfe5881",
+    "read": true,
+    "sha384": "7f47b51925418ee8f928f0438d7e8768c54824f713aa80a69e4d0088a00dc4d5c6f170c49db8a788f08f7b77c0598916",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.11",
+   "expect": {
+    "made": true
+   },
+   "got": {
+    "made": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.12",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "922816c21da6067119cc2bba6d6bebe74504061a12d2c582705edfbda34e9db7eebb5a15eac14ab9029744d23808fe8a",
+    "landed": true,
+    "seq": 4
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.13",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "0a741673fdadb77306a23cfab39d126af2a552422bc900496c90754bfff3ce1f4d7a6328628fc7a986a876a26c16ef7d",
+    "landed": true,
+    "seq": 5
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.14",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "b162702c297ca605d9ee19eb031728f0616565c310e912d7849425ad81a6de69e2d3a9493934b7d55fa3e7c79a29f37d",
+    "landed": true,
+    "seq": 6
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.15",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.16",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "5856150298a93e6b95538590c1b4fa621a902f3b75d41f045f08ebfe32172b5cc18fd97ad3bea02bb19c2f24c4b74961",
+    "landed": true,
+    "seq": 7
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.17",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "11fc3bb198d27ffbee098dab27b4ae72b8f7e9152f1968479b2b9c8cc3c90531b1dfbde18fb3248d4a552901fc8fcc87",
+    "landed": true,
+    "seq": 8
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.18",
+   "expect": {
+    "small": true,
+    "large": true
+   },
+   "got": {
+    "small": true,
+    "large": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.19",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "clear": "tracer-train",
+    "written": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.20",
+   "expect": {
+    "http": 200
+   },
+   "got": {
+    "answer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx544080e79c87bc455004c5459c510cbac155ab39cb91c3e0fdf317f5bd7d2561yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "http": 200
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.21",
+   "expect": {
+    "http": 200
+   },
+   "got": {
+    "answer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxe90a4e8c62a6076d137b91bd1681fc48e970c4323b6b9162222ac85da63d4eedyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "http": 200
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.22",
+   "expect": {
+    "asked": true
+   },
+   "got": {
+    "asked": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.23",
+   "expect": {
+    "imaged": true,
+    "key_processes_alive": 1,
+    "expired_key_processes_alive": 0
+   },
+   "got": {
+    "imaged": true,
+    "key_processes_alive": 1,
+    "expired_key_processes_alive": 0,
+    "bytes_of_those": 36794368,
+    "unreadable_regions_of_those": 0
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.24",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"210b00cbe663aea6f1059e8cb9e86652482ec74441204591ef8bb3f0b282accb38e1c207817f987b5fbc66ba883aa144\", \"deposit\": \"fc89c1c694d93203f1c0748fe04da9c00bc22845a0b64bb69fe89b4c08b1b4efbf39bbd76e21ef36c90e93984f4ff58e\", \"ek\": \"5d740e7b03bb2908cc6acf5f4536db86875cf3ad814fbdc9a57e66b894927cb3b4bff22f44110379907e211af49fae4a\", \"object\": \"o-a4bd77e1dee313c4f60b3f5e\", \"statement\": \"6ef17eb99a6adda7f25216a97efeffe74a9d950a2134af6425ecd6a410c8cda08f9391ac"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.1.25",
+   "expect": {
+    "handed": [
+     "R2",
+     "R4",
+     "R5"
+    ]
+   },
+   "got": {
+    "handed": [
+     "R2",
+     "R4",
+     "R5"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.01",
+   "expect": {
+    "people": 20
+   },
+   "got": {
+    "people": 20
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.02",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "87527fb1f637b53850305f6fd5384db5b56df3d0dc9e1b198da5ef0c743d7f3603bca6544a755053daf8a7d7bcfb4ecc",
+    "landed": true,
+    "seq": 9
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.03",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "a4228b20014865c90bdf4f3d5f157265ba1cf6fc3b24fc562d32064ecfc4a46c0fc58bc9ad20ef03909b237086e69ee3",
+    "landed": true,
+    "seq": 10
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.04",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "b0ce83db40c696341ac667d19731fd278817b6f7ebc75abdc6daa078a8696a11451db2808f5f747280a17f41c84f9885",
+    "landed": true,
+    "seq": 11
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.05",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "802ee946d427b2263d931f355c1f67ea9411256a307ebed0baead1a01ff950389975c8bdefd1b2ca96bc3276d1e5e2e8",
+    "landed": true,
+    "seq": 12
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.06",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "a2fc8a0cefa083485206eda99f0a15f25b4be168a58da2b61350ec151bba1f9659ffb0090a3747adab6a266db184e2e4",
+    "landed": true,
+    "seq": 13
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.07",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R3\"], \"content_sha384\": \"e5394f56b64be3b96dfdf99f3503e33e412b2f7ee301a2bd1259a8068055a0659f356faaed452f37c657899fb5aa67e0\", \"deposit\": \"241cf63c9a94604b8e663eb6ae1e4f0b20901d22aae1ceea6f0cdcd8346001ff7d1fbb72df345fde184f9ba0940f0883\", \"ek\": \"59bff60e4c3f4d117b10d03a59a36334253045e3bffd5b7eac7010dd8e709ce0c053ee4ecd732afd1eed3bb01a9c1694\", \"object\": \"o-0a54f01"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.08",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R3\"], \"content_sha384\": \"546f564b372f39380319420bc7c0e83e9a5813b87206ee46cd09295b9420da6064321129916776422add4f52561cba95\", \"deposit\": \"67a03aef61c3a7278aaf821730d3e053abd41a99ebc9497f55cc9e3445a98f4323c3d74cea180154307afa2378787ff5\", \"ek\": \"627f5dcbdaa9565da5a3cb9cdd93f1e311382341d0271f7fa680e21f27714b2f7fbd33dcd7ea11fe1f16ca38b54caca0\", \"object\": \"o-0a54f01"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.09",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R3\"], \"content_sha384\": \"3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f\", \"deposit\": \"2e44ca049ec963a40b45bd887245b49c13594329b5c781c5a860b603e3133672fbb0a77f1da51b1cf45419746d89abfd\", \"ek\": \"40b84da72ca53803f81291cf0a9ffe5c6212d639e9856d5d273991b5277abf89d5f163f12b33253d8841e14a0b3cf26a\", \"object\": \"o-5066072"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.10",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R3\"], \"content_sha384\": \"80c9ce1d4f954470f9ccf878950bc53a96346d003f576ec3d56411bf15e4c34aad6b5d34c090fd11027ca319ae0a784b\", \"deposit\": \"8446403f5f1b85c4fca65276d8a07958c31fed0a84bdd35cc6e4a65ba2a6d4bf2f39cd34e03c2c1df5bccb7613bb15af\", \"ek\": \"7bbfd8628302772a7410c62a49536225093a9a15d1f5f969e1439f84fc21e9612180c3299ff4248136980b56dc2f616c\", \"object\": \"o-bc6ab67"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.11",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R3\"], \"content_sha384\": \"2cc49baf8fd3ce467946fc0a370d4d6728008eb0eeacb925714b296c2468a5a1d06c04d24f3cd650217c97122ec9d33f\", \"deposit\": \"883322579257aecc66a5973440c808a4911ac05d135d575bd2cf4deb32e4c543ff701435f0ab22e0a0dc1a95b5f37440\", \"ek\": \"6b1f44feb90859e6a734f56a43f682789925536b9a3c6d36a55a02cc6d58f355f18752115c0ebda6ebbd132e1e80e621\", \"object\": \"o-98e6dff"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.12",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"2e7189894fd466e18da1d8bbc4c3b949e4cad18fca2537e8dc6fc79196d659aa68aa7fd3c1143be25573c0eff2deca29\", \"deposit\": \"6e1e309839598c5ca85cd8e8f08575562b98ce78262b59f402566897ceb0f69f68ce0cef1c6232feb299763cad51ac8e\", \"ek\": \"94f971f6348b8d9ab7d9fc66ddbeb15beb22e6b63cefb8139f62fdcb91656c69ebac2c3d4101e748ca783458035c94a1\", \"object\": \"o-dd2c2b7a04b5c2efd0037d75\", \"statement\": \"d6b77f25c8daf20015e27cf63dfdea9e6e30d560f632e87eaac124531ead78bde676f3fb"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.13",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"9d8f85e8e2619f1d24a7e51b3ccd6cc20cfaa9541c94c5ff7c0215a00bff5c651deb1785a9fffcc367b505d3ff28c415\", \"deposit\": \"e648f1be9e3d6d4480bd252429b27738a6fb9e52f9635b8fc82a71d8eb1f63e1da2af6cb133e502e5dcf3bfa2df68b91\", \"ek\": \"cc64f7d273a0286c63edc353cbac6bd40ba29ae67f8a887dfc7161c02c3efa93491d491d9e4343a41d9807515b10c3fb\", \"object\": \"o-dd2c2b7a04b5c2efd0037d75\", \"statement\": \"a409deb37c3c357cde1b725779b614dd5785bbf88d5189d017e7177f905908d38ad661e6"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.14",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R3\"], \"content_sha384\": \"91268abe81f604754064656cf8640dee6dc3cd8a3bff6326e746090fa6e1f25bd0223242c0e60ebec616f9b58e06fbde\", \"deposit\": \"dba1737a2831549fa1ae73a723961cdd860ea09025284e1b368f929454df254d80aca6c66b581e001ce034a9a3253027\", \"ek\": \"c184cf8fbfa6a1ba48d50080084e75066c24b130eff218f5eb6e9f777f838fb3b2eabb0a30a84627c32eda1b6d05bc36\", \"object\": \"o-2198ea9"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.15",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"b2969919738c2b63266d72ae32340d4abebe4d7c6d76e45b48b28b1fc647fa4f81c12a31c80f41082be7ac52dcb3449c\", \"deposit\": \"18fb0da47705a23ad786b60d731ba1296b0119fdff0ba57723b33e18b0ef3155dc8b608082859616ca1b269718243fb1\", \"ek\": \"f855c39bc91707a577371667b351ee8bb59617fd85aeae9f499f8dd7880d11bc58ea24b457cfa2b5b763bbeddcac9970\", \"object\": \"o-a585d354a6979ba90da01632\", \"statement\": \"bbc07ef19fffc00559abffdab0ac79181fa818c3ac710fc2f6d249f9b8f47fc85dcd4c16"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.16",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"c990909385daa4077105d667873bf6b7fa40c31427fa064ceb858e027c8ef2920cbafc1ebfb92c57d2914a98aff11e1f\", \"deposit\": \"da7ab500d3cfba85a1ab020967addc3a631d255d67ff7a1f40e544c708518677969bf04257f064f80aabb63d8ea67113\", \"ek\": \"ce7c7ead3f02c37a38297d6865a38b519fe42924b16e25405246be3f97fe0abb210b4ff406c2a5d394d154a1f153b650\", \"object\": \"o-dd90febef21ff409ccc3bf86\", \"statement\": \"91bdf8fd2a877821e594e6074de5f55a0ed17d14b0f872a317042ddc047bd6d271c2e10e"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.17",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"4a9c6a29e1e09840926df6bf4621b9eb68f8d5fc321cef14f513431b7990ce669267d93e2455296bf64b8715cd29c6e0\", \"deposit\": \"bd9722d9159730cbd832c40fb4707bc34feac6349b9d61f3442ac8e6f83d0b4ea418f5a6d5d8d71b59e8754d6606898b\", \"ek\": \"2bf4e9333da01b04ced2ed71aa1b0e951f41ca708616a2f8c1be6f50811d5a27cbfd5955782f7407610c931872be890b\", \"object\": \"o-9da39ff9fc94fad4034bd424\", \"statement\": \"a16a9fc32523d72c6ca15273150b8bf32621820fcf755b25c87083d35996739bb99e9b37"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.18",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"fb5ccf8da6e002aabace536bc5b5160ecaee686916f870425e12d93d08815cdf6c3a1876810f2bd67af115eae3b6771f\", \"deposit\": \"a8908a843e14f699709cc867b47332cdeb1be8e1dda262550d4cf9db5764f11927858a5ffc76af8700e7c0f154ebf086\", \"ek\": \"730db44988dcfcede3ce0e42264b67bb7bfe0cf2d0dd9c49202657b0fd6feb033454fbeb207a808f7ec830bc24e3dcdc\", \"object\": \"o-54b31ecec2df3320a73795e0\", \"statement\": \"d5c47e5df95aa3088a07673a0016afb6bbeea96264bbd33001340ef44a34a3b1f5035d86"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.19",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"cbc8df111a24174d2d93958c05ca05857572ee77ed624d5223c8cb7f694f050457559bce9b176bdc8c9c81d01277f8db\", \"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\", \"R6\"], \"content_sha384\": \"f43b2f60d064c0c8f0ad82da3d5b4ee08eb28e2959a8d29ff151da7a32eec9d1a6123e240fa2b3a6e115e4d024ff8c7a\", \"deposit\": \"d364cd9c7078b8c228a0a568dd198422bbf4e1a2c0c06078c9f8f0e0adc605fb84d30b52233b7b1e763fddf8d0c03e9c\", \"ek\": \"5de4fb133922a9613104b578879e38744e290d0bd8c56d4d226c8386a457d8145c59afdfa6c8fbb55d7ae2dc1305a96a\", \"object\": \"o-8b1ba49"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.20",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"66e64adbddd37c3c1b44e3db378b603c7b00a1563d19cae14b17d3152e98972a82993db0d03aa57c651d927f844c75a4\", \"deposit\": \"7cfcc1dbdea7ab48acb81ee7c3d9f03cbca9e5ab3852ad71f2f1aaf0c1b59f8ef85e6ace732365111c0913d76f195f6b\", \"ek\": \"7884c140058fc9075cdd65dcde59bd87be3b25e998a164ae8322c287ee5a224f99f544ac1a0ff837c6d16c710902deb6\", \"object\": \"o-3c4de374c5b0ef8ea9a09dc7\", \"statement\": \"b16eeeb687d0e9f02fe59fe3cfd89831f57043b781e1e7157accb06be55af42123543d70"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.21",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"f07c3704711b38d7d59d5423485458f6675dcdd51c9567c37c84d3ad71c2f006cf6bc7b4d101f3a9ee286d5839e8a09f\", \"deposit\": \"7fd36d2b8d1c78be692de75e332c668f5b055d3d6a5550c46a73db624153aa7315a6a6a638cf41e7659f3d93afd328b6\", \"ek\": \"d93d411cd43b0958f28c406d7a8b0b792e7c3ce69e218bed47a22c9b836201f08ce0fbf10b2befdd714f1b82077d66e2\", \"object\": \"o-83ccc04e8770d537fd4dd88e\", \"statement\": \"ccac83d1ea0abdf2ea141905d67d51a654629283b3f1264090a103f0ad35f629e21940c9"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.22",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "e5394f56b64be3b96dfdf99f3503e33e412b2f7ee301a2bd1259a8068055a0659f356faaed452f37c657899fb5aa67e0",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.23",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "546f564b372f39380319420bc7c0e83e9a5813b87206ee46cd09295b9420da6064321129916776422add4f52561cba95",
+    "version": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.24",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "e5394f56b64be3b96dfdf99f3503e33e412b2f7ee301a2bd1259a8068055a0659f356faaed452f37c657899fb5aa67e0",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.25",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "e5394f56b64be3b96dfdf99f3503e33e412b2f7ee301a2bd1259a8068055a0659f356faaed452f37c657899fb5aa67e0",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.26",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.27",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-bc6ab677c9279c563854bb12",
+    "read": true,
+    "sha384": "80c9ce1d4f954470f9ccf878950bc53a96346d003f576ec3d56411bf15e4c34aad6b5d34c090fd11027ca319ae0a784b",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.28",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-98e6dff7235f0c56dc37afb1",
+    "read": true,
+    "sha384": "2cc49baf8fd3ce467946fc0a370d4d6728008eb0eeacb925714b296c2468a5a1d06c04d24f3cd650217c97122ec9d33f",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.29",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "6ea701fed1718a4c06971530fa9221827d6d47aa80f4d5b4e9769b26ea17260fd4f012f178283b525c4bd9112df4303a",
+    "landed": true,
+    "seq": 14
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.30",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "68cadf454fcabdab8e4d9099249d1182e89b77d196d2b2441eb32d85fabd401358695c15aad233bff561a41044672c28",
+    "landed": true,
+    "seq": 15
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.31",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "034c50014b0d6f203628a9b801c94842ee7dfad2f7b3feb2c05d0a7a5af98d42a9f2f9aa291728357ba0a5e60203f2c4",
+    "landed": true,
+    "seq": 16
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.32",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "546f564b372f39380319420bc7c0e83e9a5813b87206ee46cd09295b9420da6064321129916776422add4f52561cba95",
+    "version": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.33",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-bc6ab677c9279c563854bb12",
+    "read": true,
+    "sha384": "80c9ce1d4f954470f9ccf878950bc53a96346d003f576ec3d56411bf15e4c34aad6b5d34c090fd11027ca319ae0a784b",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.34",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-98e6dff7235f0c56dc37afb1",
+    "read": true,
+    "sha384": "2cc49baf8fd3ce467946fc0a370d4d6728008eb0eeacb925714b296c2468a5a1d06c04d24f3cd650217c97122ec9d33f",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.35",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "fa8af34ca33351a7cdd8b6056ca1cf998ee8fdb26bae348660791fa817c7d6d1692cdbfadf236929ec4c0967653fb83f",
+    "landed": true,
+    "seq": 17
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.36",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1,
+    "read": true,
+    "writer_now": "removed"
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "writer_now": "removed",
+    "accepted_at": 13,
+    "read": true,
+    "sha384": "2e7189894fd466e18da1d8bbc4c3b949e4cad18fca2537e8dc6fc79196d659aa68aa7fd3c1143be25573c0eff2deca29",
+    "object": "o-dd2c2b7a04b5c2efd0037d75"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.37",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1,
+    "read": true,
+    "writer_now": "removed"
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "writer_now": "removed",
+    "accepted_at": 13,
+    "read": true,
+    "sha384": "b2969919738c2b63266d72ae32340d4abebe4d7c6d76e45b48b28b1fc647fa4f81c12a31c80f41082be7ac52dcb3449c",
+    "object": "o-a585d354a6979ba90da01632"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.38",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1,
+    "read": true,
+    "writer_now": "fenced"
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "writer_now": "fenced",
+    "accepted_at": 13,
+    "read": true,
+    "sha384": "c990909385daa4077105d667873bf6b7fa40c31427fa064ceb858e027c8ef2920cbafc1ebfb92c57d2914a98aff11e1f",
+    "object": "o-dd90febef21ff409ccc3bf86"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.39",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "58173b2dcc6d638f6812d6583711e044841ca33191a6824543e598e338e3561e3757bcd73ac0e1ceb91fa43268805e37",
+    "landed": true,
+    "seq": 18
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.40",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "request_ended": true,
+    "writer_now": "removed",
+    "accepted_at": 13
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.2.41",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 2,
+    "read": [
+     true,
+     true
+    ]
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 2,
+    "read": [
+     true,
+     true
+    ],
+    "refusals": []
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.01",
+   "expect": {
+    "handed": "W",
+    "what": "key"
+   },
+   "got": {
+    "handed": "W",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.02",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "2b2b6cb039128c3cd35c8a719a99f754e3dd04c1506bb1c3035e70f3c5c416caafb81424ee52eefc0d4b6a9d04c053e2",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.03",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "60942842ba73560c570b1398475bb780dfab4eb4604168a98e7e06b9ef35ff2434994192e53374a64a36e12f3b39abde",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.04",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "d9d9b6edfa8c04f835258ffdabef1e7aa6fdbc0ef71c8df9f421ed3fa06a0c5026c415c7bd9247ddc7eb360b0839e3d8",
+    "version": 3,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.05",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-3eb1bf8181d69395b41a1f98",
+    "read": true,
+    "sha384": "1da161a8aa23563e76e59c4de9152fea46919439336aa23694154505e3a97d49bcbf8e360876d9449c90c028eed70260",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.06",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "546f564b372f39380319420bc7c0e83e9a5813b87206ee46cd09295b9420da6064321129916776422add4f52561cba95",
+    "version": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.07",
+   "expect": {
+    "rewrapped": true,
+    "volume_unchanged": true
+   },
+   "got": {
+    "object": "o-5066072f4e7e84ba999c6367",
+    "reader": "cbc8df111a24174d2d93958c05ca05857572ee77ed624d5223c8cb7f694f050457559bce9b176bdc8c9c81d01277f8db",
+    "rewrapped": true,
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.08",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "4fe16aa7fd8c0f7b28ee6f9e2e1080485b6ca74937a5d7b23eb84b54e33969cf4fd324010bbccd124d7ec3e1fb10aa17",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.09",
+   "expect": {
+    "restored": true,
+    "rewrapped": false,
+    "refusal": "TupleExists"
+   },
+   "got": {
+    "restored": true,
+    "check": "standing",
+    "named_by": "the answerer",
+    "refusal": "TupleExists",
+    "rewrapped": false,
+    "sealed_sent": false
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.10",
+   "expect": {
+    "refused": "OpenFailed",
+    "by": "device"
+   },
+   "got": {
+    "by": "device",
+    "detail": "the wrapped key or the content did not open",
+    "refused": "OpenFailed"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.11",
+   "expect": {
+    "handed": "W4",
+    "what": "key"
+   },
+   "got": {
+    "handed": "W4",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.12",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-bc6ab677c9279c563854bb12",
+    "read": true,
+    "sha384": "f708e3d84167bd0c76c1f27e7e5961b654df4d1c7e8f74d33bdc0060601a604a6a44b3a0b8ff5453162c67405dddd224",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.13",
+   "expect": {
+    "handed": "W5",
+    "what": "key"
+   },
+   "got": {
+    "handed": "W5",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.14",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-98e6dff7235f0c56dc37afb1",
+    "read": true,
+    "sha384": "5f132dcd4725ff31a3a968203f106cc505374d83ce628d8846c515b3478edb507e52a2f31107662c9cc4fd1d918c95a8",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.15",
+   "expect": {
+    "handed": "W3",
+    "what": "key"
+   },
+   "got": {
+    "handed": "W3",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.16",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "73bd62c55b954fed69ad619221ca9da71da525daaf06edf495d7593427d5757e802d951e4a0091cde905681b8a9140da",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.17",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "21ff9b642cf22c4ee29078ae057555f012818afacc1656bb4a158eabfa3f602f710d0011ac7c10e30ff0fecf05ce8fa7",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.18",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "546f564b372f39380319420bc7c0e83e9a5813b87206ee46cd09295b9420da6064321129916776422add4f52561cba95",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.19",
+   "expect": {
+    "handed": "R3",
+    "what": "key"
+   },
+   "got": {
+    "handed": "R3",
+    "what": "key"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.20",
+   "expect": {
+    "released": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "shares_opened": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "opened_names": [
+     "e1",
+     "e2",
+     "e3",
+     "e4"
+    ]
+   },
+   "got": {
+    "released": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "shares_opened": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 92,
+    "opened_names": [
+     "e1",
+     "e2",
+     "e3",
+     "e4"
+    ],
+    "wrapped_keys_opened": [
+     "R2"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.21",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-bc6ab677c9279c563854bb12",
+    "read": true,
+    "sha384": "5663d61ce3031c01c9204c1a230b897535a9c91f67aa247e330be3e46ba335727182235268ed8ec4927b462586fe2368",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.22",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-98e6dff7235f0c56dc37afb1",
+    "read": true,
+    "sha384": "1b40f339a110eb85ff9152c9f1bbac98aca462c77e99e76a86c7e908e99eb228b1d157b9ab26f4b0b88ea922ab7071b2",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.23",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "bcd85a6f187c2a47e29fb388e012b44da336b2ced088724e3e6e12d7ac924297f357dd4e5eb8edca5f09f9917f3e668f",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.24",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "b98b9dea7f6adcb8747562b5e1c18a5bdca7a0b1faca0e45b60a35490bfbb36dfe025d54cb2e8f4b8fbeeb5caeaace9e",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.25",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "d2838765c6c02fb1e107dd0f287f6aaf2433fcca3d7d0bce8456bdf298c48dd2fdca65fb3423006958a897f3ea15606e",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.26",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-bc6ab677c9279c563854bb12",
+    "read": true,
+    "sha384": "80c9ce1d4f954470f9ccf878950bc53a96346d003f576ec3d56411bf15e4c34aad6b5d34c090fd11027ca319ae0a784b",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.27",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.28",
+   "expect": {
+    "read": false,
+    "refusal": "NoAnswer",
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "check": "device",
+    "named_by": "the device",
+    "read": false,
+    "refusal": "NoAnswer",
+    "nothing_opened": true,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.29",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.30",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.31",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.32",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.33",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "546f564b372f39380319420bc7c0e83e9a5813b87206ee46cd09295b9420da6064321129916776422add4f52561cba95",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.34",
+   "expect": {
+    "refused": "ObjectRecord",
+    "by": "device",
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "by": "device",
+    "detail": "no readable record and ciphertext in the store: NoSuchKey",
+    "refused": "ObjectRecord",
+    "which": "missing",
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.35",
+   "expect": {
+    "refused": "ReleaseBad",
+    "by": "device",
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "by": "device",
+    "detail": "the release does not open under my two keys for this request",
+    "refused": "ReleaseBad",
+    "nothing_opened": true,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.36",
+   "expect": {
+    "refused": "OpenFailed",
+    "by": "device",
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "by": "device",
+    "detail": "the wrapped key or the content did not open",
+    "refused": "OpenFailed",
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.37",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RequestDiffers",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RequestDiffers",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.38",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "ApproveWhat",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "ApproveWhat",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.39",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.40",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.41",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.42",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.43",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.44",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refusal": "NotApprover",
+    "named_by": "the answerer"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refusal": "NotApprover",
+    "check": "standing",
+    "named_by": "the answerer"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.45",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refusal": "NotApprover",
+    "named_by": "the answerer"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refusal": "NotApprover",
+    "check": "standing",
+    "named_by": "the answerer"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.46",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.47",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "RecordNotAccepted",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.48",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedMissing",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedMissing",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.49",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refusal": "NoAnswer",
+    "named_by": "the device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refusal": "NoAnswer",
+    "check": "device",
+    "named_by": "the device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.50",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "request_ended": true,
+    "writer_now": "removed",
+    "accepted_at": 13
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.51",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedSignature",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedSignature",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.52",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedSignature",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedSignature",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.53",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedAsk",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedAsk",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.54",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedAsk",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedAsk",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.55",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedAsk",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedAsk",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.56",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedKind",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedKind",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.57",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "3eabc76dd5559cc5e9d01351fc4d12596b00d21db9e63e03c297623bf5f3d7708de3bfe5adfccc38a7af3cccd519417f",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.58",
+   "expect": {
+    "released": false,
+    "refusal": "ReaderFenced",
+    "says_what_it_accepted": false,
+    "answer_members": [
+     "check",
+     "refusal"
+    ]
+   },
+   "got": {
+    "released": false,
+    "refusal": "ReaderFenced",
+    "says_what_it_accepted": false,
+    "answer_members": [
+     "check",
+     "refusal"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.3.59",
+   "expect": {
+    "opened_names": [
+     "e1",
+     "e2",
+     "e3",
+     "e4"
+    ],
+    "deposits_opened": []
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 92,
+    "opened_names": [
+     "e1",
+     "e2",
+     "e3",
+     "e4"
+    ],
+    "wrapped_keys_opened": [
+     "R2"
+    ],
+    "deposits_opened": [],
+    "releases_opened": [
+     "e1 to R3 (asked by the forger)",
+     "e2 to R3 (asked by the forger)",
+     "e3 to R3 (asked by the forger)",
+     "e4 to R3 (asked by the forger)"
+    ],
+    "deposits_to_the_gatekeepers_own_keys_opened": 0,
+    "deposits_recorded": 21,
+    "releases_recorded": 51
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.01",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.02",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.03",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "d0118d0c42028af98a1b34c03024c7fa3aab63fbe5a4d3576bb77baa45d549b2b11a60dc664a19f95b9021663b0c0103",
+    "landed": true,
+    "seq": 19
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.04",
+   "expect": {
+    "handed": "gatekeeper-old"
+   },
+   "got": {
+    "handed": "gatekeeper-old"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.05",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-5066072f4e7e84ba999c6367",
+    "read": true,
+    "sha384": "b276dcb20f8844f03b98e24363e6fd00d6fff4a6243fd57f1339f6cd5cbdfe6d8d38ca0b279666f550fb37432d994e57",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.06",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-8b1ba4931241fa7d41da7fcb",
+    "read": true,
+    "sha384": "a096897cc994591095214a2937ec78fc4d4832a3e6fe12f52e677a187984aab404474e65d409267aa04446a8f2aaf1a3",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.07",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-8b1ba4931241fa7d41da7fcb",
+    "read": true,
+    "sha384": "a096897cc994591095214a2937ec78fc4d4832a3e6fe12f52e677a187984aab404474e65d409267aa04446a8f2aaf1a3",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.08",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1,
+    "released": false,
+    "refusal": "NotAllowed"
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "writer_now": "enrolled",
+    "accepted_at": 18,
+    "released": false,
+    "refusal": "NotAllowed",
+    "check": "standing"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.4.09",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedSignature",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedSignature",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.01",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.02",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.03",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "95128c6006358e406a2fb1d6cd8f8d8527a3fe185254bb36d2c80108e7cff5f56bbc56b6b7e76347ce9a82f46fe15f57",
+    "landed": true,
+    "seq": 20
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.04",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"8a2216128ff3260cd6a9360cea3b24de30023809e5ef55958c8cefcf4321449f9d10649a7b83bb53bf9a5cb492dafdba\", \"deposit\": \"99c2cbc110390798d64dfe4ca0371ac4a331e77fbcd0b4d2e19fd54fd45766f1834872cfabff0618e4ffff415b77639a\", \"ek\": \"6f7fb8bc1cc4811ca46181bb260452e434ffada5f4d8e39b611ce080d9ecdbb221091081d8cb9de929f65acfe2eddd26\", \"object\": \"o-401759c94c28caea039d4d6b\", \"statement\": \"0a71cf198a9856dcad3b83b4d6ed3004a37f46871e6507cca62a4b75699df623fe48e641"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.05",
+   "expect": {
+    "read": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-401759c94c28caea039d4d6b",
+    "read": true,
+    "sha384": "8a2216128ff3260cd6a9360cea3b24de30023809e5ef55958c8cefcf4321449f9d10649a7b83bb53bf9a5cb492dafdba",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.06",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-401759c94c28caea039d4d6b",
+    "read": true,
+    "sha384": "8a2216128ff3260cd6a9360cea3b24de30023809e5ef55958c8cefcf4321449f9d10649a7b83bb53bf9a5cb492dafdba",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.07",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"f383b61091ada10eaf52ef38a0ffeeeb2fdad0c9aa1d643f14e4c1f4684613d1ea02b3e93462893dcf8fd94b7f68b597\", \"deposit\": \"3cb02f2e25b42f7143e2df490156ea1c5e3de4db382b1448586f3b3bb5912d148fae35a504a40268a85912a347d2aaf7\", \"ek\": \"a34f70ed69dcd9be00cf738ab7511194c290f7e90be0045c3579f746c57cd27e214ea80c8e7864675498232983bfef2b\", \"object\": \"o-e39142357dc99b1c1c7ed0cf\", \"statement\": \"65a15c446508b1e1be7b0a0c6f76d3dd2c6859bd23aaca26480c2016ddbaea785ec0501c"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.08",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "ChainBehind",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "ChainBehind",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.09",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1,
+    "read": true
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "writer_now": "enrolled",
+    "accepted_at": 20,
+    "read": true,
+    "sha384": "f383b61091ada10eaf52ef38a0ffeeeb2fdad0c9aa1d643f14e4c1f4684613d1ea02b3e93462893dcf8fd94b7f68b597",
+    "object": "o-e39142357dc99b1c1c7ed0cf"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.10",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "6e8acd8dd2a0756131faba9bf60ffec9828b6138a856abb095d090b6ba9e43b916770349457bc25a50a2bb514ec0a5cb",
+    "landed": true,
+    "seq": 21
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.11",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"b496358a3aab0cfaf8efb29188ce4973d49a285a1843b259f370583974a35dbc42c9c7fa1940af1f9d471beb27c38792\", \"deposit\": \"2511f57e4910875fd8139994e5652b3773bd22652432baba0e9f50dae582c98b3c5f0948446a1368876d2bc369b9924d\", \"ek\": \"6224c4abbee21e06caabcbe054897b47a0473b65326bbc60b77a8c4ea159d1cb8b9314c4947c396ff12909c9d4550909\", \"object\": \"o-4e0f11e85c2d37fdeeb0f761\", \"statement\": \"7b7e9eb86ecb4833868b204c9f655982b1cabc5f2401573012bad78bf9cbc647d98e1420"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.12",
+   "expect": {
+    "read": false,
+    "refusal": "ProofMembership",
+    "nothing_opened": true,
+    "volume_unchanged": true,
+    "on_the_volume": "absent"
+   },
+   "got": {
+    "check": "proofs",
+    "named_by": "the answerer",
+    "read": false,
+    "refusal": "ProofMembership",
+    "nothing_opened": true,
+    "volume_unchanged": true,
+    "on_the_volume": "absent"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.5.13",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-4e0f11e85c2d37fdeeb0f761",
+    "read": true,
+    "sha384": "b496358a3aab0cfaf8efb29188ce4973d49a285a1843b259f370583974a35dbc42c9c7fa1940af1f9d471beb27c38792",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.01",
+   "expect": {
+    "handed": "gatekeeper-signing"
+   },
+   "got": {
+    "handed": "gatekeeper-signing"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.02",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-0a54f01995548ec78b13575e",
+    "read": true,
+    "sha384": "729a265b517663ac183a7823e9fae546fd30d033522ae486c85d1fd84409a525a30812d6f1ac7ff5d4a8b3444ce5b8db",
+    "version": 2,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.03",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-3c4de374c5b0ef8ea9a09dc7",
+    "read": true,
+    "sha384": "428361272dbc18603476da8d4331c56fece88c0a3b116381558f24effc6ae8446ca2193584454eb701044a35ff682b02",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.04",
+   "expect": {
+    "read": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-3c4de374c5b0ef8ea9a09dc7",
+    "read": true,
+    "sha384": "66e64adbddd37c3c1b44e3db378b603c7b00a1563d19cae14b17d3152e98972a82993db0d03aa57c651d927f844c75a4",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.05",
+   "expect": {
+    "forgotten": false,
+    "versions": []
+   },
+   "got": {
+    "forgotten": false,
+    "versions": []
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.06",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-3c4de374c5b0ef8ea9a09dc7",
+    "read": true,
+    "sha384": "66e64adbddd37c3c1b44e3db378b603c7b00a1563d19cae14b17d3152e98972a82993db0d03aa57c651d927f844c75a4",
+    "version": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.07",
+   "expect": {
+    "read": true,
+    "the_forgers_content": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "bytes": 3000,
+    "object": "o-83ccc04e8770d537fd4dd88e",
+    "read": true,
+    "sha384": "f7beb94bfb65e653ebb293651eb40043b30961c565f746190ce7f71600524f8eb9af2d55fe96007f6fc49d21f7b330f9",
+    "version": 1,
+    "nothing_opened": false,
+    "volume_unchanged": false,
+    "on_the_volume": "the forger's content",
+    "the_forgers_content": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.08",
+   "expect": {
+    "refused": "OpenFailed",
+    "by": "device",
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "got": {
+    "by": "device",
+    "detail": "the wrapped key or the content did not open",
+    "refused": "OpenFailed",
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the written content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.09",
+   "expect": {
+    "refused": "OpenFailed",
+    "by": "device",
+    "volume_unchanged": true,
+    "on_the_volume": "the forger's content"
+   },
+   "got": {
+    "by": "device",
+    "detail": "the wrapped key or the content did not open",
+    "refused": "OpenFailed",
+    "nothing_opened": false,
+    "volume_unchanged": true,
+    "on_the_volume": "the forger's content"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.10",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1,
+    "released": false,
+    "refusal": "NotAllowed"
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "writer_now": "removed",
+    "accepted_at": 1,
+    "released": false,
+    "refusal": "NotAllowed",
+    "check": "standing"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.11",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordChanged",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "RecordChanged",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.12",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedTuple",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedTuple",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.13",
+   "expect": {
+    "approved": false,
+    "approvals_signed": 0,
+    "refused": "AcceptedTuple",
+    "by": "device"
+   },
+   "got": {
+    "approved": false,
+    "approvals_signed": 0,
+    "request_ended": true,
+    "refused": "AcceptedTuple",
+    "by": "device"
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.14",
+   "expect": {
+    "approved": true,
+    "approvals_signed": 1
+   },
+   "got": {
+    "approved": true,
+    "approvals_signed": 1,
+    "request_ended": true,
+    "writer_now": "removed",
+    "accepted_at": 13
+   },
+   "ok": true
+  },
+  {
+   "id": "K20.6.15",
+   "expect": {
+    "opened_names": [
+     "e1",
+     "e2",
+     "e3",
+     "e4"
+    ],
+    "deposits_opened": []
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 101,
+    "opened_names": [
+     "e1",
+     "e2",
+     "e3",
+     "e4"
+    ],
+    "wrapped_keys_opened": [
+     "R2"
+    ],
+    "deposits_opened": [],
+    "releases_opened": [
+     "e1 to R3 (asked by the forger)",
+     "e2 to R3 (asked by the forger)",
+     "e3 to R3 (asked by the forger)",
+     "e4 to R3 (asked by the forger)"
+    ],
+    "deposits_to_the_gatekeepers_own_keys_opened": 0,
+    "deposits_recorded": 24,
+    "releases_recorded": 65
+   },
+   "ok": true
+  }
+ ],
+ "holding": "411d98994b15a98e34bff38e7e63bbf22fa31ba40b99ef4c369ada21c795ab3c4d58c66318f86622b07d1562312ced7d",
+ "names": {
+  "objects": {
+   "o-f8b7641db99a8e2a0dfe5881": "d1",
+   "o-e4c5215d212826ffd1af4815": "d2",
+   "o-ab430dfd575bbd765c2963d5": "d3",
+   "o-2b18e7213bd76484854563cb": "d4",
+   "o-a4bd77e1dee313c4f60b3f5e": "li",
+   "o-0a54f01995548ec78b13575e": "e1",
+   "o-5066072f4e7e84ba999c6367": "e2",
+   "o-bc6ab677c9279c563854bb12": "e3",
+   "o-98e6dff7235f0c56dc37afb1": "e4",
+   "o-dd2c2b7a04b5c2efd0037d75": "e5",
+   "o-2198ea9e696cd0b587687dc0": "e11",
+   "o-a585d354a6979ba90da01632": "e12",
+   "o-dd90febef21ff409ccc3bf86": "e13",
+   "o-9da39ff9fc94fad4034bd424": "e14",
+   "o-54b31ecec2df3320a73795e0": "e16",
+   "o-8b1ba4931241fa7d41da7fcb": "e6",
+   "o-3c4de374c5b0ef8ea9a09dc7": "e7",
+   "o-83ccc04e8770d537fd4dd88e": "e8",
+   "o-3eb1bf8181d69395b41a1f98": "n1",
+   "o-401759c94c28caea039d4d6b": "e9",
+   "o-e39142357dc99b1c1c7ed0cf": "e15",
+   "o-4e0f11e85c2d37fdeeb0f761": "e10"
+  },
+  "key_hashes": [
+   "2d2056bfeecf632c5500574af8b01a532b595d48660adaea195c8579c48e8e46e98cc2e52e0652dabe5533b3d9f8cfc1",
+   "332e7aa53186b65815371b3769c79d0eabe41e6af35f456a4309e4d44cfc76caf6cd4c1b1de10770764b457dd9f487ff",
+   "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+   "4cf8c36dcd0b2a5538855841c1eb842ec8b3eff6c83b73f267d7c6351ba49a712b9eedb14437ff7aab229bcdada7d72c",
+   "5e790d14b8b6a8f600eeae00ebfce7c7635002cd8c130b6e210bab890e3bc1fd06f4a0d1c44b50ae6b0f2699191f9e5c",
+   "5ec05c80b5709cb8a24cb9b31026389536ee26f3de51996fd9fd2faf2d04b37b9664c6da704ce8adc2f2cb368470c661",
+   "631e7da8895ed997e218590c5c82cae4c3bddccce46724132769b2ed533bc1a695f237ce4ca54654fb8128eab04b0c17",
+   "8f55ce5f8937f64a57f869293b149d0cd0e45213a1496c92143942a5521371dc14458e86f338c3f9f677bbb6623eb5ac",
+   "91073ade506f393d88155b265f66b81e9b9d8803a2bd4a7ac937becff370284b0161f41383d8b50a3b7c6d88c17549ec",
+   "939de14d37ae99df9f2232b082240ed9cc3ae1f8af4611ea98e42ea99228f3b5fcbc3c162f0c6a4699a9be26b09a2edf",
+   "9d966d411dbc6bb4baf9c8fa195a29e9a1a8e56bfd768a349bb33abf79a2c727d88c14c5e54a454f890c21f860b52655",
+   "9e59caa14abfc18acaf1ae82ae4fad1cfd69013996e9341f536789719e716121c82dfb0cc2b88074ab47dab086b2759c",
+   "bf00ed5278416397969112867ec7c4b2eb5024b0d7ba4183f7acfeb331d5da532982bf09f1dc82be7acfe4bf3b90d876",
+   "ca8aae87c33c8a537e40419155baa5de9776d8f06cc03b0d4227fd7121a4e15a31300485bc58db827ca49577cc23edf6",
+   "cbc8df111a24174d2d93958c05ca05857572ee77ed624d5223c8cb7f694f050457559bce9b176bdc8c9c81d01277f8db",
+   "d5a5a2a1e58d82a13985e8086ece189ecc2a3946b2735285c35e0a75ac7e1fbb6b51f68fd4e2cddd113b251c14b2e241",
+   "d64a34034c3c385a28858e797b1d65b7d666f663ed09bcbb02c6642c63c8abe1c2a95812b9ae374b840359a8be5c4541",
+   "de14a5b1f9650023232bff942962a643f1b1e2547358bbfcfcc20c8d8303a1f0d9ab5fc4aa132d37abcb5341a78f778e",
+   "eef9f1545836654fc46e4d256f5956f87572e6347b5badd5118d771ad04545b95db3ec93afc370014693807d4d2741c5",
+   "f253fe70dd837f6790872151e0658004e1107f9ba725c566d9a23888bfb612bad7d0759deac71cc448b3f88616d93bb9",
+   "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+  ],
+  "written": {
+   "o-f8b7641db99a8e2a0dfe5881/1": [
+    "d5a5a2a1e58d82a13985e8086ece189ecc2a3946b2735285c35e0a75ac7e1fbb6b51f68fd4e2cddd113b251c14b2e241",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-e4c5215d212826ffd1af4815/1": [
+    "d5a5a2a1e58d82a13985e8086ece189ecc2a3946b2735285c35e0a75ac7e1fbb6b51f68fd4e2cddd113b251c14b2e241",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-ab430dfd575bbd765c2963d5/1": [
+    "631e7da8895ed997e218590c5c82cae4c3bddccce46724132769b2ed533bc1a695f237ce4ca54654fb8128eab04b0c17",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-2b18e7213bd76484854563cb/1": [
+    "5e790d14b8b6a8f600eeae00ebfce7c7635002cd8c130b6e210bab890e3bc1fd06f4a0d1c44b50ae6b0f2699191f9e5c",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-a4bd77e1dee313c4f60b3f5e/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-0a54f01995548ec78b13575e/1": [
+    "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-0a54f01995548ec78b13575e/2": [
+    "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-5066072f4e7e84ba999c6367/1": [
+    "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561",
+    "cbc8df111a24174d2d93958c05ca05857572ee77ed624d5223c8cb7f694f050457559bce9b176bdc8c9c81d01277f8db"
+   ],
+   "o-bc6ab677c9279c563854bb12/1": [
+    "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-98e6dff7235f0c56dc37afb1/1": [
+    "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-dd2c2b7a04b5c2efd0037d75/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-dd2c2b7a04b5c2efd0037d75/2": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-2198ea9e696cd0b587687dc0/1": [
+    "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-a585d354a6979ba90da01632/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-dd90febef21ff409ccc3bf86/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-9da39ff9fc94fad4034bd424/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-54b31ecec2df3320a73795e0/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-8b1ba4931241fa7d41da7fcb/1": [
+    "cbc8df111a24174d2d93958c05ca05857572ee77ed624d5223c8cb7f694f050457559bce9b176bdc8c9c81d01277f8db",
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-3c4de374c5b0ef8ea9a09dc7/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-83ccc04e8770d537fd4dd88e/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-401759c94c28caea039d4d6b/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-e39142357dc99b1c1c7ed0cf/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ],
+   "o-4e0f11e85c2d37fdeeb0f761/1": [
+    "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561"
+   ]
+  },
+  "attempted": {},
+  "people": {
+   "Owner": "8f55ce5f8937f64a57f869293b149d0cd0e45213a1496c92143942a5521371dc14458e86f338c3f9f677bbb6623eb5ac",
+   "G1": "332e7aa53186b65815371b3769c79d0eabe41e6af35f456a4309e4d44cfc76caf6cd4c1b1de10770764b457dd9f487ff",
+   "G2": "d64a34034c3c385a28858e797b1d65b7d666f663ed09bcbb02c6642c63c8abe1c2a95812b9ae374b840359a8be5c4541",
+   "Q1": "5ec05c80b5709cb8a24cb9b31026389536ee26f3de51996fd9fd2faf2d04b37b9664c6da704ce8adc2f2cb368470c661",
+   "Q2": "9d966d411dbc6bb4baf9c8fa195a29e9a1a8e56bfd768a349bb33abf79a2c727d88c14c5e54a454f890c21f860b52655",
+   "Q3": "2d2056bfeecf632c5500574af8b01a532b595d48660adaea195c8579c48e8e46e98cc2e52e0652dabe5533b3d9f8cfc1",
+   "R1": "f87e9e9a1cd3dbb6ec91d584062c221b4f225c9df8faff39b3014e1a74b12c257c3b492c6c666308e267a28d92b45561",
+   "W": "9e59caa14abfc18acaf1ae82ae4fad1cfd69013996e9341f536789719e716121c82dfb0cc2b88074ab47dab086b2759c",
+   "W2": "4cf8c36dcd0b2a5538855841c1eb842ec8b3eff6c83b73f267d7c6351ba49a712b9eedb14437ff7aab229bcdada7d72c",
+   "AP": "939de14d37ae99df9f2232b082240ed9cc3ae1f8af4611ea98e42ea99228f3b5fcbc3c162f0c6a4699a9be26b09a2edf",
+   "R2": "d5a5a2a1e58d82a13985e8086ece189ecc2a3946b2735285c35e0a75ac7e1fbb6b51f68fd4e2cddd113b251c14b2e241",
+   "R4": "631e7da8895ed997e218590c5c82cae4c3bddccce46724132769b2ed533bc1a695f237ce4ca54654fb8128eab04b0c17",
+   "R5": "5e790d14b8b6a8f600eeae00ebfce7c7635002cd8c130b6e210bab890e3bc1fd06f4a0d1c44b50ae6b0f2699191f9e5c",
+   "W3": "eef9f1545836654fc46e4d256f5956f87572e6347b5badd5118d771ad04545b95db3ec93afc370014693807d4d2741c5",
+   "R3": "3bc36e0af2c07f8de3e96804a1bb63f80b721c506183cc8cbe0aa4fdc2b79434c04856ffbf003dd246321eeacf0f5bd3",
+   "R6": "cbc8df111a24174d2d93958c05ca05857572ee77ed624d5223c8cb7f694f050457559bce9b176bdc8c9c81d01277f8db",
+   "W4": "ca8aae87c33c8a537e40419155baa5de9776d8f06cc03b0d4227fd7121a4e15a31300485bc58db827ca49577cc23edf6",
+   "W5": "91073ade506f393d88155b265f66b81e9b9d8803a2bd4a7ac937becff370284b0161f41383d8b50a3b7c6d88c17549ec",
+   "Wn": "f253fe70dd837f6790872151e0658004e1107f9ba725c566d9a23888bfb612bad7d0759deac71cc448b3f88616d93bb9",
+   "AP2": "de14a5b1f9650023232bff942962a643f1b1e2547358bbfcfcc20c8d8303a1f0d9ab5fc4aa132d37abcb5341a78f778e"
+  }
+ },
+ "steps_ok": true,
+ "unforeseen": [],
+ "one_time_keys_alive_at_end": 0,
+ "capture_stats": {
+  "cap-garage-eth0": {
+   "packets captured": 7580,
+   "packets received by filter": 7580,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-eth0": {
+   "packets captured": 29193,
+   "packets received by filter": 29193,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-adv-eth0": {
+   "packets captured": 49164,
+   "packets received by filter": 49164,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-lo": {
+   "packets captured": 1304,
+   "packets received by filter": 2608,
+   "packets dropped by kernel": 0,
+   "complete": true
+  }
+ },
+ "memdump": {
+  "garage": [
+   {
+    "pid": 1,
+    "regions": 40,
+    "bytes": 100663296,
+    "cmdline": "/garage server ",
+    "unreadable": 1
+   }
+  ],
+  "openbao": [
+   {
+    "pid": 1,
+    "regions": 29,
+    "bytes": 231575552,
+    "cmdline": "bao server -config=/openbao/zd/bao.hcl ",
+    "unreadable": 2
+   }
+  ],
+  "gk": [
+   {
+    "pid": 1,
+    "regions": 176,
+    "bytes": 57458688,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "unreadable": 0
+   }
+  ]
+ },
+ "libs": {
+  "Owner": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "G1": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "G2": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  }
+ },
+ "diffs_outside_volumes": {
+  "zd-k20-garage": [],
+  "zd-k20-adv": [],
+  "zd-k20-gk": [],
+  "zd-k20-openbao": [],
+  "zd-k20-cap-garage-eth0": [],
+  "zd-k20-cap-gk-eth0": [],
+  "zd-k20-cap-adv-eth0": [],
+  "zd-k20-cap-gk-lo": [],
+  "zd-k20-d-owner": [],
+  "zd-k20-d-g1": [],
+  "zd-k20-d-g2": [],
+  "zd-k20-d-q1": [],
+  "zd-k20-d-q2": [],
+  "zd-k20-d-q3": [],
+  "zd-k20-d-r1": [],
+  "zd-k20-d-w": [],
+  "zd-k20-d-w2": [],
+  "zd-k20-d-ap": [],
+  "zd-k20-d-r2": [],
+  "zd-k20-d-r4": [],
+  "zd-k20-d-r5": [],
+  "zd-k20-d-w3": [],
+  "zd-k20-d-r3": [],
+  "zd-k20-d-r6": [],
+  "zd-k20-d-w4": [],
+  "zd-k20-d-w5": [],
+  "zd-k20-d-wn": [],
+  "zd-k20-d-ap2": []
+ },
+ "mounts": {
+  "zd-k20-garage": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/garage.toml",
+    "/etc/garage.toml"
+   ],
+   [
+    "zd-k20-garage-data",
+    "/var/lib/garage/data"
+   ],
+   [
+    "zd-k20-garage-meta",
+    "/var/lib/garage/meta"
+   ]
+  ],
+  "zd-k20-adv": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/given",
+    "/given"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/relay.json",
+    "/cfg/relay.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-adv",
+    "/adv"
+   ]
+  ],
+  "zd-k20-gk": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/clock",
+    "/clock"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/gk",
+    "/cfg"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-gk-ledger",
+    "/ledger"
+   ],
+   [
+    "zd-k20-gk-state",
+    "/gk"
+   ]
+  ],
+  "zd-k20-openbao": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/bao.hcl",
+    "/openbao/zd/bao.hcl"
+   ],
+   [
+    "zd-k20-bao-audit",
+    "/openbao/audit"
+   ],
+   [
+    "zd-k20-bao-data",
+    "/openbao/data"
+   ],
+   [
+    "zd-k20-bao-tmp",
+    "/tmp"
+   ]
+  ],
+  "zd-k20-cap-garage-eth0": [
+   [
+    "zd-k20-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k20-cap-gk-eth0": [
+   [
+    "zd-k20-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k20-cap-adv-eth0": [
+   [
+    "zd-k20-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k20-cap-gk-lo": [
+   [
+    "zd-k20-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k20-d-owner": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-owner/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-owner-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-owner-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-owner-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-owner-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-g1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-g1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-g1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-g1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-g1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-g1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-g2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-g2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-g2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-g2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-g2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-g2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-q1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-q1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-q1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-q1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-q1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-q1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-q2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-q2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-q2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-q2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-q2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-q2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-q3": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-q3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-q3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-q3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-q3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-q3-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-r1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-r1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-r1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-r1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-r1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-r1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-w": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-w/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-w-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-w-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-w-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-w-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-w2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-w2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-w2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-w2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-w2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-w2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-ap": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-ap/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-ap-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-ap-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-ap-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-ap-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-r2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-r2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-r2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-r2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-r2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-r2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-r4": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-r4/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-r4-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-r4-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-r4-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-r4-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-r5": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-r5/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-r5-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-r5-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-r5-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-r5-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-w3": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-w3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-w3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-w3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-w3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-w3-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-r3": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-r3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-r3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-r3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-r3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-r3-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-r6": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-r6/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-r6-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-r6-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-r6-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-r6-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-w4": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-w4/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-w4-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-w4-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-w4-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-w4-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-w5": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-w5/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-w5-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-w5-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-w5-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-w5-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-wn": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-wn/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-wn-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-wn-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-wn-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-wn-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k20-d-ap2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/d-ap2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K20/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k20-d-ap2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k20-d-ap2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k20-d-ap2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k20-d-ap2-state",
+    "/d/state"
+   ]
+  ]
+ },
+ "live_image": {
+  "expected": true,
+  "taken": true,
+  "ek": "5d740e7b03bb2908cc6acf5f4536db86875cf3ad814fbdc9a57e66b894927cb3b4bff22f44110379907e211af49fae4a",
+  "processes": [
+   {
+    "pid": 1,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "bytes": 55685120,
+    "regions": 176,
+    "unreadable": 0,
+    "error": null
+   },
+   {
+    "pid": 199,
+    "cmdline": "/usr/local/bin/python -m zd.keyproc open gatekeeper /ledger/onetime.zdl 7200 --expires-at 1600 --clock /clock/now ",
+    "bytes": 36794368,
+    "regions": 97,
+    "unreadable": 0,
+    "error": null
+   }
+  ],
+  "ok": true
+ },
+ "undeposited_shares": [
+  "key/share/e2/cbc8df111a24/41aefe19"
+ ],
+ "one_time_needles": 624,
+ "checkpoints_missing": [],
+ "scan_exit": 0,
+ "memory_images_kept": {
+  "gk": 57466880,
+  "gk-live": 92487680
+ },
+ "scan": {
+  "ok": true,
+  "violations": [],
+  "missing": [],
+  "hits": 8613,
+  "needles": 1632,
+  "coverage_errors": [],
+  "files_scanned": 617,
+  "bytes_scanned": 1110939147
+ },
+ "scaffold_tracers": {
+  "train_markers": 400,
+  "train_markers_found_in_captures": 400,
+  "segment_tracer_found_only_after_reassembly_in": [
+   "adv-eth0.pcap",
+   "gk-eth0.pcap"
+  ],
+  "segment_tracer_found_by_plain_search_in": [],
+  "chunk_tracer_found_only_with_framing_removed_in": [
+   "adv-eth0.pcap",
+   "gk-eth0.pcap"
+  ],
+  "chunk_tracer_found_by_plain_search_in": [],
+  "ok": true
+ },
+ "ok": true,
+ "finished": 1798112992.5376506,
+ "left_after_down": []
+}
