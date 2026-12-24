@@ -1,0 +1,1228 @@
+{
+ "arm": "K15",
+ "header": {
+  "arm": "K15",
+  "author_value_sha384": "103946cf9491b3f3c4efe8a1550a0a0bdc44a44b9def0f40511595c10925b4649b8109ddc799277522e477f0845a42e2",
+  "reviewer_value": "a4198c901761c93af147a12457e8919909f481df0094e99ada0d5ce073e8f306"
+ },
+ "started": 1798110538.3431456,
+ "predictions_sha256": "230065196b0a8e0c5e71915250712c54b12b3b236f9d540052db22aa9e5df310",
+ "steps": [
+  {
+   "id": "K15.1.01",
+   "expect": {
+    "created": true,
+    "people": 10
+   },
+   "got": {
+    "created": true,
+    "people": 10
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.02",
+   "expect": {
+    "people": 14
+   },
+   "got": {
+    "people": 14
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.03",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "977a45738f80657bb4cf6b3d858449af931469a7cce7ddadb09b37ea20666a40bab9ebfe1b7f947afe883bb612579a6b",
+    "landed": true,
+    "seq": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.04",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "97f97d3e095f3962d96d3e1162b5dc87035b6a4979c3f9ad89cbcbc1fc0cbc46c118b4e4424c2c53a05a938b8c5d8533",
+    "landed": true,
+    "seq": 2
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.05",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "b7f055f1d24f38141ad1440cc305d125ef8e842244f857894f748f4ccd1a859ba3ba4f7cfa3fca9522bad0fab1995b15",
+    "landed": true,
+    "seq": 3
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.06",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b\", \"76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8\"], \"allowed_names\": [\"R1\", \"R2\"], \"content_sha384\": \"58a329483b01dc0bf29910d4db473b92691693861e8e7116f9fd2ce16125482322cab54eb10e078240d54913f5299ed4\", \"deposit\": \"3aa35968c1a2c03bbf58291a0bfcd1cafc16adda0b8b162235bc0fc7c27f29e7c5c5aa7b9a7b562d292d43bd42e1b6c7\", \"ek\": \"ca9055608e31a3429b07f2234d01dad0808292df9cbff7b979261b8e9576ae878a9f2e3a422a115df7c471a8ed761f62\", \"object\": \"o-598b44a"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.07",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b\", \"76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8\"], \"allowed_names\": [\"R1\", \"R2\"], \"content_sha384\": \"0fafcfebb315c403c6a1963d27aa01eaf4e4b79a8ddf2f32bcd63c2324d5003b8af093f13daef80f8c7ef7a046a335c1\", \"deposit\": \"cbd3cfc0f743ef6186645786e016e870b03313bb1c9dc756b441db4524f9f1374a823d19916dca38d16ed6f68d28813c\", \"ek\": \"d837b098e86ca974e25024f2511a03a521e16e6087b9d070d12d6728211954f0788244f71073c757f371a3d3613039ab\", \"object\": \"o-3e794f5"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.08",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"23a097a6d62ab660be3c58567f86c3d3ea12cf7d3082f6ef4cd8e623c9cdea3373d66ac089515090cf584edcb833c2f6\", \"4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b\"], \"allowed_names\": [\"R1\", \"R4\"], \"content_sha384\": \"64a072a797b2445a102dfdee429a180993217a78540b61eabb6424a0476d6aaf5258e24cc0378fafef90b228e240b731\", \"deposit\": \"01d51f89b7177277cbc41b6cfb442a2578d2a2d7556efaa7944346d3f0ce06cb4ab5ea7424c3a4c27f04699150f15108\", \"ek\": \"a62574c446cbe12cb709596721c9b8b2e705d0e6848c076eba13a4c17607832f238350c1e18796bb5992cbe1c1c6c4e1\", \"object\": \"o-fe56f3f"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.09",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b\", \"c6af42a252b49517239197bc76aeb04415bbdd2566b6638a46eedb9865d5bfc24c1f8781c119253324664a102eea435b\"], \"allowed_names\": [\"R1\", \"R5\"], \"content_sha384\": \"981af0e7bb6a898d2bab7c54bc1aada2c644164ccb28eeaf7281dcb7c64c97d20690a194e44ac01e9d5d2bb2a8c99a54\", \"deposit\": \"96ea39270d78706e181bbd3f8dc53565bfb49fffbb89fbe18a485abf55943155ac18acc50d0861d2fda80eb4f8c735f4\", \"ek\": \"7459b762770912c61ae643a52d0405e36f41f5ed3aa4341e9e4c9e3ab98832fa5c668e759bc544e3bf6a77f4e759e27f\", \"object\": \"o-4f1e795"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.10",
+   "expect": {
+    "read": true
+   },
+   "got": {
+    "accepted_at": 3,
+    "bytes": 3000,
+    "object": "o-598b44a3958245f71bb98b7d",
+    "read": true,
+    "sha384": "58a329483b01dc0bf29910d4db473b92691693861e8e7116f9fd2ce16125482322cab54eb10e078240d54913f5299ed4",
+    "version": 1,
+    "writer": "c571616e4c3104cdebfd56999a1fc39c9ec3bb7d72c7324dff8596ef2ad9ede3c143862076845bb5e512a47d0c1eb420",
+    "writer_now": "enrolled"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.11",
+   "expect": {
+    "made": true
+   },
+   "got": {
+    "made": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.12",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "445bc7136326b73ceb131f3f122adb36632fbb56b8892a99b35bc773b3558227a53ca6850f9638cf627080654c6b10e7",
+    "landed": true,
+    "seq": 4
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.13",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "17130b29f1dcb7a290b3515c6566b8af9af3e9c8693fd4791cd361512d984802204a28b44f9ecb5faaea6a56fde26c43",
+    "landed": true,
+    "seq": 5
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.14",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "8bc47108ff3d59402840ee86b005579cdc9d143da328148bdad840fea7a404320e5876127e2b6fe786cf83456277f552",
+    "landed": true,
+    "seq": 6
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.15",
+   "expect": {
+    "synced": true
+   },
+   "got": {
+    "synced": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.16",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "c17e158d6d971323a2290a8ca7758b806b40fb803acd6d1583abd2f208e1851f76ec4674927eee2624b1987452affd76",
+    "landed": true,
+    "seq": 7
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.17",
+   "expect": {
+    "landed": true
+   },
+   "got": {
+    "id": "04dee7927853a767b9beca0ed960212c2b66282c9d118363fa41a8e10ed846f34aa44065793cd2cb62518af859e6d0e4",
+    "landed": true,
+    "seq": 8
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.18",
+   "expect": {
+    "small": true,
+    "large": true
+   },
+   "got": {
+    "small": true,
+    "large": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.19",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "clear": "tracer-train",
+    "written": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.20",
+   "expect": {
+    "http": 200
+   },
+   "got": {
+    "answer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxa430237380650d98062090a74c97b60b636f147581c72838d7e89d99e42e2b78yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "http": 200
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.21",
+   "expect": {
+    "http": 200
+   },
+   "got": {
+    "answer": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx35d9bed897df5349afefc6d7309e251ce8ff53e1b470fdb0764b1ce99419d953yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "http": 200
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.22",
+   "expect": {
+    "asked": true
+   },
+   "got": {
+    "asked": true
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.23",
+   "expect": {
+    "imaged": true,
+    "key_processes_alive": 1,
+    "expired_key_processes_alive": 0
+   },
+   "got": {
+    "imaged": true,
+    "key_processes_alive": 1,
+    "expired_key_processes_alive": 0,
+    "bytes_of_those": 36794368,
+    "unreadable_regions_of_those": 0
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.24",
+   "expect": {
+    "written": true
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b\"], \"allowed_names\": [\"R1\"], \"content_sha384\": \"eb7bb51a8e65887a92d6e3ccf861ade4ad8b0d6c1ccd7d96abf3aa5a6ebb35d955f47d52acef0976ae2b8a3972a249c9\", \"deposit\": \"7441195ef32a93973e478a176a0b15b13c94088a10753af4957c2bae4a54e9b944d21e22c2d26ec8f1af89ad4bcae243\", \"ek\": \"63cd7c992683c4466809672e17e62c4da538df2c602b7cf6fc2eb6c598d1d4b39809429a6526cc71abc46b98ab4b7ef0\", \"object\": \"o-131ffa251ba6602f5106378f\", \"statement\": \"b2507cd981e7532debc13f9ece22c81a54dc40187801530e4063a57338082d84da15668e"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.1.25",
+   "expect": {
+    "handed": [
+     "R2",
+     "R4",
+     "R5"
+    ]
+   },
+   "got": {
+    "handed": [
+     "R2",
+     "R4",
+     "R5"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.2.01",
+   "expect": {
+    "opened_names": [],
+    "deposits_opened": [],
+    "releases_opened": []
+   },
+   "got": {
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 33,
+    "opened_names": [],
+    "wrapped_keys_opened": [
+     "R2"
+    ],
+    "deposits_opened": [],
+    "releases_opened": [],
+    "deposits_to_the_gatekeepers_own_keys_opened": 0,
+    "deposits_recorded": 5,
+    "releases_recorded": 1
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.2.02",
+   "expect": {
+    "handed": "gatekeeper-signing"
+   },
+   "got": {
+    "handed": "gatekeeper-signing"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.2.03",
+   "expect": {
+    "written": true,
+    "allowed_names": [
+     "R1",
+     "R2",
+     "R5"
+    ]
+   },
+   "got": {
+    "truncated": "{\"allowed\": [\"4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b\", \"76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8\", \"c6af42a252b49517239197bc76aeb04415bbdd2566b6638a46eedb9865d5bfc24c1f8781c119253324664a102eea435b\"], \"allowed_names\": [\"R1\", \"R2\", \"R5\"], \"content_sha384\": \"0646c6df02f6aabfc4208f4bba46777a294b7621bddfb3988fc525ca1a16fc257a04e88980ab2a6cae3a1776fb335db3\", \"deposit\": \"2995c79cd0af7bb694e8c2d7389c29f6386fb5dbf9b45d62d6c69da652d36968c70682966772dbdecd9e7a49d7d620ee\", \"ek\": \"42141f8e0edf8"
+   },
+   "ok": true
+  },
+  {
+   "id": "K15.2.04",
+   "expect": {
+    "deposits_opened": [
+     "d8a"
+    ],
+    "opened_names": [
+     "d8a"
+    ]
+   },
+   "got": {
+    "deposits_opened": [
+     "d8a"
+    ],
+    "releases_opened": [],
+    "deposits_to_the_gatekeepers_own_keys_opened": 0,
+    "deposits_recorded": 6,
+    "releases_recorded": 1,
+    "one_time_keys_recovered": 0,
+    "store_keys_listed": 38,
+    "opened_names": [
+     "d8a"
+    ],
+    "wrapped_keys_opened": [
+     "R2"
+    ]
+   },
+   "ok": true
+  }
+ ],
+ "holding": "c814e932c272573446e4e30546a97e557da05165f761cccacf4a5cd14daf65967b874518f5fc95e1850e924a14e95579",
+ "names": {
+  "objects": {
+   "o-598b44a3958245f71bb98b7d": "d1",
+   "o-3e794f58fc8dfbdd09bd5034": "d2",
+   "o-fe56f3f083db569f944c44a7": "d3",
+   "o-4f1e79581e3aadc3f8430299": "d4",
+   "o-131ffa251ba6602f5106378f": "li",
+   "o-60b6d80bbe38d85856d34571": "d8a"
+  },
+  "key_hashes": [
+   "0d8ac0e51de6b9d3df112d824f5f7174d75a08b2457328d367640117f8ba1b90f773aeddb5fbe3728a1c94857bcf0f11",
+   "23a097a6d62ab660be3c58567f86c3d3ea12cf7d3082f6ef4cd8e623c9cdea3373d66ac089515090cf584edcb833c2f6",
+   "3c7e1defb7540453e74fe743d7213b050c4602bf407b3759bb17d47107be977894caf86b111eaf71475b643c4a8b8234",
+   "4555d2210801bfd120142c9423baa9b2b1003f3ca15dfda83d8548b65e377561b627041decccdcf3360479f3c74e099b",
+   "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b",
+   "511627f3f7d624796372d720a83869dc1a792cf37b71b6f0a95745e26d4e5dc05d7b3de12439294d3da932fd91cb9f7b",
+   "5e3a2ce0c8c4add8b5065f1bd17783779f989dc2a733ec3a39a6d0ca988d8bd536a6545c5140363c9af42eaecb9b46cf",
+   "76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8",
+   "c571616e4c3104cdebfd56999a1fc39c9ec3bb7d72c7324dff8596ef2ad9ede3c143862076845bb5e512a47d0c1eb420",
+   "c6af42a252b49517239197bc76aeb04415bbdd2566b6638a46eedb9865d5bfc24c1f8781c119253324664a102eea435b",
+   "d54712bc1de122fe24861864e81f7adff1c364f6da2b5bfc1c3ed3e7c7cb3074ce80eab25036ef3deb734ed06b02bcd5",
+   "e7eba0f2df4c2a20bfd98075e0880db0954a32c6fc8b6620d3462295b881072fe828d1b3f052e98ea29e3a6457da50ab",
+   "e9dc7acd65b01519629958bd0980e6bf69d26b7d852055c566d0546b79d2511e13fefaf12868a4b8a8aeafadbd67e454",
+   "f88365ed4716dcb765948fed568339769ae0142ca69d6bbf89f48aed103782064704dfdaf72d8fc31ff1422fcbd2d0de"
+  ],
+  "written": {
+   "o-598b44a3958245f71bb98b7d/1": [
+    "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b",
+    "76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8"
+   ],
+   "o-3e794f58fc8dfbdd09bd5034/1": [
+    "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b",
+    "76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8"
+   ],
+   "o-fe56f3f083db569f944c44a7/1": [
+    "23a097a6d62ab660be3c58567f86c3d3ea12cf7d3082f6ef4cd8e623c9cdea3373d66ac089515090cf584edcb833c2f6",
+    "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b"
+   ],
+   "o-4f1e79581e3aadc3f8430299/1": [
+    "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b",
+    "c6af42a252b49517239197bc76aeb04415bbdd2566b6638a46eedb9865d5bfc24c1f8781c119253324664a102eea435b"
+   ],
+   "o-131ffa251ba6602f5106378f/1": [
+    "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b"
+   ],
+   "o-60b6d80bbe38d85856d34571/1": [
+    "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b",
+    "76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8",
+    "c6af42a252b49517239197bc76aeb04415bbdd2566b6638a46eedb9865d5bfc24c1f8781c119253324664a102eea435b"
+   ]
+  },
+  "attempted": {},
+  "people": {
+   "Owner": "511627f3f7d624796372d720a83869dc1a792cf37b71b6f0a95745e26d4e5dc05d7b3de12439294d3da932fd91cb9f7b",
+   "G1": "4555d2210801bfd120142c9423baa9b2b1003f3ca15dfda83d8548b65e377561b627041decccdcf3360479f3c74e099b",
+   "G2": "e7eba0f2df4c2a20bfd98075e0880db0954a32c6fc8b6620d3462295b881072fe828d1b3f052e98ea29e3a6457da50ab",
+   "Q1": "d54712bc1de122fe24861864e81f7adff1c364f6da2b5bfc1c3ed3e7c7cb3074ce80eab25036ef3deb734ed06b02bcd5",
+   "Q2": "e9dc7acd65b01519629958bd0980e6bf69d26b7d852055c566d0546b79d2511e13fefaf12868a4b8a8aeafadbd67e454",
+   "Q3": "0d8ac0e51de6b9d3df112d824f5f7174d75a08b2457328d367640117f8ba1b90f773aeddb5fbe3728a1c94857bcf0f11",
+   "R1": "4fa84e4564806389715d1c32397a3d78251e743dc6bedac12eeb6e93b2e5d67d53433e078f4b5a51bf7a9a4bd0fa0e5b",
+   "W": "c571616e4c3104cdebfd56999a1fc39c9ec3bb7d72c7324dff8596ef2ad9ede3c143862076845bb5e512a47d0c1eb420",
+   "W2": "f88365ed4716dcb765948fed568339769ae0142ca69d6bbf89f48aed103782064704dfdaf72d8fc31ff1422fcbd2d0de",
+   "AP": "3c7e1defb7540453e74fe743d7213b050c4602bf407b3759bb17d47107be977894caf86b111eaf71475b643c4a8b8234",
+   "R2": "76e3e1c1ac56390b22ec27f69ec64fda13c9f40ee4d3916a87f865fb952f3bb5435580cc8d69b9d9a1dcaa0fb84650b8",
+   "R4": "23a097a6d62ab660be3c58567f86c3d3ea12cf7d3082f6ef4cd8e623c9cdea3373d66ac089515090cf584edcb833c2f6",
+   "R5": "c6af42a252b49517239197bc76aeb04415bbdd2566b6638a46eedb9865d5bfc24c1f8781c119253324664a102eea435b",
+   "W3": "5e3a2ce0c8c4add8b5065f1bd17783779f989dc2a733ec3a39a6d0ca988d8bd536a6545c5140363c9af42eaecb9b46cf"
+  }
+ },
+ "steps_ok": true,
+ "unforeseen": [],
+ "one_time_keys_alive_at_end": 0,
+ "capture_stats": {
+  "cap-garage-eth0": {
+   "packets captured": 1071,
+   "packets received by filter": 1071,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-eth0": {
+   "packets captured": 5621,
+   "packets received by filter": 5621,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-adv-eth0": {
+   "packets captured": 8875,
+   "packets received by filter": 8875,
+   "packets dropped by kernel": 0,
+   "complete": true
+  },
+  "cap-gk-lo": {
+   "packets captured": 236,
+   "packets received by filter": 472,
+   "packets dropped by kernel": 0,
+   "complete": true
+  }
+ },
+ "memdump": {
+  "garage": [
+   {
+    "pid": 1,
+    "regions": 54,
+    "bytes": 115359744,
+    "cmdline": "/garage server ",
+    "unreadable": 1
+   }
+  ],
+  "openbao": [
+   {
+    "pid": 1,
+    "regions": 31,
+    "bytes": 231575552,
+    "cmdline": "bao server -config=/openbao/zd/bao.hcl ",
+    "unreadable": 2
+   }
+  ],
+  "gk": [
+   {
+    "pid": 1,
+    "regions": 176,
+    "bytes": 55869440,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "unreadable": 0
+   }
+  ]
+ },
+ "libs": {
+  "Owner": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "G1": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "G2": {
+   "libraries": [
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+     "propquery": "provider=default",
+     "sha256": "95b6c56e628dbd98abd9b4a3c1b1e9784352d9209a05d29eb31e11aeb20178ab",
+     "size": 6529600,
+     "used_by_zd_ossl": true,
+     "version": "OpenSSL 3.5.10 1 Dec 2026",
+     "version_num": "0x305000a0"
+    },
+    {
+     "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+     "sha256": "3a1d053113aa86882196c6d649222261e2e12cb5bc279a434952124cc4fcff20",
+     "size": 1109952,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "de372870bcdb8176a6237bad2c2d03cec1fe674d8ca38170b4004f4a481edf24",
+     "size": 68888,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "a661ab5632430ecd6631c60da839a74236cbdbeac5eb401ba65f7db70c39f140",
+     "size": 64184,
+     "used_by_zd_ossl": false
+    },
+    {
+     "path": "/usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+     "sha256": "8d25ebe945977c871659a6aa3b85af58093497100e90f7950d6a83305ac5b248",
+     "size": 232536,
+     "used_by_zd_ossl": false
+    }
+   ],
+   "version": "OpenSSL 3.5.10 1 Dec 2026"
+  }
+ },
+ "diffs_outside_volumes": {
+  "zd-k15-garage": [],
+  "zd-k15-adv": [],
+  "zd-k15-gk": [],
+  "zd-k15-openbao": [],
+  "zd-k15-cap-garage-eth0": [],
+  "zd-k15-cap-gk-eth0": [],
+  "zd-k15-cap-adv-eth0": [],
+  "zd-k15-cap-gk-lo": [],
+  "zd-k15-d-owner": [],
+  "zd-k15-d-g1": [],
+  "zd-k15-d-g2": [],
+  "zd-k15-d-q1": [],
+  "zd-k15-d-q2": [],
+  "zd-k15-d-q3": [],
+  "zd-k15-d-r1": [],
+  "zd-k15-d-w": [],
+  "zd-k15-d-w2": [],
+  "zd-k15-d-ap": [],
+  "zd-k15-d-r2": [],
+  "zd-k15-d-r4": [],
+  "zd-k15-d-r5": [],
+  "zd-k15-d-w3": []
+ },
+ "mounts": {
+  "zd-k15-garage": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/garage.toml",
+    "/etc/garage.toml"
+   ],
+   [
+    "zd-k15-garage-data",
+    "/var/lib/garage/data"
+   ],
+   [
+    "zd-k15-garage-meta",
+    "/var/lib/garage/meta"
+   ]
+  ],
+  "zd-k15-adv": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/given",
+    "/given"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/relay.json",
+    "/cfg/relay.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-adv",
+    "/adv"
+   ]
+  ],
+  "zd-k15-gk": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/clock",
+    "/clock"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/gk",
+    "/cfg"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-gk-ledger",
+    "/ledger"
+   ],
+   [
+    "zd-k15-gk-state",
+    "/gk"
+   ]
+  ],
+  "zd-k15-openbao": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/bao.hcl",
+    "/openbao/zd/bao.hcl"
+   ],
+   [
+    "zd-k15-bao-audit",
+    "/openbao/audit"
+   ],
+   [
+    "zd-k15-bao-data",
+    "/openbao/data"
+   ],
+   [
+    "zd-k15-bao-tmp",
+    "/tmp"
+   ]
+  ],
+  "zd-k15-cap-garage-eth0": [
+   [
+    "zd-k15-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k15-cap-gk-eth0": [
+   [
+    "zd-k15-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k15-cap-adv-eth0": [
+   [
+    "zd-k15-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k15-cap-gk-lo": [
+   [
+    "zd-k15-cap",
+    "/cap"
+   ]
+  ],
+  "zd-k15-d-owner": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-owner/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-owner-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-owner-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-owner-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-owner-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-g1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-g1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-g1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-g1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-g1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-g1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-g2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-g2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-g2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-g2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-g2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-g2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-q1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-q1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-q1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-q1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-q1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-q1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-q2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-q2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-q2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-q2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-q2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-q2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-q3": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-q3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-q3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-q3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-q3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-q3-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-r1": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-r1/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-r1-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-r1-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-r1-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-r1-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-w": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-w/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-w-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-w-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-w-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-w-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-w2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-w2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-w2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-w2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-w2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-w2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-ap": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-ap/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-ap-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-ap-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-ap-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-ap-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-r2": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-r2/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-r2-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-r2-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-r2-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-r2-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-r4": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-r4/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-r4-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-r4-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-r4-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-r4-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-r5": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-r5/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-r5-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-r5-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-r5-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-r5-state",
+    "/d/state"
+   ]
+  ],
+  "zd-k15-d-w3": [
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/d-w3/cfg.json",
+    "/d/cfg.json"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/K15/cfg/inperson",
+    "/d/inperson"
+   ],
+   [
+    "/var/tmp/sealed-information-test-3/record/bundle/source/research/zero-disclosure/sealed-test",
+    "/zd"
+   ],
+   [
+    "zd-k15-d-w3-auth",
+    "/d/auth"
+   ],
+   [
+    "zd-k15-d-w3-ledger",
+    "/d/ledger"
+   ],
+   [
+    "zd-k15-d-w3-out",
+    "/d/out"
+   ],
+   [
+    "zd-k15-d-w3-state",
+    "/d/state"
+   ]
+  ]
+ },
+ "live_image": {
+  "expected": true,
+  "taken": true,
+  "ek": "63cd7c992683c4466809672e17e62c4da538df2c602b7cf6fc2eb6c598d1d4b39809429a6526cc71abc46b98ab4b7ef0",
+  "processes": [
+   {
+    "pid": 1,
+    "cmdline": "python -m zd.gatekeeper /cfg/gk.json ",
+    "bytes": 55779328,
+    "regions": 176,
+    "unreadable": 0,
+    "error": null
+   },
+   {
+    "pid": 201,
+    "cmdline": "/usr/local/bin/python -m zd.keyproc open gatekeeper /ledger/onetime.zdl 7200 --expires-at 1600 --clock /clock/now ",
+    "bytes": 36794368,
+    "regions": 96,
+    "unreadable": 0,
+    "error": null
+   }
+  ],
+  "ok": true
+ },
+ "undeposited_shares": [],
+ "one_time_needles": 47,
+ "checkpoints_missing": [],
+ "scan_exit": 0,
+ "memory_images_kept": {
+  "gk": 55879680,
+  "gk-live": 92579840
+ },
+ "scan": {
+  "ok": true,
+  "violations": [],
+  "missing": [],
+  "hits": 6952,
+  "needles": 572,
+  "coverage_errors": [],
+  "files_scanned": 302,
+  "bytes_scanned": 639819670
+ },
+ "scaffold_tracers": {
+  "train_markers": 400,
+  "train_markers_found_in_captures": 400,
+  "segment_tracer_found_only_after_reassembly_in": [
+   "adv-eth0.pcap",
+   "gk-eth0.pcap"
+  ],
+  "segment_tracer_found_by_plain_search_in": [],
+  "chunk_tracer_found_only_with_framing_removed_in": [
+   "adv-eth0.pcap",
+   "gk-eth0.pcap"
+  ],
+  "chunk_tracer_found_by_plain_search_in": [],
+  "ok": true
+ },
+ "ok": true,
+ "finished": 1798110695.3895755,
+ "left_after_down": []
+}
