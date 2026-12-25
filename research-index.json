@@ -4,9 +4,9 @@
   "latest_release": {
     "date": "2026-12-24",
     "guide": "releases/2026-12-24/README.md",
-    "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/dexter-article-evidence-2026-12-03.zip",
-    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-03/SHA256SUMS",
-    "archive_covers": "2026-12-03"
+    "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-24/dexter-article-evidence-2026-12-24.zip",
+    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-24/SHA256SUMS",
+    "archive_covers": "2026-12-24"
   },
   "article_catalog": "articles/index.json",
   "research_areas": [
@@ -838,7 +838,7 @@
       ]
     },
     {
-      "group": "December 24 — Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted (off-chain test, December 24, 2026)",
+      "group": "December 24 \u2014 Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted (off-chain test, December 24, 2026)",
       "title": "Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted (off-chain test, December 24, 2026)",
       "description": "Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted (off-chain test, December 24, 2026): The attacker was given every person's classical private keys, the whole storage server and every byte that crossed the network. With those, it opened nothing the design had sealed (A2). New in this run: an approver's device makes the check a reader's device makes. Before it approves another person's request it asks the gatekeeper server which record it accepted, and approves on that record's lists and no others. In the 24 steps where an approval should not be given or its ground could not be checked, the device signed none; it gave all nine that should be given (W1). With that one check switched off, it approved in 19 of the same 24, eight of them on a forged list, and the gatekeeper released nothing on any of the eight (K21). All 1,887 scripted steps across 29 configurations matched expectations stamped by DigiCert before the first step. The list of the record's 17,058 files is stamped by DigiCert and proved in Bitcoin block 981434. An AI reviewer inside Dexter that wrote none of the test ran all 29 again on fresh values with the same result (1,887 of 1,887). (Limits: the expectations are not blind: every step had been run before, in rehearsals; one machine, off chain, synthetic content; the reviewer is an AI agent inside Dexter, not an outside audit; every case that opened was declared before the run and is in the record; whoever holds both a signing key a device takes as the gatekeeper's, which is not a classical key, and any key ever listed as a writer can make a reader's or an approver's device take a forged record for an object or version it has not read or approved on before, declared before the run, and the gatekeeper released nothing on either such approval.)",
       "references": [
@@ -857,7 +857,7 @@
       ]
     },
     {
-      "group": "December 23 — Critical information sealed against an attacker who holds every classical key, with readers' devices that take only the record the gatekeeper server accepted (off-chain test, December 23, 2026)",
+      "group": "December 23 \u2014 Critical information sealed against an attacker who holds every classical key, with readers' devices that take only the record the gatekeeper server accepted (off-chain test, December 23, 2026)",
       "title": "Critical information sealed against an attacker who holds every classical key, with readers' devices that take only the record the gatekeeper server accepted (off-chain test, December 23, 2026)",
       "description": "Critical information sealed against an attacker who holds every classical key, with readers' devices that take only the record the gatekeeper server accepted (off-chain test, December 23, 2026): The attacker was given every person's classical private keys, the whole storage server and every byte that crossed the network. With those, it opened nothing the design had sealed (A2). New in this run: beside every release the gatekeeper server signs which record it accepted for that object and version, and a reader's device takes that record and no other. Given readers' keys and four writers' signing keys as well, one of them current, but no key of the gatekeeper's, the attacker put content of its own before readers' devices in place of the true record, and was refused each time (W1). With that check switched off, devices took its content in 20 of the same 122 steps, two of them the declared limits below (K20). All 1,645 scripted steps across 28 configurations matched expectations stamped by DigiCert before the first step, the December 22 record's 26 configurations among them. An AI reviewer inside Dexter that wrote none of the test ran all 28 again on fresh values with the same result (1,645 of 1,645). (Limits: the expectations are not blind: every step had been run before, in rehearsals; one machine, off chain, synthetic content; the reviewer is an AI agent inside Dexter, not an outside audit; every case that opened was declared before the run and is in the record; whoever holds both a signing key a device takes as the gatekeeper's and any key ever listed as a writer can make that device take a forged record for an object or version it has not read, shown twice and declared before the run.) A second approver's device makes the same check since, and the December 24 record shows it.",
       "references": [
@@ -876,7 +876,7 @@
       ]
     },
     {
-      "group": "December 22 — Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
+      "group": "December 22 \u2014 Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
       "title": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026)",
       "description": "Critical information sealed against an attacker who holds every classical key (off-chain test, December 22, 2026): Under an off-chain post-quantum sealing design (ML-KEM-1024, ML-DSA-87, AES-256-GCM), an attacker given every classical private key a person holds, the storage server with its disk, the key service's unseal shares and revoked root token, and a relay on every connection that crosses the network, where it reads, drops, replays, alters and injects, opened none of the protected information (configuration A2). In separate wider configurations, adding the key service's token, every key share, and the gatekeeper server's two private keys, table of objects and request counters (X2) opened none; adding the keys of a removed reader and of a fenced reader and a copy of a current reader's key (A1) opened none; and adding one stolen post-quantum guardian key and then the new owner's key (P1) opened none and added no reader. When the attacker holding those three reader keys was then given the gatekeeper server's two long-term private keys and a copy of its whole state volume (A1, last phase), none of the 31 recorded releases opened, and no deposit made to a one-time key of the gatekeeper's own; two objects written after that signing key leaked, by a writer that had not seen a removal, opened, as declared before the run. The guardians' lock and their recovery to a post-quantum owner landed against an attacker that rewrote their records in flight and in the storage server (A1), and against one that also held a post-quantum guardian key (P1), where each rewritten record was refused and the lock the guardians signed then landed. All 1,401 scripted steps across 26 configurations matched expectations stamped by DigiCert before the first step. Of nineteen controls, each a conventional arrangement or the design with one thing changed, seventeen disclosed information as expected; one, with proofs no longer bound to each other, lost control of the holding and disclosed nothing (K18); and one, with devices signing whatever they were shown, disclosed two objects and lost a recovery (K19). An AI reviewer inside Dexter that wrote none of the test ran all 26 configurations again on fresh values with the same result (1,401 of 1,401), and it planted sixteen faults in copies of one configuration's record, all of which the test's own scanner and checker found. (Limits: the expectations are not blind: every step had been run before, in rehearsals and in two earlier full runs; the second of the two values the run's canaries and classical keys are made from did not exist until after that stamp, the identifiers of the objects the steps wrote and the content of those they read are made from it, and the reviewer's rerun was on values that did not exist until the record had been stamped; one machine, off chain, synthetic content; the reviewer is an AI agent inside Dexter, not an outside audit; every case that opened was declared before the run and is in the record; when the relay dropped the guardians' messages for two waiting periods, the attacker became the owner under the rules, and as owner it read nothing and added no reader (A2); the test does not claim that what a reader reads is what the gatekeeper accepted, nothing is disclosed by that, and the December 23 record tests it.)",
       "references": [
@@ -895,7 +895,7 @@
       ]
     },
     {
-      "group": "December 21 — Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
+      "group": "December 21 \u2014 Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
       "title": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)",
       "description": "On public Solana devnet a scripted forger held every classical key of each tested Account, or on Account 6 the owner's passkey alone, and no post-quantum key of any Account; every owner and guardian post-quantum key was ML-DSA-87. The Account prepared for the post-quantum switch lost 0 of 10,000 Test USD, and two of its ML-DSA-87 guardians recovered it to a new ML-DSA-87 owner at the same address. On Accounts 1, 4, 5, 6 and 7 what the forger drew stayed within the bound the record computes for it: 2.06% to 2.81% of each Account's 10,000 Test USD. All 2,278 step transactions came out as the predictions said, 1,949 landing and 329 refused, and all 120 figures stated before the run were met. DigiCert stamped those predictions before the run's first step, and a Python script in the record re-checks it offline.",
       "references": [
@@ -914,7 +914,7 @@
       ]
     },
     {
-      "group": "December 15 — every classical key on an Account forged at once, post-quantum Solana devnet",
+      "group": "December 15 \u2014 every classical key on an Account forged at once, post-quantum Solana devnet",
       "title": "December 14-15 every-classical-key-forged post-quantum record",
       "description": "Seven-hour, two-hour real-wait post-quantum compromise run on public Solana devnet against fixed builds (29b76ec9). 1,915 finalized transactions (1,633 succeeded, 282 refused) matching hash-committed pre-run predictions (62f171e2, 38 addenda); 112 landed ML-DSA-87 and SLH-DSA-SHA2-128s approvals verified off chain against NIST ACVP vectors; all five protected Accounts kept 97.19% to 97.93% and recovered at fixed addresses while both unprotected controls lost 100%.",
       "references": [
@@ -933,7 +933,7 @@
       ]
     },
     {
-      "group": "December 9 — every passkey forged at once, on Solana devnet",
+      "group": "December 9 \u2014 every passkey forged at once, on Solana devnet",
       "title": "December 9 every-passkey-forged record",
       "description": "With Every Passkey Forged at Once, the Forger Could Take Only 2.08 Percent and the Guardians Recovered the Account. On December 9, on Solana devnet, every passkey on a Dexter Account was treated as forged at once, and the forger signed as the Account's owner. It took 2.08 percent, the day's instant allowance and the hour's refill that had come due, and 12 of its other attempts were refused, among them the withdrawal of everything else, replacing the guardians, raising the purchase budget and releasing a seller's order. Two guardians holding a different kind of key from the owner's locked the Account and started a recovery; the forger could not lift the lock, cancel the recovery or remove the guardians, and a key with no role completed the recovery, leaving the Account at the same address with the other 97.92 percent. A second Account, set up as the control with its guardians on passkeys like its owner, was taken whole. The seller was owed 20,000 Test USD across the two Accounts and was paid all 20,000, on the Account the forger took as on the one the guardians recovered, from the issuer's escrow that backed the orders. A 24-minute run with two-minute waits gave the same result.",
       "references": [
@@ -944,7 +944,7 @@
       ]
     },
     {
-      "group": "December 6 — fail small, three hours on Solana devnet",
+      "group": "December 6 \u2014 fail small, three hours on Solana devnet",
       "title": "December 6 fail-small record",
       "description": "An Account on Solana devnet whose stolen key takes 208 of 10,000 Test USD over three hours of real time, is refused everything else, and is replaced by the owner's guardians without the Account moving. The records of the two-hour run and the quick run, the checker that reads every transaction and the four programs back from a public devnet endpoint, and its output.",
       "references": [
@@ -955,7 +955,7 @@
       ]
     },
     {
-      "group": "December 5 — fail-small on Solana devnet",
+      "group": "December 5 \u2014 fail-small on Solana devnet",
       "title": "December 5 fail-small record",
       "description": "An Account on Solana devnet whose forged key takes 208 Test USD of 10,000, is refused everything else, and is replaced by the owner's guardians without the Account moving. The step list, the checker that reads every transaction back from a public RPC, and its output.",
       "references": [
@@ -966,7 +966,7 @@
       ]
     },
     {
-      "group": "December 5 — fail-small on Solana devnet",
+      "group": "December 5 \u2014 fail-small on Solana devnet",
       "title": "December 5 earning supply chain record",
       "description": "Six token-backed orders across a three-level chain, the reserve earning while the orders wait and every seller paid in full. The trace, the case index and a checker that traces the gain to the tokens sold and the tokens returned.",
       "references": [
@@ -977,7 +977,7 @@
       ]
     },
     {
-      "group": "December 5 — fail-small on Solana devnet",
+      "group": "December 5 \u2014 fail-small on Solana devnet",
       "title": "December 5 lender's remedy record",
       "description": "A borrower that has the money and stops paying, on lines secured in full, at half and not at all; the lender declares the default and collects with its own key. Five traces, the case index and a checker.",
       "references": [
@@ -988,7 +988,7 @@
       ]
     },
     {
-      "group": "December 3 — productive capital, credit and capital efficiency",
+      "group": "December 3 \u2014 productive capital, credit and capital efficiency",
       "title": "December 3 productive backing record",
       "description": "A $1,000 order backed partly with an earning token, paid in full at five token values; the owner keeps the gain and Dexter takes 10% of it. Eight traces, the case index and a checker that recomputes the worked case.",
       "references": [
@@ -999,7 +999,7 @@
       ]
     },
     {
-      "group": "December 3 — productive capital, credit and capital efficiency",
+      "group": "December 3 \u2014 productive capital, credit and capital efficiency",
       "title": "December 3 repayment-from-income record",
       "description": "Income pledged or sold by a borrower is held as it arrives and moved to the lender by anyone: pay pledged to a purchase, pay sold for cash, an order pledged to a loan, a default collected and cured, a write-off. Eleven traces, the case index and a checker.",
       "references": [
@@ -1010,7 +1010,7 @@
       ]
     },
     {
-      "group": "December 3 — productive capital, credit and capital efficiency",
+      "group": "December 3 \u2014 productive capital, credit and capital efficiency",
       "title": "December 3 linked-orders record",
       "description": "The December 1 chain admitted at 1,300,000 of reserve against 2,050,000 with separate orders, refused one unit under, the unlinked chain refused under 2,050,000, the first payments through the chain, and two independent models of the rule. Fourteen traces, the case index, a checker and both models.",
       "references": [
@@ -1021,7 +1021,7 @@
       ]
     },
     {
-      "group": "December 3 — productive capital, credit and capital efficiency",
+      "group": "December 3 \u2014 productive capital, credit and capital efficiency",
       "title": "December 3 owner-kinds record",
       "description": "An owner replaces its key with a different kind of key while the Account's address, balances and open orders stay in place. Two traces, the case index and a checker.",
       "references": [
@@ -1032,7 +1032,7 @@
       ]
     },
     {
-      "group": "December 3 — productive capital, credit and capital efficiency",
+      "group": "December 3 \u2014 productive capital, credit and capital efficiency",
       "title": "Claims and the records that test them",
       "description": "Thirteen claims, each with its record, the conventional way to get the same result and what would show the claim to be false.",
       "references": [
@@ -1043,7 +1043,7 @@
       ]
     },
     {
-      "group": "December 1 — enterprise and credit",
+      "group": "December 1 \u2014 enterprise and credit",
       "title": "December 1 three-level enterprise record",
       "description": "Fourteen principals in a three-level chain of buyers, sellers, credit issuers and lenders: 127 transactions in the base run, 177 in the stress run with 25 refused, both traces, the case index and the reconciliation. The reader's guide walks through it.",
       "references": [
@@ -1058,7 +1058,7 @@
       ]
     },
     {
-      "group": "December 1 — enterprise and credit",
+      "group": "December 1 \u2014 enterprise and credit",
       "title": "December 1 non-payment record",
       "description": "A buyer and its credit issuer stop repaying. The seller is paid in full from the lender's wallet, and every step each creditor then tries is sent: 105 transactions, 11 refused.",
       "references": [
@@ -1069,7 +1069,7 @@
       ]
     },
     {
-      "group": "December 1 — enterprise and credit",
+      "group": "December 1 \u2014 enterprise and credit",
       "title": "Claims and the records that test them",
       "description": "Ten claims, each with its record, the conventional way to get the same result and what would show the claim to be false.",
       "references": [
@@ -1080,7 +1080,7 @@
       ]
     },
     {
-      "group": "December 1 — enterprise and credit",
+      "group": "December 1 \u2014 enterprise and credit",
       "title": "Test harness for the November 19 build",
       "description": "The test modules, compiled programs and interface files that run the three-level record again, with the command and the hashes it reproduces.",
       "references": [
@@ -1091,7 +1091,7 @@
       ]
     },
     {
-      "group": "November 19 — settlement and public-network verification",
+      "group": "November 19 \u2014 settlement and public-network verification",
       "title": "November 19 Tab receipt book record",
       "description": "Orders that close at settlement and payments numbered to land once: what each of 18 flows creates and leaves locked on this build and on the earlier programs, one order's 3 accounts against 10, two settled orders with every signed step sent again and 41 refusals, and 17 cases of a numbered payment sent twice and 26 refusals in two runs, with six traces, the case index, the runs' result files, the flow table and its script, the two test modules and the nine source files that differ from the devnet build.",
       "references": [
@@ -1102,7 +1102,7 @@
       ]
     },
     {
-      "group": "November 19 — settlement and public-network verification",
+      "group": "November 19 \u2014 settlement and public-network verification",
       "title": "November 19 devnet run",
       "description": "The four Account programs with the Tab receipt book on Solana devnet: their on-chain hashes and sizes, and 24 of the run's 74 transactions with explorer links, among them the commit and its three refusals, the collection and its two refusals, the repayment refused for a number already used, three orders settled and closed, the pinned order and its three refusals, and an order under a delivery rule, with the run record of all 74, the log and the driver.",
       "references": [
@@ -1113,7 +1113,7 @@
       ]
     },
     {
-      "group": "November 19 — settlement and public-network verification",
+      "group": "November 19 \u2014 settlement and public-network verification",
       "title": "Account program source, November 19",
       "description": "The complete source of ClaimsCore, PrincipalRegistry, PoolIssuer, DeliveryRules and their shared types at the commit of the November 19 devnet build: 76 files whose combined hash equals the devnet record's build-input hash, with a table of where the Tab receipt book is.",
       "references": [
@@ -1124,7 +1124,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 commit record",
       "description": "One order sent to the three-way commit with one fact changed in each case: the acceptance and 23 refusals, then collection and the lender's withdrawal, with the trace, the case index and the test module.",
       "references": [
@@ -1135,7 +1135,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 devnet run",
       "description": "The Account programs of Dexter Account main on Solana devnet: the two deploy transactions, the on-chain hashes of the four programs the run uses, and all 52 transactions of the run with explorer links, among them the commit and its three refusals, the collection and its two refusals, the refused withdrawal, the release, a permission created pinned, three refused pinned orders and the pinned order paid, with the run record and the driver.",
       "references": [
@@ -1146,7 +1146,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 pinned-terms record",
       "description": "An owner pinning terms of the deal on an agent's permission: a permission created already pinned, the refused order for size 11, the accepted order for size 10, an unpinned agent's order, who can pin and 42 refusals in five runs, with the traces, the case index, the test module, the test vectors and the six program source files that changed.",
       "references": [
@@ -1157,7 +1157,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 pinned-delivery record",
       "description": "An owner pinning size 10 and the carrier as the delivery signer on an agent's permission: the refused orders for size 11 and for other signers, the accepted order, the carrier's report of 900, the bill of 900 and its collection, the buyer's own key as the signer, a recoverable order, passkey owners and 17 refusals in three runs, with the traces, the case index, the test module, the test vectors and the seven program source files that changed.",
       "references": [
@@ -1168,7 +1168,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 pinned-price record",
       "description": "An owner pinning the price on an agent's permission, as a tariff on evidence orders and a unit price on ordinary orders: the refused orders at another price, denominator, unit cap, metric, service or unit, the accepted orders at the pinned price, retries that must show the order's own list, a recoverable order paid after its source rotated its key, and 24 refusals in two runs, with the traces, the case index, the test module, the test vectors and the four program source files that changed.",
       "references": [
@@ -1179,7 +1179,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 shared-reserve record",
       "description": "Two agents and two sellers on one budget and one lender wallet, in two runs: the accepted and refused orders, each seller's collection and the lender's withdrawals, with both traces, the case index and the test module.",
       "references": [
@@ -1190,7 +1190,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 named-signer record",
       "description": "Six orders that each name who signs for delivery: the bills, the collection and ten refusals, with the trace, the case index, the test module and the two program source files that implement the rule.",
       "references": [
@@ -1201,7 +1201,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 early-settlement record",
       "description": "Delivery-billed orders settled as soon as both signed records were in, and a program named as the delivery signer: the bill of 900 finalized and paid at 0 seconds, finalization refused while one record was missing, orders naming a program with an upgrade authority, a wallet, a loader buffer or another program's ProgramData refused, the program's report admitted and other signatures refused, an owner pinning the program's address, a recoverable order and 23 refusals in two runs, with the traces, the case index, the test module, the three program source files that changed and the rule program's source.",
       "references": [
@@ -1212,7 +1212,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 delivery-rules record",
       "description": "Orders that name a rule as their delivery signer, settled by the delivery-rules program: the shoe store's bills of 900 and 600, groups of carriers, silent carriers and a silent inspector, objections and decisions in the last second of their windows, the hour to settle and 44 refusals in one run, with the trace, the case index, the test module, a 60-order group sweep, the program's source and retained binary and the five other source files that changed.",
       "references": [
@@ -1223,7 +1223,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 permission-rules record",
       "description": "One standing permission with lists, ranges, a price ceiling and up to four sellers: the 17 orders accepted inside it, the refused orders for size 11, red, 0 or 4 pairs, 186 per unit, another unit or service and an unnamed seller, two carriers allowed as delivery signers, the owner's change of rules, the 17 sets of rules the Registry refused to store and 42 refusals in one run, with the trace, the case index, the test module, the test vectors, the comparison with every earlier test module and the three program source files that changed.",
       "references": [
@@ -1234,7 +1234,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 revocation record",
       "description": "An agent's three accepted orders, its revocation, the refused fourth order, the seller's collection of 160,000 afterwards and a new agent's fifth order, with the trace, the case index and the test module.",
       "references": [
@@ -1245,7 +1245,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 both-sides record",
       "description": "One company buying on one order and selling on another: its book at each step, the two collections from two lenders' wallets and its changes of agent and owner key, with the trace, the case index and the test module.",
       "references": [
@@ -1256,7 +1256,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "November 18 refund-promise record",
       "description": "A seller's own 200,000 held behind two refund promises that name a decider: the refused withdrawal, the 30,000 refund the decider signed for, the promise that paid nothing and six refusals, with the trace, the case index and the test module.",
       "references": [
@@ -1267,7 +1267,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "Account program source, November 18",
       "description": "The complete source of ClaimsCore, PrincipalRegistry, PoolIssuer and their shared types at the commit every November 18 record but the pinned-terms, pinned-delivery, pinned-price, early-settlement, delivery-rules and permission-rules records ran: 69 files whose hashes equal the traces' build inputs, with a table of where each mechanism is.",
       "references": [
@@ -1278,7 +1278,7 @@
       ]
     },
     {
-      "group": "November 18 — commitments, authority and backing",
+      "group": "November 18 \u2014 commitments, authority and backing",
       "title": "Current verifier for the Oct 30 record",
       "description": "The verifier that rereads the Oct 30 transactions from a Solana mainnet RPC and checks the archived store file, with the output of its November 18 run: 54 PASS lines and no FAIL line.",
       "references": [
@@ -1372,7 +1372,7 @@
   ],
   "publications": [
     {
-      "title_and_description": "**Turns Out the Impasse Was a Tech Problem**; Agentic commerce is at an impasse because banks won’t stand behind an agent’s promise to pay, and stores won’t take that promise on its own. That problem is now solved — and the implications could reach far beyond both agents and commerce.",
+      "title_and_description": "**Turns Out the Impasse Was a Tech Problem**; Agentic commerce is at an impasse because banks won\u2019t stand behind an agent\u2019s promise to pay, and stores won\u2019t take that promise on its own. That problem is now solved \u2014 and the implications could reach far beyond both agents and commerce.",
       "references": [
         {
           "label": "Turns Out the Impasse Was a Tech Problem",
