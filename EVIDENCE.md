@@ -64,4 +64,4 @@ Filings with two regulators, two Internet-Drafts on the IETF datatracker, a draf
 
 ## Check them yourself
 
-[The 30-second check and the archived December 3 package](README.md#check-them-yourself) · [December 24 long quantum devnet run](releases/2026-12-24/every-classical-key-forged-limits-held-ml-dsa-87/README.md) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)
+[The 30-second check of both December 24 records and the archived December 3 package](README.md#check-them-yourself) · [December 24 long quantum devnet run](releases/2026-12-24/every-classical-key-forged-limits-held-ml-dsa-87/README.md) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)
