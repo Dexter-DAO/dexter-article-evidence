@@ -1,0 +1,87 @@
+{
+ "read_at": "2026-12-25T03:15:03Z",
+ "slot": 536806987,
+ "compared": [
+  "sha256",
+  "bytes",
+  "last_deployed_slot",
+  "upgrade_authority"
+ ],
+ "pins_from": "the artifact root's files, each checked against SHA256SUMS (in the root), deployment.json, Swig as run 3 pinned it",
+ "new_programs": {
+  "principal_registry": {
+   "program": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+   "found": true,
+   "sha256": "3f2c34968763d14b76f3acba7305eb0e0c41b9a602afb4e7ece2655e477bcb1f",
+   "bytes": 2559849,
+   "elf_sha256": "018a6ffc253b5269591a7e3f002c843a2e8400de6804916e5e124b0129ca0457",
+   "elf_bytes": 2559864,
+   "last_deployed_slot": 536133338,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "same": true,
+   "differs": [],
+   "unpinned": []
+  },
+  "claims_core": {
+   "program": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+   "found": true,
+   "sha256": "0be0f8943d99c6269b0a8a4b0e9b88a3f040f2128feaf54051deba92b36644b7",
+   "bytes": 5515433,
+   "elf_sha256": "d8f5ff16afc7900b2e9320e56cf1e841ed8424e15bf77b4d76d3a75ea1cdeb1a",
+   "elf_bytes": 5515448,
+   "last_deployed_slot": 536132957,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "same": true,
+   "differs": [],
+   "unpinned": []
+  },
+  "pool_issuer": {
+   "program": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+   "found": true,
+   "sha256": "e1b68532bf74d5ca7bb35730fbd02e75d927b733fbc855e5a756124e954b8713",
+   "bytes": 198385,
+   "elf_sha256": "8c31f0faea0bda979243b19a7e780727937968976bca40a54d3adf5f1176a53a",
+   "elf_bytes": 198400,
+   "last_deployed_slot": 535989023,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "same": true,
+   "differs": [],
+   "unpinned": []
+  },
+  "delivery_rules": {
+   "program": "DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt",
+   "found": true,
+   "sha256": "4e93a135d9c10a34de3f686120d5f71ffad2e30acfd2100b0a1f0c6f25edad8a",
+   "bytes": 272209,
+   "elf_sha256": "f1a0787e1ab90690a8dc3d94ce05d6eb7c942ecc0438667aef7bb510c75806fb",
+   "elf_bytes": 272224,
+   "last_deployed_slot": 535989740,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "same": true,
+   "differs": [],
+   "unpinned": []
+  }
+ },
+ "round_two": {},
+ "swig": {
+  "program": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+  "found": true,
+  "sha256": "c326833aaa77d69bade07c8104759f3fafde5467eeb98f78ffd2c5974607d89b",
+  "bytes": 485665,
+  "elf_sha256": "536ca747a38d2f50b82422c4b5eabd6eb75473bdb1c16797bdac5825e56a3405",
+  "elf_bytes": 485680,
+  "last_deployed_slot": 533459968,
+  "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb",
+  "same": true,
+  "differs": [],
+  "unpinned": []
+ },
+ "deployment_switch": {
+  "name": "disable_sbpf_v0_v1_v2_deployment (SIMD-0500)",
+  "feature": "B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g",
+  "owner": "Feature111111111111111111111111111111111111",
+  "status": "active",
+  "data_hex": "01005c841f00000000",
+  "activated_at_slot": 528768000
+ }
+}

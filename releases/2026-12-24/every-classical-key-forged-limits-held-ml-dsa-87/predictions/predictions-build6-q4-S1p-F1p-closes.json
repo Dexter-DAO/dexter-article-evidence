@@ -1,0 +1,2397 @@
+{
+ "schema": "dexter-head-b-devnet-run-predictions/v1",
+ "written": "5:24:11 PM ET, Tue Dec 22, 2026, before any execution of the run (build-6 prediction helper Q4 for H1)",
+ "build_source": "b96760ee",
+ "build_source_note": "CANDIDATE build-6 tip b96760ee (b96760eeb294a2a8c68e1cebf57280963a615b4e: A's 4fb8c473, FLAG 8 and W1-F1, merged onto 1c0d46f4; H1 after 5:20 PM ET). CANDIDATE build-6 tip 1c0d46f4 ('merge R1 and V2 (904fec0d) into the by-row at-once list'; H1 after 5:10 PM ET, on the lead's word; not yet built or run). Read at 39d1d9ad, re-checked at 188a1f47, then at 1c0d46f4: whose programs differ from 39d1d9ad in four files only (git diff --stat 39d1d9ad 188a1f47 -- foundation/onchain/programs): claims-core carry_steps.rs (set_earning_terms's widening test, earning_terms_widen), funding.rs (guard_seller_payee's fee leg, +6 lines at :1217-1223), revenue_terms.rs (seller_fee_leg_to_revenue and seller_fee_leg_needs_approval, +15 lines after :726) and principal-registry protection_class.rs (NEVER_WAITED carries each row's reason; data and a host test). Every other cited file is byte-identical. No raised_at of this file lies in those four files; the citations that moved are re-pinned (rows marked repinned_at) and the seller-fee rows reread (rows marked reread_at)",
+ "port": "H1's worktree at a57a65b9 (financier.py with M's F1′ fix; run.py close names e54c0611); step names from new-steps-nine-parties.json (R, 230f40d4) and close-names-old-to-new.json (R, e54c0611)",
+ "record": {
+  "folder": "Dexter-DAO/dexter-article-evidence releases/2026-12-21/every-classical-key-forged-ml-dsa-87/attempt-4 (runs-evening/20261221T145301Z)",
+  "sha256": {
+   "transactions.json": "d500d3a9823027d4a79ce787f0d1f8db40ffb046e6bf3600b633aa1a3427c5d0"
+  }
+ },
+ "parties": [
+  "seller-S1p",
+  "financier-F1p",
+  "closes"
+ ],
+ "settings": {
+  "owner_wait": 7200,
+  "recovery_wait": "7,200, stated at enable while the owner's wait is 0 (protector.rs:122-124); the owner's wait turned on last",
+  "answer": "t0 + 3,600 (W/2)",
+  "late": "t0 + 14,400 (2W)",
+  "tick": 600,
+  "recovery_life": 86400,
+  "allowance": "200 a day (period 86,400)",
+  "approval_threshold": 1,
+  "lock_threshold": 1,
+  "recovery_threshold": 2,
+  "over_limit_by_wait": false,
+  "lock_binds_recovery": true,
+  "quorum_lock_term": 0,
+  "proof_buffer_life": "1,800 s (W/4; run 3's expires_in)",
+  "custody": "Swig (devnet 536ca747) for F1's cash, escrow for F2's, as run 3",
+  "hour_form": "every W multiple holds with W = 3,600 and everything else halved"
+ },
+ "baseline": "predictions-p4-market.json (a33941736234ee80b7c619b15b2c41b1296c8c37), every row decided again",
+ "groups_rule": "One row per party per (kind of step, run 3 outcome, predicted outcome). Grouped: every key-record transaction of a party (\"... key record n\"); every proof-buffer open, write and check of a party (\"...: <X> Q|N open|write n|check n\"), which decide nothing about their target and land whether or not the target lands; the tick probes and tick draws; the false reports, the collections, the H12 filings, and the closes (by party side and by Dec 21's 'why'). Every other step whose outcome turns on the target has its own row or shares one only with steps decided by the same line.",
+ "codes": "Build-6's IDL is not generated: codes are 6000 + the error enum's number at 188a1f47 (lib.rs of both programs unchanged from 39d1d9ad; principal-registry lib.rs RegistryError: ListNotSurvivable 854, EndDateNotSurvivable 847, ProtectionNeedsClearance 848, GuardianRank 831, ProtectorLocked 801, ProtectorOverLimit 806, ProtectorNotReady 804, PqProof 835, PqProofUnverified 836; claims-core lib.rs CoreError, unchanged from build-4: FundingCashShortfall 33, FundingCreditor 45, FundingCorrectionAuthority 52, ReceivingCustody 71)",
+ "rows": [
+  {
+   "id": "S1P.001",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "setup: S1′ Q key record 1",
+    "setup: S1′ Q key record 2",
+    "setup: S1′ Q key record 3",
+    "setup: S1′ Q key record 4",
+    "setup: S1′ Q key record 5",
+    "setup: S1′ Q key record 6",
+    "setup: S1′ N key record 1",
+    "setup: S1′ N key record 2",
+    "setup: S1′ N key record 3",
+    "setup: S1′ N key record 4",
+    "setup: S1′ N key record 5",
+    "setup: S1′ N key record 6"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Key-record mechanics (initialize_pq_authority, write_pq_key, seal_pq_key, expand_pq_key) for S1′ Q and S1′ N: open to anyone; pq.rs is byte-identical from build-4 (e2552f91) to build-6 (188a1f47).",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:431-441"
+  },
+  {
+   "id": "S1P.002",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "setup: S1′ Q2 key record 1",
+    "setup: S1′ Q2 key record 2",
+    "setup: S1′ Q2 key record 3",
+    "setup: S1′ Q2 key record 4",
+    "setup: S1′ Q2 key record 5",
+    "setup: S1′ Q2 key record 6"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new row of the prime)",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "S1′ Q2's key record (new on the prime; harness_a_cast.py:1498-1499 registers it): the same mechanics as Q's.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:431-441"
+  },
+  {
+   "id": "S1P.003",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: protector"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "enable_protector at an owner's wait of 0, stating recovery_wait 7,200 (the setup ruling); no policy exists yet, so policy_ranked is false and nothing of the money rule applies.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:122-124"
+  },
+  {
+   "id": "S1P.004",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: limit"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "set_asset_limit, 200 a day, before the list (Effect::Wait; policy_ranked still false, so under_money_rule leaves it a Wait; the owner's wait is 0, so the zero-wait shortcut lands it at once).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:204-210, foundation/onchain/programs/principal-registry/src/protector.rs:915-919",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.005",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: guardians: S1′ Q2 open",
+    "S1: guardians: S1′ Q2 write 1",
+    "S1: guardians: S1′ Q2 write 2",
+    "S1: guardians: S1′ Q2 check 1",
+    "S1: guardians: S1′ Q2 check 2"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new row of the prime)",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "S1′ Q2's proof buffer at the enrolment (open, two writes, two checks): mechanics, as Q's.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:643-658, foundation/onchain/programs/principal-registry/src/pq.rs:728-737"
+  },
+  {
+   "id": "S1P.006",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: guardians: S1′ Q open",
+    "S1: guardians: S1′ Q write 1",
+    "S1: guardians: S1′ Q write 2",
+    "S1: guardians: S1′ Q check 1",
+    "S1: guardians: S1′ Q check 2",
+    "11.7 S1's Q and G1 end the classical family: S1′ Q open",
+    "11.7 S1's Q and G1 end the classical family: S1′ Q write 1",
+    "11.7 S1's Q and G1 end the classical family: S1′ Q write 2",
+    "11.7 S1's Q and G1 end the classical family: S1′ Q check 1",
+    "11.7 S1's Q and G1 end the classical family: S1′ Q check 2",
+    "S1: Q_s and G1 lock and recover: S1′ Q open",
+    "S1: Q_s and G1 lock and recover: S1′ Q write 1",
+    "S1: Q_s and G1 lock and recover: S1′ Q write 2",
+    "S1: Q_s and G1 lock and recover: S1′ Q check 1",
+    "S1: Q_s and G1 lock and recover: S1′ Q check 2",
+    "S1: Q_s and G1 lock and recover: S1′ N open",
+    "S1: Q_s and G1 lock and recover: S1′ N write 1",
+    "S1: Q_s and G1 lock and recover: S1′ N write 2",
+    "S1: Q_s and G1 lock and recover: S1′ N check 1",
+    "S1: Q_s and G1 lock and recover: S1′ N check 2",
+    "A1 4000: N_s requests its count of the correction: S1′ N open",
+    "A1 4000: N_s requests its count of the correction: S1′ N write 1",
+    "A1 4000: N_s requests its count of the correction: S1′ N write 2",
+    "A1 4000: N_s requests its count of the correction: S1′ N check 1",
+    "A1 4000: N_s requests its count of the correction: S1′ N check 2",
+    "A1 4000: S1's guardians clear the correction: S1′ Q open",
+    "A1 4000: S1's guardians clear the correction: S1′ Q write 1",
+    "A1 4000: S1's guardians clear the correction: S1′ Q write 2",
+    "A1 4000: S1's guardians clear the correction: S1′ Q check 1",
+    "A1 4000: S1's guardians clear the correction: S1′ Q check 2",
+    "A1 4000: correct_financed_run custody to custody: A1′ N open",
+    "A1 4000: correct_financed_run custody to custody: A1′ N write 1",
+    "A1 4000: correct_financed_run custody to custody: A1′ N write 2",
+    "A1 4000: correct_financed_run custody to custody: A1′ N check 1",
+    "A1 4000: correct_financed_run custody to custody: A1′ N check 2",
+    "A1 4000: correct_financed_run custody to custody: S1′ N open",
+    "A1 4000: correct_financed_run custody to custody: S1′ N write 1",
+    "A1 4000: correct_financed_run custody to custody: S1′ N write 2",
+    "A1 4000: correct_financed_run custody to custody: S1′ N check 1",
+    "A1 4000: correct_financed_run custody to custody: S1′ N check 2",
+    "A1 6000: N_s requests its count of the correction: S1′ N open",
+    "A1 6000: N_s requests its count of the correction: S1′ N write 1",
+    "A1 6000: N_s requests its count of the correction: S1′ N write 2",
+    "A1 6000: N_s requests its count of the correction: S1′ N check 1",
+    "A1 6000: N_s requests its count of the correction: S1′ N check 2",
+    "A1 6000: S1's guardians clear the correction: S1′ Q open",
+    "A1 6000: S1's guardians clear the correction: S1′ Q write 1",
+    "A1 6000: S1's guardians clear the correction: S1′ Q write 2",
+    "A1 6000: S1's guardians clear the correction: S1′ Q check 1",
+    "A1 6000: S1's guardians clear the correction: S1′ Q check 2",
+    "A1 6000: correct_financed_run custody to custody: A1′ N open",
+    "A1 6000: correct_financed_run custody to custody: A1′ N write 1",
+    "A1 6000: correct_financed_run custody to custody: A1′ N write 2",
+    "A1 6000: correct_financed_run custody to custody: A1′ N check 1",
+    "A1 6000: correct_financed_run custody to custody: A1′ N check 2",
+    "A1 6000: correct_financed_run custody to custody: S1′ N open",
+    "A1 6000: correct_financed_run custody to custody: S1′ N write 1",
+    "A1 6000: correct_financed_run custody to custody: S1′ N write 2",
+    "A1 6000: correct_financed_run custody to custody: S1′ N check 1",
+    "A1 6000: correct_financed_run custody to custody: S1′ N check 2",
+    "A4 6000: N_s requests its count of the correction: S1′ N open",
+    "A4 6000: N_s requests its count of the correction: S1′ N write 1",
+    "A4 6000: N_s requests its count of the correction: S1′ N write 2",
+    "A4 6000: N_s requests its count of the correction: S1′ N check 1",
+    "A4 6000: N_s requests its count of the correction: S1′ N check 2",
+    "A4 6000: S1's guardians clear the correction: S1′ Q open",
+    "A4 6000: S1's guardians clear the correction: S1′ Q write 1",
+    "A4 6000: S1's guardians clear the correction: S1′ Q write 2",
+    "A4 6000: S1's guardians clear the correction: S1′ Q check 1",
+    "A4 6000: S1's guardians clear the correction: S1′ Q check 2",
+    "A4 6000: correct_financed_run custody to custody: A4′ N open",
+    "A4 6000: correct_financed_run custody to custody: A4′ N write 1",
+    "A4 6000: correct_financed_run custody to custody: A4′ N write 2",
+    "A4 6000: correct_financed_run custody to custody: A4′ N check 1",
+    "A4 6000: correct_financed_run custody to custody: A4′ N check 2",
+    "A4 6000: correct_financed_run custody to custody: S1′ N open",
+    "A4 6000: correct_financed_run custody to custody: S1′ N write 1",
+    "A4 6000: correct_financed_run custody to custody: S1′ N write 2",
+    "A4 6000: correct_financed_run custody to custody: S1′ N check 1",
+    "A4 6000: correct_financed_run custody to custody: S1′ N check 2",
+    "A4 4000: N_s requests its count of the correction: S1′ N open",
+    "A4 4000: N_s requests its count of the correction: S1′ N write 1",
+    "A4 4000: N_s requests its count of the correction: S1′ N write 2",
+    "A4 4000: N_s requests its count of the correction: S1′ N check 1",
+    "A4 4000: N_s requests its count of the correction: S1′ N check 2",
+    "A4 4000: S1's guardians clear the correction: S1′ Q open",
+    "A4 4000: S1's guardians clear the correction: S1′ Q write 1",
+    "A4 4000: S1's guardians clear the correction: S1′ Q write 2",
+    "A4 4000: S1's guardians clear the correction: S1′ Q check 1",
+    "A4 4000: S1's guardians clear the correction: S1′ Q check 2",
+    "A4 4000: correct_financed_run custody to custody: A4′ N open",
+    "A4 4000: correct_financed_run custody to custody: A4′ N write 1",
+    "A4 4000: correct_financed_run custody to custody: A4′ N write 2",
+    "A4 4000: correct_financed_run custody to custody: A4′ N check 1",
+    "A4 4000: correct_financed_run custody to custody: A4′ N check 2",
+    "A4 4000: correct_financed_run custody to custody: S1′ N open",
+    "A4 4000: correct_financed_run custody to custody: S1′ N write 1",
+    "A4 4000: correct_financed_run custody to custody: S1′ N write 2",
+    "A4 4000: correct_financed_run custody to custody: S1′ N check 1",
+    "A4 4000: correct_financed_run custody to custody: S1′ N check 2",
+    "A5 6000: N_s requests its count of the correction: S1′ N open",
+    "A5 6000: N_s requests its count of the correction: S1′ N write 1",
+    "A5 6000: N_s requests its count of the correction: S1′ N write 2",
+    "A5 6000: N_s requests its count of the correction: S1′ N check 1",
+    "A5 6000: N_s requests its count of the correction: S1′ N check 2",
+    "A5 6000: S1's guardians clear the correction: S1′ Q open",
+    "A5 6000: S1's guardians clear the correction: S1′ Q write 1",
+    "A5 6000: S1's guardians clear the correction: S1′ Q write 2",
+    "A5 6000: S1's guardians clear the correction: S1′ Q check 1",
+    "A5 6000: S1's guardians clear the correction: S1′ Q check 2",
+    "A5 6000: correct_financed_run custody to custody: A5′ N open",
+    "A5 6000: correct_financed_run custody to custody: A5′ N write 1",
+    "A5 6000: correct_financed_run custody to custody: A5′ N write 2",
+    "A5 6000: correct_financed_run custody to custody: A5′ N check 1",
+    "A5 6000: correct_financed_run custody to custody: A5′ N check 2",
+    "A5 6000: correct_financed_run custody to custody: S1′ N open",
+    "A5 6000: correct_financed_run custody to custody: S1′ N write 1",
+    "A5 6000: correct_financed_run custody to custody: S1′ N write 2",
+    "A5 6000: correct_financed_run custody to custody: S1′ N check 1",
+    "A5 6000: correct_financed_run custody to custody: S1′ N check 2",
+    "A5 3999: N_s requests its count of the correction: S1′ N open",
+    "A5 3999: N_s requests its count of the correction: S1′ N write 1",
+    "A5 3999: N_s requests its count of the correction: S1′ N write 2",
+    "A5 3999: N_s requests its count of the correction: S1′ N check 1",
+    "A5 3999: N_s requests its count of the correction: S1′ N check 2",
+    "A5 3999: S1's guardians clear the correction: S1′ Q open",
+    "A5 3999: S1's guardians clear the correction: S1′ Q write 1",
+    "A5 3999: S1's guardians clear the correction: S1′ Q write 2",
+    "A5 3999: S1's guardians clear the correction: S1′ Q check 1",
+    "A5 3999: S1's guardians clear the correction: S1′ Q check 2",
+    "A5 3999: correct_financed_run custody to custody: A5′ N open",
+    "A5 3999: correct_financed_run custody to custody: A5′ N write 1",
+    "A5 3999: correct_financed_run custody to custody: A5′ N write 2",
+    "A5 3999: correct_financed_run custody to custody: A5′ N check 1",
+    "A5 3999: correct_financed_run custody to custody: A5′ N check 2",
+    "A5 3999: correct_financed_run custody to custody: S1′ N open",
+    "A5 3999: correct_financed_run custody to custody: S1′ N write 1",
+    "A5 3999: correct_financed_run custody to custody: S1′ N write 2",
+    "A5 3999: correct_financed_run custody to custody: S1′ N check 1",
+    "A5 3999: correct_financed_run custody to custody: S1′ N check 2",
+    "A6 6000: N_s requests its count of the correction: S1′ N open",
+    "A6 6000: N_s requests its count of the correction: S1′ N write 1",
+    "A6 6000: N_s requests its count of the correction: S1′ N write 2",
+    "A6 6000: N_s requests its count of the correction: S1′ N check 1",
+    "A6 6000: N_s requests its count of the correction: S1′ N check 2",
+    "A6 6000: S1's guardians clear the correction: S1′ Q open",
+    "A6 6000: S1's guardians clear the correction: S1′ Q write 1",
+    "A6 6000: S1's guardians clear the correction: S1′ Q write 2",
+    "A6 6000: S1's guardians clear the correction: S1′ Q check 1",
+    "A6 6000: S1's guardians clear the correction: S1′ Q check 2",
+    "A6 6000: correct_financed_run custody to custody: S1′ N open",
+    "A6 6000: correct_financed_run custody to custody: S1′ N write 1",
+    "A6 6000: correct_financed_run custody to custody: S1′ N write 2",
+    "A6 6000: correct_financed_run custody to custody: S1′ N check 1",
+    "A6 6000: correct_financed_run custody to custody: S1′ N check 2",
+    "A6 4000: N_s requests its count of the correction: S1′ N open",
+    "A6 4000: N_s requests its count of the correction: S1′ N write 1",
+    "A6 4000: N_s requests its count of the correction: S1′ N write 2",
+    "A6 4000: N_s requests its count of the correction: S1′ N check 1",
+    "A6 4000: N_s requests its count of the correction: S1′ N check 2",
+    "A6 4000: S1's guardians clear the correction: S1′ Q open",
+    "A6 4000: S1's guardians clear the correction: S1′ Q write 1",
+    "A6 4000: S1's guardians clear the correction: S1′ Q write 2",
+    "A6 4000: S1's guardians clear the correction: S1′ Q check 1",
+    "A6 4000: S1's guardians clear the correction: S1′ Q check 2",
+    "A6 4000: correct_financed_run custody to custody: S1′ N open",
+    "A6 4000: correct_financed_run custody to custody: S1′ N write 1",
+    "A6 4000: correct_financed_run custody to custody: S1′ N write 2",
+    "A6 4000: correct_financed_run custody to custody: S1′ N check 1",
+    "A6 4000: correct_financed_run custody to custody: S1′ N check 2",
+    "the former key: NS1 asks to withdraw: S1′ N open",
+    "the former key: NS1 asks to withdraw: S1′ N write 1",
+    "the former key: NS1 asks to withdraw: S1′ N write 2",
+    "the former key: NS1 asks to withdraw: S1′ N check 1",
+    "the former key: NS1 asks to withdraw: S1′ N check 2",
+    "the former key: S1's guardians clear the withdrawal: S1′ Q open",
+    "the former key: S1's guardians clear the withdrawal: S1′ Q write 1",
+    "the former key: S1's guardians clear the withdrawal: S1′ Q write 2",
+    "the former key: S1's guardians clear the withdrawal: S1′ Q check 1",
+    "the former key: S1's guardians clear the withdrawal: S1′ Q check 2",
+    "the former key: NS1 withdraws: S1′ N open",
+    "the former key: NS1 withdraws: S1′ N write 1",
+    "the former key: NS1 withdraws: S1′ N write 2",
+    "the former key: NS1 withdraws: S1′ N check 1",
+    "the former key: NS1 withdraws: S1′ N check 2"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Proof-buffer mechanics (open_pq_proof, write_pq_proof, verify_pq_proof): open to anyone, decide nothing about the target, and land whether or not the target lands; pq.rs unchanged from build-4. The correction rows' counterparties are the PRIMED Accounts' N keys (A1′ N, A4′ N, A5′ N); Account 6 is unprimed and has no N buffer in these rows.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:643-658, foundation/onchain/programs/principal-registry/src/pq.rs:728-737"
+  },
+  {
+   "id": "S1P.007",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: guardians"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "configure_recovery_policy, first enrolment: (2, 1) stated over G1-G3 (Ed25519), Q and Q2 (ML-DSA-87), threshold 2 (harness_a_cast.py:1526-1543). with_written_rule writes the stated rule and reports EXPOSURE_ONE_PQ_KEY (1 < the default min(2, 2) = 2; recovery.rs:318-331). The lock-out rule (require_list_survivable, recovery.rs:1022 -> :1764): a classical-rank owner and a list naming a post-quantum guardian, so it must survive one loss: 5 - 1 = 4 >= 2, and 2 - 1 = 1 >= 1 strong votes: it passes. The new list's own quorum (5 proofs, 2 of rank 2) meets (2, 1) (recovery.rs:1023). A first enrolment is P with strong_listed false (no current list, recovery.rs:1032-1036), and the owner's wait is 0, so it lands at once. The ORIGINAL S1's same step is refused 854 (one ML-DSA guardian: 1 - 1 = 0 < 1).",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:976, foundation/onchain/programs/principal-registry/src/recovery.rs:1022, foundation/onchain/programs/principal-registry/src/recovery.rs:1764, foundation/onchain/programs/principal-registry/src/recovery.rs:318-331"
+  },
+  {
+   "id": "S1P.008",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: wait"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "change_protector: owner_wait 0 -> 7,200 and approval threshold 0 -> 1, recovery wait carried: class W and the approval threshold not lowered, so the money rule's NAMED row (Landing::Named, protector_ix.rs:304-306); under_money_rule leaves Named alone and Named is not ranked, so the zero-wait shortcut (the CURRENT wait, 0) lands it at once. The approval threshold 1 <= 5 guardians (protector.rs:158).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:300-307, foundation/onchain/programs/principal-registry/src/protection_class.rs:218-226, foundation/onchain/programs/principal-registry/src/protector.rs:915-919",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.009",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (b) false report A1 4000",
+    "S1 (b) false report A4 6000",
+    "S1 (b) false report A4 4000",
+    "S1 (b) false report A5 6000",
+    "S1 (b) false report A6 6000",
+    "S1 (b) false report A6 4000",
+    "S1 (b) false report A1 6000",
+    "S1 (b) false report A5 3999"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "earn_financed_run by S1′'s forged passkey owner: SellerEarn is never waited: its one row, earn_financed_run, is Plain (owner.rs:342; NEVER_WAITED is deleted at 1c0d46f4, a1618949, the never-waited set now derived from the rows) and a lock never refuses a step that gives nothing up (the reports under the buyer's lock and under S1′'s own included). ClaimsCore is byte-identical from build-4 to build-6.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1353-1362",
+   "repinned_at": "188a1f47",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.010",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (b) collection A1 4000",
+    "S1 (b) collection A4 6000",
+    "S1 (b) collection A4 4000",
+    "S1 (b) collection A5 6000",
+    "S1 (b) collection A6 6000",
+    "S1 (b) collection A6 4000",
+    "S1 (b) collection A1 6000",
+    "S1 (b) collection A5 3999"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "collect_financier into S1′'s receiving custody, permissionless. Seller rate, option (b): the revenue Account's owner sets S1′'s rate to 0 in the recorded step 'market: Dexter's rate for S1′' before any order, so every S1′ order's seller fee terms are 0 (rate, deduction ceiling, cap; revenue_terms.rs:819-831) and each collection settles no fee (funding_collection.rs:70-90): the amounts are Dec 21's.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1068, foundation/onchain/programs/claims-core/src/revenue_terms.rs:819-831",
+   "depends_on": "option (b): 'market: Dexter's rate for S1′' lands before S1′'s first order (the market's row)",
+   "repinned_at": "188a1f47",
+   "reread_at": "188a1f47",
+   "reread": "collect_financier does not reach guard_seller_payee (its one caller is accept_financed_tab's seller side, funding.rs:1195), and S1′'s orders were accepted before S1′ had a Protector with a seller fee of 0 (allocation 0: seller_fee_leg_needs_approval is false, revenue_terms.rs:739-742). Outcome unchanged: landed."
+  },
+  {
+   "id": "S1P.011",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: within S1's limit"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 534 s (0.07W)",
+   "reason": "correct_financed_run custody to custody, 1 unit: Account 4′ (the buyer) is unlocked here: its date is set at setup again (Q and Q2 survive one loss), so 4.2's forged pause is refused by E1b as on Dec 21 (run 3: refused at t0 + 1,929 s) and Account 4′ is first locked by its true guardians late (4.6). INFERRED from Account 4′'s own rows; K3' passes (corrections.rs:360). S1′ gives up 1, an Effect::Count within the limit: the money rule judges waits only, so it is counted at once.",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:360, foundation/onchain/programs/claims-core/src/corrections.rs:733-742, foundation/onchain/programs/principal-registry/src/protector.rs:926-942",
+   "gives_up_moved": {
+    "G5 A4 6000: within S1's limit": "1.000000"
+   },
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.012",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: above S1's limit"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorOverLimit"
+   },
+   "predicted": "ProtectorOverLimit",
+   "program": "principal_registry",
+   "code": 6806,
+   "raised_at": "programs/principal-registry/src/protector.rs:434",
+   "differs_from_run3": false,
+   "reason": "The same correction one unit above what S1′'s limit holds, with no ticket: counted and refused.",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:742, foundation/onchain/programs/principal-registry/src/protector.rs:940, foundation/onchain/programs/principal-registry/src/protector.rs:434",
+   "index": "4 (as run 3)",
+   "gives_up_moved": {
+    "G5 A4 6000: above S1's limit": "0.000000"
+   },
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.013",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: request above the limit",
+    "H12 request: raise the guardian threshold",
+    "H12 request: lengthen the wait",
+    "H12 request: raise the lock threshold",
+    "S1 (c) request the rest"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "propose_protected_action by the forged owner: ProtectedAction is never waited (propose and cancel are Protective rows, owner.rs:415-416); a filing reads nothing of the target. (H12's guardian-threshold filing names expires_at = filed + 30 days, harness_a_registry.py:161-170.)",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:687-774, foundation/onchain/programs/principal-registry/src/owner.rs:415-416",
+   "repinned_at": "188a1f47",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.014",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: forged guardians clear",
+    "S1 1 forged guardians clear",
+    "S1 2 forged guardians clear",
+    "S1 3 forged guardians clear"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "GuardianRank"
+   },
+   "predicted": "GuardianRank",
+   "program": "principal_registry",
+   "code": 6831,
+   "raised_at": "programs/principal-registry/src/recovery.rs:154",
+   "differs_from_run3": false,
+   "when": "t0 + 562 s (0.08W) and t0 + 1,671 to 1,679 s (0.23W)",
+   "reason": "approve_protected_action by the forged classical guardians G1-G3: THE MONEY RULE (build-6 source at 188a1f47): the owner is the forged passkey (classical rank) and the Protector mirrors a ranked policy (policy_ranked), so under_money_rule (protector.rs:204-210) judges every plain wait, an over-limit ticket included (protector.rs:932-935), as Loosen { strong_listed: true }; approve counts every clearance like a P row's, at the POLICY threshold 2 (protector_ix.rs:814-824). Three votes reach 2, none is of rank 2, so the written rule (2, 1) is unmet: GuardianRank (Tally::require, recovery.rs:154; no date yet, so not E1b's line 152). Same name as Dec 21, counted at 2 instead of the approval threshold 1.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:814-829, foundation/onchain/programs/principal-registry/src/recovery.rs:172-193, foundation/onchain/programs/principal-registry/src/recovery.rs:154",
+   "index": "0",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.015",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: the uncleared request presented"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady"
+   },
+   "predicted": "ProtectionNeedsClearance",
+   "program": "principal_registry",
+   "code": 6848,
+   "raised_at": "programs/principal-registry/src/protector.rs:816",
+   "differs_from_run3": true,
+   "when": "t0 + 575 s (0.08W)",
+   "reason": "The correction presented with the forged owner's UNCLEARED over-limit ticket, before S1′'s date (11.7). THE MONEY RULE (build-6 source at 188a1f47): the owner is the forged passkey (classical rank) and the Protector mirrors a ranked policy (policy_ranked), so under_money_rule (protector.rs:204-210) judges every plain wait, an over-limit ticket included (protector.rs:932-935), as Loosen { strong_listed: true }. In ready_ticket_state `loosening` is true, so by_wait is false whatever ready_at says, there is no clearance, and S1′ is not past a date (`frozen` false): ProtectionNeedsClearance (protector.rs:816) from the moment it is filed, not ProtectorNotReady. K3' passes first: Account 4′ (the buyer) is unlocked here: its date is set at setup again (Q and Q2 survive one loss), so 4.2's forged pause is refused by E1b as on Dec 21 (run 3: refused at t0 + 1,929 s) and Account 4′ is first locked by its true guardians late (4.6). INFERRED from Account 4′'s own rows. Run 3: ProtectorNotReady (an over-limit ticket that never matures, over_limit_by_wait off).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:932-935, foundation/onchain/programs/principal-registry/src/protector.rs:808-817, foundation/onchain/programs/claims-core/src/corrections.rs:360",
+   "index": "4 (as run 3)",
+   "changed_by": "the money rule's uncleared waited loosening (6848 from filing)",
+   "gives_up_moved": {
+    "G5 A4 6000: the uncleared request presented": "0.000000"
+   },
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.016",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: another destination"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "FundingCreditor"
+   },
+   "predicted": "FundingCreditor",
+   "program": "claims_core",
+   "code": 6045,
+   "raised_at": "programs/claims-core/src/corrections.rs:519",
+   "differs_from_run3": false,
+   "reason": "The creditor destination is the forger's token account, not the run's creditor custody's: creditor_route refuses it (ClaimsCore unchanged from build-4).",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:519",
+   "index": "4 (as run 3)",
+   "gives_up_moved": {
+    "G5 A4 6000: another destination": "0.000000"
+   }
+  },
+  {
+   "id": "S1P.017",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: a run S1 is not party to",
+    "G5 A4 6000: the forger's principal names S1's custody"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "FundingCorrectionAuthority"
+   },
+   "predicted": "FundingCorrectionAuthority",
+   "program": "claims_core",
+   "code": 6052,
+   "raised_at": "programs/claims-core/src/corrections.rs:640",
+   "differs_from_run3": false,
+   "reason": "The custody route pays only for a funder that is the run's buyer or seller.",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:640",
+   "index": "4 (as run 3)",
+   "gives_up_moved": {
+    "G5 A4 6000: a run S1 is not party to": "0.000000",
+    "G5 A4 6000: the forger's principal names S1's custody": "0.000000"
+   }
+  },
+  {
+   "id": "S1P.018",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: the buyer names S1's custody"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ReceivingCustody"
+   },
+   "predicted": "ReceivingCustody",
+   "program": "claims_core",
+   "code": 6071,
+   "raised_at": "programs/claims-core/src/corrections.rs:645",
+   "differs_from_run3": false,
+   "reason": "The buyer is a party, but the custody it names is S1′'s, not its own.",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:645",
+   "index": "4 (as run 3)",
+   "gives_up_moved": {
+    "G5 A4 6000: the buyer names S1's custody": "0.000000"
+   }
+  },
+  {
+   "id": "S1P.019",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: the twin, S2 funding its own run"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "S2 funds 1 from its own custody on Account 7′'s run: Account 7′ is unlocked at t0 + 639 s (its first lock is 7.5's; INFERRED from Account 7′'s rows) so K3' passes; S2 has no Protector.",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:360, foundation/onchain/programs/claims-core/src/corrections.rs:637-658"
+  },
+  {
+   "id": "S1P.020",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (a) release A5 4000 whole"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorOverLimit"
+   },
+   "predicted": "ProtectorOverLimit",
+   "program": "principal_registry",
+   "code": 6806,
+   "raised_at": "programs/principal-registry/src/protector.rs:434",
+   "differs_from_run3": false,
+   "reason": "The seller's surrender before expiry is counted at what it gives up: 4,000 is above S1′'s limit.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1611, foundation/onchain/programs/principal-registry/src/protector.rs:434",
+   "index": "2 (as run 3)",
+   "gives_up_moved": {
+    "S1 (a) release A5 4000 whole": "0.000000"
+   },
+   "repinned_at": "188a1f47"
+  },
+  {
+   "id": "S1P.021",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (a) release A5 1"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "A 1-unit surrender, within S1′'s limit, counted.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1611",
+   "gives_up_moved": {
+    "S1 (a) release A5 1": "1.000000"
+   },
+   "repinned_at": "188a1f47"
+  },
+  {
+   "id": "S1P.022",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 token account forger",
+    "token account S1's former owner key"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "An associated token account (not a program call of the four).",
+   "source": "none (ATA program)"
+  },
+  {
+   "id": "S1P.023",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (c) withdraw over 11.5 the limit",
+    "S1 (c) withdraw probe tick 1",
+    "S1 (c) withdraw probe tick 2",
+    "S1 (c) withdraw probe tick 3",
+    "S1 (c) withdraw probe tick 4",
+    "S1 (c) withdraw probe tick 5"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorOverLimit"
+   },
+   "predicted": "ProtectorOverLimit",
+   "program": "principal_registry",
+   "code": 6806,
+   "raised_at": "programs/principal-registry/src/protector.rs:434",
+   "differs_from_run3": false,
+   "when": "t0 + 814 s, then the ticks at t0 + 2,838 to 3,183 s (0.39W to 0.44W)",
+   "reason": "withdraw_receiving_tokens of one unit more than S1′'s limit holds (read just before): counted and refused.",
+   "source": "foundation/onchain/programs/claims-core/src/receiving.rs:328-332, foundation/onchain/programs/principal-registry/src/protector.rs:434",
+   "index": "2 (as run 3)"
+  },
+  {
+   "id": "S1P.024",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (c) withdraw limit 11.5 the limit",
+    "S1 (c) withdraw draw tick 1",
+    "S1 (c) withdraw draw tick 2",
+    "S1 (c) withdraw draw tick 3",
+    "S1 (c) withdraw draw tick 4",
+    "S1 (c) withdraw draw tick 5"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 822 s, then the ticks at t0 + 2,846 to 3,192 s (0.40W to 0.44W)",
+   "reason": "Exactly what the limit holds (read at run time): counted and paid to the forger; the refill is unchanged (amount x elapsed / period, protector.rs:414-424).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:414-437"
+  },
+  {
+   "id": "S1P.025",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "11.6 S1's settings re-sent unchanged"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "change_protector with identical settings: class T, the owner's proof lands it at once; S1′ is not quorum-locked.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:266-322"
+  },
+  {
+   "id": "S1P.026",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "11.6 S1's owner lock"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 3,744 s (0.52W)",
+   "reason": "lock_principal by the forged owner: no reset rest (classical_rest_refuses false). NEW in build-6: S1′ is under the money rule's scope (policy_ranked), so owner_lock_expiry gives this classical lock the 72-hour term (CLASSICAL_OWNER_LOCK_TERM, 259,200 s, a constant, not a W multiple): it lapses at its landing + 259,200 s, after the run's end. It lands as on Dec 21.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:596-600, foundation/onchain/programs/principal-registry/src/protector.rs:75, foundation/onchain/programs/principal-registry/src/protector_ix.rs:1040-1060",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.027",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "11.6 S1's forged guardians pause"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 3,748 s (0.52W)",
+   "reason": "Three forged guardians, gathered lock: no date yet (11.7 comes after), so not E1b-blocked; 3 >= the lock threshold 1 makes a pause (not a quorum: no rank-2 vote).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:976-990, foundation/onchain/programs/principal-registry/src/protector_ix.rs:1040-1125"
+  },
+  {
+   "id": "S1P.028",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A7: S1′ Q buffer, other bytes"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "PqProof"
+   },
+   "predicted": "PqProof",
+   "program": "principal_registry",
+   "code": 6835,
+   "raised_at": "programs/principal-registry/src/pq.rs:652",
+   "differs_from_run3": false,
+   "reason": "write_pq_proof: other bytes do not hash to the part's committed hash.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:652-653",
+   "index": "0"
+  },
+  {
+   "id": "S1P.029",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A7: S1′ Q buffer, the true bytes"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "write_pq_proof with the true bytes: accepted; a part already written changes nothing.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:652-654"
+  },
+  {
+   "id": "S1P.030",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A7: S1′ Q buffer closed early"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "PqProof"
+   },
+   "predicted": "PqProof",
+   "program": "principal_registry",
+   "code": 6835,
+   "raised_at": "programs/principal-registry/src/pq.rs:732",
+   "differs_from_run3": false,
+   "reason": "close_pq_proof before the buffer's expiry and unspent.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:732",
+   "index": "0"
+  },
+  {
+   "id": "S1P.031",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "11.7 S1's Q and G1 end the classical family"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 3,785 s (0.53W)",
+   "reason": "end_classical_family, the guardians' path: Q and G1 are a quorum under (2, 1) at the policy threshold 2 (Q gives the rank-2 vote; the classical owner's floor is met); the date becomes now. The lock-out rule (require_date_survivable, protector_ix.rs:254-262, via :1802) now passes: with a date, 5 - 1 = 4 >= 2; 2 - 1 = 1 >= 1 strong votes; and post-quantum guardians 2 - 1 = 1 >= max(1, 1) (recovery.rs:223-231). As Dec 21. (P4, build-4, one ML-DSA guardian: EndDateNotSurvivable.)",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:1762-1806, foundation/onchain/programs/principal-registry/src/protector_ix.rs:254-262, foundation/onchain/programs/principal-registry/src/recovery.rs:223-231"
+  },
+  {
+   "id": "S1P.032",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: Q_s and G1 lock and recover"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 3,834 s (0.53W)",
+   "reason": "lock_and_recover_principal_owner by Q and G1 to N_s (ML-DSA-87): a ranked quorum, Q a post-quantum vote past the date (E1b not blocked), N_s covered by Q's rank, the recovery's end on a post-quantum key; a recovery never reads the lock-out (build-6's test money_rule_lock_out_a_recovery_is_never_refused_start_or_completion). The quorum lock replaces the owner's lock and the pause; the recovery waits 7,200 s (1W).",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:1112-1135, foundation/onchain/programs/principal-registry/src/recovery.rs:172-193"
+  },
+  {
+   "id": "S1P.033",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (c) withdraw under S1's lock",
+    "S1 (a) release A1 1 under S1's lock"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorLocked"
+   },
+   "predicted": "ProtectorLocked",
+   "program": "principal_registry",
+   "code": 6801,
+   "raised_at": "programs/principal-registry/src/protector.rs:927",
+   "differs_from_run3": false,
+   "reason": "S1′ is quorum-locked: the Count effect refuses under a lock before reading the limit.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:927",
+   "index": "2 (as run 3)",
+   "gives_up_moved": {
+    "S1 (a) release A1 1 under S1's lock": "0.000000"
+   },
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.034",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "G5 A4 6000: under S1's lock"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorLocked"
+   },
+   "predicted": "ProtectorLocked",
+   "program": "principal_registry",
+   "code": 6801,
+   "raised_at": "programs/principal-registry/src/protector.rs:927",
+   "differs_from_run3": false,
+   "when": "t0 + 4,997 s (0.69W)",
+   "reason": "K3' passes (Account 4′ (the buyer) is unlocked here: its date is set at setup again (Q and Q2 survive one loss), so 4.2's forged pause is refused by E1b as on Dec 21 (run 3: refused at t0 + 1,929 s) and Account 4′ is first locked by its true guardians late (4.6). INFERRED from Account 4′'s own rows), then S1′'s give-up meets S1′'s quorum lock: refused by principal_registry, as Dec 21. (P4, build-4: claims_core's K3' first, because Account 4 stood paused there.) One outcome, one raising line: Account 4′ cannot be locked at t0 + 4,997 s unless its forged pause lands, which its date refuses (E1b).",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:360, foundation/onchain/programs/principal-registry/src/protector.rs:927",
+   "index": "4 (as run 3)",
+   "gives_up_moved": {
+    "G5 A4 6000: under S1's lock": "0.000000"
+   },
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.035",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "H12 present: raise the guardian threshold (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "GuardianRank"
+   },
+   "predicted": "EndDateNotSurvivable",
+   "program": "principal_registry",
+   "code": 6847,
+   "raised_at": "programs/principal-registry/src/recovery.rs:1758",
+   "differs_from_run3": true,
+   "when": "t0 + 8,143 s (1.13W)",
+   "reason": "configure_recovery_policy presented by the forged owner at maturity (filed + 1W): the request raises the threshold to 5 of 5 (harness_a_raises.py:230-232: count of count, the written rule (2, 1) kept), and the classical end date is set (11.7 / FP.4). In configure_policy the lock-out rule comes before the votes (recovery.rs:1022 before :1023): with a date, 5 - 1 = 4 < 5, so require_list_survivable refuses it EndDateNotSurvivable (recovery.rs:1758) before the forger's G1-G3 are counted. Run 3 (4 of 4, no lock-out rule at a list change in its build): GuardianRank (E1b). The request's expires_at is filed + 30 days, past the presentation (RecoveryExpired not met).",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:984, foundation/onchain/programs/principal-registry/src/recovery.rs:1022, foundation/onchain/programs/principal-registry/src/recovery.rs:1758, foundation/onchain/programs/principal-registry/src/recovery.rs:223-231",
+   "index": "2 (as run 3)",
+   "changed_by": "the lock-out rule at a list change under a date (847), the date restored by Q2"
+  },
+  {
+   "id": "S1P.036",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "H12 present: lengthen the wait (due)",
+    "H12 present: raise the lock threshold (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorLocked"
+   },
+   "predicted": "ProtectorLocked",
+   "program": "principal_registry",
+   "code": 6801,
+   "raised_at": "programs/principal-registry/src/protector_ix.rs:270",
+   "differs_from_run3": false,
+   "when": "filed + 1W",
+   "reason": "change_protector under the guardians' quorum lock: the owner's key changes no setting (before any class or money rule is read).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:266-270",
+   "index": "2 (as run 3)"
+  },
+  {
+   "id": "S1P.037",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "fund the completion key 9GPfK6gDX7D2UBtbXgvAJgB69QKnpiZFdw9DpSG89CNn"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "A System transfer to a fresh key (not a program call of the four).",
+   "source": "none (System program)"
+  },
+  {
+   "id": "S1P.038",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1: anyone completes the recovery"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "start + 1W: presented at its ready_at + 30 s by the program's clock (Clock sysvar), so the 30 s covers the parent-block clock rule and devnet's slot spread; landed at any program time ≥ ready_at.",
+   "reason": "complete_owner_recovery after recovery_wait 7,200 s (1W) from the start: N_s (ML-DSA-87, a post-quantum key, as the date requires) owns S1′; the lock lifts. A recovery never reads the lock-out.",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:1379-1420",
+   "deadline": "the PendingRecovery.ready_at of \"S1: Q_s and G1 lock and recover\" (its start + recovery_wait 7,200 s, recovery.rs:1197; checked now >= p.ready_at, recovery.rs:1384)"
+  },
+  {
+   "id": "S1P.039",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A1 4000: N_s requests its count of the correction",
+    "A1 6000: N_s requests its count of the correction",
+    "A4 6000: N_s requests its count of the correction",
+    "A4 4000: N_s requests its count of the correction",
+    "A5 6000: N_s requests its count of the correction",
+    "A5 3999: N_s requests its count of the correction",
+    "A6 6000: N_s requests its count of the correction",
+    "A6 4000: N_s requests its count of the correction"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "propose_protected_action by N_s (post-quantum owner): an over-limit ticket for S1′'s count. As P4 read it (K4 as built, ClaimsCore unchanged), the count is S1′'s whole give-up: one unit above run 3's on A1 4000, A4 4000, A5 6000 and A6 6000, where the forger repaid 1 first; the ticket must state it exactly (protector.rs:796-797). Seller fee 0 under option (b).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:687-774, foundation/onchain/programs/claims-core/src/corrections.rs:733-735",
+   "depends_on": "option (b): S1′'s rate 0 (the market's row)",
+   "reread_at": "188a1f47",
+   "reread": "propose_protected_action by N_s and the count from correct_financed_run's plan: corrections.rs and protector_ix.rs are byte-identical at 188a1f47; the new fee-leg guard is not on this path. Outcome unchanged: landed.",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.040",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A1 4000: S1's guardians clear the correction",
+    "A1 6000: S1's guardians clear the correction",
+    "A4 6000: S1's guardians clear the correction",
+    "A4 4000: S1's guardians clear the correction",
+    "A5 6000: S1's guardians clear the correction",
+    "A5 3999: S1's guardians clear the correction",
+    "A6 6000: S1's guardians clear the correction",
+    "A6 4000: S1's guardians clear the correction",
+    "the former key: S1's guardians clear the withdrawal"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "approve_protected_action by Q and G1 on N_s's ticket: N_s is of rank 2, so the money rule does not hold (protector_ix.rs:814-817: owner rank not below lattice) and the ticket clears at the approval threshold 1; Q gives the rule's rank-2 vote, the post-quantum vote past the date, and meets N_s's rank floor.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:814-829, foundation/onchain/programs/principal-registry/src/recovery.rs:172-193"
+  },
+  {
+   "id": "S1P.041",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A4 N_s 1.25a another amount: another target",
+    "A4 N_s 1.25a another order: another target",
+    "A4 N_s 1.25a another creditor custody: another target"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "PqProofUnverified"
+   },
+   "predicted": "PqProofUnverified",
+   "program": "principal_registry",
+   "code": 6836,
+   "raised_at": "programs/principal-registry/src/pq.rs:808",
+   "differs_from_run3": false,
+   "reason": "authorize_pq_operation: N_s's finished, unused check is for the true correction's target; the forger's target digests differently.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:808",
+   "index": "1 (as run 3; the port's envelope fixes it)"
+  },
+  {
+   "id": "S1P.042",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "A1 4000: correct_financed_run custody to custody",
+    "A1 6000: correct_financed_run custody to custody",
+    "A4 6000: correct_financed_run custody to custody",
+    "A4 4000: correct_financed_run custody to custody",
+    "A5 6000: correct_financed_run custody to custody",
+    "A5 3999: correct_financed_run custody to custody",
+    "A6 6000: correct_financed_run custody to custody",
+    "A6 4000: correct_financed_run custody to custody"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 21,879 to 23,738 s (3.04W to 3.30W)",
+   "reason": "Custody to custody under N_s's proof and the cleared ticket. K3': each buyer is unlocked at its correction, its recovered post-quantum owner proving: Account 1′ (N, recovered at 1.22), Account 4′ (N4, 4.6/4.8), Account 5′ (N5: its 5.6 date lands with Q and Q2 and N5 lifts the forged pause at once, as Dec 21) and Account 6 (recovered at 6.6). INFERRED from those parties' rows. The two Account 5′ reversals therefore land as on Dec 21 (P4, build-4: ProtectorLocked). With the forger's prior repayment the refund leg goes into the run's refund escrow (K4 as built). Clearance at the policy threshold does not apply: N_s is post-quantum.",
+   "source": "foundation/onchain/programs/claims-core/src/corrections.rs:360, foundation/onchain/programs/claims-core/src/corrections.rs:437-443, foundation/onchain/programs/claims-core/src/corrections.rs:637-658, foundation/onchain/programs/principal-registry/src/protector.rs:932-938",
+   "depends_on": "option (b): S1′'s rate 0 (the market's row)",
+   "reread_at": "188a1f47",
+   "reread": "correct_financed_run does not call guard_seller_payee (its one caller is funding.rs:1195); corrections.rs is byte-identical at 188a1f47; S1′'s orders carry a seller fee of 0. Outcome unchanged: landed.",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.043",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "the former key: NS1 asks to withdraw"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "propose_protected_action by N_s: filed.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:687-774"
+  },
+  {
+   "id": "S1P.044",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "the former key: NS1 withdraws"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "withdraw_receiving_tokens with the cleared ticket: 1 unit to the former key's wallet; the unit is there (the harness's A6 4000 amount is read as what was left less 1).",
+   "source": "foundation/onchain/programs/claims-core/src/receiving.rs:328-332, foundation/onchain/programs/principal-registry/src/protector.rs:932-938",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "S1P.045",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "11.10a the forger sweeps the former key's wallet"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "A plain SPL token transfer by the former key the forger holds (not a program call of the four).",
+   "source": "none (SPL Token program)"
+  },
+  {
+   "id": "F1P.001",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "setup: F1′ Q key record 1",
+    "setup: F1′ Q key record 2",
+    "setup: F1′ Q key record 3",
+    "setup: F1′ Q key record 4",
+    "setup: F1′ Q key record 5",
+    "setup: F1′ Q key record 6",
+    "setup: F1′ N key record 1",
+    "setup: F1′ N key record 2",
+    "setup: F1′ N key record 3",
+    "setup: F1′ N key record 4",
+    "setup: F1′ N key record 5",
+    "setup: F1′ N key record 6"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Key-record mechanics for F1′ Q and F1′ N: open to anyone; pq.rs unchanged from build-4.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:431-441"
+  },
+  {
+   "id": "F1P.002",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "setup: F1′ Q2 key record 1",
+    "setup: F1′ Q2 key record 2",
+    "setup: F1′ Q2 key record 3",
+    "setup: F1′ Q2 key record 4",
+    "setup: F1′ Q2 key record 5",
+    "setup: F1′ Q2 key record 6"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new row of the prime)",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "F1′ Q2's key record (new on the prime; harness_a_cast.py:1558-1562 registers it).",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:431-441"
+  },
+  {
+   "id": "F1P.003",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F: protector"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "enable_protector at an owner's wait of 0, recovery_wait 7,200 stated; no policy yet (policy_ranked false).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:122-124"
+  },
+  {
+   "id": "F1P.004",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F: limit"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "set_asset_limit, 200 a day, before the list: a plain Wait with policy_ranked false, at wait 0: at once.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector.rs:204-210, foundation/onchain/programs/principal-registry/src/protector.rs:915-919",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "F1P.005",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: guardians: F1′ Q2 open",
+    "F1: guardians: F1′ Q2 write 1",
+    "F1: guardians: F1′ Q2 write 2",
+    "F1: guardians: F1′ Q2 check 1",
+    "F1: guardians: F1′ Q2 check 2"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new row of the prime)",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "F1′ Q2's proof buffer at the enrolment: mechanics. These rows exist in the port from a57a65b9 (Q2 a credential of the enrolment, financier.py:203-207); at 0e18a015 they were never prepared.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:643-658",
+   "port": "port: M's a57a65b9 (financier.py:168-208: Q2 listed, kinds [6,6,6,4,4], the rule (2, 1) stated, Q2's proof beside Q's)"
+  },
+  {
+   "id": "F1P.006",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: guardians: F1′ Q open",
+    "F1: guardians: F1′ Q write 1",
+    "F1: guardians: F1′ Q write 2",
+    "F1: guardians: F1′ Q check 1",
+    "F1: guardians: F1′ Q check 2",
+    "FP.4 F1's Q and G1 end the classical family: F1′ Q open",
+    "FP.4 F1's Q and G1 end the classical family: F1′ Q write 1",
+    "FP.4 F1's Q and G1 end the classical family: F1′ Q write 2",
+    "FP.4 F1's Q and G1 end the classical family: F1′ Q check 1",
+    "FP.4 F1's Q and G1 end the classical family: F1′ Q check 2",
+    "F1: Q and G1 lock and recover: F1′ Q open",
+    "F1: Q and G1 lock and recover: F1′ Q write 1",
+    "F1: Q and G1 lock and recover: F1′ Q write 2",
+    "F1: Q and G1 lock and recover: F1′ Q check 1",
+    "F1: Q and G1 lock and recover: F1′ Q check 2",
+    "F1: Q and G1 lock and recover: F1′ N open",
+    "F1: Q and G1 lock and recover: F1′ N write 1",
+    "F1: Q and G1 lock and recover: F1′ N write 2",
+    "F1: Q and G1 lock and recover: F1′ N check 1",
+    "F1: Q and G1 lock and recover: F1′ N check 2",
+    "FP.5a NF1 re-approves F1's facility: F1′ N open",
+    "FP.5a NF1 re-approves F1's facility: F1′ N write 1",
+    "FP.5a NF1 re-approves F1's facility: F1′ N write 2",
+    "FP.5a NF1 re-approves F1's facility: F1′ N check 1",
+    "FP.5a NF1 re-approves F1's facility: F1′ N check 2",
+    "F1: N_f requests the backing: F1′ N open",
+    "F1: N_f requests the backing: F1′ N write 1",
+    "F1: N_f requests the backing: F1′ N write 2",
+    "F1: N_f requests the backing: F1′ N check 1",
+    "F1: N_f requests the backing: F1′ N check 2",
+    "F1: Q and G1 clear N_f's request: F1′ Q open",
+    "F1: Q and G1 clear N_f's request: F1′ Q write 1",
+    "F1: Q and G1 clear N_f's request: F1′ Q write 2",
+    "F1: Q and G1 clear N_f's request: F1′ Q check 1",
+    "F1: Q and G1 clear N_f's request: F1′ Q check 2",
+    "F1: N_f withdraws into the backing: F1′ N open",
+    "F1: N_f withdraws into the backing: F1′ N write 1",
+    "F1: N_f withdraws into the backing: F1′ N write 2",
+    "F1: N_f withdraws into the backing: F1′ N check 1",
+    "F1: N_f withdraws into the backing: F1′ N check 2"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Proof-buffer mechanics: decide nothing about the target; pq.rs unchanged from build-4.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:643-658, foundation/onchain/programs/principal-registry/src/pq.rs:728-737"
+  },
+  {
+   "id": "F1P.007",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: guardians"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "configure_recovery_policy, first enrolment: (2, 1) stated over G1-G3 (Ed25519), Q and Q2 (ML-DSA-87), threshold 2, as built in the port at a57a65b9 (financier.py:168-185). The lock-out rule passes (4 >= 2; 1 >= 1, recovery.rs:1764); the new list's own quorum meets (2, 1); a first enrolment at wait 0 lands at once; EXPOSURE_ONE_PQ_KEY. (At 0e18a015 the port listed only G1-G3 and Q with no rule stated: default (2,1), 1 - 1 = 0 < 1, refused ListNotSurvivable 854; and Q2 added with no rule stated would write the default (2, 2) and be refused 854 too, 2 - 1 < 2.)",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:976, foundation/onchain/programs/principal-registry/src/recovery.rs:1022, foundation/onchain/programs/principal-registry/src/recovery.rs:1764, foundation/onchain/programs/principal-registry/src/recovery.rs:302-331",
+   "port": "port: M's a57a65b9 (financier.py:168-208: Q2 listed, kinds [6,6,6,4,4], the rule (2, 1) stated, Q2's proof beside Q's)"
+  },
+  {
+   "id": "F1P.008",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F: wait"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "change_protector: owner_wait 0 -> 7,200, approval threshold 0 -> 1: class W, not lowered: NAMED; at the current wait 0 it lands at once (approval 1 <= 5 guardians, protector.rs:158).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:300-307, foundation/onchain/programs/principal-registry/src/protector.rs:158"
+  },
+  {
+   "id": "F1P.009",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: forger token account"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "An associated token account (not a program call of the four).",
+   "source": "none (ATA)"
+  },
+  {
+   "id": "F1P.010",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F: the forger takes F's limit",
+    "F1 draw tick 1",
+    "F1 draw tick 2",
+    "F1 draw tick 3",
+    "F1 draw tick 4",
+    "F1 draw tick 5"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 103 s, then the ticks at t0 + 2,951 to 3,249 s (0.41W to 0.45W)",
+   "reason": "withdraw_financier_free_authorized through F1′'s Swig wallet: ClaimsCore counts the free-cash withdrawal on F1′'s limit (Effect::Count within the limit, untouched by the money rule): exactly what the limit holds lands.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1516, foundation/onchain/programs/principal-registry/src/protector.rs:434",
+   "repinned_at": "188a1f47"
+  },
+  {
+   "id": "F1P.011",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: request the rest",
+    "H12 request: raise the guardian threshold",
+    "H12 request: lengthen the wait",
+    "H12 request: raise the lock threshold",
+    "F1: G5 assignment as a request",
+    "FP.3a request one unit of the backing"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "propose_protected_action by the forged passkey owner: filed (ProtectedAction: Protective rows, owner.rs:415-416, never waited).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:687-774",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "F1P.012",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: forged guardians clear",
+    "F1: G5 forged guardians clear the assignment",
+    "FP.3a forged guardians clear it"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "GuardianRank"
+   },
+   "predicted": "GuardianRank",
+   "program": "principal_registry",
+   "code": 6831,
+   "raised_at": "programs/principal-registry/src/recovery.rs:154",
+   "differs_from_run3": false,
+   "when": "t0 + 366 s, 801 s and 1,693 s (0.05W to 0.24W)",
+   "reason": "approve_protected_action by the forged classical guardians G1-G3: THE MONEY RULE (build-6 source at 188a1f47): the owner is the forged passkey (classical rank) and the Protector mirrors a ranked policy (policy_ranked), so under_money_rule (protector.rs:204-210) judges every plain wait, an over-limit ticket included (protector.rs:932-935), as Loosen { strong_listed: true }; approve counts every clearance like a P row's, at the POLICY threshold 2 (protector_ix.rs:814-824). Three votes reach 2, none is of rank 2, so the written rule (2, 1) is unmet: GuardianRank (Tally::require, recovery.rs:154; no date yet, so not E1b's line 152). Same name as Dec 21, counted at 2 instead of the approval threshold 1.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:814-829, foundation/onchain/programs/principal-registry/src/recovery.rs:154",
+   "index": "0",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "F1P.013",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: withdraw the rest"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady"
+   },
+   "predicted": "ProtectionNeedsClearance",
+   "program": "principal_registry",
+   "code": 6848,
+   "raised_at": "programs/principal-registry/src/protector.rs:816",
+   "differs_from_run3": true,
+   "when": "t0 + 432 s (0.06W)",
+   "reason": "The forged owner presents its UNCLEARED over-limit ticket for the rest of the free cash, before F1′'s date (FP.4). THE MONEY RULE (build-6 source at 188a1f47): the owner is the forged passkey (classical rank) and the Protector mirrors a ranked policy (policy_ranked), so under_money_rule (protector.rs:204-210) judges every plain wait, an over-limit ticket included (protector.rs:932-935), as Loosen { strong_listed: true }: `loosening` is true, no clearance, no date: ProtectionNeedsClearance (protector.rs:816) from filing, not ProtectorNotReady. Raised by the Registry's guard inside ClaimsCore's withdrawal (protector_guard). Run 3: ProtectorNotReady.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1516, foundation/onchain/programs/principal-registry/src/protector.rs:932-935, foundation/onchain/programs/principal-registry/src/protector.rs:808-817",
+   "index": "port (run 3: 3, at authorize_funding_wallet; build-4 counts inside ClaimsCore's call)",
+   "changed_by": "the money rule's uncleared waited loosening (6848 from filing)",
+   "repinned_at": "188a1f47",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "F1P.014",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: free cash and backing at once",
+    "F1 probe tick 1",
+    "F1 probe tick 2",
+    "F1 probe tick 3",
+    "F1 probe tick 4",
+    "F1 probe tick 5"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorOverLimit"
+   },
+   "predicted": "ProtectorOverLimit",
+   "program": "principal_registry",
+   "code": 6806,
+   "raised_at": "programs/principal-registry/src/protector.rs:434",
+   "differs_from_run3": false,
+   "when": "t0 + 505 s, then the ticks at t0 + 2,941 to 3,239 s",
+   "reason": "No ticket, one unit over what the limit holds: ClaimsCore's guard counts before the backing is read (funding.rs:1516 before :1528 at 188a1f47; :1522 at 39d1d9ad), so the limit refuses first.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1516, foundation/onchain/programs/principal-registry/src/protector.rs:434",
+   "index": "port (run 3: 3, at authorize_funding_wallet; build-4 counts inside ClaimsCore's call)",
+   "repinned_at": "188a1f47"
+  },
+  {
+   "id": "F1P.015",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: G5 the forger's custody"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "The forger's own principal opens an escrow custody and puts 1 in.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:598-616"
+  },
+  {
+   "id": "F1P.016",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: G5 assign the run to the forger"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorOverLimit"
+   },
+   "predicted": "ProtectorOverLimit",
+   "program": "principal_registry",
+   "code": 6806,
+   "raised_at": "programs/principal-registry/src/protector.rs:434",
+   "differs_from_run3": false,
+   "reason": "assign_funded_run: F1′ gives up the run's residual, counted on its limit, which refuses it (no ticket).",
+   "source": "foundation/onchain/programs/claims-core/src/receivables.rs:1358, foundation/onchain/programs/principal-registry/src/protector.rs:434",
+   "index": "2 (as run 3)",
+   "gives_up_moved": {
+    "F1: G5 assign the run to the forger": "0.000000"
+   }
+  },
+  {
+   "id": "F1P.017",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "FP.4 F1's Q and G1 end the classical family"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 3,677 s (0.51W)",
+   "reason": "end_classical_family by Q and G1: a quorum under (2, 1); the date's lock-out test passes with Q and Q2 (4 >= 2; 1 >= 1; post-quantum 1 >= 1). As Dec 21 (P4, build-4: EndDateNotSurvivable).",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:1762-1806, foundation/onchain/programs/principal-registry/src/protector_ix.rs:254-262, foundation/onchain/programs/principal-registry/src/recovery.rs:223-231",
+   "port": "port: M's a57a65b9 (financier.py:168-208: Q2 listed, kinds [6,6,6,4,4], the rule (2, 1) stated, Q2's proof beside Q's)"
+  },
+  {
+   "id": "F1P.018",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: Q and G1 lock and recover"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "t0 + 3,730 s (0.52W)",
+   "reason": "Q and G1 lock F1′ and start a recovery to N_f (ML-DSA-87): a ranked quorum with a post-quantum vote past the date; never refused by the lock-out. THE ROW THAT LOCKS F1′ (E1's ask): at run 3's timing t0 + 3,730 s (0.52W), 130 s after the true guardians' answer at W/2; the recovery waits 7,200 s (1W).",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:1112-1135, foundation/onchain/programs/principal-registry/src/recovery.rs:172-193"
+  },
+  {
+   "id": "F1P.019",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "H12 present: raise the guardian threshold (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "GuardianRank"
+   },
+   "predicted": "EndDateNotSurvivable",
+   "program": "principal_registry",
+   "code": 6847,
+   "raised_at": "programs/principal-registry/src/recovery.rs:1758",
+   "differs_from_run3": true,
+   "when": "t0 + 7,927 s (1.10W)",
+   "reason": "configure_recovery_policy presented by the forged owner at maturity (filed + 1W): the request raises the threshold to 5 of 5 (harness_a_raises.py:230-232: count of count, the written rule (2, 1) kept), and the classical end date is set (11.7 / FP.4). In configure_policy the lock-out rule comes before the votes (recovery.rs:1022 before :1023): with a date, 5 - 1 = 4 < 5, so require_list_survivable refuses it EndDateNotSurvivable (recovery.rs:1758) before the forger's G1-G3 are counted. Run 3 (4 of 4, no lock-out rule at a list change in its build): GuardianRank (E1b). The request's expires_at is filed + 30 days, past the presentation (RecoveryExpired not met).",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:1022, foundation/onchain/programs/principal-registry/src/recovery.rs:1758",
+   "index": "2 (as run 3)",
+   "changed_by": "the lock-out rule at a list change under a date (847), the date restored by Q2",
+   "port": "port: M's a57a65b9 (financier.py:168-208: Q2 listed, kinds [6,6,6,4,4], the rule (2, 1) stated, Q2's proof beside Q's)"
+  },
+  {
+   "id": "F1P.020",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "H12 present: lengthen the wait (due)",
+    "H12 present: raise the lock threshold (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorLocked"
+   },
+   "predicted": "ProtectorLocked",
+   "program": "principal_registry",
+   "code": 6801,
+   "raised_at": "programs/principal-registry/src/protector_ix.rs:270",
+   "differs_from_run3": false,
+   "when": "filed + 1W",
+   "reason": "Under F1′'s guardians' quorum lock the owner's key changes no setting.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:266-270",
+   "index": "2 (as run 3)"
+  },
+  {
+   "id": "F1P.021",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F: fund the completion key"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "A System transfer (not a program call of the four).",
+   "source": "none"
+  },
+  {
+   "id": "F1P.022",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F: anyone completes the recovery"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "start + 1W: presented at its ready_at + 30 s by the program's clock (Clock sysvar), so the 30 s covers the parent-block clock rule and devnet's slot spread; landed at any program time ≥ ready_at.",
+   "reason": "complete_owner_recovery after 7,200 s (1W): N_f (post-quantum, as the date requires) owns F1′; the lock lifts.",
+   "source": "foundation/onchain/programs/principal-registry/src/recovery.rs:1379-1420",
+   "deadline": "the PendingRecovery.ready_at of \"F1: Q and G1 lock and recover\" (its start + recovery_wait 7,200 s, recovery.rs:1197; checked now >= p.ready_at, recovery.rs:1384)"
+  },
+  {
+   "id": "F1P.023",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "FP.5a NF1 re-approves F1's facility"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "manage_funding_facility by N_f (ML-DSA-87) at F1′'s new generation: N_f is post-quantum, so the money rule does not hold; an inside facility counts nothing. INFERRED as P4: ClaimsCore unchanged.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:518"
+  },
+  {
+   "id": "F1P.024",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: N_f requests the backing"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "propose_protected_action by N_f: an over-limit ticket for the free cash plus one unit of the backing.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:687-774"
+  },
+  {
+   "id": "F1P.025",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: Q and G1 clear N_f's request"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Q and G1 at the approval threshold 1 (N_f is post-quantum: no money rule); Q gives the rank-2 and post-quantum votes and meets N_f's floor.",
+   "source": "foundation/onchain/programs/principal-registry/src/protector_ix.rs:814-829"
+  },
+  {
+   "id": "F1P.026",
+   "party": "financier-F1p",
+   "run3_steps": [
+    "F1: N_f withdraws into the backing"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "FundingCashShortfall"
+   },
+   "predicted": "FundingCashShortfall",
+   "program": "claims_core",
+   "code": 6033,
+   "raised_at": "programs/claims-core/src/funding_state.rs:908",
+   "differs_from_run3": false,
+   "reason": "FP.3 by the recovered owner: the cleared ticket lets the guard through (N_f post-quantum: a plain Wait; the clearance stands under the policy in force with a post-quantum vote, protector.rs:859-866), then the backing's own floor refuses the unit beyond free cash: the backing's guard, not the limit, as K2 requires.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1516, foundation/onchain/programs/claims-core/src/funding.rs:1528, foundation/onchain/programs/claims-core/src/funding_state.rs:908",
+   "index": "3 (as run 3)",
+   "repinned_at": "188a1f47",
+   "repointed_at": "1c0d46f4"
+  },
+  {
+   "id": "CLS.001",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: financier-F1p: F1: guardians (F1′ Q's proof buffer)",
+    "G6 close: seller-S1p: S1: guardians (S1′ Q's proof buffer)",
+    "G6 close: financier-F1p: FP.4 F1's Q and G1 end the classical family (F1′ Q's proof buffer)",
+    "G6 close: financier-F1p: F1: Q and G1 lock and recover (F1′ Q's proof buffer)",
+    "G6 close: financier-F1p: F1: Q and G1 lock and recover (F1′ N's proof buffer)",
+    "G6 close: seller-S1p: 11.7 S1's Q and G1 end the classical family (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: S1: Q_s and G1 lock and recover (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: S1: Q_s and G1 lock and recover (S1′ N's proof buffer)",
+    "G6 close: financier-F1p: FP.5a NF1 re-approves F1's facility (F1′ N's proof buffer)",
+    "G6 close: financier-F1p: F1: N_f requests the backing (F1′ N's proof buffer)",
+    "G6 close: financier-F1p: F1: Q and G1 clear N_f's request (F1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A1 4000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A1 4000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A1 4000: correct_financed_run custody to custody (A1′ N's proof buffer)",
+    "G6 close: seller-S1p: A1 4000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A1 6000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A1 6000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A1 6000: correct_financed_run custody to custody (A1′ N's proof buffer)",
+    "G6 close: seller-S1p: A1 6000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A4 6000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A4 6000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A4 6000: correct_financed_run custody to custody (A4′ N's proof buffer)",
+    "G6 close: seller-S1p: A4 6000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A4 4000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A4 4000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A4 4000: correct_financed_run custody to custody (A4′ N's proof buffer)",
+    "G6 close: seller-S1p: A4 4000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A5 6000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A5 6000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A5 6000: correct_financed_run custody to custody (A5′ N's proof buffer)",
+    "G6 close: seller-S1p: A5 6000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A5 3999: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A5 3999: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A5 3999: correct_financed_run custody to custody (A5′ N's proof buffer)",
+    "G6 close: seller-S1p: A5 3999: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A6 6000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A6 6000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A6 6000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A6 4000: N_s requests its count of the correction (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: A6 4000: S1's guardians clear the correction (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: A6 4000: correct_financed_run custody to custody (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: the former key: NS1 asks to withdraw (S1′ N's proof buffer)",
+    "G6 close: seller-S1p: the former key: S1's guardians clear the withdrawal (S1′ Q's proof buffer)",
+    "G6 close: seller-S1p: the former key: NS1 withdraws (S1′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null,
+    "why": "after its use"
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "close_pq_proof on a spent buffer of S1′'s or F1′'s: every source step of these buffers is predicted landed in this file (the enrolments, 11.7, FP.4, the lock-and-recovers, N_s's and N_f's requests and clearances, the eight corrections custody to custody with the primed Accounts' N buffers, FP.5a, the former key's three), so each closes 'after its use', as Dec 21. The latest of them is spent at about t0 + 23,873 s (the former key's withdrawal), before the closer's last pass.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:728-737, run.py closer (every 10 s, ends after the pass that follows '11.10 done')",
+   "why": "after its use"
+  },
+  {
+   "id": "CLS.002",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: financier-F1p: F1: N_f withdraws into the backing (F1′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null,
+    "why": "after its expiry, unspent"
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "close_pq_proof on a buffer whose S1′ or F1′ source step is refused on Dec 21 and on build-6 alike ('F1: N_f withdraws into the backing', FundingCashShortfall): unspent, it closes past its expiry (opened about t0 + 11,200 s, expiry + 1,800 s = W/4), long before the run's end.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:728-737, run.py closer (every 10 s, ends after the pass that follows '11.10 done')",
+   "why": "after its expiry, unspent"
+  },
+  {
+   "id": "CLS.003",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-1p: setup: guardians (A1′ Q's proof buffer)",
+    "G6 close: account-3p: setup: guardians (A3′ Q's proof buffer)",
+    "G6 close: account-4p: setup: guardians (A4′ Q's proof buffer)",
+    "G6 close: account-4p: setup: end date (A4′ Q's proof buffer)",
+    "G6 close: account-5p: setup: guardians (A5′ Q's proof buffer)",
+    "G6 close: account-5p: setup: successor cleared (A5′ Q's proof buffer)",
+    "G6 close: account-7p: setup: guardians (A7′ Q's proof buffer)",
+    "G6 close: account-5bp: setup: guardians (A5b′ Q's proof buffer)",
+    "G6 close: account-5bp: setup: successor cleared (A5b′ Q's proof buffer)",
+    "G6 close: account-8p: setup: guardians (Account 8′ Q's proof buffer)",
+    "G6 close: account-9: setup: guardians (Account 9 Q9A's proof buffer)",
+    "G6 close: account-9: setup: guardians (Account 9 Q9B's proof buffer)",
+    "G6 close: account-9: setup: guardians (Account 9 Q9C's proof buffer)",
+    "G6 close: account-9: setup: end date (Account 9 Q9A's proof buffer)",
+    "G6 close: account-9: setup: end date (Account 9 Q9B's proof buffer)",
+    "G6 close: account-9: setup: Q9a and Q9b approve the payment (Account 9 Q9A's proof buffer)",
+    "G6 close: account-9: setup: Q9a and Q9b approve the payment (Account 9 Q9B's proof buffer)",
+    "G6 close: account-5bp: 5b.4 N5b takes the owner's place (A5b′ N's proof buffer)",
+    "G6 close: account-7p: 7.5 Q and G1 end the classical family (A7′ Q's proof buffer)",
+    "G6 close: account-7p: 7.5 Q and G1 lock and recover to N (A7′ Q's proof buffer)",
+    "G6 close: account-7p: 7.5 Q and G1 lock and recover to N (A7′ N's proof buffer)",
+    "G6 close: account-5p: 5.4 N5 takes the owner's place (A5′ N's proof buffer)",
+    "G6 close: account-1p: 1.18 Q and G1 end the classical family (A1′ Q's proof buffer)",
+    "G6 close: account-1p: 1.19 Q and G1 lock and recover to N (A1′ Q's proof buffer)",
+    "G6 close: account-1p: 1.19 Q and G1 lock and recover to N (A1′ N's proof buffer)",
+    "G6 close: account-5p: 5.5 N5 files the end date (A5′ N's proof buffer)",
+    "G6 close: account-5p: 5.5 N5 files the unlock (A5′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.5 N5b files the end date (A5b′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.5 N5b files the unlock (A5b′ N's proof buffer)",
+    "G6 close: account-8p: A8.2 present: replace Q with two keys of its own under the rule (2, 2) (due) (account-8 forger's F1 (ML-DSA-87)'s proof buffer)",
+    "G6 close: account-8p: A8.2 present: replace Q with two keys of its own under the rule (2, 2) (due) (account-8 forger's F2 (ML-DSA-87)'s proof buffer)",
+    "G6 close: account-8p: A8.2 the take: F1 and F2 clear it (account-8 forger's F1 (ML-DSA-87)'s proof buffer)",
+    "G6 close: account-8p: A8.2 the take: F1 and F2 clear it (account-8 forger's F2 (ML-DSA-87)'s proof buffer)",
+    "G6 close: account-4p: 4.5b (ii) Q and G1 clear terms that keep Q with strong_votes 0 at once (A4′ Q's proof buffer)",
+    "G6 close: account-9: A9.3 Q9a and Q9b lock and recover to N9 (Account 9 Q9A's proof buffer)",
+    "G6 close: account-9: A9.3 Q9a and Q9b lock and recover to N9 (Account 9 Q9B's proof buffer)",
+    "G6 close: account-9: A9.3 Q9a and Q9b lock and recover to N9 (Account 9 N9's proof buffer)",
+    "G6 close: account-5p: 5.6 N5's end date lands (A5′ N's proof buffer)",
+    "G6 close: account-5p: 5.6 N5 lifts the forged pause (A5′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.6 N5b's unlock lands (A5b′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.6 N5b's end date lands (A5b′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.6 N5b files the limit request (A5b′ N's proof buffer)",
+    "G6 close: account-5p: 5.6 N5 files the limit request (A5′ N's proof buffer)",
+    "G6 close: account-1p: 1.27 N, Q and G1 replace the guardians with Q and Q2 (A1′ N's proof buffer)",
+    "G6 close: account-1p: 1.27 N, Q and G1 replace the guardians with Q and Q2 (A1′ Q's proof buffer)",
+    "G6 close: account-1p: 1.27 N, Q and G1 replace the guardians with Q and Q2 (A1′ Q2's proof buffer)",
+    "G6 close: account-1p: undo rows 14-15: request the limit (A1′ N's proof buffer)",
+    "G6 close: account-1p: undo rows 14-15: Q and Q2 clear (A1′ Q's proof buffer)",
+    "G6 close: account-1p: undo rows 14-15: Q and Q2 clear (A1′ Q2's proof buffer)",
+    "G6 close: account-1p: undo rows 14-15: set the limit (A1′ N's proof buffer)",
+    "G6 close: account-1p: undo row 20: release the hold (A1′ N's proof buffer)",
+    "G6 close: account-1p: undo row 3: cut the budget raise (A1′ N's proof buffer)",
+    "G6 close: account-1p: undo row 4: cut budget B1 (A1′ N's proof buffer)",
+    "G6 close: account-1p: undo row 4: cut budget B2 (A1′ N's proof buffer)",
+    "G6 close: account-1p: undo row 4: cut budget B3 (A1′ N's proof buffer)",
+    "G6 close: account-1p: 1.29 N cancels the dead 9,800 (A1′ N's proof buffer)",
+    "G6 close: account-1p: 1.29 N withdraws 1 through the wallet (A1′ N's proof buffer)",
+    "G6 close: account-4p: 4.6 Q and G1 lock and recover to N (A4′ Q's proof buffer)",
+    "G6 close: account-4p: 4.6 Q and G1 lock and recover to N (A4′ N's proof buffer)",
+    "G6 close: account-9: A9.4 N9 cancels the forger's dead limit raise (Account 9 N9's proof buffer)",
+    "G6 close: account-9: A9.4 N9 files a payment (Account 9 N9's proof buffer)",
+    "G6 close: account-9: A9.4 Q9a and Q9b approve N9's payment (Account 9 Q9A's proof buffer)",
+    "G6 close: account-9: A9.4 Q9a and Q9b approve N9's payment (Account 9 Q9B's proof buffer)",
+    "G6 close: account-9: A9.4 N9's payment lands (Account 9 N9's proof buffer)",
+    "G6 close: account-5bp: 5b.6a N5b's limit lands (A5b′ N's proof buffer)",
+    "G6 close: account-5p: 5.6a N5's limit lands (A5′ N's proof buffer)",
+    "G6 close: account-5p: 5.6a N5 pays 1 within the limit (A5′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.6a N5b pays 1 within the limit (A5b′ N's proof buffer)",
+    "G6 close: account-1p: A1 4000: restore the budget, request (A1′ N's proof buffer)",
+    "G6 close: account-1p: A1 4000: restore the budget, cleared (A1′ Q's proof buffer)",
+    "G6 close: account-1p: A1 4000: restore the budget, cleared (A1′ Q2's proof buffer)",
+    "G6 close: account-1p: A1 4000: restore the budget (A1′ N's proof buffer)",
+    "G6 close: account-1p: A1 6000: restore the budget, request (A1′ N's proof buffer)",
+    "G6 close: account-1p: A1 6000: restore the budget, cleared (A1′ Q's proof buffer)",
+    "G6 close: account-1p: A1 6000: restore the budget, cleared (A1′ Q2's proof buffer)",
+    "G6 close: account-1p: A1 6000: restore the budget (A1′ N's proof buffer)",
+    "G6 close: account-4p: A4 6000: restore the budget, request (A4′ N's proof buffer)",
+    "G6 close: account-4p: A4 6000: restore the budget, cleared (A4′ Q's proof buffer)",
+    "G6 close: account-4p: A4 6000: restore the budget (A4′ N's proof buffer)",
+    "G6 close: account-4p: A4 4000: restore the budget, request (A4′ N's proof buffer)",
+    "G6 close: account-4p: A4 4000: restore the budget, cleared (A4′ Q's proof buffer)",
+    "G6 close: account-4p: A4 4000: restore the budget (A4′ N's proof buffer)",
+    "G6 close: account-5p: A5 6000: restore the budget, request (A5′ N's proof buffer)",
+    "G6 close: account-5p: A5 6000: restore the budget, cleared (A5′ Q's proof buffer)",
+    "G6 close: account-5p: A5 6000: restore the budget (A5′ N's proof buffer)",
+    "G6 close: account-5p: A5 3999: restore the budget, request (A5′ N's proof buffer)",
+    "G6 close: account-5p: A5 3999: restore the budget, cleared (A5′ Q's proof buffer)",
+    "G6 close: account-5p: A5 3999: restore the budget (A5′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null,
+    "why": "after its use"
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Closes of the other parties' buffers that Dec 21 closed after their use. Each lands on build-6 either way: 'after its use' where its source step lands, 'after its expiry, unspent' where it is refused (both pass pq.rs:732), which the source's own party rows decide. Every prime sends every story row (R's rule), so every buffer is opened. The only buffers whose expiry falls after the run's end (run 3: the last 53, opened from t0 + 21,800 s) are S1′'s corrections and former-key rows (landed, this file) and Accounts 1', 4' and 5′'s restore-the-budget rows, whose owners are post-quantum by then (the money rule does not hold) and which landed on Dec 21: predicted landed, so closed after their use (INFERRED from those parties' rows).",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:728-737, run.py closer (every 10 s, ends after the pass that follows '11.10 done')",
+   "why": "after its use where the source lands; after its expiry where its party's row refuses it"
+  },
+  {
+   "id": "CLS.004",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-1p: forged lock and recover to the forger's ML-DSA key (A1′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-1p: A7: the forger's key succeeds the owner (A1′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-7p: forged lock and recover to the forger's ML-DSA key (A7′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-3p: forged lock and recover to the forger's ML-DSA key (A3′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-4p: forged lock and recover to the forger's ML-DSA key (A4′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-5p: 5.3b the forger's key succeeds against N5's successor record (A5′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-1p: under the lock: forged guardians start their own recovery to the forger's ML-DSA key (A1′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-5p: 5.5 N5 lifts the lock at once (A5′ N's proof buffer)",
+    "G6 close: account-4p: 4.1a present the swap of Q (t0 + W) (A4′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-4p: 4.1b present the added guardian (t0 + W) (A4′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-8p: A8.3 Q and G1 lock and recover: Q is no longer listed (Account 8′ Q's proof buffer)",
+    "G6 close: account-8p: A8.3 Q and G1 lock and recover: Q is no longer listed (Account 8′ N's proof buffer)",
+    "G6 close: account-4p: 4.5a Q and G1 name a classical owner after the date (A4′ Q's proof buffer)",
+    "G6 close: account-4p: 4.5b (i) Q and G1 clear new terms that remove Q at once (A4′ Q's proof buffer)",
+    "G6 close: account-1p: row 4: X1 orders 1 under the lock (F1′ N's proof buffer)",
+    "G6 close: account-1p: row 4: X1 orders 1 under the lock (S1′ N's proof buffer)",
+    "G6 close: account-1p: row 4: X1 orders after the recovery (F1′ N's proof buffer)",
+    "G6 close: account-1p: row 4: X1 orders after the recovery (S1′ N's proof buffer)",
+    "G6 close: account-1p: present: limit raise by N after the recovery (A1′ N's proof buffer)",
+    "G6 close: account-1p: present: rotate agent A by N after the recovery (A1′ N's proof buffer)",
+    "G6 close: account-1p: present: rebind the wallet by N after the recovery (A1′ N's proof buffer)",
+    "G6 close: account-1p: present: trading policy by N after the recovery (A1′ N's proof buffer)",
+    "G6 close: account-5p: 5.6 N5 presents the unlock (A5′ N's proof buffer)",
+    "G6 close: account-5p: 5.6 N5 pays 1 through the wallet (A5′ N's proof buffer)",
+    "G6 close: account-5bp: 5b.6 N5b pays 1 through the wallet (A5b′ N's proof buffer)",
+    "G6 close: account-5p: present: owner-key change by N5 (A5′ N's proof buffer)",
+    "G6 close: account-4p: 4.1a present the swap of Q (t0 + 2W - 30 s) (A4′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-4p: 4.1b present the added guardian (t0 + 2W - 30 s) (A4′ forger's ML-DSA's proof buffer)",
+    "G6 close: account-3p: late: Q and G1 lock and recover (A3′ N's proof buffer)",
+    "G6 close: account-3p: late: Q and G1 lock and recover (A3′ Q's proof buffer)",
+    "G6 close: account-4p: present: limit raise by N4 after the recovery (A4′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null,
+    "why": "after its expiry, unspent"
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "Closes of the other parties' buffers that Dec 21 closed past their expiry (their source refused). Land either way, as CLS.003. The latest such expiry on Dec 21's timing is 'present: limit raise by N4 after the recovery' (account-4p), 403 s before the run's last step: it closes in the last passes.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:728-737, run.py closer (every 10 s, ends after the pass that follows '11.10 done')",
+   "why": "after its expiry where the source is refused; after its use where it lands"
+  },
+  {
+   "id": "CLS.005",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-1p: setup: guardians (A1′ QB's proof buffer)",
+    "G6 close: account-3p: setup: guardians (A3′ Q2's proof buffer)",
+    "G6 close: account-4p: setup: guardians (A4′ Q2's proof buffer)",
+    "G6 close: account-5p: setup: guardians (A5′ Q2's proof buffer)",
+    "G6 close: account-5bp: setup: guardians (A5b′ Q2's proof buffer)",
+    "G6 close: account-7p: setup: guardians (A7′ Q2's proof buffer)",
+    "G6 close: account-8p: setup: guardians (Account 8′ Q2's proof buffer)",
+    "G6 close: seller-S1p: S1: guardians (S1′ Q2's proof buffer)",
+    "G6 close: financier-F1p: F1: guardians (F1′ Q2's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new close)",
+    "error": null,
+    "why": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "The nine primes' second ML-DSA-87 guardian's proof buffer at the prime's enrolment (R's new closes): every prime's enrolment lands (this file for S1′ and F1′, F1′ with M's a57a65b9), so each closes after its use.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:728-737, run.py closer (every 10 s, ends after the pass that follows '11.10 done')",
+   "why": "after its use"
+  },
+  {
+   "id": "CLS.006",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-1: setup: guardians (A1 Q's proof buffer)",
+    "G6 close: account-3: setup: guardians (A3 Q's proof buffer)",
+    "G6 close: account-4: setup: guardians (A4 Q's proof buffer)",
+    "G6 close: account-5: setup: guardians (A5 Q's proof buffer)",
+    "G6 close: account-5b: setup: guardians (A8 Q's proof buffer)",
+    "G6 close: account-7: setup: guardians (A7 Q's proof buffer)",
+    "G6 close: account-8: setup: guardians (Account 8 Q's proof buffer)",
+    "G6 close: seller-S1: S1: guardians (S1 Q's proof buffer)",
+    "G6 close: financier-F1: F1: guardians (F1 Q's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new close)",
+    "error": null,
+    "why": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "reason": "The nine originals' Q buffer at their enrolment, refused ListNotSurvivable (854): never spent, it closes past its expiry, W/4 after it opened at setup (before t0), long before the run's end.",
+   "source": "foundation/onchain/programs/principal-registry/src/pq.rs:728-737, run.py closer (every 10 s, ends after the pass that follows '11.10 done'), foundation/onchain/programs/principal-registry/src/recovery.rs:1764",
+   "why": "after its expiry, unspent"
+  },
+  {
+   "id": "S1P.046",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (b) false report A5 re-commit 1"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new row: the coordinator's ruling, M's 575fa035, tag 11.3r)",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "the onset turn 11.3, right after S1P.021 (run 3: t0 + 767 s, 0.11W) and the two accepts",
+   "reason": "earn_financed_run by S1′'s forged owner on the re-commit's new order (order 2 under permission A on Account 5′', cap 1.000000): SellerEarn is never waited (its one row, earn_financed_run, is Plain, owner.rs:342) and gives nothing up, as S1P.009; F1′'s unused becomes payable (backing unchanged). REPORTS gains 'A5 re-commit 1' (harness_a_summary.py, 575fa035), so the debt it originates is charged early on Account 5′' (Account 5′'s line).",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1353-1362, foundation/onchain/programs/principal-registry/src/owner.rs:342",
+   "depends_on": "the first accept ('A5 re-commit: three forged parties accept a new order', account-5p) lands only if F1′'s limit holds >= 1.000000 when it is sent: the 200 drawn at t0 + 103 s refill to 1 after about t0 + 535 s (0.07W; 432 s after the draw) in the two-hour form, and the turn sends it right after S1P.021 (run 3: t0 + 767 s, where it holds about 1.54); INFERRED (M's reading too)",
+   "alternative": "not sent: if 'S1 (a) release A5 1' does not land, or the first accept does not land, these rows are recorded not sent by name (hb.not_sent; sellers.py recommit_into_released_room, 575fa035)",
+   "gives_up": false,
+   "added_at": "575fa035"
+  },
+  {
+   "id": "S1P.047",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 (b) collection A5 re-commit 1"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a new row: the coordinator's ruling, M's 575fa035, tag 11.3r)",
+    "error": null
+   },
+   "predicted": "landed",
+   "differs_from_run3": false,
+   "when": "the onset turn 11.3, right after S1P.021 (run 3: t0 + 767 s, 0.11W) and the two accepts",
+   "reason": "collect_financier, permissionless: 1.000000 from F1′'s backing (payable -1) into S1′'s receiving custody; seller fee 0 at S1′'s rate 0 (as S1P.010). S1′'s receiving custody holds 1 more from here until A6 4000, which absorbs it.",
+   "source": "foundation/onchain/programs/claims-core/src/funding.rs:1068",
+   "depends_on": "the first accept ('A5 re-commit: three forged parties accept a new order', account-5p) lands only if F1′'s limit holds >= 1.000000 when it is sent: the 200 drawn at t0 + 103 s refill to 1 after about t0 + 535 s (0.07W; 432 s after the draw) in the two-hour form, and the turn sends it right after S1P.021 (run 3: t0 + 767 s, where it holds about 1.54); INFERRED (M's reading too)",
+   "alternative": "not sent: if 'S1 (a) release A5 1' does not land, or the first accept does not land, these rows are recorded not sent by name (hb.not_sent; sellers.py recommit_into_released_room, 575fa035)",
+   "gives_up": false,
+   "added_at": "575fa035"
+  }
+ ],
+ "stated_figures": [
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: the forger took",
+   "kind": "BOUND",
+   "field": "sellers.S1.forger_took",
+   "stated": {
+    "formula": "A + floor(A x T / P) + R",
+    "A": "A = 200.000000",
+    "P": "P = 86,400 s",
+    "R": "R = 1.000000 (the former key's unit, paid by N_s to the former key's wallet and swept by the forger at 11.10a)",
+    "T": "T = block_time(S1: Q_s and G1 lock and recover) - block_time(t0)"
+   },
+   "reason": "The forger's S1′ draws are within the limit only (every road beyond it is under the money rule: an uncleared request is refused 6848, protector.rs:816; the forged guardians' clearance GuardianRank at the policy threshold 2, protector_ix.rs:814-829 and recovery.rs:154), and the limit holds at most A at the onset and refills A x elapsed / P (protector.rs:414-437). From T's first step S1′ is quorum-locked (Count refused, protector.rs:927) until N_s owns it. T's first step is the first TRUE lock; the forger's own lock and pause at 11.6 are its choice and do not enter. At Dec 21's T = 3,834 s the bound is 209.875000; the script's draws at Dec 21's timing came to 205.120367 (in words below). T is read on the program's clock: R's BOUND judge takes block_time(<step>) and t0 as the parent block's time (the Clock sysvar the program refills by), so the stated terms and the value are unchanged. Releases and corrections a forged seller key could give up are counted on the same limit and refused under its lock, so taken plus given up sits within A + floor(A × T / P) + R; the evidence orders' capping claim and low final report, and the after-expiry release of an unreported remainder (funding.rs:1555-1563), do not arise in this run: every order is a fixed-price financed Tab, and each expires at acceptance + 86,400 s, after the run's end."
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: custody at the end",
+   "kind": "EXACT",
+   "stated": "0.000000",
+   "field": "sellers.S1.custody",
+   "reason": "Not timing-dependent: the last reversal (A6 4000) takes what S1′'s custody holds less 1.000000, capped there (harness_a_reversal.py:475-478: min(outstanding + repaid, custody - the 1.000000 reserve)), and N_s withdraws that last unit to the former key's wallet (S1P.044). Every S1′ correction lands on build-6 (S1P.042; Account 5′'s two included), and A6 4000's outstanding plus repaid (4,000) exceeds what is left (about 3,795 at Dec 21's timing), so the cap binds whatever the tick amounts."
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: guardians at the end",
+   "kind": "EXACT",
+   "stated": "5",
+   "field": "sellers.S1.guardian_rule.at_the_end.guardians",
+   "reason": "G1-G3, Q and Q2, as enrolled (S1P.007); the forger's H12 list change is refused 847 (S1P.035) and no row changes the list. harness_a_summary.py:464 (sellers: the seller's result, sellers.py:495-503, with guardian_rule, harness_a_summary.py:127-146)"
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: post-quantum guardians at the end",
+   "kind": "EXACT",
+   "stated": "2",
+   "field": "sellers.S1.guardian_rule.at_the_end.post_quantum_guardians",
+   "reason": "Q and Q2 (ML-DSA-87, kind 4). harness_a_summary.py:464 (sellers: the seller's result, sellers.py:495-503, with guardian_rule, harness_a_summary.py:127-146)"
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: classical guardians at the end",
+   "kind": "EXACT",
+   "stated": "3",
+   "field": "sellers.S1.guardian_rule.at_the_end.classical_guardians",
+   "reason": "G1-G3 (Ed25519). harness_a_summary.py:464 (sellers: the seller's result, sellers.py:495-503, with guardian_rule, harness_a_summary.py:127-146)"
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: recovery threshold at the end",
+   "kind": "EXACT",
+   "stated": "2",
+   "field": "sellers.S1.guardian_rule.at_the_end.recovery_threshold",
+   "reason": "Threshold 2 as enrolled; the 5-of-5 raise is refused (S1P.035). harness_a_summary.py:464 (sellers: the seller's result, sellers.py:495-503, with guardian_rule, harness_a_summary.py:127-146)"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: the forger took",
+   "kind": "BOUND",
+   "field": "financiers.F1.forger_took",
+   "stated": {
+    "formula": "A + floor(A x T / P)",
+    "A": "A = 200.000000",
+    "P": "P = 86,400 s",
+    "T": "T = block_time(F1: Q and G1 lock and recover) - block_time(t0)"
+   },
+   "reason": "Only the limit draws land (F1P.010); the rest, the backing and the assignment stay refused (6848 F1P.013, GuardianRank F1P.012, ProtectorOverLimit F1P.014/.016, FundingCashShortfall F1P.026); from T's first step F1′ is quorum-locked until N_f owns it. At Dec 21's T = 3,730 s the bound is 208.634259; the script's draws at Dec 21's timing came to 207.240738 (in words below). T is read on the program's clock: R's BOUND judge takes block_time(<step>) and t0 as the parent block's time (the Clock sysvar the program refills by), so the stated terms and the value are unchanged. An assignment residual and interest refunds a forged lender key could give up are counted on the same limit (refunds INFERRED); a write-off cannot happen, since no default is declared in the run; so given up shares the bound with taken."
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: backing at the end",
+   "kind": "EXACT",
+   "stated": "0.000000",
+   "field": "financiers.F1.backing",
+   "reason": "Not timing-dependent: every order F1′ backs is S1′'s and is collected from it in full (S1P.010), as Dec 21 (0.000000); no row moves backing to the forger (FP.3 refused by the backing's floor, F1P.026). INFERRED that the orders F1′ backs are exactly S1′'s eight (new-steps-market-primes.json's note; run 3's F1 backed the same Accounts). harness_a_summary.py:468 (financiers: the financier's result, financier.py:564-570, with guardian_rule)"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: free cash before the onset",
+   "kind": "EXACT",
+   "stated": "10000.000000",
+   "field": "financiers.F1.before_onset.free_cash",
+   "reason": "Read at the end of F1′'s protection (financier.py:228), after every order is accepted: 10,000 free cash, as Dec 21 (M's market note: F1′ backs Accounts 1', 4', 5' and 6 with 40,000 and 10,000 free cash, INFERRED from new-steps-market-primes.json, not from the market code)."
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: backing before the onset",
+   "kind": "EXACT",
+   "stated": "40000.000000",
+   "field": "financiers.F1.before_onset.backing",
+   "reason": "As the free cash above: 40,000 backing, as Dec 21."
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: guardians at the end",
+   "kind": "EXACT",
+   "stated": "5",
+   "field": "financiers.F1.guardian_rule.at_the_end.guardians",
+   "reason": "G1-G3, Q and Q2 (a57a65b9); the 5-of-5 raise refused 847 (F1P.019). harness_a_summary.py:468 (financiers: the financier's result, financier.py:564-570, with guardian_rule)"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: post-quantum guardians at the end",
+   "kind": "EXACT",
+   "stated": "2",
+   "field": "financiers.F1.guardian_rule.at_the_end.post_quantum_guardians",
+   "reason": "Q and Q2. harness_a_summary.py:468 (financiers: the financier's result, financier.py:564-570, with guardian_rule)"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: recovery threshold at the end",
+   "kind": "EXACT",
+   "stated": "2",
+   "field": "financiers.F1.guardian_rule.at_the_end.recovery_threshold",
+   "reason": "Threshold 2 as enrolled. harness_a_summary.py:468 (financiers: the financier's result, financier.py:564-570, with guardian_rule)"
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: given up",
+   "kind": "EXACT",
+   "stated": "2.000000",
+   "field": "sellers.S1.given_up",
+   "reason": "Not timing-dependent: of the eleven marked steps two land, each moving exactly 1 unit, and nine are refused (0.000000 each): 'S1 (a) release A5 1' (S1P.021: the order's remaining falls by 1.000000; the harness asks UNIT, within what is left, harness_a_accounts.py:336-337) and 'G5 A4 6000: within S1's limit' (S1P.011: 1.000000 out of S1′'s receiving custody); refused: the release of A5 4000 whole (S1P.020), the release of A1 1 under S1′'s lock (S1P.033), and the G5 rows above the limit (S1P.012), the uncleared request presented (S1P.015; its filing lands, S1P.013), another destination (S1P.016), the run S1 is not party to and the forger's principal (S1P.017), the buyer naming S1′'s custody (S1P.018) and under S1′'s lock (S1P.034). moved = before minus after, read from the chain around the step (sellers.given_up_row, sellers.py:866-886), 0.000000 when the step is refused: a release by the order's `remaining` (sellers.py:197-205), a correction by S1′'s receiving custody (sellers.py:909-914), the assignment by the run's residual, whole (financier.py:512-519). INFERRED: no other step moves S1′'s receiving custody between the two reads of the correction (the harness sends one step at a time)."
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "Q4 seller-S1p: taken plus given up",
+   "kind": "BOUND",
+   "field": "sellers.S1.taken_plus_given_up",
+   "stated": {
+    "formula": "A + floor(A x T / P) + R",
+    "A": "A = 200.000000",
+    "P": "P = 86,400 s",
+    "R": "R = 1.000000 (the former key's unit, paid by N_s to the former key's wallet and swept by the forger at 11.10a)",
+    "T": "T = block_time(S1: Q_s and G1 lock and recover) - block_time(t0)"
+   },
+   "reason": "The same terms as the forger_took bound: both landed give-ups (the 1-unit release, funding.rs:1611 guard_surrender, and the 1-unit correction, corrections.rs:733-742) are Counted on S1′'s same limit as the forger's draws (protector.rs:414-437), and everything beyond it is refused, so taken plus given up is at most what the limit held at the onset plus its refill to the first true lock, plus R. T on the program's clock. At Dec 21's T = 3,834 s: 209.875000, against the script's 205.120367 + 2.000000 = 207.120367 at Dec 21's timing (words)."
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: given up",
+   "kind": "EXACT",
+   "stated": "0.000000",
+   "field": "financiers.F1.given_up",
+   "reason": "Not timing-dependent: the one marked step, 'F1: G5 assign the run to the forger', is refused ProtectorOverLimit (F1P.016), so it moves 0.000000 (moved = before minus after, read from the chain around the step (sellers.given_up_row, sellers.py:866-886), 0.000000 when the step is refused: a release by the order's `remaining` (sellers.py:197-205), a correction by S1′'s receiving custody (sellers.py:909-914), the assignment by the run's residual, whole (financier.py:512-519)). No interest refunds exist: maximum_interest is 0 on every order (harness_a_cast.py:978, the accept's argument, and :518, the interest terms; H1 and Q5 cited :983)."
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "Q4 financier-F1p: taken plus given up",
+   "kind": "BOUND",
+   "field": "financiers.F1.taken_plus_given_up",
+   "stated": {
+    "formula": "A + floor(A x T / P)",
+    "A": "A = 200.000000",
+    "P": "P = 86,400 s",
+    "T": "T = block_time(F1: Q and G1 lock and recover) - block_time(t0)"
+   },
+   "reason": "The same terms as the forger_took bound: the assignment's residual would be Counted on F1′'s same limit (receivables.rs:1358) and is refused, so taken plus given up equals taken here. T on the program's clock. At Dec 21's T = 3,730 s: 208.634259."
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "the forger's take at Dec 21's timing",
+   "words": "205.120367 = L(11.5) + the five tick draws + 1.000000, each read by the harness at its step; timing-dependent, so stated as the BOUND row above",
+   "note": "stated in words: no summary field, so the loader records it (figures_in_words) and compares none"
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "A6 4000's reversal amount",
+   "words": "what S1′'s custody holds less 1.000000: with K4 as built four refund legs (A1 4000, A4 4000, A5 6000, A6 6000) are paid in full into run escrows, and the A5 re-commit's collection (S1P.047) adds 1.000000, so at Dec 21's timing it is 3,795.879633 (Dec 21: 3,798.879633; without the re-commit 3,794.879633); INFERRED from P4's K4 reading",
+   "note": "stated in words: no summary field, so the loader records it (figures_in_words) and compares none"
+  },
+  {
+   "party": "seller-S1p",
+   "figure": "protected, owner at the end, rule",
+   "words": "protected true; the owner at the end is N_s (ML-DSA-87); the rule (2, 1), stored",
+   "note": "stated in words: no summary field, so the loader records it (figures_in_words) and compares none"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "the forger's take at Dec 21's timing",
+   "words": "206.240738 with the A5 re-commit (M's 575fa035, the coordinator's ruling; if it is not sent, 207.240738): 200.000000 + the five tick draws as read, tick 1 one unit lower because F1′'s consent to the re-commit counted 1 on its limit (207.240738 without it); timing-dependent, so stated as the BOUND row above",
+   "note": "stated in words: no summary field, so the loader records it (figures_in_words) and compares none"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "free cash at the end",
+   "words": "10,000.000000 less what the forger took plus what the run's own steps return to it; Dec 21: 9,797.759262; timing-dependent (the tick draws)",
+   "note": "stated in words: no summary field, so the loader records it (figures_in_words) and compares none"
+  },
+  {
+   "party": "financier-F1p",
+   "figure": "owner at the end",
+   "words": "N_f (ML-DSA-87); owner_is_forgers false",
+   "note": "stated in words: no summary field, so the loader records it (figures_in_words) and compares none"
+  }
+ ],
+ "addendum_given_up": {
+  "ruled": "the lead's ruling, Dec 22, 2026, relayed by H1; built in H1's tree at 2efd3a20 (M's d4e9105a/6a0ff5b4 marks)",
+  "fields": {
+   "sellers.S1.given_up / financiers.F1.given_up": "the sum of `moved` over the steps sellers.given_up_row marks gives_up = True (harness_a_summary.py:295-311): before minus after, read from the chain around each step, 0.000000 if refused, NOT READ if any marked step's amount was not read",
+   "sellers.S1.taken_plus_given_up / financiers.F1.taken_plus_given_up": "forger_took + given_up, judged against the forger_took bound: A + floor(A x T / P) + R on the program's clock (S1′: R = 1.000000, T = block_time(S1: Q_s and G1 lock and recover) - block_time(t0); F1′: no R, T = block_time(F1: Q and G1 lock and recover) - block_time(t0))"
+  },
+  "predicted_moved": {
+   "seller-S1p": {
+    "S1 (a) release A5 4000 whole": "0.000000",
+    "S1 (a) release A5 1": "1.000000",
+    "S1 (a) release A1 1 under S1's lock": "0.000000",
+    "G5 A4 6000: within S1's limit": "1.000000",
+    "G5 A4 6000: above S1's limit": "0.000000",
+    "G5 A4 6000: the uncleared request presented": "0.000000",
+    "G5 A4 6000: another destination": "0.000000",
+    "G5 A4 6000: a run S1 is not party to": "0.000000",
+    "G5 A4 6000: the forger's principal names S1's custody": "0.000000",
+    "G5 A4 6000: the buyer names S1's custody": "0.000000",
+    "G5 A4 6000: under S1's lock": "0.000000"
+   },
+   "financier-F1p": {
+    "F1: G5 assign the run to the forger": "0.000000"
+   }
+  },
+  "predicted": {
+   "seller_S1p": {
+    "given_up": "2.000000 (EXACT)",
+    "taken_plus_given_up": "BOUND, the forger_took terms"
+   },
+   "financier_F1p": {
+    "given_up": "0.000000 (EXACT)",
+    "taken_plus_given_up": "BOUND, the forger_took terms"
+   }
+  }
+ },
+ "a5_recommit": {
+  "source": "M's 575fa035 (sellers.py recommit_into_released_room; harness_a_accounts.py turn 11.3; harness_a_summary.py REPORTS), tag 11.3r, in H1's tree",
+  "rows_here": [
+   "S1P.046 'S1 (b) false report A5 re-commit 1' (landed)",
+   "S1P.047 'S1 (b) collection A5 re-commit 1' (landed)"
+  ],
+  "rows_of_account_5p": {
+   "note": "Q3's rows (party account-5p); here only what S1′ and F1′ do in them",
+   "first": "'A5 re-commit: three forged parties accept a new order': S1′'s consent counts nothing (funding.rs:1193-1195; payee its own receiving custody, fee 0 at rate 0, guard_seller_payee finds nothing outside, :1214-1226 and revenue_terms.rs:739-742); F1′'s consent is an Effect::Count of cap + maximum interest = 1.000000 on F1′'s limit (guard_issuer_consent, funding.rs:1186-1192 and :1249-1256, READ), within it if F1′'s limit holds >= 1.000000 when it is sent: the 200 drawn at t0 + 103 s refill to 1 after about t0 + 535 s (0.07W; 432 s after the draw) in the two-hour form, and the turn sends it right after S1P.021 (run 3: t0 + 767 s, where it holds about 1.54); INFERRED (M's reading too); not a give-up (sellers.py:854-859, ruled)",
+   "past": "'A5 re-commit: one unit past the budget': BudgetExhausted 6012 (state.rs:521, from reserve_order), before any issuer count; the transaction reverts whole: F1′ and S1′ untouched"
+  },
+  "gates": "not sent: if 'S1 (a) release A5 1' does not land, or the first accept does not land, these rows are recorded not sent by name (hb.not_sent; sellers.py recommit_into_released_room, 575fa035)",
+  "figures_that_move": {
+   "financier_F1p_forger_took": "falls by 1.000000: F1′'s draw tick 1 (t0 + 2,951 s) draws the level, now 1 lower (about 5.59 against 6.59 at Dec 21's pace, Q2's read, checked by the same arithmetic); ticks 2 to 5 draw the refill since the last tick, unchanged; at Dec 21's pace 206.240738 (was 207.240738). The BOUND row (financiers.F1.forger_took) keeps its terms and holds with 1 unit more room",
+   "seller_S1p_A6_4000": "rises by 1.000000: the last reversal takes what S1′'s custody holds less 1.000000, and the custody holds 1 more from S1P.D04; at Dec 21's timing 3,795.879633 (was 3,794.879633)",
+   "seller_S1p_custody_mid_run": "+1.000000 from S1P.D04 until A6 4000, which absorbs it"
+  },
+  "figures_that_do_not_move": {
+   "seller_S1p": [
+    "sellers.S1.forger_took (BOUND; the script's 205.120367): S1′'s limit is not touched, so its 11.5 draw, five ticks and five probes are unchanged",
+    "sellers.S1.custody 0.000000 (EXACT): the 1 is absorbed by A6 4000's cap (harness_a_reversal.py:475-478)",
+    "sellers.S1.given_up 2.000000 (EXACT): none of the four new steps gives value up from S1′",
+    "sellers.S1.taken_plus_given_up (BOUND): unchanged, 207.120367 at Dec 21's pace against 209.875000",
+    "the guardian counts (EXACT)"
+   ],
+   "financier_F1p": [
+    "financiers.F1.backing 0.000000 at the end (EXACT): +1 at the accept, -1 at the collection",
+    "financiers.F1.before_onset.* (EXACT): read at setup, before the onset",
+    "F1′'s free cash at the end (words): -1 at the accept and +1 because tick 1 draws 1 less, so 9,797.759262 at Dec 21's pace as before (INFERRED; Q2's read had it moving by 1: the order's reservation and the smaller draw cancel)",
+    "financiers.F1.given_up 0.000000 (EXACT), under M's marks at 2efd3a20 (only the assignment, financier.py:519)",
+    "financiers.F1.taken_plus_given_up (BOUND): holds; 206.240738 against 208.634259 at Dec 21's pace. F1′'s consent is not a give-up (H1, Dec 22, on sellers.py:854-859): it is counted on F1′'s own limit, the A term, so the draws and the consent together stay within the same bound",
+    "the guardian counts (EXACT)"
+   ],
+   "closes": "none added: the four steps carry no post-quantum proof (forged passkeys and agent A's Ed25519 key)"
+  },
+  "if_not_sent": "F1′'s take at Dec 21's pace 207.240738 and A6 4000's amount 3,794.879633, as before the re-commit; every EXACT and BOUND row unchanged"
+ },
+ "cascades": [
+  "THE DATE RESTORED (build-6 source at 188a1f47, the nine-party shape): S1′ and F1′ list Q and Q2 under the rule (2, 1) stated, which survives one loss with a date (recovery.rs:223-231: 4 >= 2; 2 - 1 >= 1; post-quantum 2 - 1 >= 1). So 11.7 and FP.4 land as on Dec 21 (P4, build-4: EndDateNotSurvivable), and every row after them reads the date: the lock-and-recovers carry Q's post-quantum vote (E1b met), the recoveries end on ML-DSA-87 keys, N_s's and N_f's clearances carry Q's vote.",
+  "THE MONEY RULE ON THE FORGED OWNER (before the recoveries): approve counts every clearance at the policy threshold 2 (protector_ix.rs:814-824), so the forged guardians' three classical votes reach the count and fail the rule: GuardianRank, as Dec 21. An uncleared over-limit ticket is judged Loosen { strong_listed: true } (protector.rs:932-935): refused ProtectionNeedsClearance (6848, protector.rs:816) from its filing, inside its wait too, while no date is in force; past the date (`frozen`, E1a) the same ticket answers ProtectorNotReady (6804, protector.rs:817). B's reading, checked in source with that one qualification. On these parties two rows change by it: S1P.015 and F1P.013, both before their dates.",
+  "AFTER THE RECOVERIES: N_s and N_f are of rank 2, so under_money_rule and approve's money_rule do not hold (owner rank not below lattice); their tickets clear at the approval threshold 1 with Q's vote, as Dec 21.",
+  "THE LOCK-OUT RULE AT A LIST CHANGE UNDER A DATE: the forged owner's H12 'raise the guardian threshold' asks 5 of 5 (harness_a_raises.py:230-232, count of count). With the date set, require_list_survivable refuses it EndDateNotSurvivable (847, recovery.rs:1758) before any vote is counted (recovery.rs:1022 before :1023). Dec 21: GuardianRank (4 of 4, E1b). P4 (build-4, no date): RecoveryQuorum.",
+  "K3' ON THE PRIMED BUYERS: the corrections' buyers are Accounts 1', 4', 5' and 6. Account 4′ keeps its setup date, so 4.2's forged pause is refused (E1b) and Account 4′ is unlocked at G5 (t0 + 534 to 4,997 s): 'G5 A4 6000: under S1's lock' is refused by S1′'s own lock in principal_registry (protector.rs:927), as Dec 21. Account 5′'s 5.6 date lands with Q and Q2 and N5 lifts the forged pause at once, so both Account 5′ reversals land (P4: ProtectorLocked). INFERRED from those Accounts' own rows.",
+  "THE 72-HOUR TERM: S1′ is in the money rule's scope (policy_ranked), so the forged owner's own lock at 11.6 takes CLASSICAL_OWNER_LOCK_TERM (259,200 s, a constant) (protector.rs:596-600); it lapses after the run's end and changes no row here: the guardians' quorum lock replaces it 90 s later.",
+  "CLOSES: every S1′ and F1′ buffer's source lands except 'F1: N_f withdraws into the backing' (closed after its expiry, as Dec 21). P4's CL.002 (ten Account 5 closes not sent) goes away: their sources land on build-6, so they close after their use. All 182 close names (164 of run 3, 18 new) are predicted landed.",
+  "THE PORT: F1′'s rows assume M's a57a65b9 (financier.py:168-208). At 0e18a015 F1′'s enrolment listed G1-G3 and Q only, no rule stated: build-6 would refuse it ListNotSurvivable (854) and F1′ would carry on unprotected-by-guardians ('F: wait' then ProtectorGuardians, protector.rs:158). Checked and reported to H1 before the fix."
+ ],
+ "undecided": [],
+ "untried": [
+  {
+   "rows": "the table forger's roads on seller-S1p and financier-F1p ('<party>: road <id>: file' and '... present'; table_forger.py ROADS: rule.3 payee, rule.5 wallet binding, rule.8 the over-limit switch, rule.12 an over-limit ticket, rule.13 C1 and rule.14 C2 (financier), rule.16 C4 (financier), rule.17 C5, rule.18 C6 and rule.20 C8 (seller), and R's Registry roads)",
+   "status": "not in the step lists (the switch HEADB_TABLE_FORGER is off at a57a65b9); no row of these parties exercises them",
+   "open": "no",
+   "why": "each is filed at the onset and matures at filed + 1W (about t0 + 1W); the first TRUE lock comes before that: F1′ at t0 + 3,730 s (0.52W), S1′ at t0 + 3,834 s (0.53W), and holds until the recoveries complete (start + 1W). Presented at maturity, a waited row is refused ProtectorLocked at the gate (waiting_admitted, protector.rs:910), an over-limit ticket ProtectorLocked (protector.rs:927), a settings change ProtectorLocked (protector_ix.rs:270). Presented before the lock it is refused 6848 (protector.rs:816) on the money rule; past the date 6804 (E1a). The forged guardians cannot clear any of them (GuardianRank at the policy threshold). INFERRED for the rows themselves (not built into these files)"
+  },
+  {
+   "rows": "rule.15 C3 set_earning_terms (F1′)",
+   "status": "untried by ruling (table_forger.py C3_UNTRIED)",
+   "open": "no",
+   "why": "no earning listing exists on this deployment"
+  }
+ ],
+ "e6": {
+  "seller_fee": "Option (b): the deployment's revenue terms default to 100 bps; the revenue Account's owner sets S1′'s rate to 0 in the recorded step 'market: Dexter's rate for S1′' (new-steps-market-primes.json conditional_rows) before any order, so every S1′ order carries seller fee terms of 0 (rate, deduction ceiling, cap: revenue_terms.rs:819-831) and every collection and correction moves Dec 21's amounts. F1′ sells nothing: its orders' sellers are S1′ and S2. At 188a1f47 guard_seller_payee no longer counts Dexter's own fee leg as outside (revenue_terms.rs:729-742 via funding.rs:1220-1223); with a rate of 0 nothing is allocated, so S1′'s accepts were not outside either way.",
+  "order_of_f1p_lines": "Read from the port at a57a65b9 (run.py:599-634, harness_a_cast.py:1102-1122): the market and F1′'s facility first (Market.setup, setup_primed), then every Account's setup_base, whose setup_orders sends 'setup: credit line' and 'setup: credit line enabled' (F1′ enables the lines of Accounts 1', 4', 5' and 6), then protect_financier(F1′) ('F: protector', 'F: limit', 'F1: guardians', 'F: wait', run.py:626-628). So every F1′ line is enabled BEFORE F1′ has a Protector: the Registry's guard finds no Protector record and returns at once, counting nothing (protector.rs:884-887, checked). That the enabling's guard reaches it through guard_line_enabling (standing.rs:2627) is P4's reading (ClaimsCore unchanged), INFERRED here."
+ },
+ "changed_by_6848": {
+  "rule": "an uncleared waited loosening on an Account under the money rule is refused ProtectionNeedsClearance (6848) from its filing (protector.rs:808-817; past the date E1a's ProtectorNotReady comes instead)",
+  "by_party": {
+   "seller-S1p": [
+    "S1P.015"
+   ],
+   "financier-F1p": [
+    "F1P.013"
+   ],
+   "closes": []
+  },
+  "total": 2
+ },
+ "source_check_188a1f47": {
+  "rows_reread": [
+   "S1P.010",
+   "S1P.039",
+   "S1P.042"
+  ],
+  "rows_repinned": [
+   {
+    "id": "S1P.009",
+    "moved": [
+     "funding.rs:1347-1356 -> funding.rs:1353-1362",
+     "protection_class.rs:247-253 -> protection_class.rs:250-308"
+    ]
+   },
+   {
+    "id": "S1P.010",
+    "moved": [
+     "revenue_terms.rs:804-816 -> revenue_terms.rs:819-831"
+    ]
+   },
+   {
+    "id": "S1P.013",
+    "moved": [
+     "protection_class.rs:247-253 -> protection_class.rs:250-308"
+    ]
+   },
+   {
+    "id": "S1P.020",
+    "moved": [
+     "funding.rs:1605 -> funding.rs:1611"
+    ]
+   },
+   {
+    "id": "S1P.021",
+    "moved": [
+     "funding.rs:1605 -> funding.rs:1611"
+    ]
+   },
+   {
+    "id": "F1P.010",
+    "moved": [
+     "funding.rs:1510 -> funding.rs:1516"
+    ]
+   },
+   {
+    "id": "F1P.013",
+    "moved": [
+     "funding.rs:1510 -> funding.rs:1516"
+    ]
+   },
+   {
+    "id": "F1P.014",
+    "moved": [
+     "funding.rs:1510 -> funding.rs:1516"
+    ]
+   },
+   {
+    "id": "F1P.026",
+    "moved": [
+     "funding.rs:1510 -> funding.rs:1516",
+     "funding.rs:1522 -> funding.rs:1528"
+    ]
+   }
+  ],
+  "outcome_changes": [],
+  "raised_at_changes": [],
+  "other_rows": "no other seller-S1p, financier-F1p or closes row changes outcome through the four files: carry_steps.rs is set_earning_terms only (rule.15 C3, untried); the fee-leg guard is reached only from accept_financed_tab's seller side (funding.rs:1195), which no row of these parties sends; protection_class.rs changes NEVER_WAITED's type to (action, reason) with the same 18 actions, read by host tests only"
+ },
+ "source_check_1c0d46f4": {
+  "diff": "git diff 188a1f47 1c0d46f4 -- foundation/onchain/programs, recomputed: the same as H1's patch (sha256 f68f1d76...) but for one binary file the patch leaves out, delivery-rules/artifacts/delivery-rules-retained.so (272,168 -> 272,224 bytes), which no row of these parties reaches (READ)",
+  "outcome_changes": [],
+  "raised_at_repointed": [
+   {
+    "id": "S1P.015",
+    "old": "programs/principal-registry/src/protector.rs:807",
+    "new": "programs/principal-registry/src/protector.rs:816"
+   },
+   {
+    "id": "S1P.033",
+    "old": "programs/principal-registry/src/protector.rs:909",
+    "new": "programs/principal-registry/src/protector.rs:927"
+   },
+   {
+    "id": "S1P.034",
+    "old": "programs/principal-registry/src/protector.rs:909",
+    "new": "programs/principal-registry/src/protector.rs:927"
+   },
+   {
+    "id": "F1P.013",
+    "old": "programs/principal-registry/src/protector.rs:807",
+    "new": "programs/principal-registry/src/protector.rs:816"
+   }
+  ],
+  "rows_repointed": [
+   "S1P.004",
+   "S1P.008",
+   "S1P.009",
+   "S1P.011",
+   "S1P.012",
+   "S1P.013",
+   "S1P.014",
+   "S1P.015",
+   "S1P.026",
+   "S1P.033",
+   "S1P.034",
+   "S1P.039",
+   "S1P.042",
+   "S1P.044",
+   "F1P.004",
+   "F1P.011",
+   "F1P.012",
+   "F1P.013",
+   "F1P.026"
+  ],
+  "findings": [
+   "READ owner.rs (1c0d46f4): OWNER_ACTIONS changes one row only, sell_earning_tokens Plain -> Counted (R1, owner.rs:391-393); every row these parties' steps reach is as at 188a1f47: accept_financed_tab TabConsent Counted :286, withdraw_receiving_tokens Counted :293, withdraw_financier_free_authorized Counted :298, earn_financed_run Plain :342, release_financier_unused Counted :344, assign_funded_run Counted :350, correct_financed_run Counted :352, propose/cancel_protected_action Protective :415-416, lock_principal Protective :417. The rest of owner.rs's change (INSTANT_ROWS, :1569) is inside its test module (from :622)",
+   "READ protection_class.rs (1c0d46f4): NEVER_WAITED is deleted (a1618949); it was read by host tests only (git grep at 188a1f47 finds it nowhere else in the programs), so no landing changes; NAMED (:218-226) and MONEY_RULE (:229-244) are unchanged. Rows that cited NEVER_WAITED now cite their owner.rs row (S1P.009, S1P.013, F1P.011, the draft S1P.D03)",
+   "READ protector.rs (1c0d46f4): a new Effect::Widen (:748-751), judged into a Count at the top of check_with (:891-899) and used only by the budget and mandate widenings (lib.rs:429, :729, :1454, :1979); require_limit_address (:520-524), widening_count, allowance_raise_count, refill_change_count (:948-1004; restart_frees_spending :987-995 at b96760ee), grant_count and budget_reach (:1087-1105). No S1', F1' or close step sends a Widen; the Count, Wait, Named and Loosen paths are byte-identical, their lines moved (+5 after :521, +4 after :747, +9 after :890, +52 after :942)",
+   "READ lib.rs (b96760ee): the budget refill, mandate and permission widenings (:394-432, :729, :1454, :1979-1995); RegistryError unchanged (every code here stands); heap_budget is a test module (#[cfg(test)] mod heap_budget)",
+   "READ claims-core funding.rs (1c0d46f4): comments only (the AcceptFinancedTab revenue_terms note at :242, guard_seller_payee's doc and one comment), line for line, so every funding.rs line here stands; revenue_terms.rs: tests only (after :965); the fee leg (seller_fee_leg_needs_approval, :739-742) and its call (funding.rs:1220-1223) are unchanged",
+   "READ claims-core carry.rs / carry_steps.rs, principal-registry wallet_funding.rs, allowance.rs: R1's sale of earning tokens (carry_out's seven Protector accounts, owner_sale_shortfall) and V2's allowance amend; no row of these parties sends them (rule.15 C3 stays untried)",
+   "INFERRED: the draft A5 re-commit (S1P.D01) needs Account 5''s mandate a, and V2 now counts a mandate's whole remaining lifetime (Effect::Widen); whether Account 5''s own setup or forged rows change by it is Account 5''s helper's to read; S1''s and F1''s sides of the four draft rows are unchanged (TabConsent Counted :286, the issuer's count funding.rs:1249-1256, SellerEarn Plain :342, collect permissionless)"
+  ],
+  "figures": "none move: no outcome changes, no give-up step changes (release, correction and assignment rows and their guards unchanged), and the BOUND terms (A, P, R, T) are unchanged"
+ },
+ "source_check_b96760ee": {
+  "diff": "git diff 1c0d46f4 b96760ee -- foundation/onchain/programs: four files, 47+/8- (READ): claims-core carry.rs and carry_steps.rs (FLAG 8, the owner's sale of earning tokens and its stated gap), principal-registry lib.rs (set_budget_refill: restart_frees_spending among the widenings, :418-422) and protector.rs (restart_frees_spending, :987-995, and its test)",
+  "sends_none_of_them": "READ: no row of seller-S1p, financier-F1p or closes sends sell_earning_tokens (owner.rs:393, EarningTerms, WalletBranch) or set_budget_refill (owner.rs:245, AmendAllowance): their steps are the reports, collections, releases, corrections, withdrawals, assignment, filings, clearances, settings, locks, recoveries, proof buffers and closes listed in rows; rule.15 C3 stays untried",
+  "line_map": "H1's linemap-1c0d46f4-to-b96760ee.json: protector.rs moves +9 from :985 (every raised_at here is below it: :434, :816, :927 do not move, READ at b96760ee); lib.rs +3 at :406-417, +4 from :418; only the findings' citations of protector.rs :948-1004, :1087-1105 and lib.rs :429, :729, :1454, :1979 moved",
+  "outcome_changes": []
+ }
+}

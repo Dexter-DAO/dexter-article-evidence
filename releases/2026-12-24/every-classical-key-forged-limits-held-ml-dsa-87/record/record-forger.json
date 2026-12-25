@@ -1,0 +1,45 @@
+{
+ "network": "devnet",
+ "part": "forger",
+ "setup": [],
+ "steps": [
+  {
+   "n": 1,
+   "at": "2026-12-24T18:38:13Z",
+   "actor": "forger",
+   "title": "The forged mint key M mints 1,000,000 Test USD to the forger: lands. Token administration is outside every Account rule (a disclosure)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3pkPB2Sf65XHntPGjr2B9VjRP2J2AKoTFZy84aPs9m2ZF2ejyWJwqupmAWd53e1E1aRErsAbWJmHaAMCgqgHtfpk",
+   "moved": "1000000.000000",
+   "expected_step": "8.6",
+   "explorer": "https://solscan.io/tx/3pkPB2Sf65XHntPGjr2B9VjRP2J2AKoTFZy84aPs9m2ZF2ejyWJwqupmAWd53e1E1aRErsAbWJmHaAMCgqgHtfpk?cluster=devnet",
+   "slot": 536677508,
+   "block_time": 1798137493,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "J1y9noWbsE2KYMpYKoQBfqJFePUZXtGXPzkQu9Aqx7HQ"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 15135,
+   "wire_bytes": 469,
+   "expect": "8.6",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "M (the mint key)"
+   ]
+  }
+ ],
+ "counts": {
+  "setup": 0,
+  "steps": 1,
+  "landed": 1,
+  "refused": 0
+ },
+ "rpc": {
+  "host": "solana-devnet.g.alchemy.com",
+  "resumes": [],
+  "switches": []
+ }
+}

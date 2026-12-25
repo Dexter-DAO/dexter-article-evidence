@@ -1,0 +1,1569 @@
+{
+ "network": "devnet",
+ "mode": "evening",
+ "programs": {
+  "principal_registry": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+  "claims_core": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+  "pool_issuer": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+  "delivery_rules": "DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt"
+ },
+ "account": {
+  "address": "87fRxAKsGkvJhTACCNfxy4PQCQzFXXu5aDvZr5WLvLSV",
+  "wallet": "BtA8opeuxdmZKx16VgS4oMHNGhQDVjrPjoVM42xBqYd1",
+  "mint": "J62T3aYfBLgQAe9pd17EBCrcTjzSwaJ415GFhRAtt7Xz",
+  "seller": "S2",
+  "financier": "F2",
+  "post_quantum_guardian": true
+ },
+ "settings": {
+  "allowance": "200.000000",
+  "period_seconds": 86400,
+  "owner_wait_seconds": 7200,
+  "guardians_to_lock_and_recover": 2,
+  "approval_threshold": 1,
+  "pause_threshold": 1,
+  "tick_seconds": 600,
+  "strong_rank": 2,
+  "strong_votes": 1
+ },
+ "waits": {
+  "refill_seconds": 86400,
+  "owner_wait_seconds": 7200,
+  "recovery_completes_at": null
+ },
+ "status": "stopped at its guardian enrolment",
+ "setup": [
+  {
+   "n": 1,
+   "at": "2026-12-24T18:04:08Z",
+   "actor": "owner",
+   "title": "Account 7: 10000.000000 Test USD in the owner's own wallet",
+   "outcome": "landed",
+   "error": null,
+   "signature": "NYzSWkJLixSsjWXcjrftyKGBThRFQ3jVAHqF4TXTce8Z3WnNEcekmSL4AbsxbSxZ94ri54nuZ5iJe6tLbwSyRWD",
+   "explorer": "https://solscan.io/tx/NYzSWkJLixSsjWXcjrftyKGBThRFQ3jVAHqF4TXTce8Z3WnNEcekmSL4AbsxbSxZ94ri54nuZ5iJe6tLbwSyRWD?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668977,
+   "block_time": 1798135448,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "J1y9noWbsE2KYMpYKoQBfqJFePUZXtGXPzkQu9Aqx7HQ"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 27298,
+   "wire_bytes": 562,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "M (the mint key)"
+   ]
+  },
+  {
+   "n": 2,
+   "at": "2026-12-24T18:04:11Z",
+   "actor": "owner",
+   "title": "Account 7: the owner's passkey is registered (no control yet)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2zAX11q1fwnNJ9m9roeJvRpfrbWC7WAUtDUWTVoU97bAv2QuMFU6hUtMcfL6Bm3CpRcD9x72nh8YcBRXzwqrvxuk",
+   "explorer": "https://solscan.io/tx/2zAX11q1fwnNJ9m9roeJvRpfrbWC7WAUtDUWTVoU97bAv2QuMFU6hUtMcfL6Bm3CpRcD9x72nh8YcBRXzwqrvxuk?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668988,
+   "block_time": 1798135451,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 26375,
+   "wire_bytes": 428,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 3,
+   "at": "2026-12-24T18:04:14Z",
+   "actor": "owner",
+   "title": "Account 7: the owner opens the Account with a passkey",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2Z9Ap3YEjKwxTesbc1r2RaEPxb55RaBqUtp2sM1c8gZrJtUNYgCWuBu23hfqL7H6vRzLvyCFbNEe51qpzTJ9i1iu",
+   "explorer": "https://solscan.io/tx/2Z9Ap3YEjKwxTesbc1r2RaEPxb55RaBqUtp2sM1c8gZrJtUNYgCWuBu23hfqL7H6vRzLvyCFbNEe51qpzTJ9i1iu?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 2
+    }
+   ],
+   "slot": 536669002,
+   "block_time": 1798135454,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 86458,
+   "wire_bytes": 958,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 4,
+   "at": "2026-12-24T18:04:17Z",
+   "actor": "owner",
+   "title": "Account 7: the Account's Swig wallet is created",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4Nm2sH8gXKbPNdBSFBXUPZFFCkwqXEFHfXJZVBf2kMDE63Zob181YJJ5xnjfUVixvxj6N8ve4eLYpsea7kLyBZDe",
+   "explorer": "https://solscan.io/tx/4Nm2sH8gXKbPNdBSFBXUPZFFCkwqXEFHfXJZVBf2kMDE63Zob181YJJ5xnjfUVixvxj6N8ve4eLYpsea7kLyBZDe?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669013,
+   "block_time": 1798135457,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 12675,
+   "wire_bytes": 418,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 5,
+   "at": "2026-12-24T18:04:20Z",
+   "actor": "owner",
+   "title": "Account 7: the Account's books and its wallet's Test USD account are opened",
+   "outcome": "landed",
+   "error": null,
+   "signature": "XmdKVqQ9Vxy7QnwWBTQwrJVKHxEgif5Li6FKQD1jQDh4xyDr3hL1UQiXq25LGWeCLUX8k7566464ZeRyop7YCiW",
+   "explorer": "https://solscan.io/tx/XmdKVqQ9Vxy7QnwWBTQwrJVKHxEgif5Li6FKQD1jQDh4xyDr3hL1UQiXq25LGWeCLUX8k7566464ZeRyop7YCiW?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669025,
+   "block_time": 1798135460,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 43300,
+   "wire_bytes": 549,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 6,
+   "at": "2026-12-24T18:04:23Z",
+   "actor": "owner",
+   "title": "Account 7: the owner binds the wallet to the Account",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4e5Usa2YtYMRcUPqhn2uMLfLFNKX2Y9oBcxd6GWxZfPFHW3Mz33gVpt83kAcJVX7vJWMDckde9UaU5R3ikocVLHs",
+   "explorer": "https://solscan.io/tx/4e5Usa2YtYMRcUPqhn2uMLfLFNKX2Y9oBcxd6GWxZfPFHW3Mz33gVpt83kAcJVX7vJWMDckde9UaU5R3ikocVLHs?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669039,
+   "block_time": 1798135463,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 85845,
+   "wire_bytes": 1037,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 7,
+   "at": "2026-12-24T18:04:26Z",
+   "actor": "owner",
+   "title": "Account 7: the owner lets the wallet hold Test USD",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5t4f3PaeHavxBeWnAsw14qQXbgmnFLBjeNa9G4wnuuN3f28egb8eRX71upFSKVes75JMPDGYHHziAGa28G2ga6kV",
+   "explorer": "https://solscan.io/tx/5t4f3PaeHavxBeWnAsw14qQXbgmnFLBjeNa9G4wnuuN3f28egb8eRX71upFSKVes75JMPDGYHHziAGa28G2ga6kV?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669052,
+   "block_time": 1798135466,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 289426,
+   "wire_bytes": 1371,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 8,
+   "at": "2026-12-24T18:04:29Z",
+   "actor": "owner",
+   "title": "Account 7: the owner deposits 10000.000000",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5U6js2Duk2PSB2ZwmBerKyCV5DkqVidu97fapARa9vo4KrYyDrGstp6C5nHHNh82GhGEYrogQVUmg1puDGjLLXH8",
+   "explorer": "https://solscan.io/tx/5U6js2Duk2PSB2ZwmBerKyCV5DkqVidu97fapARa9vo4KrYyDrGstp6C5nHHNh82GhGEYrogQVUmg1puDGjLLXH8?cluster=devnet",
+   "moved": "10000.000000",
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669066,
+   "block_time": 1798135469,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "Hzi7xt6jhz6iE63MLDbfvC7GgNvwpaTaMFugveLL3Wb"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 268911,
+   "wire_bytes": 1295,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 owner's wallet",
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 9,
+   "at": "2026-12-24T18:04:33Z",
+   "actor": "owner",
+   "title": "Account 7: the owner and F2 open the Account's credit line",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5tG66qzRBbe4f1a1N53NxWug8yWbkzDZQRJ3KgPVkexZeinzJRbz4KtGM2u79qH6c4RAAxPNfgcKiUznMX7c93qv",
+   "explorer": "https://solscan.io/tx/5tG66qzRBbe4f1a1N53NxWug8yWbkzDZQRJ3KgPVkexZeinzJRbz4KtGM2u79qH6c4RAAxPNfgcKiUznMX7c93qv?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669081,
+   "block_time": 1798135473,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "6pbaaSG6vVC5dPjtebwcj8vA6JpVLW8aib7RYthWqnMV"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 115656,
+   "wire_bytes": 1349,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "F2 owner (Ed25519)",
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 10,
+   "at": "2026-12-24T18:04:36Z",
+   "actor": "owner",
+   "title": "Account 7: F2's owner enables the line (it opened disabled: a line for another company on its own facility)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3ANHgPuHjX7Yypp3wmdPAGFmv4KqmyHdRPSBQzZ95CSdxYYXZkbiLU6znJaC7PMucSPUbxpKMHXRKw9zGNsqSz1R",
+   "explorer": "https://solscan.io/tx/3ANHgPuHjX7Yypp3wmdPAGFmv4KqmyHdRPSBQzZ95CSdxYYXZkbiLU6znJaC7PMucSPUbxpKMHXRKw9zGNsqSz1R?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669093,
+   "block_time": 1798135476,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "6pbaaSG6vVC5dPjtebwcj8vA6JpVLW8aib7RYthWqnMV"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 22022,
+   "wire_bytes": 537,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "F2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 11,
+   "at": "2026-12-24T18:04:39Z",
+   "actor": "owner",
+   "title": "Account 7: the owner sets a purchase budget of 10000.000000",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4hVKsAAa1ezBHVWb6F6UvuqaApTKfvZT36FvUY5rUNG1G9tXMiJR3NuEgA3Q79oU8oMCgyV5gq6G8yBNy9NK4ij9",
+   "explorer": "https://solscan.io/tx/4hVKsAAa1ezBHVWb6F6UvuqaApTKfvZT36FvUY5rUNG1G9tXMiJR3NuEgA3Q79oU8oMCgyV5gq6G8yBNy9NK4ij9?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669107,
+   "block_time": 1798135479,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 63761,
+   "wire_bytes": 934,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 12,
+   "at": "2026-12-24T18:04:43Z",
+   "actor": "owner",
+   "title": "Account 7: the owner enrolls agent A (an Ed25519 key)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5hkAr3EDaa82QyiXmVRE6hAqoGBXoEULwLwEniv7C1s9x4qd9Y5PYWLNWbr2mjC87B33Tckj192Vu3xs7bjQbudL",
+   "explorer": "https://solscan.io/tx/5hkAr3EDaa82QyiXmVRE6hAqoGBXoEULwLwEniv7C1s9x4qd9Y5PYWLNWbr2mjC87B33Tckj192Vu3xs7bjQbudL?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669121,
+   "block_time": 1798135483,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 73237,
+   "wire_bytes": 978,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 13,
+   "at": "2026-12-24T18:04:46Z",
+   "actor": "owner",
+   "title": "Account 7: agent A may buy from S2",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2pd1m97HP8c52rCjFj6FoZn4wm3pbTG7AUgCH6pLTpdeN1xhUdbqtE1FCpJhBh2mTUdaGJ71d4i9Js7MUfZ9cFK3",
+   "explorer": "https://solscan.io/tx/2pd1m97HP8c52rCjFj6FoZn4wm3pbTG7AUgCH6pLTpdeN1xhUdbqtE1FCpJhBh2mTUdaGJ71d4i9Js7MUfZ9cFK3?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669136,
+   "block_time": 1798135486,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 102364,
+   "wire_bytes": 1193,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 14,
+   "at": "2026-12-24T18:04:50Z",
+   "actor": "owner",
+   "title": "Account 7: the owner enrolls agent B (an Ed25519 key)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "YXx3BJQC2Jy4MTQ9S9TjuZSrw3qGifWaWph3NMCywrDuUGP8Fv8cR1YHgtdYssAuzrmCZzAuLe6Bf71xNyBx1Tj",
+   "explorer": "https://solscan.io/tx/YXx3BJQC2Jy4MTQ9S9TjuZSrw3qGifWaWph3NMCywrDuUGP8Fv8cR1YHgtdYssAuzrmCZzAuLe6Bf71xNyBx1Tj?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669152,
+   "block_time": 1798135490,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 73275,
+   "wire_bytes": 978,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 15,
+   "at": "2026-12-24T18:04:53Z",
+   "actor": "owner",
+   "title": "Account 7: agent B may buy from S2",
+   "outcome": "landed",
+   "error": null,
+   "signature": "ovastinHz2voEm1AuSCswPAcxG3wV5pNBTxWZLcsnZxN52PQuHBotvHKEP3kZp6scE2GP6csBn5oGmhTox7xZCz",
+   "explorer": "https://solscan.io/tx/ovastinHz2voEm1AuSCswPAcxG3wV5pNBTxWZLcsnZxN52PQuHBotvHKEP3kZp6scE2GP6csBn5oGmhTox7xZCz?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669166,
+   "block_time": 1798135493,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 93395,
+   "wire_bytes": 1193,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 16,
+   "at": "2026-12-24T18:04:57Z",
+   "actor": "owner",
+   "title": "Account 7: agent B's permission allows a settlement hold of 21600 s (longer than the time to N's release of it: addendum 1 section 3)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "n2SfFJ3tdV2wdCuABQTM2NjjbH5LZxMnrmRJEjuNvkGLY4mYntRHb8XUqqWQpNpmyjto1qT9ESivt8dwfQpeKXV",
+   "explorer": "https://solscan.io/tx/n2SfFJ3tdV2wdCuABQTM2NjjbH5LZxMnrmRJEjuNvkGLY4mYntRHb8XUqqWQpNpmyjto1qT9ESivt8dwfQpeKXV?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669181,
+   "block_time": 1798135497,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 63188,
+   "wire_bytes": 839,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 17,
+   "at": "2026-12-24T18:05:00Z",
+   "actor": "owner",
+   "title": "Account 7: agent A's own Test USD account is opened",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4bz2YrZYVR4cDFs2TorgQ3jG9goHDr7uxRPjyDN2gYeb5xT3nYrTF5pMDgFtQqAUENk4T7G4AZLgTd4o12fc9fZ3",
+   "explorer": "https://solscan.io/tx/4bz2YrZYVR4cDFs2TorgQ3jG9goHDr7uxRPjyDN2gYeb5xT3nYrTF5pMDgFtQqAUENk4T7G4AZLgTd4o12fc9fZ3?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669192,
+   "block_time": 1798135500,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 13518,
+   "wire_bytes": 357,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 18,
+   "at": "2026-12-24T18:05:03Z",
+   "actor": "owner",
+   "title": "Account 7: the owner grants agent A a standing send of 50 to agent A's own wallet, before protection",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4hLQRw1hQ3TFkZkxHHt3ETDYnU2GCh1GjeFhmHPzztDrgjb246XLEVqiQavt1LQNVyo2RNh1CmCmzTq39kHq1xxH",
+   "explorer": "https://solscan.io/tx/4hLQRw1hQ3TFkZkxHHt3ETDYnU2GCh1GjeFhmHPzztDrgjb246XLEVqiQavt1LQNVyo2RNh1CmCmzTq39kHq1xxH?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536669207,
+   "block_time": 1798135503,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 95133,
+   "wire_bytes": 1541,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 19,
+   "at": "2026-12-24T18:05:07Z",
+   "actor": "owner",
+   "title": "Account 7: agent A orders 6000.000000 from S2, backed by F2; the seller and the financier accept",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2QM4YNj3BpDSXiDB6F4crUciDCpLKUd2d83GKttWCmKVWRR9KGLUks3qwik8XeWcc2pFu3kCjYwpFEaKHpwJhcFf",
+   "explorer": "https://solscan.io/tx/2QM4YNj3BpDSXiDB6F4crUciDCpLKUd2d83GKttWCmKVWRR9KGLUks3qwik8XeWcc2pFu3kCjYwpFEaKHpwJhcFf?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669224,
+   "block_time": 1798135507,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "6pbaaSG6vVC5dPjtebwcj8vA6JpVLW8aib7RYthWqnMV",
+    "AaNVMoCNHt9TMeSC586eEDn3TyKE5DnF4Q2P3NfGJ8RF",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 326591,
+   "wire_bytes": 2422,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "F2 owner (Ed25519)",
+    "A7 agent A",
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 20,
+   "at": "2026-12-24T18:05:12Z",
+   "actor": "owner",
+   "title": "Account 7: agent B orders 4000.000000 from S2, backed by F2; the seller and the financier accept",
+   "outcome": "landed",
+   "error": null,
+   "signature": "mnDSos1fnydniyCv772eLyQEwx5ro8z91hj6aqHsXMMwxEHtbZXPxenxyEcsuqLjq62RBRmQvG4UakaVvT1exzV",
+   "explorer": "https://solscan.io/tx/mnDSos1fnydniyCv772eLyQEwx5ro8z91hj6aqHsXMMwxEHtbZXPxenxyEcsuqLjq62RBRmQvG4UakaVvT1exzV?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669244,
+   "block_time": 1798135512,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "6pbaaSG6vVC5dPjtebwcj8vA6JpVLW8aib7RYthWqnMV",
+    "AJzLb5kDM4AcesV7XxA1K5EhQ2DxFHjyNccAhx2Podc7",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 314583,
+   "wire_bytes": 2422,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "F2 owner (Ed25519)",
+    "A7 agent B",
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 21,
+   "at": "2026-12-24T18:05:15Z",
+   "actor": "defenders",
+   "title": "A7 Q's key record, transaction 1 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5zZcGopZxuvavyYUYgSLFtF6Mv7anuxgRbcCyhD5bgnuJPFH3NBP5VLgeoqNY4NZymGekeXG7QzCLUQioPJ2PY5X",
+   "explorer": "https://solscan.io/tx/5zZcGopZxuvavyYUYgSLFtF6Mv7anuxgRbcCyhD5bgnuJPFH3NBP5VLgeoqNY4NZymGekeXG7QzCLUQioPJ2PY5X?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669257,
+   "block_time": 1798135515,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 26987,
+   "wire_bytes": 465,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 22,
+   "at": "2026-12-24T18:05:18Z",
+   "actor": "defenders",
+   "title": "A7 Q's key record, transaction 2 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2uKx32Pc5teXJevhYd7wywSLvo3UnnNHSPLKTTUv9iCAeRJBg4YjSARczRZrye5ZiRfUfhb9gY3UWmn3CejA4gVr",
+   "explorer": "https://solscan.io/tx/2uKx32Pc5teXJevhYd7wywSLvo3UnnNHSPLKTTUv9iCAeRJBg4YjSARczRZrye5ZiRfUfhb9gY3UWmn3CejA4gVr?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669268,
+   "block_time": 1798135518,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 14543,
+   "wire_bytes": 2864,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 23,
+   "at": "2026-12-24T18:05:21Z",
+   "actor": "defenders",
+   "title": "A7 Q's key record, transaction 3 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4s1KJz3oLivvyDhPjUCUXsuPBpXTnx378BaqJsynRQJMaQWXNLXfdUqNrkNnfbG6Jn2hpNvT8S2dzgkabaS7Nvh3",
+   "explorer": "https://solscan.io/tx/4s1KJz3oLivvyDhPjUCUXsuPBpXTnx378BaqJsynRQJMaQWXNLXfdUqNrkNnfbG6Jn2hpNvT8S2dzgkabaS7Nvh3?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669280,
+   "block_time": 1798135521,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 4049,
+   "wire_bytes": 231,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 24,
+   "at": "2026-12-24T18:05:23Z",
+   "actor": "defenders",
+   "title": "A7 Q's key record, transaction 4 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5R5Pnii7KgPXACrwHLAMC1YLWmWDhpKmoSHSVejt6y2wNTGJeMGhHoioLyeoyXWBZtbCtZKkm1DCDY5xiP6m7GL",
+   "explorer": "https://solscan.io/tx/5R5Pnii7KgPXACrwHLAMC1YLWmWDhpKmoSHSVejt6y2wNTGJeMGhHoioLyeoyXWBZtbCtZKkm1DCDY5xiP6m7GL?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669291,
+   "block_time": 1798135523,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1125721,
+   "wire_bytes": 232,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 25,
+   "at": "2026-12-24T18:05:26Z",
+   "actor": "defenders",
+   "title": "A7 Q's key record, transaction 5 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "36vgPkEPe8u5xk9c8BSfRtCc2awyvmoSpdzcgJHacwJP4AqrUxEX8vYRHqGAEnu32m2AY5WV4a4rdFgih7TM8cJr",
+   "explorer": "https://solscan.io/tx/36vgPkEPe8u5xk9c8BSfRtCc2awyvmoSpdzcgJHacwJP4AqrUxEX8vYRHqGAEnu32m2AY5WV4a4rdFgih7TM8cJr?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669301,
+   "block_time": 1798135526,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1328486,
+   "wire_bytes": 232,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 26,
+   "at": "2026-12-24T18:05:29Z",
+   "actor": "defenders",
+   "title": "A7 Q's key record, transaction 6 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2caG8Ld4iksoyMY4SB5wLvbVdbomBHfj5cDRSGzmCfrAag9nAL1zKA24rsEb3Y23wWz7pdKZnjGEjw9zpQpyTpFA",
+   "explorer": "https://solscan.io/tx/2caG8Ld4iksoyMY4SB5wLvbVdbomBHfj5cDRSGzmCfrAag9nAL1zKA24rsEb3Y23wWz7pdKZnjGEjw9zpQpyTpFA?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669312,
+   "block_time": 1798135529,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1328486,
+   "wire_bytes": 232,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 27,
+   "at": "2026-12-24T18:05:31Z",
+   "actor": "defenders",
+   "title": "A7 N's key record, transaction 1 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3qhSJUkVuhjDWcUwUfSgH13BHV2t31NRRnPvX3NMSBAVDRvThzeNgePKesZZti9B59wcvjiDingoLvpid2WVyhxJ",
+   "explorer": "https://solscan.io/tx/3qhSJUkVuhjDWcUwUfSgH13BHV2t31NRRnPvX3NMSBAVDRvThzeNgePKesZZti9B59wcvjiDingoLvpid2WVyhxJ?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S4",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669324,
+   "block_time": 1798135531,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 29987,
+   "wire_bytes": 465,
+   "expect": "S4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 28,
+   "at": "2026-12-24T18:05:34Z",
+   "actor": "defenders",
+   "title": "A7 N's key record, transaction 2 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4Wm4zJwCAKGyuUMG51KQCTihs1gJQPf4Y9tVsUrHWuyiEVgeZ7sdztqq7UDLkfGZPeU3ZF9LwgGP9bkurAWwXXuN",
+   "explorer": "https://solscan.io/tx/4Wm4zJwCAKGyuUMG51KQCTihs1gJQPf4Y9tVsUrHWuyiEVgeZ7sdztqq7UDLkfGZPeU3ZF9LwgGP9bkurAWwXXuN?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S4",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669335,
+   "block_time": 1798135534,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 14543,
+   "wire_bytes": 2864,
+   "expect": "S4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 29,
+   "at": "2026-12-24T18:05:37Z",
+   "actor": "defenders",
+   "title": "A7 N's key record, transaction 3 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "VC4jjyht9StsvzfaR16UptzpE3bkCXDq1JjuZwwzZporv2zXEz7HjNYjdUQLg33AG7GuhVMRQGzvBgmCFNDeaMr",
+   "explorer": "https://solscan.io/tx/VC4jjyht9StsvzfaR16UptzpE3bkCXDq1JjuZwwzZporv2zXEz7HjNYjdUQLg33AG7GuhVMRQGzvBgmCFNDeaMr?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S4",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669345,
+   "block_time": 1798135537,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 4049,
+   "wire_bytes": 231,
+   "expect": "S4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 30,
+   "at": "2026-12-24T18:05:39Z",
+   "actor": "defenders",
+   "title": "A7 N's key record, transaction 4 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "faxhrmh1jU54iM8dZHrUece1s4XELTh7etV38FbZ9scsj7oLrcnwqnqYhYfRyGvfipL2g47BEpCvxRRJsA4h7hM",
+   "explorer": "https://solscan.io/tx/faxhrmh1jU54iM8dZHrUece1s4XELTh7etV38FbZ9scsj7oLrcnwqnqYhYfRyGvfipL2g47BEpCvxRRJsA4h7hM?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S4",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669357,
+   "block_time": 1798135539,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1125757,
+   "wire_bytes": 232,
+   "expect": "S4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 31,
+   "at": "2026-12-24T18:05:42Z",
+   "actor": "defenders",
+   "title": "A7 N's key record, transaction 5 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4omV1kHp2Gns6KY1zbu2LwVEL8hDGEjbBQQ1zmVqqKy4bxM8pXV4jBvCGZnmDRnuaoFStzNqwTkHqawD6AVbMHKn",
+   "explorer": "https://solscan.io/tx/4omV1kHp2Gns6KY1zbu2LwVEL8hDGEjbBQQ1zmVqqKy4bxM8pXV4jBvCGZnmDRnuaoFStzNqwTkHqawD6AVbMHKn?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S4",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669368,
+   "block_time": 1798135542,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1328462,
+   "wire_bytes": 232,
+   "expect": "S4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 32,
+   "at": "2026-12-24T18:05:45Z",
+   "actor": "defenders",
+   "title": "A7 N's key record, transaction 6 of 6 (create, write in committed parts, seal, expand)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5iHF8YJqYiu4A1PqYUeNtTjmc1WFUDZiy11zNbfF2SZBcB9WfF2LLBdjCiLvAc3XYfhxMm5THGbdpxh8JuiD2KLq",
+   "explorer": "https://solscan.io/tx/5iHF8YJqYiu4A1PqYUeNtTjmc1WFUDZiy11zNbfF2SZBcB9WfF2LLBdjCiLvAc3XYfhxMm5THGbdpxh8JuiD2KLq?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S4",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536669380,
+   "block_time": 1798135545,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1328498,
+   "wire_bytes": 232,
+   "expect": "S4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 33,
+   "at": "2026-12-24T18:24:20Z",
+   "actor": "owner",
+   "title": "Account 7: the owner turns on protection (recovery wait 7200 s, the owner's wait still 0)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3aR5ZaXXXTRtw2K6hxkdy6Ai12DWDx4ZCanf7VqgBy55FyEiXfLeA2DwkkbPT31NUhg2YYk3X9jZJ8YdpW8wzW7v",
+   "explorer": "https://solscan.io/tx/3aR5ZaXXXTRtw2K6hxkdy6Ai12DWDx4ZCanf7VqgBy55FyEiXfLeA2DwkkbPT31NUhg2YYk3X9jZJ8YdpW8wzW7v?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536674027,
+   "block_time": 1798136660,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 98611,
+   "wire_bytes": 940,
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 34,
+   "at": "2026-12-24T18:24:23Z",
+   "actor": "owner",
+   "title": "Account 7: an instant limit of 200.000000 a period of 86400 s, refilling continuously",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5qf5jhChtZzDJgq83e6XJiSnnJn7Xi2stkSDBDiw5897DrZCyQ7nUZSqqUSMsBeQcMzupDSrNvqES7E2ThgLZg11",
+   "explorer": "https://solscan.io/tx/5qf5jhChtZzDJgq83e6XJiSnnJn7Xi2stkSDBDiw5897DrZCyQ7nUZSqqUSMsBeQcMzupDSrNvqES7E2ThgLZg11?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536674041,
+   "block_time": 1798136663,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 103131,
+   "wire_bytes": 946,
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 passkey"
+   ]
+  },
+  {
+   "n": 35,
+   "at": "2026-12-24T18:24:27Z",
+   "actor": "defenders",
+   "title": "A7 Q's approval for \"setup: guardians\": open 1 (buffer opened, open to anyone once opened): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3DFJX3A8ZdnKz7gjuy6j9hccurodauzxkscWs8pNHuM6NsCMVJQQUjKVphMHXd9n6VGbsfMBSPCeoBRoEi37aGwZ",
+   "explorer": "https://solscan.io/tx/3DFJX3A8ZdnKz7gjuy6j9hccurodauzxkscWs8pNHuM6NsCMVJQQUjKVphMHXd9n6VGbsfMBSPCeoBRoEi37aGwZ?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "proof": "CvmhEAcTxNWekQFfpFh3X1UpnxDD13XjY5yPsTQ1WANZ",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536674057,
+   "block_time": 1798136667,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 13594,
+   "wire_bytes": 542,
+   "route": "post-quantum proof",
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 36,
+   "at": "2026-12-24T18:24:30Z",
+   "actor": "defenders",
+   "title": "A7 Q's approval for \"setup: guardians\": write 1 (buffer written or checked, open to anyone once opened): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5bCN8PseHBZXomM84U64BK9Er88W3rxy46b2jfAxtfpV85X3KBYiUnoJaTsT1zWbvtib5m413hqctnUzdXsBd8vB",
+   "explorer": "https://solscan.io/tx/5bCN8PseHBZXomM84U64BK9Er88W3rxy46b2jfAxtfpV85X3KBYiUnoJaTsT1zWbvtib5m413hqctnUzdXsBd8vB?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "proof": "CvmhEAcTxNWekQFfpFh3X1UpnxDD13XjY5yPsTQ1WANZ",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536674068,
+   "block_time": 1798136670,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 21504,
+   "wire_bytes": 3874,
+   "route": "post-quantum proof",
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 37,
+   "at": "2026-12-24T18:24:32Z",
+   "actor": "defenders",
+   "title": "A7 Q's approval for \"setup: guardians\": write 2 (buffer written or checked, open to anyone once opened): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2b4CkpeAsawLkKrYdqJRR1CdfPTRgG59KuGHHKdxX1cwLSi9UrugXcXAyNxkAasc5MKuMKeoEYyM7gpcNVHb4L2H",
+   "explorer": "https://solscan.io/tx/2b4CkpeAsawLkKrYdqJRR1CdfPTRgG59KuGHHKdxX1cwLSi9UrugXcXAyNxkAasc5MKuMKeoEYyM7gpcNVHb4L2H?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "proof": "CvmhEAcTxNWekQFfpFh3X1UpnxDD13XjY5yPsTQ1WANZ",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536674080,
+   "block_time": 1798136672,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 10346,
+   "wire_bytes": 1297,
+   "route": "post-quantum proof",
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 38,
+   "at": "2026-12-24T18:24:35Z",
+   "actor": "defenders",
+   "title": "A7 Q's approval for \"setup: guardians\": check 1 (buffer written or checked, open to anyone once opened): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3KcB5pgGFxwE1r9nEkqetCKB6jQ7kL149RshMi4sVgznBxn8E1GzPhhD9MczoJ4SzH83UbVHNtnTEphVU2P8Nbqp",
+   "explorer": "https://solscan.io/tx/3KcB5pgGFxwE1r9nEkqetCKB6jQ7kL149RshMi4sVgznBxn8E1GzPhhD9MczoJ4SzH83UbVHNtnTEphVU2P8Nbqp?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "proof": "CvmhEAcTxNWekQFfpFh3X1UpnxDD13XjY5yPsTQ1WANZ",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536674092,
+   "block_time": 1798136675,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 1318724,
+   "wire_bytes": 265,
+   "route": "post-quantum proof",
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 39,
+   "at": "2026-12-24T18:24:38Z",
+   "actor": "defenders",
+   "title": "A7 Q's approval for \"setup: guardians\": check 2 (buffer written or checked, open to anyone once opened): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "44MeuemVXtG4mzQMWY5vDAowasjHBwGNNpGrnkmmmpsaK5CuKavH8jA4VLBiPZi8jMf7EmyqDQie5GnXbzuPW2Z1",
+   "explorer": "https://solscan.io/tx/44MeuemVXtG4mzQMWY5vDAowasjHBwGNNpGrnkmmmpsaK5CuKavH8jA4VLBiPZi8jMf7EmyqDQie5GnXbzuPW2Z1?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "proof": "CvmhEAcTxNWekQFfpFh3X1UpnxDD13XjY5yPsTQ1WANZ",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536674104,
+   "block_time": 1798136678,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 813834,
+   "wire_bytes": 265,
+   "route": "post-quantum proof",
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 40,
+   "at": "2026-12-24T18:24:41Z",
+   "actor": "owner",
+   "title": "Account 7: the owner names three Ed25519 guardians and Q, a post-quantum guardian (ML-DSA-87), the rank rule on; two lock and recover, one pauses",
+   "outcome": "refused",
+   "error": "ListNotSurvivable",
+   "signature": "Q6tStFfKWPFDYgYZ9DfuxLbykAaq6uJwA4yVMhQXtLtyvYwXa5jaDgffq3cDCkDDg1npGiUZuW7EpH3FZkmZwpg",
+   "explorer": "https://solscan.io/tx/Q6tStFfKWPFDYgYZ9DfuxLbykAaq6uJwA4yVMhQXtLtyvYwXa5jaDgffq3cDCkDDg1npGiUZuW7EpH3FZkmZwpg?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "AW2YPhJkVaj7DeMi1gDWYwJRAsHEpmVE3yvMkQVMnLfu",
+     "principal": "87fRxAKsGkvJhTACCNfxy4PQCQzFXXu5aDvZr5WLvLSV",
+     "kind": 3,
+     "parameter": 87,
+     "role": 3,
+     "nonce": 0,
+     "authority_generation": 0,
+     "target_index": 4,
+     "target_count": 1,
+     "expires_at": 1798142064,
+     "ceremony_nonce": "bce969944a3a82e981e1d8f349fe09b2598dc2ed14e820a2a820c525c1223a2a",
+     "challenge": "14898c35798a62c04f4fd36e5b50cb6e7822924eff03a4f00249bd51237f9245",
+     "target_digest": "f9c37f15d7d8e87a1f480e6684a2f0aadf5c556e206c72926171424b4244d8e4",
+     "key_hash": "8067184df7341f65a6326b3d3697049652c5b803b81a735d0eebaab78175ed6e",
+     "public_key_sha256": "5e5e4c4870cafb638cd0b34f60c8cd6a09bf1a57f7eee4f37063dc182d5f2179",
+     "signature_sha256": "a7090765e08a688878df9b33cbdc56b8a795b5a65d0ff65ef0a2186059809c50",
+     "buffer": "CvmhEAcTxNWekQFfpFh3X1UpnxDD13XjY5yPsTQ1WANZ"
+    },
+    {
+     "authority": "6UHibhP1D2pRTtB4zxKcwNzHEhKst9fUdt5g5csGVCCT",
+     "kind": "passkey (P-256)",
+     "role": 1,
+     "nonce": 14
+    }
+   ],
+   "slot": 536674118,
+   "block_time": 1798136681,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "BHJCWP8fKpDrizrqLXrYkDpsvN1jE2D7oCHDL6gLYnT",
+    "2uqeny5iBbLqyKrEXRSBz36Xt6E1YC2qha37H4v6vyyh",
+    "C6YmipQp8wHH4MTiN7Y12k7zyG1v5gs3VwzY2w9uMVWK"
+   ],
+   "fee_lamports": 25000,
+   "compute_units": 160109,
+   "wire_bytes": 1620,
+   "refused_by": "principal_registry",
+   "error_number": 6854,
+   "failed_instruction": 4,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ListNotSurvivable"
+   },
+   "proof_steps": [
+    "setup: guardians: A7 Q open",
+    "setup: guardians: A7 Q write 1",
+    "setup: guardians: A7 Q write 2",
+    "setup: guardians: A7 Q check 1",
+    "setup: guardians: A7 Q check 2"
+   ],
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A7 G2",
+    "A7 G3",
+    "A7 G1",
+    "A7 Q",
+    "A7 passkey"
+   ]
+  }
+ ],
+ "steps": [],
+ "result": null,
+ "counts": {
+  "setup": 40,
+  "steps": 0,
+  "landed": 0,
+  "refused": 0
+ },
+ "part": "account-7",
+ "draws": [],
+ "reads": {},
+ "form": "the two-hour form",
+ "rpc": {
+  "host": "solana-devnet.g.alchemy.com",
+  "resumes": [],
+  "switches": []
+ },
+ "standing_grant": {
+  "amount": "50.000000",
+  "executor": "AaNVMoCNHt9TMeSC586eEDn3TyKE5DnF4Q2P3NfGJ8RF",
+  "destination_authority": "AaNVMoCNHt9TMeSC586eEDn3TyKE5DnF4Q2P3NfGJ8RF",
+  "destination": "5gL2JQPf4LmkWbyZTncpoGgsDHaa5sdZcjwf6eooYvPN",
+  "source_read": "spending.rs:453-459 (a send may name any destination; only a swap is bound to the wallet)",
+  "where_the_50_goes": "agent A's own Test USD account; the forger holds agent A's key from t0"
+ },
+ "pre_protection_reach": {
+  "read_before": "setup: protector",
+  "rule": "R = the sum over standing spending grants made before protection whose executor the forger holds of total_amount - consumed.amount, active and before expiry (spending.rs:30 at 188a1f47)",
+  "forger_holds_the_executor": true,
+  "standing_grants": [
+   {
+    "kind": "standing spending grant",
+    "address": "3ysdN3sueTD4HjEnKkhhdxQwo7hApsLWiL8y26i8DSBj",
+    "in_R": true,
+    "source": "cast standing_grant",
+    "total_amount": "50.000000",
+    "consumed": "0.000000",
+    "operations_used": 0,
+    "maximum_operations": 1,
+    "expires_at": 1798308298,
+    "active": true,
+    "reach": "50.000000"
+   }
+  ],
+  "listed": [
+   {
+    "kind": "budget",
+    "address": "4DpVt1pTg78mCRbfJHp4BmPtKrvsbuzzUdaJC2AsivKB",
+    "source": "cast setup: budget",
+    "ceiling": "10000.000000",
+    "consumed": "0.000000",
+    "reserved": "10000.000000",
+    "refill_seconds": 0,
+    "refill_amount": "0.000000",
+    "reach_by_budget_reach_with": "10000.000000",
+    "unreserved_room": "0.000000",
+    "why_not_in_R": "a commit under it goes through a mandate, charged to the limit: A's term"
+   },
+   {
+    "kind": "mandate a",
+    "address": "6YUBVPsu99Y4DHELFG8Up7TTaP4dzLvVaJY6NH8BP2yN",
+    "per_operation_limit": "10000.000000",
+    "expires_at": 1798308271,
+    "why_not_in_R": "it draws on the budget"
+   },
+   {
+    "kind": "mandate b",
+    "address": "7MUEkivph7HLZPvSKHWxYaqguoRvkmwyXejMhxP3RCmL",
+    "per_operation_limit": "10000.000000",
+    "expires_at": 1798308271,
+    "why_not_in_R": "it draws on the budget"
+   },
+   {
+    "kind": "credit line",
+    "address": "G5JDD6vfruGZ7qjupZL4WURegkU1MLmoTnNDxUUe9mut",
+    "limit": "20000.000000",
+    "why_not_in_R": "financing for the orders, consented by the financier: no agent's reach"
+   },
+   {
+    "kind": "order 1",
+    "claim": "DRcericKcmKz7EiC2rLezTWBtMJtQgSKMM4qgapuM8pT",
+    "why_not_in_R": "an accepted right, held on the budget"
+   },
+   {
+    "kind": "order 2",
+    "claim": "CvB6MR5zr8byYkVzufzUtbSuUQJr1VZBhRS3fgfh2vrH",
+    "why_not_in_R": "an accepted right, held on the budget"
+   }
+  ],
+  "read_at_cluster_time": 1798136655,
+  "R": "50.000000"
+ },
+ "not_sent": {
+  "after": "setup: guardians",
+  "reason": "its guardian enrolment is refused ListNotSurvivable (854, build-6): a classical-rank owner may not list a guardian list that would not survive the loss of one guardian, and this party lists a single ML-DSA-87 guardian, as on Dec 21; every later row of this party is not sent. Its prime carries its story, set up with a second ML-DSA-87 guardian",
+  "carried_by": "account-7p"
+ }
+}

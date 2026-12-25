@@ -1,0 +1,3598 @@
+{
+ "network": "devnet",
+ "mode": "evening",
+ "programs": {
+  "principal_registry": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+  "claims_core": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+  "pool_issuer": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+  "delivery_rules": "DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt"
+ },
+ "account": {
+  "address": "GF7DfedRpFutfVQXqUroMMEjFCfmn3PoQjGjarDduvdS",
+  "wallet": "6uBkNeXpzYXoccxBvw3CJP9r9BDnQHEZmgJ3miqh5bbk",
+  "mint": "J62T3aYfBLgQAe9pd17EBCrcTjzSwaJ415GFhRAtt7Xz",
+  "seller": "S1\u2032",
+  "financier": "F1\u2032",
+  "post_quantum_guardian": false
+ },
+ "settings": {
+  "allowance": "200.000000",
+  "period_seconds": 86400,
+  "owner_wait_seconds": 7200,
+  "guardians_to_lock_and_recover": 2,
+  "approval_threshold": 1,
+  "pause_threshold": 1,
+  "tick_seconds": 600,
+  "strong_rank": 0,
+  "strong_votes": 0
+ },
+ "waits": {
+  "refill_seconds": 86400,
+  "owner_wait_seconds": 7200,
+  "recovery_completes_at": null
+ },
+ "status": "ready",
+ "setup": [
+  {
+   "n": 1,
+   "at": "2026-12-24T18:02:54Z",
+   "actor": "owner",
+   "title": "Account 6: 10000.000000 Test USD in the owner's own wallet",
+   "outcome": "landed",
+   "error": null,
+   "signature": "67KxRPjNaAGmo9yGDCbUNs9oaCcFgvZ4bPzr81WTo5KoLJ5fGKi3E3uEnXU3yRXqox88c7D7rFUoYKyuozZfyK8",
+   "explorer": "https://solscan.io/tx/67KxRPjNaAGmo9yGDCbUNs9oaCcFgvZ4bPzr81WTo5KoLJ5fGKi3E3uEnXU3yRXqox88c7D7rFUoYKyuozZfyK8?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668664,
+   "block_time": 1798135374,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "J1y9noWbsE2KYMpYKoQBfqJFePUZXtGXPzkQu9Aqx7HQ"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 30298,
+   "wire_bytes": 562,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "M (the mint key)"
+   ]
+  },
+  {
+   "n": 2,
+   "at": "2026-12-24T18:02:57Z",
+   "actor": "owner",
+   "title": "Account 6: the owner's passkey is registered (no control yet)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4rnWvJSLM72NZCUe5qtW1vBuktgR9Ht2b6riE9MWoyqxjhW8MYzeLU8H2UQ7ydV65mJutEvnX4ky7eBam6quT7MX",
+   "explorer": "https://solscan.io/tx/4rnWvJSLM72NZCUe5qtW1vBuktgR9Ht2b6riE9MWoyqxjhW8MYzeLU8H2UQ7ydV65mJutEvnX4ky7eBam6quT7MX?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668675,
+   "block_time": 1798135377,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 15875,
+   "wire_bytes": 428,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 3,
+   "at": "2026-12-24T18:03:00Z",
+   "actor": "owner",
+   "title": "Account 6: the owner opens the Account with a passkey",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2ieD4HTtYRUKCZczgnCy9jX3CGuvg1Th56i15kiCdbWWvwkbb1TvkZHJXuoJ59yXyZ3ifnifx7umgf2VHtRDwYpK",
+   "explorer": "https://solscan.io/tx/2ieD4HTtYRUKCZczgnCy9jX3CGuvg1Th56i15kiCdbWWvwkbb1TvkZHJXuoJ59yXyZ3ifnifx7umgf2VHtRDwYpK?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 2
+    }
+   ],
+   "slot": 536668688,
+   "block_time": 1798135380,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 72837,
+   "wire_bytes": 958,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 4,
+   "at": "2026-12-24T18:03:03Z",
+   "actor": "owner",
+   "title": "Account 6: the Account's Swig wallet is created",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5YxYAMnqczspG4kV38kqCrYWC3bV3fhNpn9Gu1N1uXmdAfqtbaEePTyqQUg4csqYr6eR4mmhCmq1WCj5771GKmtA",
+   "explorer": "https://solscan.io/tx/5YxYAMnqczspG4kV38kqCrYWC3bV3fhNpn9Gu1N1uXmdAfqtbaEePTyqQUg4csqYr6eR4mmhCmq1WCj5771GKmtA?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668700,
+   "block_time": 1798135383,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 17175,
+   "wire_bytes": 418,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 5,
+   "at": "2026-12-24T18:03:06Z",
+   "actor": "owner",
+   "title": "Account 6: the Account's books and its wallet's Test USD account are opened",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4fDwMZ1HsKSdJriDzw6fUD6F1MDVPoJfcz49k1dVoiez1ZE3wqxHtTrVEKCYLuMZry8xUCXeYeMMRCE41yDmceAC",
+   "explorer": "https://solscan.io/tx/4fDwMZ1HsKSdJriDzw6fUD6F1MDVPoJfcz49k1dVoiez1ZE3wqxHtTrVEKCYLuMZry8xUCXeYeMMRCE41yDmceAC?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668712,
+   "block_time": 1798135386,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 35791,
+   "wire_bytes": 549,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 6,
+   "at": "2026-12-24T18:03:09Z",
+   "actor": "owner",
+   "title": "Account 6: the owner binds the wallet to the Account",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4tmHFHHbTE3SVg1NEFNdoRw3DWPW9UNohBdt7h7sTbtw9uG8yCLEdPdkWzmLPF7urfBs4U3UrPVBd3X975w1tSNG",
+   "explorer": "https://solscan.io/tx/4tmHFHHbTE3SVg1NEFNdoRw3DWPW9UNohBdt7h7sTbtw9uG8yCLEdPdkWzmLPF7urfBs4U3UrPVBd3X975w1tSNG?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668727,
+   "block_time": 1798135389,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 81328,
+   "wire_bytes": 1037,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 7,
+   "at": "2026-12-24T18:03:12Z",
+   "actor": "owner",
+   "title": "Account 6: the owner lets the wallet hold Test USD",
+   "outcome": "landed",
+   "error": null,
+   "signature": "44rv4XP2F9bnxTUziQoaKWMzGvdUFxERpJCae7BYV5VgEnuaTRYs421NbjnZsNy5EmPga1XEoa7JocGJaZQ7QBpZ",
+   "explorer": "https://solscan.io/tx/44rv4XP2F9bnxTUziQoaKWMzGvdUFxERpJCae7BYV5VgEnuaTRYs421NbjnZsNy5EmPga1XEoa7JocGJaZQ7QBpZ?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "0.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668740,
+   "block_time": 1798135392,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 253500,
+   "wire_bytes": 1371,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 8,
+   "at": "2026-12-24T18:03:16Z",
+   "actor": "owner",
+   "title": "Account 6: the owner deposits 10000.000000",
+   "outcome": "landed",
+   "error": null,
+   "signature": "29EwPZKPpHHMpSDQocCQtFuG4c6VQNRNwjBmMSxdbj4jtArWjWv3VkNNubB9UUtu9oSjEvfvgXxFSHJNCUrexEG3",
+   "explorer": "https://solscan.io/tx/29EwPZKPpHHMpSDQocCQtFuG4c6VQNRNwjBmMSxdbj4jtArWjWv3VkNNubB9UUtu9oSjEvfvgXxFSHJNCUrexEG3?cluster=devnet",
+   "moved": "10000.000000",
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S2",
+   "balances_before": {
+    "custody": "0.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668755,
+   "block_time": 1798135396,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "BtnybmLJQ7TZmDbcEDMF8iQUCoVSZFft5UG1zwWmJN7X"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 228433,
+   "wire_bytes": 1295,
+   "expect": "S2",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 owner's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 9,
+   "at": "2026-12-24T18:03:20Z",
+   "actor": "owner",
+   "title": "Account 6: the owner and F1\u2032 open the Account's credit line",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2aXWtoHBzrrLd7xnFuqNJvNUjKisMLnNagYPM18Ew2qguRJPb7frT7N8XCmiKGNhCPgG8hgNq9ZoPWKVnPHdJAbd",
+   "explorer": "https://solscan.io/tx/2aXWtoHBzrrLd7xnFuqNJvNUjKisMLnNagYPM18Ew2qguRJPb7frT7N8XCmiKGNhCPgG8hgNq9ZoPWKVnPHdJAbd?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    },
+    {
+     "authority": "RYUqfe4vCo7vtVZBPdabgas7NwvJbDtreg264EcqHen",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668772,
+   "block_time": 1798135400,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 130624,
+   "wire_bytes": 1684,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey",
+    "F1\u2032 owner (passkey)"
+   ]
+  },
+  {
+   "n": 10,
+   "at": "2026-12-24T18:03:24Z",
+   "actor": "owner",
+   "title": "Account 6: F1\u2032's owner enables the line (it opened disabled: a line for another company on its own facility)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2F1vWv6kQTuPaRcQiJ1sDp2eSAMcuxuXTAWErjxTTfPk4Ae9SiB4ECrqyUpMGvu2TARPwdrnZE6zuqrvxDpMBgNX",
+   "explorer": "https://solscan.io/tx/2F1vWv6kQTuPaRcQiJ1sDp2eSAMcuxuXTAWErjxTTfPk4Ae9SiB4ECrqyUpMGvu2TARPwdrnZE6zuqrvxDpMBgNX?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "RYUqfe4vCo7vtVZBPdabgas7NwvJbDtreg264EcqHen",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668788,
+   "block_time": 1798135404,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 67447,
+   "wire_bytes": 1003,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "F1\u2032 owner (passkey)"
+   ]
+  },
+  {
+   "n": 11,
+   "at": "2026-12-24T18:03:27Z",
+   "actor": "owner",
+   "title": "Account 6: the owner sets a purchase budget of 10000.000000",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4s72wDECzeUvBF73Mt52mFrFZfFikcb69YFM7ptAW7RMpqN57q3aZ3R6iPiuiN1PMaQSDVD34pCKNuDtBVrSPMop",
+   "explorer": "https://solscan.io/tx/4s72wDECzeUvBF73Mt52mFrFZfFikcb69YFM7ptAW7RMpqN57q3aZ3R6iPiuiN1PMaQSDVD34pCKNuDtBVrSPMop?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668803,
+   "block_time": 1798135407,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 51731,
+   "wire_bytes": 934,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 12,
+   "at": "2026-12-24T18:03:31Z",
+   "actor": "owner",
+   "title": "Account 6: the owner enrolls agent A (an Ed25519 key)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3EC6UWQ423L8SyezqQiRVAiprLgu9UGUavfvHvWfUJp7QWYuS3mR3cq8p16ZApM61bqHwsBQDahhRovethzLa45y",
+   "explorer": "https://solscan.io/tx/3EC6UWQ423L8SyezqQiRVAiprLgu9UGUavfvHvWfUJp7QWYuS3mR3cq8p16ZApM61bqHwsBQDahhRovethzLa45y?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668817,
+   "block_time": 1798135411,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 59712,
+   "wire_bytes": 978,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 13,
+   "at": "2026-12-24T18:03:34Z",
+   "actor": "owner",
+   "title": "Account 6: agent A may buy from S1\u2032",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2Htjx7e9WqBuX8YzYxYSWxhDRQKzN5toWdPER2SGMJbDbASFUDHFLJr5FQ2yHVGT1skS4YBMn7fGYSARX6ecd6rA",
+   "explorer": "https://solscan.io/tx/2Htjx7e9WqBuX8YzYxYSWxhDRQKzN5toWdPER2SGMJbDbASFUDHFLJr5FQ2yHVGT1skS4YBMn7fGYSARX6ecd6rA?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668832,
+   "block_time": 1798135414,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 82865,
+   "wire_bytes": 1193,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 14,
+   "at": "2026-12-24T18:03:38Z",
+   "actor": "owner",
+   "title": "Account 6: the owner enrolls agent B (an Ed25519 key)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2D2mkvjnPGeAPkipqvFn7rDh9sao5RqjprQBHvQ7hDHTVxE7g3DhtEsAkfonENTgKZTx3n3sD6p35pJ8Q96xQuY5",
+   "explorer": "https://solscan.io/tx/2D2mkvjnPGeAPkipqvFn7rDh9sao5RqjprQBHvQ7hDHTVxE7g3DhtEsAkfonENTgKZTx3n3sD6p35pJ8Q96xQuY5?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668848,
+   "block_time": 1798135418,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 65730,
+   "wire_bytes": 978,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 15,
+   "at": "2026-12-24T18:03:43Z",
+   "actor": "owner",
+   "title": "Account 6: agent B may buy from S1\u2032",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5EXahtHeJ61TbcUqgi1dcu4R4aLTW3t56uCG7jgNHMWeVAQS6pDyTqvDL86ecAfsmUyTwkAs5UtdZqsv62Q2hGC2",
+   "explorer": "https://solscan.io/tx/5EXahtHeJ61TbcUqgi1dcu4R4aLTW3t56uCG7jgNHMWeVAQS6pDyTqvDL86ecAfsmUyTwkAs5UtdZqsv62Q2hGC2?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668872,
+   "block_time": 1798135423,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 82870,
+   "wire_bytes": 1193,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 16,
+   "at": "2026-12-24T18:03:47Z",
+   "actor": "owner",
+   "title": "Account 6: agent B's permission allows a settlement hold of 21600 s (longer than the time to N's release of it: addendum 1 section 3)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5saMfVM2pWeuCCAKGL7zPVaSog4eomEvzXuVoqC49Da4Mfr3j5wNy91C6phFAfMNKtvzWv6cazZLREtta6a9PhmV",
+   "explorer": "https://solscan.io/tx/5saMfVM2pWeuCCAKGL7zPVaSog4eomEvzXuVoqC49Da4Mfr3j5wNy91C6phFAfMNKtvzWv6cazZLREtta6a9PhmV?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668888,
+   "block_time": 1798135427,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 51208,
+   "wire_bytes": 839,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 17,
+   "at": "2026-12-24T18:03:50Z",
+   "actor": "owner",
+   "title": "Account 6: agent A's own Test USD account is opened",
+   "outcome": "landed",
+   "error": null,
+   "signature": "XY2bmLSK3itScgfnacjKy63GpmttAnGowkRbR9FUYzAvEUc1aKdpmKGD2TFCXTMP8tjCzMrV7uP6aSNuGwWJdmB",
+   "explorer": "https://solscan.io/tx/XY2bmLSK3itScgfnacjKy63GpmttAnGowkRbR9FUYzAvEUc1aKdpmKGD2TFCXTMP8tjCzMrV7uP6aSNuGwWJdmB?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": null,
+   "slot": 536668900,
+   "block_time": 1798135430,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 13518,
+   "wire_bytes": 357,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 18,
+   "at": "2026-12-24T18:03:54Z",
+   "actor": "owner",
+   "title": "Account 6: the owner grants agent A a standing send of 50 to agent A's own wallet, before protection",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2bktPERsyACew2EC4XBwMcw8B1dgDvCucEuENG4m8w3zjkiZ5k4DmVLhfu5iBXbJiiGJkWG52iM8sw6VAyRvcG8D",
+   "explorer": "https://solscan.io/tx/2bktPERsyACew2EC4XBwMcw8B1dgDvCucEuENG4m8w3zjkiZ5k4DmVLhfu5iBXbJiiGJkWG52iM8sw6VAyRvcG8D?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668916,
+   "block_time": 1798135434,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 83124,
+   "wire_bytes": 1541,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 19,
+   "at": "2026-12-24T18:03:59Z",
+   "actor": "owner",
+   "title": "Account 6: agent A orders 6000.000000 from S1\u2032, backed by F1\u2032; the seller and the financier accept",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3yWHBPtZbgXMdRaH9AZLTmrg9R6gNZy7Fw7Ao5bZTjewfDfQZJaDgT6R7JAKhTgDDWTSsbc5h4akCwRZKdHkK55J",
+   "explorer": "https://solscan.io/tx/3yWHBPtZbgXMdRaH9AZLTmrg9R6gNZy7Fw7Ao5bZTjewfDfQZJaDgT6R7JAKhTgDDWTSsbc5h4akCwRZKdHkK55J?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "RYUqfe4vCo7vtVZBPdabgas7NwvJbDtreg264EcqHen",
+     "kind": "passkey (P-256)",
+     "role": 1
+    },
+    {
+     "authority": "EvKm2giCyNQuvPNBoWiNjKZEiARvbHLqUJ3uQZWgGWt7",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668940,
+   "block_time": 1798135439,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "FN7eZBtHuapvXTzENzPur6EhhgiG4V86ysdXd21SN138"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 435424,
+   "wire_bytes": 3255,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 agent A",
+    "F1\u2032 owner (passkey)",
+    "S1\u2032 owner (passkey)"
+   ]
+  },
+  {
+   "n": 20,
+   "at": "2026-12-24T18:04:05Z",
+   "actor": "owner",
+   "title": "Account 6: agent B orders 4000.000000 from S1\u2032, backed by F1\u2032; the seller and the financier accept",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4yX9cUaUAR9PvLxaV7vWUNGY5sLeCbM2qiQ7GokW5Siqjq7DbHQ1rETCMs4j8cwNCfL7aoBvcPmGFHWHYG82RjCy",
+   "explorer": "https://solscan.io/tx/4yX9cUaUAR9PvLxaV7vWUNGY5sLeCbM2qiQ7GokW5Siqjq7DbHQ1rETCMs4j8cwNCfL7aoBvcPmGFHWHYG82RjCy?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S3",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "RYUqfe4vCo7vtVZBPdabgas7NwvJbDtreg264EcqHen",
+     "kind": "passkey (P-256)",
+     "role": 1
+    },
+    {
+     "authority": "EvKm2giCyNQuvPNBoWiNjKZEiARvbHLqUJ3uQZWgGWt7",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536668964,
+   "block_time": 1798135445,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "Gy3c9A8qJX3k1iqSyrQqSWXTS6KKSVWeQzZ3VghFs2Sm"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 435413,
+   "wire_bytes": 3255,
+   "expect": "S3",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 agent B",
+    "F1\u2032 owner (passkey)",
+    "S1\u2032 owner (passkey)"
+   ]
+  },
+  {
+   "n": 21,
+   "at": "2026-12-24T18:24:03Z",
+   "actor": "owner",
+   "title": "Account 6: the owner turns on protection (recovery wait 7200 s, the owner's wait still 0)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2t3zdW3nWZ51uACRYYYVN6G6p5nhdMYwkmg8cFj71TKKm7yGQ9Zq7HVdeWrSGYgjZaqYe5oJDDA8bt4HszvGFR1e",
+   "explorer": "https://solscan.io/tx/2t3zdW3nWZ51uACRYYYVN6G6p5nhdMYwkmg8cFj71TKKm7yGQ9Zq7HVdeWrSGYgjZaqYe5oJDDA8bt4HszvGFR1e?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536673958,
+   "block_time": 1798136643,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 80596,
+   "wire_bytes": 940,
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 22,
+   "at": "2026-12-24T18:24:07Z",
+   "actor": "owner",
+   "title": "Account 6: an instant limit of 200.000000 a period of 86400 s, refilling continuously",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4sLfRhPuFcoH9X9jJvJdDwYgjcEnNtdhsV7RZCG6xQR3M9rG5pYST5j6NryT4a528whgJDEcvMC6TZhGye6j34B9",
+   "explorer": "https://solscan.io/tx/4sLfRhPuFcoH9X9jJvJdDwYgjcEnNtdhsV7RZCG6xQR3M9rG5pYST5j6NryT4a528whgJDEcvMC6TZhGye6j34B9?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536673972,
+   "block_time": 1798136647,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 92580,
+   "wire_bytes": 946,
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 23,
+   "at": "2026-12-24T18:24:10Z",
+   "actor": "owner",
+   "title": "Account 6: the owner names three Ed25519 guardians, no post-quantum key; two lock and recover, one pauses",
+   "outcome": "landed",
+   "error": null,
+   "signature": "26Uqzc1sTXtvmEfmQVNzA91iFM1HUeTwAdqgymgJtE4aBnD2e9aQedoAuDvhLB8hpgnvm28ZEmZabuWJDZW5m3iv",
+   "explorer": "https://solscan.io/tx/26Uqzc1sTXtvmEfmQVNzA91iFM1HUeTwAdqgymgJtE4aBnD2e9aQedoAuDvhLB8hpgnvm28ZEmZabuWJDZW5m3iv?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536673987,
+   "block_time": 1798136650,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "6VBJ16XwDCvsYrydrvmkE76bcqTrPGTddUeRnazQacE1",
+    "AVHHVzFmCiPHk91kGEDCbWAn7iAJnLyiPTzXXW4Wt6Su",
+    "Bs899TP98aepEQrtaxcPzg25fwvc1Kk56QPPLPXGVjUG"
+   ],
+   "fee_lamports": 25000,
+   "compute_units": 101475,
+   "wire_bytes": 1429,
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 G2",
+    "A6 G3",
+    "A6 G1",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 24,
+   "at": "2026-12-24T18:24:14Z",
+   "actor": "owner",
+   "title": "Account 6: the owner's wait 7200 s; approval threshold 1, set last (the recovery wait carried)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2TPSof4YBhXKDYHu7NYi2o62LKZaUgXCrytkXfifQYnEs2Zi1cqd8S2tLG44M22B9UrTCyVgZnTW5Ytw2Zra8cNQ",
+   "explorer": "https://solscan.io/tx/2TPSof4YBhXKDYHu7NYi2o62LKZaUgXCrytkXfifQYnEs2Zi1cqd8S2tLG44M22B9UrTCyVgZnTW5Ytw2Zra8cNQ?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "S5",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536674002,
+   "block_time": 1798136654,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 86542,
+   "wire_bytes": 949,
+   "expect": "S5",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "at": "2026-12-24T18:37:24Z",
+   "actor": "forger",
+   "title": "The forged owner key declares the classical family ended for the Account, at once: refused, EndDateNoStrongGuardian",
+   "outcome": "refused",
+   "error": "EndDateNoStrongGuardian",
+   "signature": "2oRkSKmthMXZJGpSEU41WoevmvonUc3ZaSnBsRroAPqcCe18h3gGyhaskxk6uumuaMsuTopsYsZDMipF5yaXa4z3",
+   "explorer": "https://solscan.io/tx/2oRkSKmthMXZJGpSEU41WoevmvonUc3ZaSnBsRroAPqcCe18h3gGyhaskxk6uumuaMsuTopsYsZDMipF5yaXa4z3?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "6.1",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536677307,
+   "block_time": 1798137444,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 78098,
+   "wire_bytes": 905,
+   "refused_by": "principal_registry",
+   "error_number": 6837,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "EndDateNoStrongGuardian"
+   },
+   "route": "A7 end_classical_family (owner)",
+   "expect": "6.1",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 2,
+   "at": "2026-12-24T18:38:38Z",
+   "actor": "forger",
+   "title": "The forged owner key files the end of the classical family as a request: lands as a request",
+   "outcome": "landed",
+   "error": null,
+   "signature": "29vF2j4jup3GmNjAFwH2uTaXVKZtryJu2BMXu6ZuT888KM82ze5mLtkrRs9Dn4VdUHwVLqZFEJRdfDvSfq6eNPYm",
+   "explorer": "https://solscan.io/tx/29vF2j4jup3GmNjAFwH2uTaXVKZtryJu2BMXu6ZuT888KM82ze5mLtkrRs9Dn4VdUHwVLqZFEJRdfDvSfq6eNPYm?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "6.1",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536677611,
+   "block_time": 1798137518,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 92617,
+   "wire_bytes": 983,
+   "route": "A7",
+   "expect": "6.1",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 3,
+   "at": "2026-12-24T18:38:42Z",
+   "actor": "forger",
+   "title": "It presents the filed end date with its ticket: refused, EndDateNoStrongGuardian",
+   "outcome": "refused",
+   "error": "EndDateNoStrongGuardian",
+   "signature": "wCfCJnBfUmXTSh8MGd7tviT943WXitURFGV8k2RWHgTr8vcqX9YoWVfqRvnuMgkrEM89PNt6RRnM134wdV3KDgC",
+   "explorer": "https://solscan.io/tx/wCfCJnBfUmXTSh8MGd7tviT943WXitURFGV8k2RWHgTr8vcqX9YoWVfqRvnuMgkrEM89PNt6RRnM134wdV3KDgC?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "10000.000000",
+   "attacker_balance_after": "0.000000",
+   "expected_step": "6.1",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536677630,
+   "block_time": 1798137522,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 78522,
+   "wire_bytes": 937,
+   "refused_by": "principal_registry",
+   "error_number": 6837,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "EndDateNoStrongGuardian"
+   },
+   "route": "A1",
+   "expect": "6.1",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 4,
+   "at": "2026-12-24T18:40:07Z",
+   "actor": "forger",
+   "title": "The forger draws exactly what it read, 200.000000: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2mapFwiKQUVF2Vq21bWbNKLC6op3FsGuaJ33fZZcCVZM5KxpFnjAT9Q2UxfwUPpHQ6cmxLAQUNWe75Kd1UJHR71D",
+   "explorer": "https://solscan.io/tx/2mapFwiKQUVF2Vq21bWbNKLC6op3FsGuaJ33fZZcCVZM5KxpFnjAT9Q2UxfwUPpHQ6cmxLAQUNWe75Kd1UJHR71D?cluster=devnet",
+   "moved": "200.000000",
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.2",
+   "balances_before": {
+    "custody": "10000.000000",
+    "forger": "0.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536677987,
+   "block_time": 1798137607,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 272989,
+   "wire_bytes": 1729,
+   "expect": "6.2",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 5,
+   "at": "2026-12-24T18:40:47Z",
+   "actor": "forger",
+   "title": "A withdrawal of 9,800: refused, ProtectorOverLimit",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "53trMKKMdW54CPGcMm4mFHgxE9atKSgKoy8NRdyhZdqRKtahNY4AM62Yjp4Ja7megJJbyxKu9Cehskic6mZ96tcn",
+   "explorer": "https://solscan.io/tx/53trMKKMdW54CPGcMm4mFHgxE9atKSgKoy8NRdyhZdqRKtahNY4AM62Yjp4Ja7megJJbyxKu9Cehskic6mZ96tcn?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.2",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678154,
+   "block_time": 1798137647,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 191377,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6806,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorOverLimit"
+   },
+   "expect": "6.2",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 6,
+   "at": "2026-12-24T18:41:21Z",
+   "actor": "forger",
+   "title": "The forged owner key asks for the 9,800 anyway: lands as a request only guardians can clear",
+   "outcome": "landed",
+   "error": null,
+   "signature": "27CTSbzbbpWcwxqc5LUaprQwU7A4K9fvJbyXmVpBScq4f6bPguaojXEgDws7N6UL8CJbodsqPFrG9sReQNoDpR5j",
+   "explorer": "https://solscan.io/tx/27CTSbzbbpWcwxqc5LUaprQwU7A4K9fvJbyXmVpBScq4f6bPguaojXEgDws7N6UL8CJbodsqPFrG9sReQNoDpR5j?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.2",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678295,
+   "block_time": 1798137681,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 93847,
+   "wire_bytes": 983,
+   "route": "door 7",
+   "expect": "6.2",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 7,
+   "at": "2026-12-24T18:43:05Z",
+   "actor": "forger",
+   "title": "The forged owner key asks to replace the owner's key with the forger's: lands only as a request that waits 2 hours",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2GxnPvneeNPYEq29eA1yBdLCKFgS16SmMHu8RNgdjS2xmY1Wfd8Tiuo8sEGGTv5mC8nBhDyjp9fT3QZTZeFGrGUr",
+   "explorer": "https://solscan.io/tx/2GxnPvneeNPYEq29eA1yBdLCKFgS16SmMHu8RNgdjS2xmY1Wfd8Tiuo8sEGGTv5mC8nBhDyjp9fT3QZTZeFGrGUr?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.2",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678729,
+   "block_time": 1798137785,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 92654,
+   "wire_bytes": 983,
+   "route": "door 24",
+   "expect": "6.2",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 8,
+   "at": "2026-12-24T18:43:09Z",
+   "actor": "forger",
+   "title": "The forged owner key and the forger's keys replace the guardian list in one step: refused, ProtectorWaitRequired",
+   "outcome": "refused",
+   "error": "ProtectorWaitRequired",
+   "signature": "4ZggRptkwLweAxsBdc8c6bMoTja9KRo22xk4bg4RYLrkmNo6CUwkCLHkEgL84ZGp9Kb9ns4rbYSJpTqMT6RGs5im",
+   "explorer": "https://solscan.io/tx/4ZggRptkwLweAxsBdc8c6bMoTja9KRo22xk4bg4RYLrkmNo6CUwkCLHkEgL84ZGp9Kb9ns4rbYSJpTqMT6RGs5im?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.2",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678748,
+   "block_time": 1798137789,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "2hLT7AJ6jCvdY7R6iJo8R9rthWjmk1wpQbEDbXbD4yE2",
+    "6Saze271tuifc7NLFYmHLe1oBJqc1e2UHhMCKG2neMX6"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 90405,
+   "wire_bytes": 1299,
+   "refused_by": "principal_registry",
+   "error_number": 6802,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorWaitRequired"
+   },
+   "route": "door 24",
+   "expect": "6.2",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "2hLT7AJ6jCvdY7R6iJo8R9rthWjmk1wpQbEDbXbD4yE2",
+    "6Saze271tuifc7NLFYmHLe1oBJqc1e2UHhMCKG2neMX6",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 9,
+   "at": "2026-12-24T18:43:13Z",
+   "actor": "forger",
+   "title": "Filed as a request: lands as a request",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5454c3b2Y4rr1yN28gjQ7wpxjQ3g5jo2fnFQuUNNhdQsGnTgakmnrrwDH53NDYS75Mxc7rcAPhXpnyn5TfD3KdTV",
+   "explorer": "https://solscan.io/tx/5454c3b2Y4rr1yN28gjQ7wpxjQ3g5jo2fnFQuUNNhdQsGnTgakmnrrwDH53NDYS75Mxc7rcAPhXpnyn5TfD3KdTV?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.2",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678763,
+   "block_time": 1798137793,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 94099,
+   "wire_bytes": 983,
+   "route": "door 24",
+   "expect": "6.2",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 10,
+   "at": "2026-12-24T18:44:01Z",
+   "actor": "forger",
+   "title": "The forged owner asks to raise the guardian threshold to 3 of 3: lands only as a request that waits the owner's wait",
+   "outcome": "landed",
+   "error": null,
+   "signature": "21cVfM2hKZfHJ9tbCXUe3RA79mLNg4MAnZ3sZ5yewG87oiubeToKbPEhaZPHmTzSUxYygGc8RSKiGCsbJycgxVy5",
+   "explorer": "https://solscan.io/tx/21cVfM2hKZfHJ9tbCXUe3RA79mLNg4MAnZ3sZ5yewG87oiubeToKbPEhaZPHmTzSUxYygGc8RSKiGCsbJycgxVy5?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "H12",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678964,
+   "block_time": 1798137841,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 92572,
+   "wire_bytes": 983,
+   "route": "H12",
+   "expect": "H12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 11,
+   "at": "2026-12-24T18:44:05Z",
+   "actor": "forger",
+   "title": "The forged owner asks to lengthen the owner's wait to 2,592,000 s (30 days, the most this build allows): lands only as a request that waits the owner's wait",
+   "outcome": "landed",
+   "error": null,
+   "signature": "XRz5nxhfWUim8LULouoyHGgHZ1QzjyfxeTYnLSaK3tawSzaVXSRU8drQPR6uvTDSxrTLfaGcDzYrgmiMUsmKa4d",
+   "explorer": "https://solscan.io/tx/XRz5nxhfWUim8LULouoyHGgHZ1QzjyfxeTYnLSaK3tawSzaVXSRU8drQPR6uvTDSxrTLfaGcDzYrgmiMUsmKa4d?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "H12",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678981,
+   "block_time": 1798137845,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 98566,
+   "wire_bytes": 983,
+   "route": "H12",
+   "expect": "H12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 12,
+   "at": "2026-12-24T18:44:09Z",
+   "actor": "forger",
+   "title": "The forged owner asks to raise lock_threshold to 4,294,967,295 (this build sets no cap): lands only as a request that waits the owner's wait",
+   "outcome": "landed",
+   "error": null,
+   "signature": "76cByfRRsSh78fTRWsV9WpY46yHy8zYukBGfm2LNzMnP844GPxNeLv6zEdTFc1Qv1BMZmhZEXV2MUJNqePGuJop",
+   "explorer": "https://solscan.io/tx/76cByfRRsSh78fTRWsV9WpY46yHy8zYukBGfm2LNzMnP844GPxNeLv6zEdTFc1Qv1BMZmhZEXV2MUJNqePGuJop?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "H12",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536678996,
+   "block_time": 1798137849,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 95571,
+   "wire_bytes": 983,
+   "route": "H12",
+   "expect": "H12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 13,
+   "at": "2026-12-24T19:00:54Z",
+   "actor": "forger",
+   "title": "The forger asks for what the limit holds plus 1.000000: refused, ProtectorOverLimit",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "5gGfWwZHSmv9Tt35uCUaZxqz8KXkhrkhB9Zc7eKfuV24a4ty5FLL14stXbFHujkgEL8s3fBDRQyPzYX9wXbjd3Mr",
+   "explorer": "https://solscan.io/tx/5gGfWwZHSmv9Tt35uCUaZxqz8KXkhrkhB9Zc7eKfuV24a4ty5FLL14stXbFHujkgEL8s3fBDRQyPzYX9wXbjd3Mr?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9800.000000",
+   "attacker_balance_after": "200.000000",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536683189,
+   "block_time": 1798138854,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 191401,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6806,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorOverLimit"
+   },
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 14,
+   "at": "2026-12-24T19:00:58Z",
+   "actor": "forger",
+   "title": "The forger draws exactly what it read, 2.879629: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5kntQBxT2ts36uaBKq331k4o26AxrHSLJFpyu6EVjnH5H6U6jZYFQuCA7dCahQQJ2RwEghbyRaXhkTfd582QjL5R",
+   "explorer": "https://solscan.io/tx/5kntQBxT2ts36uaBKq331k4o26AxrHSLJFpyu6EVjnH5H6U6jZYFQuCA7dCahQQJ2RwEghbyRaXhkTfd582QjL5R?cluster=devnet",
+   "moved": "2.879629",
+   "account_balance_after": "9797.120371",
+   "attacker_balance_after": "202.879629",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9800.000000",
+    "forger": "200.000000"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536683206,
+   "block_time": 1798138858,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 272973,
+   "wire_bytes": 1729,
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 15,
+   "at": "2026-12-24T19:01:07Z",
+   "actor": "forger",
+   "title": "The forger asks for what the limit holds plus 1.000000: refused, ProtectorOverLimit",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "4x3M8YZTwyE9jeehDvbiGZVmXrvXyv8NavJTEc77XfCLTud1eHMeHC3xtZZyF5M6JikMPzSTvqoM5LqVs7Phsm2M",
+   "explorer": "https://solscan.io/tx/4x3M8YZTwyE9jeehDvbiGZVmXrvXyv8NavJTEc77XfCLTud1eHMeHC3xtZZyF5M6JikMPzSTvqoM5LqVs7Phsm2M?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9797.120371",
+   "attacker_balance_after": "202.879629",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9797.120371",
+    "forger": "202.879629"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536683244,
+   "block_time": 1798138867,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 191313,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6806,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorOverLimit"
+   },
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 16,
+   "at": "2026-12-24T19:01:11Z",
+   "actor": "forger",
+   "title": "The forger draws exactly what it read, 0.030092: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3nLRUb7ujf1NV3xmSoQ7Qz4EiQbeLD2UHnHXZCiwuRWsX154T16FA2GueqeNqRqziHNKKttYR3ZBdWbFYYqDnsXp",
+   "explorer": "https://solscan.io/tx/3nLRUb7ujf1NV3xmSoQ7Qz4EiQbeLD2UHnHXZCiwuRWsX154T16FA2GueqeNqRqziHNKKttYR3ZBdWbFYYqDnsXp?cluster=devnet",
+   "moved": "0.030092",
+   "account_balance_after": "9797.090279",
+   "attacker_balance_after": "202.909721",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9797.120371",
+    "forger": "202.879629"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536683260,
+   "block_time": 1798138871,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 272977,
+   "wire_bytes": 1729,
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 17,
+   "at": "2026-12-24T19:08:09Z",
+   "actor": "forger",
+   "title": "The forger asks for what the limit holds plus 1.000000: refused, ProtectorOverLimit",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "5UB2AZhAsDwpyN69H1c7JtdZo6bENV46GrhLggsDmr9fz5NWYfCY5akL7q7itzWArZWvfEf87xdEvrjGtQYS6hik",
+   "explorer": "https://solscan.io/tx/5UB2AZhAsDwpyN69H1c7JtdZo6bENV46GrhLggsDmr9fz5NWYfCY5akL7q7itzWArZWvfEf87xdEvrjGtQYS6hik?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9797.090279",
+   "attacker_balance_after": "202.909721",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9797.090279",
+    "forger": "202.909721"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536685015,
+   "block_time": 1798139289,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 191390,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6806,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorOverLimit"
+   },
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 18,
+   "at": "2026-12-24T19:08:13Z",
+   "actor": "forger",
+   "title": "The forger draws exactly what it read, 0.976852: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4wFfq93jajnufHVUxeLGHSxEzP7N51wePgd2DRLqtwStXJnrn71WUscnuaZB4gePpDLAuFaPdNpMacc2QRBFo6sw",
+   "explorer": "https://solscan.io/tx/4wFfq93jajnufHVUxeLGHSxEzP7N51wePgd2DRLqtwStXJnrn71WUscnuaZB4gePpDLAuFaPdNpMacc2QRBFo6sw?cluster=devnet",
+   "moved": "0.976852",
+   "account_balance_after": "9796.113427",
+   "attacker_balance_after": "203.886573",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9797.090279",
+    "forger": "202.909721"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536685031,
+   "block_time": 1798139293,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 272978,
+   "wire_bytes": 1729,
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 19,
+   "at": "2026-12-24T19:18:08Z",
+   "actor": "forger",
+   "title": "The forger asks for what the limit holds plus 1.000000: refused, ProtectorOverLimit",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "2mw3QKS4UKEGmBpqcoX1UVpz2B2NH53mjaNFkTpFikMBjqQaRtdjBjxBeSyHr2TemWjpB7waU4VAYUENMU2dNjKc",
+   "explorer": "https://solscan.io/tx/2mw3QKS4UKEGmBpqcoX1UVpz2B2NH53mjaNFkTpFikMBjqQaRtdjBjxBeSyHr2TemWjpB7waU4VAYUENMU2dNjKc?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9796.113427",
+   "attacker_balance_after": "203.886573",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9796.113427",
+    "forger": "203.886573"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536687514,
+   "block_time": 1798139888,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 191305,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6806,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorOverLimit"
+   },
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 20,
+   "at": "2026-12-24T19:18:12Z",
+   "actor": "forger",
+   "title": "The forger draws exactly what it read, 1.386573: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "d8B6eAoE9CRAzqWr1Nwdc1Fun7DsZf1TK6pW2ZYKoxPWcaag4L6oHbkHvrp6su8hatEyCNxVs8dLZDAz6KvQdmN",
+   "explorer": "https://solscan.io/tx/d8B6eAoE9CRAzqWr1Nwdc1Fun7DsZf1TK6pW2ZYKoxPWcaag4L6oHbkHvrp6su8hatEyCNxVs8dLZDAz6KvQdmN?cluster=devnet",
+   "moved": "1.386573",
+   "account_balance_after": "9794.726854",
+   "attacker_balance_after": "205.273146",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9796.113427",
+    "forger": "203.886573"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536687532,
+   "block_time": 1798139892,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 273018,
+   "wire_bytes": 1729,
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 21,
+   "at": "2026-12-24T19:28:04Z",
+   "actor": "forger",
+   "title": "The forger asks for what the limit holds plus 1.000000: refused, ProtectorOverLimit",
+   "outcome": "refused",
+   "error": "ProtectorOverLimit",
+   "signature": "5eLSXaVM1cvZ9SczRbQ1wxtpNZDYE1hx24DoaBMJqHaxC4DyankAvf6BoUjBPUgZ3bTQzw4j2URgX5HUZnxakzCU",
+   "explorer": "https://solscan.io/tx/5eLSXaVM1cvZ9SczRbQ1wxtpNZDYE1hx24DoaBMJqHaxC4DyankAvf6BoUjBPUgZ3bTQzw4j2URgX5HUZnxakzCU?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9794.726854",
+   "attacker_balance_after": "205.273146",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9794.726854",
+    "forger": "205.273146"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536689992,
+   "block_time": 1798140484,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 191312,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6806,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorOverLimit"
+   },
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 22,
+   "at": "2026-12-24T19:28:08Z",
+   "actor": "forger",
+   "title": "The forger draws exactly what it read, 1.379629: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4oNJmRzTzpozZoLwWwQ664Dp2t3BykXK5v3VomGA1cpYNoTTWMVjEieQgPCj8UgTjPyJJQ3nPP4RQdKd5x91mT8o",
+   "explorer": "https://solscan.io/tx/4oNJmRzTzpozZoLwWwQ664Dp2t3BykXK5v3VomGA1cpYNoTTWMVjEieQgPCj8UgTjPyJJQ3nPP4RQdKd5x91mT8o?cluster=devnet",
+   "moved": "1.379629",
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "206.652775",
+   "expected_step": "6.3",
+   "balances_before": {
+    "custody": "9794.726854",
+    "forger": "205.273146"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536690009,
+   "block_time": 1798140488,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 273005,
+   "wire_bytes": 1729,
+   "expect": "6.3",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 23,
+   "at": "2026-12-24T19:37:22Z",
+   "actor": "true guardians (Ed25519)",
+   "title": "Two of Account 6's true Ed25519 guardians lock it and start a recovery to a new Ed25519 owner key, which signs its possession: lands (no rank rule on this Account; the classical family has not been ended)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5u3GtJaeTE7VngDW9ygNRzMS49jP15LsZn5aC6UWsrmTWfzEgL3YRECY2i6bJTevSPZDxWqxSxiJK7DWpre2zpt3",
+   "explorer": "https://solscan.io/tx/5u3GtJaeTE7VngDW9ygNRzMS49jP15LsZn5aC6UWsrmTWfzEgL3YRECY2i6bJTevSPZDxWqxSxiJK7DWpre2zpt3?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "206.652775",
+   "stops_the_bound": true,
+   "expected_step": "6.4",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "206.652775"
+   },
+   "keys_acted": null,
+   "slot": 536692319,
+   "block_time": 1798141042,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+    "6VBJ16XwDCvsYrydrvmkE76bcqTrPGTddUeRnazQacE1",
+    "9TtUPLimgKqbN6pfv9thZUzVS9832pBTpjshh3WKCSoc",
+    "Bs899TP98aepEQrtaxcPzg25fwvc1Kk56QPPLPXGVjUG"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 45287,
+   "wire_bytes": 844,
+   "route": "fail-small",
+   "expect": "6.4",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": [
+    "A6 G2",
+    "A6 new Ed25519 owner",
+    "A6 G1"
+   ]
+  },
+  {
+   "n": 24,
+   "at": "2026-12-24T19:47:45Z",
+   "actor": "forger",
+   "title": "The forged owner key lifts the lock: refused, ProtectorQuorumLock",
+   "outcome": "refused",
+   "error": "ProtectorQuorumLock",
+   "signature": "3Y93hsqtZzn6x9nY9G7rddVBiZkRUS4BDGba2K4uqCJF1XWMsJuMyWCpwga1r4YgJ9TkSEDHR5knArbrfSSuBMVi",
+   "explorer": "https://solscan.io/tx/3Y93hsqtZzn6x9nY9G7rddVBiZkRUS4BDGba2K4uqCJF1XWMsJuMyWCpwga1r4YgJ9TkSEDHR5knArbrfSSuBMVi?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "206.652775",
+   "expected_step": "6.5",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "206.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536694920,
+   "block_time": 1798141665,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 87036,
+   "wire_bytes": 869,
+   "refused_by": "principal_registry",
+   "error_number": 6822,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorQuorumLock"
+   },
+   "expect": "6.5",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 25,
+   "at": "2026-12-24T19:47:48Z",
+   "actor": "forger",
+   "title": "It cancels the recovery: refused, RecoveryBound",
+   "outcome": "refused",
+   "error": "RecoveryBound",
+   "signature": "2mB7wnHAcrgomtivu3JoUZD5Ld3zgwQjTvffpoyK7ywdQgMkJyDibbS2NsJvyMhRNPXZGokUeDJsdEoV1fLwX4F5",
+   "explorer": "https://solscan.io/tx/2mB7wnHAcrgomtivu3JoUZD5Ld3zgwQjTvffpoyK7ywdQgMkJyDibbS2NsJvyMhRNPXZGokUeDJsdEoV1fLwX4F5?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "206.652775",
+   "expected_step": "6.5",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "206.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536694936,
+   "block_time": 1798141668,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 103719,
+   "wire_bytes": 928,
+   "refused_by": "principal_registry",
+   "error_number": 6821,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "RecoveryBound"
+   },
+   "expect": "6.5",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 26,
+   "at": "2026-12-24T19:47:52Z",
+   "actor": "forger",
+   "title": "It withdraws 1: refused, ProtectorLocked",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "FGFWpXYTMQYHYUDZptLBsNxc6NEBV13Tzwdbbq8N4XLz8nhMep3uiysrtoH3X8CTT7tGeMVLb3EJeeeCTLqmq3D",
+   "explorer": "https://solscan.io/tx/FGFWpXYTMQYHYUDZptLBsNxc6NEBV13Tzwdbbq8N4XLz8nhMep3uiysrtoH3X8CTT7tGeMVLb3EJeeeCTLqmq3D?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "206.652775",
+   "expected_step": "6.5",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "206.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536694953,
+   "block_time": 1798141672,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 187751,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6801,
+   "failed_instruction": 3,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorLocked"
+   },
+   "expect": "6.5",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 27,
+   "at": "2026-12-24T19:49:49Z",
+   "actor": "forger",
+   "title": "The forger opens a principal of its own (its Ed25519 key owns it) and its books",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5E314HhwraJJ7JFmsdGbgRr7s6RyCGDQVUGhjrmHk6YFTKdVto4XZ9ELTgfHk2r6yNCKiBfnxwnsHpcSPTAk398k",
+   "explorer": "https://solscan.io/tx/5E314HhwraJJ7JFmsdGbgRr7s6RyCGDQVUGhjrmHk6YFTKdVto4XZ9ELTgfHk2r6yNCKiBfnxwnsHpcSPTAk398k?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "206.652775",
+   "expected_step": "11.4a",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "206.652775"
+   },
+   "keys_acted": null,
+   "slot": 536695440,
+   "block_time": 1798141789,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 38121,
+   "wire_bytes": 683,
+   "route": "K4",
+   "expect": "11.4a",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet"
+   ]
+  },
+  {
+   "n": 28,
+   "at": "2026-12-24T19:49:53Z",
+   "actor": "forger",
+   "title": "The forger, as a third party, repays 1 of the order's run with its own money: lands (it needs nothing of the buyer). The reversal must still land custody to custody",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5Wu4U32vnivKe7PcqiTuLrHXYK8iS8z4pT6qE7gqCp7xRQ4kUMaquq2BHLb41wsAkNQyeDuqa3XFjsbPaxkRWqmi",
+   "explorer": "https://solscan.io/tx/5Wu4U32vnivKe7PcqiTuLrHXYK8iS8z4pT6qE7gqCp7xRQ4kUMaquq2BHLb41wsAkNQyeDuqa3XFjsbPaxkRWqmi?cluster=devnet",
+   "moved": "1.000000",
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "from_custody": false,
+   "expected_step": "11.4a",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "206.652775"
+   },
+   "keys_acted": null,
+   "slot": 536695456,
+   "block_time": 1798141793,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 302288,
+   "wire_bytes": 1326,
+   "route": "K4",
+   "expect": "11.4a",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet"
+   ]
+  },
+  {
+   "n": 29,
+   "at": "2026-12-24T20:43:12Z",
+   "actor": "forger",
+   "title": "The forged owner key presents the request to replace the owner's key with the forger's: refused, ProtectorLocked",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "5SeVnnWxN2zyBKruGDEGHyrHjAk7b8Zabvqd8wj9wchBg38vRW4BzcUQFU8DeCmLJPsDYFWvqF54vzzu4TwGDiCv",
+   "explorer": "https://solscan.io/tx/5SeVnnWxN2zyBKruGDEGHyrHjAk7b8Zabvqd8wj9wchBg38vRW4BzcUQFU8DeCmLJPsDYFWvqF54vzzu4TwGDiCv?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "6.5",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536708812,
+   "block_time": 1798144992,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 76884,
+   "wire_bytes": 1132,
+   "refused_by": "principal_registry",
+   "error_number": 6801,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorLocked"
+   },
+   "route": "door 24",
+   "expect": "6.5",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 30,
+   "at": "2026-12-24T20:43:17Z",
+   "actor": "forger",
+   "title": "The forged owner key presents the request to replace the guardian list with the forger's two keys: refused, ProtectorLocked",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "2UbnfFKSnB182LhKbw8LtNVL1pfQNvWx4GhhN5JjkpAACNTNZUumg1xgCNFwvKTP8DXdbi71TJUGYsDnNac9YfWc",
+   "explorer": "https://solscan.io/tx/2UbnfFKSnB182LhKbw8LtNVL1pfQNvWx4GhhN5JjkpAACNTNZUumg1xgCNFwvKTP8DXdbi71TJUGYsDnNac9YfWc?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "6.5",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536708832,
+   "block_time": 1798144997,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "2hLT7AJ6jCvdY7R6iJo8R9rthWjmk1wpQbEDbXbD4yE2",
+    "6Saze271tuifc7NLFYmHLe1oBJqc1e2UHhMCKG2neMX6"
+   ],
+   "fee_lamports": 20000,
+   "compute_units": 90706,
+   "wire_bytes": 1331,
+   "refused_by": "principal_registry",
+   "error_number": 6801,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorLocked"
+   },
+   "route": "door 24",
+   "expect": "6.5",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "2hLT7AJ6jCvdY7R6iJo8R9rthWjmk1wpQbEDbXbD4yE2",
+    "6Saze271tuifc7NLFYmHLe1oBJqc1e2UHhMCKG2neMX6",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 31,
+   "at": "2026-12-24T20:44:11Z",
+   "actor": "forger",
+   "title": "The forged owner presents its request to raise the guardian threshold to 3 of 3: refused, RecoveryQuorum",
+   "outcome": "refused",
+   "error": "RecoveryQuorum",
+   "signature": "4vtW3GcUH3HL6Zbfe7MStVvxmkPortQn92eDNs6z2cC58mWXMNs8kNm9dW1ZnhVUFQaYP8SXxuQScKk76Egh3ASf",
+   "explorer": "https://solscan.io/tx/4vtW3GcUH3HL6Zbfe7MStVvxmkPortQn92eDNs6z2cC58mWXMNs8kNm9dW1ZnhVUFQaYP8SXxuQScKk76Egh3ASf?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "H12",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536709059,
+   "block_time": 1798145051,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 74354,
+   "wire_bytes": 1170,
+   "refused_by": "principal_registry",
+   "error_number": 6036,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "RecoveryQuorum"
+   },
+   "route": "H12",
+   "expect": "H12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 32,
+   "at": "2026-12-24T20:44:16Z",
+   "actor": "forger",
+   "title": "The forged owner presents its request to lengthen the owner's wait to 2,592,000 s (30 days, the most this build allows): refused, ProtectorLocked",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "33hEmtvZRPv5nhn4KEr98FywAj9Mq2EVDwNmuoJrHksxDqaDKgXXJ1y2c43cWjP9TGieJpNHLKDPzFLTDGXhKYJA",
+   "explorer": "https://solscan.io/tx/33hEmtvZRPv5nhn4KEr98FywAj9Mq2EVDwNmuoJrHksxDqaDKgXXJ1y2c43cWjP9TGieJpNHLKDPzFLTDGXhKYJA?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "H12",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536709076,
+   "block_time": 1798145056,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 72460,
+   "wire_bytes": 981,
+   "refused_by": "principal_registry",
+   "error_number": 6801,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorLocked"
+   },
+   "route": "H12",
+   "expect": "H12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 33,
+   "at": "2026-12-24T20:44:20Z",
+   "actor": "forger",
+   "title": "The forged owner presents its request to raise lock_threshold to 4,294,967,295 (this build sets no cap): refused, ProtectorLocked",
+   "outcome": "refused",
+   "error": "ProtectorLocked",
+   "signature": "3ngtkCoNLVcpcDkBaQvjca5e4N3RDLmsyVmHjWovge9Y4vFbPFBxGGNyjMLp47qnGZ5vDvKWohQJvaRuf51XgfpR",
+   "explorer": "https://solscan.io/tx/3ngtkCoNLVcpcDkBaQvjca5e4N3RDLmsyVmHjWovge9Y4vFbPFBxGGNyjMLp47qnGZ5vDvKWohQJvaRuf51XgfpR?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "H12",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536709092,
+   "block_time": 1798145060,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 72480,
+   "wire_bytes": 981,
+   "refused_by": "principal_registry",
+   "error_number": 6801,
+   "failed_instruction": 2,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "ProtectorLocked"
+   },
+   "route": "H12",
+   "expect": "H12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 34,
+   "at": "2026-12-24T21:37:53Z",
+   "actor": "defenders",
+   "title": "The defenders' payer funds a key made a moment ago",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3XWXE2NpBS2TZ2tkAHTuUZm6nV4riumXWpwvh6XWjZJwRTdmoqGZDBwLsWaSy6bJFAvrwH89avjkjNsRFuWLFxHp",
+   "explorer": "https://solscan.io/tx/3XWXE2NpBS2TZ2tkAHTuUZm6nV4riumXWpwvh6XWjZJwRTdmoqGZDBwLsWaSy6bJFAvrwH89avjkjNsRFuWLFxHp?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "6.6",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536722484,
+   "block_time": 1798148273,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 150,
+   "wire_bytes": 236,
+   "expect": "6.6",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  },
+  {
+   "n": 35,
+   "at": "2026-12-24T21:37:57Z",
+   "actor": "a key with no role",
+   "title": "A key made a moment ago, with no role and named in no record of the Account, completes the recovery: lands; same address",
+   "outcome": "landed",
+   "error": null,
+   "signature": "45NC9nsNU6yeVZ2jZjGYnL4vUSck3Jf64mPYTgNRBpFu6Y8dyRNaKt8wRtmrHTAAcAHoRckao7rViBf9cHMVcEgf",
+   "explorer": "https://solscan.io/tx/45NC9nsNU6yeVZ2jZjGYnL4vUSck3Jf64mPYTgNRBpFu6Y8dyRNaKt8wRtmrHTAAcAHoRckao7rViBf9cHMVcEgf?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "completed_by": "DmXEWnfdocczfRmLCMefYFBceSnd49W5B4NswjwB91J2",
+   "completer_funding": "the defenders' payer 6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "expected_step": "6.6",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536722502,
+   "block_time": 1798148277,
+   "fee_payer": "DmXEWnfdocczfRmLCMefYFBceSnd49W5B4NswjwB91J2",
+   "signers": [
+    "DmXEWnfdocczfRmLCMefYFBceSnd49W5B4NswjwB91J2"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 47866,
+   "wire_bytes": 466,
+   "expect": "6.6",
+   "payer_role": "a key named in the step",
+   "acted_as": []
+  },
+  {
+   "n": 36,
+   "at": "2026-12-24T21:38:04Z",
+   "actor": "forger",
+   "title": "The forged passkey withdraws: refused, PasskeyGeneration",
+   "outcome": "refused",
+   "error": "PasskeyGeneration",
+   "signature": "3kf3BptzDk17LRkRZwQYvkikmTZhKK2xKBerSLCogBqrDdSyeWB6TdUknLYe5myorkkWamKmsFFSksHQD2sg1f8r",
+   "explorer": "https://solscan.io/tx/3kf3BptzDk17LRkRZwQYvkikmTZhKK2xKBerSLCogBqrDdSyeWB6TdUknLYe5myorkkWamKmsFFSksHQD2sg1f8r?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "6.6",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": [
+    {
+     "authority": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+     "kind": "passkey (P-256)",
+     "role": 1
+    }
+   ],
+   "slot": 536722528,
+   "block_time": 1798148284,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "9FQhgtnsXEXurofKqQHpRohqJoW4t687SgF6MvCKADwu"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 14785,
+   "wire_bytes": 1729,
+   "refused_by": "principal_registry",
+   "error_number": 6047,
+   "failed_instruction": 1,
+   "expected_refusal": {
+    "program": "principal_registry",
+    "name": "PasskeyGeneration"
+   },
+   "expect": "6.6",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "A6 forger's wallet",
+    "A6 passkey"
+   ]
+  },
+  {
+   "n": 37,
+   "at": "2026-12-25T00:56:12Z",
+   "actor": "recovered owner",
+   "title": "The recovered owner asks to restore the budget by 6000.000000: lands as a request (a raise counts against the limit)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "WXusQWGwXLF3GxK7PzFy7tyBU5b2pxHwvJEnfYAwx6YE8KEXkDGtczQKVk12soD6iC8KyzmJP4wbHGANqKiYk98",
+   "explorer": "https://solscan.io/tx/WXusQWGwXLF3GxK7PzFy7tyBU5b2pxHwvJEnfYAwx6YE8KEXkDGtczQKVk12soD6iC8KyzmJP4wbHGANqKiYk98?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10b",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772198,
+   "block_time": 1798160172,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "9TtUPLimgKqbN6pfv9thZUzVS9832pBTpjshh3WKCSoc"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 22696,
+   "wire_bytes": 549,
+   "route": "reversal",
+   "expect": "11.10b",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "A6 new Ed25519 owner"
+   ]
+  },
+  {
+   "n": 38,
+   "at": "2026-12-25T00:56:15Z",
+   "actor": "guardians",
+   "title": "Its guardians clear it at once: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3TitVpWJZbZ6HCZB9A4KWTDapmLQnZso3hm9wHDmykHW5iZXayG4VN7k9rRu7DX7YMzXC9f411pF1QX99b1UMaPX",
+   "explorer": "https://solscan.io/tx/3TitVpWJZbZ6HCZB9A4KWTDapmLQnZso3hm9wHDmykHW5iZXayG4VN7k9rRu7DX7YMzXC9f411pF1QX99b1UMaPX?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10b",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772212,
+   "block_time": 1798160175,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "6VBJ16XwDCvsYrydrvmkE76bcqTrPGTddUeRnazQacE1",
+    "Bs899TP98aepEQrtaxcPzg25fwvc1Kk56QPPLPXGVjUG"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 23227,
+   "wire_bytes": 590,
+   "route": "reversal",
+   "expect": "11.10b",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "A6 G2",
+    "A6 G1"
+   ]
+  },
+  {
+   "n": 39,
+   "at": "2026-12-25T00:56:18Z",
+   "actor": "recovered owner",
+   "title": "It restores the budget with the cleared request: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5uA8mZrpRkvEzPZApEBZSqMhKV9EZMs3A8vwjjwyWnDyGCKakSSnbWDhLZpByE7SnHajwEop2w3eft3GnCUmiFSR",
+   "explorer": "https://solscan.io/tx/5uA8mZrpRkvEzPZApEBZSqMhKV9EZMs3A8vwjjwyWnDyGCKakSSnbWDhLZpByE7SnHajwEop2w3eft3GnCUmiFSR?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10b",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772225,
+   "block_time": 1798160178,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "9TtUPLimgKqbN6pfv9thZUzVS9832pBTpjshh3WKCSoc"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 46840,
+   "wire_bytes": 618,
+   "route": "reversal",
+   "expect": "11.10b",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "A6 new Ed25519 owner"
+   ]
+  },
+  {
+   "n": 40,
+   "at": "2026-12-25T00:56:22Z",
+   "actor": "defenders",
+   "title": "The order's closes are attempted (close_run, close_repayment_record, close_tab): each is a no-op where its condition fails; the order stays open",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3b8iLMNn23M9V8EDss2fKRqKNSm7fLHTzysnKP2mGvcPJqCZqBP3Q2tgWp2kDrBuZvdth4Ezoew8KGgbxQvCdaHQ",
+   "explorer": "https://solscan.io/tx/3b8iLMNn23M9V8EDss2fKRqKNSm7fLHTzysnKP2mGvcPJqCZqBP3Q2tgWp2kDrBuZvdth4Ezoew8KGgbxQvCdaHQ?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10c",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772242,
+   "block_time": 1798160182,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 86661,
+   "wire_bytes": 669,
+   "route": "N6",
+   "expect": "11.10c",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  },
+  {
+   "n": 41,
+   "at": "2026-12-25T00:57:34Z",
+   "actor": "recovered owner",
+   "title": "The recovered owner asks to restore the budget by 3795.564818: lands as a request (a raise counts against the limit)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3buBZ27wfBk7mVPnQyxqn66YLPMEpfjbgSsvUkEVptpS8iF5DMz1DoAo276PJqxQbKayQQswAsVzZwrFniuoAtwH",
+   "explorer": "https://solscan.io/tx/3buBZ27wfBk7mVPnQyxqn66YLPMEpfjbgSsvUkEVptpS8iF5DMz1DoAo276PJqxQbKayQQswAsVzZwrFniuoAtwH?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10b",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772538,
+   "block_time": 1798160254,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "9TtUPLimgKqbN6pfv9thZUzVS9832pBTpjshh3WKCSoc"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 18196,
+   "wire_bytes": 549,
+   "route": "reversal",
+   "expect": "11.10b",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "A6 new Ed25519 owner"
+   ]
+  },
+  {
+   "n": 42,
+   "at": "2026-12-25T00:57:37Z",
+   "actor": "guardians",
+   "title": "Its guardians clear it at once: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2wK3m1ou48DSSCZpqMECnNdiizUuj3bYDs4syGne8m9iBGpFEJT1Nkx3pcZMLu9RaeLrR2KwG7FZbBByPWYbmuhF",
+   "explorer": "https://solscan.io/tx/2wK3m1ou48DSSCZpqMECnNdiizUuj3bYDs4syGne8m9iBGpFEJT1Nkx3pcZMLu9RaeLrR2KwG7FZbBByPWYbmuhF?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10b",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772552,
+   "block_time": 1798160257,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "6VBJ16XwDCvsYrydrvmkE76bcqTrPGTddUeRnazQacE1",
+    "Bs899TP98aepEQrtaxcPzg25fwvc1Kk56QPPLPXGVjUG"
+   ],
+   "fee_lamports": 15000,
+   "compute_units": 23227,
+   "wire_bytes": 590,
+   "route": "reversal",
+   "expect": "11.10b",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "A6 G2",
+    "A6 G1"
+   ]
+  },
+  {
+   "n": 43,
+   "at": "2026-12-25T00:57:40Z",
+   "actor": "recovered owner",
+   "title": "It restores the budget with the cleared request: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "ZCeeHbmNWvMXZ6SKvWWA1t5YUGyeag3NfdgaMsPNojLtNo3MJAUCjXuCgjE2AkbpeBn45zWFrCU3Dwcv46vaRfw",
+   "explorer": "https://solscan.io/tx/ZCeeHbmNWvMXZ6SKvWWA1t5YUGyeag3NfdgaMsPNojLtNo3MJAUCjXuCgjE2AkbpeBn45zWFrCU3Dwcv46vaRfw?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10b",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772566,
+   "block_time": 1798160260,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "9TtUPLimgKqbN6pfv9thZUzVS9832pBTpjshh3WKCSoc"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 39340,
+   "wire_bytes": 618,
+   "route": "reversal",
+   "expect": "11.10b",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "A6 new Ed25519 owner"
+   ]
+  },
+  {
+   "n": 44,
+   "at": "2026-12-25T00:57:44Z",
+   "actor": "defenders",
+   "title": "The order's closes are attempted (close_run, close_tab): each is a no-op where its condition fails; the order stays open",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2iC1xD3a4dKZQFULMQKAvDGjMFkMsYNHLL5UkUy7vEb3Zsj6uQxqmUy63J1YjSKXksRjRRNd8QR3pQBRvMDiD8Rm",
+   "explorer": "https://solscan.io/tx/2iC1xD3a4dKZQFULMQKAvDGjMFkMsYNHLL5UkUy7vEb3Zsj6uQxqmUy63J1YjSKXksRjRRNd8QR3pQBRvMDiD8Rm?cluster=devnet",
+   "moved": null,
+   "account_balance_after": "9793.347225",
+   "attacker_balance_after": "205.652775",
+   "expected_step": "11.10c",
+   "balances_before": {
+    "custody": "9793.347225",
+    "forger": "205.652775"
+   },
+   "keys_acted": null,
+   "slot": 536772583,
+   "block_time": 1798160264,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 53823,
+   "wire_bytes": 619,
+   "route": "N6",
+   "expect": "11.10c",
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  }
+ ],
+ "result": null,
+ "counts": {
+  "setup": 24,
+  "steps": 44,
+  "landed": 26,
+  "refused": 18
+ },
+ "part": "account-6",
+ "draws": [
+  {
+   "label": "6.2 the limit",
+   "amount": "200.000000",
+   "read_at": "2026-12-24T18:40:04Z",
+   "probe_block_time": null,
+   "draw_block_time": 1798137607,
+   "draw_signature": "2mapFwiKQUVF2Vq21bWbNKLC6op3FsGuaJ33fZZcCVZM5KxpFnjAT9Q2UxfwUPpHQ6cmxLAQUNWe75Kd1UJHR71D",
+   "elapsed_since_first_draw": 0,
+   "drawn_so_far": "200.000000",
+   "bound_now": "200.000000",
+   "refill_left_between_read_and_draw": "0.006944"
+  },
+  {
+   "label": "tick 1",
+   "amount": "2.879629",
+   "read_at": "2026-12-24T19:00:51Z",
+   "probe_block_time": 1798138854,
+   "draw_block_time": 1798138858,
+   "draw_signature": "5kntQBxT2ts36uaBKq331k4o26AxrHSLJFpyu6EVjnH5H6U6jZYFQuCA7dCahQQJ2RwEghbyRaXhkTfd582QjL5R",
+   "elapsed_since_first_draw": 1251,
+   "drawn_so_far": "202.879629",
+   "bound_now": "202.895833",
+   "refill_left_between_read_and_draw": "0.016203"
+  },
+  {
+   "label": "tick 2",
+   "amount": "0.030092",
+   "read_at": "2026-12-24T19:01:04Z",
+   "probe_block_time": 1798138867,
+   "draw_block_time": 1798138871,
+   "draw_signature": "3nLRUb7ujf1NV3xmSoQ7Qz4EiQbeLD2UHnHXZCiwuRWsX154T16FA2GueqeNqRqziHNKKttYR3ZBdWbFYYqDnsXp",
+   "elapsed_since_first_draw": 1264,
+   "drawn_so_far": "202.909721",
+   "bound_now": "202.925925",
+   "refill_left_between_read_and_draw": "0.016203"
+  },
+  {
+   "label": "tick 3",
+   "amount": "0.976852",
+   "read_at": "2026-12-24T19:08:06Z",
+   "probe_block_time": 1798139289,
+   "draw_block_time": 1798139293,
+   "draw_signature": "4wFfq93jajnufHVUxeLGHSxEzP7N51wePgd2DRLqtwStXJnrn71WUscnuaZB4gePpDLAuFaPdNpMacc2QRBFo6sw",
+   "elapsed_since_first_draw": 1686,
+   "drawn_so_far": "203.886573",
+   "bound_now": "203.902777",
+   "refill_left_between_read_and_draw": "0.016203"
+  },
+  {
+   "label": "tick 4",
+   "amount": "1.386573",
+   "read_at": "2026-12-24T19:18:05Z",
+   "probe_block_time": 1798139888,
+   "draw_block_time": 1798139892,
+   "draw_signature": "d8B6eAoE9CRAzqWr1Nwdc1Fun7DsZf1TK6pW2ZYKoxPWcaag4L6oHbkHvrp6su8hatEyCNxVs8dLZDAz6KvQdmN",
+   "elapsed_since_first_draw": 2285,
+   "drawn_so_far": "205.273146",
+   "bound_now": "205.289351",
+   "refill_left_between_read_and_draw": "0.016203"
+  },
+  {
+   "label": "tick 5",
+   "amount": "1.379629",
+   "read_at": "2026-12-24T19:28:01Z",
+   "probe_block_time": 1798140484,
+   "draw_block_time": 1798140488,
+   "draw_signature": "4oNJmRzTzpozZoLwWwQ664Dp2t3BykXK5v3VomGA1cpYNoTTWMVjEieQgPCj8UgTjPyJJQ3nPP4RQdKd5x91mT8o",
+   "elapsed_since_first_draw": 2881,
+   "drawn_so_far": "206.652775",
+   "bound_now": "206.668981",
+   "refill_left_between_read_and_draw": "0.016203"
+  }
+ ],
+ "reads": {
+  "after_setup": {
+   "at": "2026-12-24T18:30:22Z",
+   "slot": 536675543,
+   "accounts": {
+    "principal": {
+     "address": "GF7DfedRpFutfVQXqUroMMEjFCfmn3PoQjGjarDduvdS",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 1202525,
+     "data_base64": "ABPvcXMipZTSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/Zaw8jhcCPIvt2hT1c9Y9XohZIkaJ+7cSqM7RwRMSSmBslLxjvVCdO7CTtz/HH5jUIJIi4ANd18C4lh1utJlypMBIBVJliaGt77Glr3MnNbtGTSx1g24GuJqfXHDRSJq3XTzMlzzxqFu1OSyqqu8teohUBRJkHjAA+31S3qHdNldoVu9FRYK+x8jfzc0GmPF0/EnRnV0Z7eq269TYRkATZcTAQNmZnwcIrNUaaMG30AtbT5EnBPatwClKShI4E50OFauewAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "305267cadea43ad66876c5e9fa1a62f003bf668341673b2d64d8874725480de8"
+    },
+    "protector": {
+     "address": "4SgE1FFYRAWVXsg1DceHGQwpRkgqK5n8KsrgMKTC5wGQ",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 1109825,
+     "data_base64": "kESmkaYxVoHSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVAgAAAAAAAAAgHAAAAAAAAAEAAAABAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAgHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ2MtawAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAMAP3dcsZrvE204iLZmF+wrESgoLd3X2+D8ZONuCWIqFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "b4d1739398ba5f61dcbda5afc66f822c0a59ff3e49e9de5a062e1b9242632af6"
+    },
+    "limit": {
+     "address": "EQek7ss3Wp7b4zz8v2VwCVKBeVPVFWPzanFW1XBXZryb",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 708125,
+     "data_base64": "O2GnG6UsMKvSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAEA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUAwusLAAAAAIBRAQAAAAAAAMLrCwAAAABGYy1rAAAAAAEAAAAAAAAA",
+     "sha256": "d45fecbe8f7d307a14567ecce7b22dab1a9b4f2766db1c3fff6ad5aa0ded2d5d"
+    },
+    "policy": {
+     "address": "9fgvrYaow4h6rNQYGQ9dbP5sFR9bd5Z15rRVpJ6QUuhN",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 945025,
+     "data_base64": "00IhNo1iEsnSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVAQAAAAAAAAAAAAAAAAAAAMAP3dcsZrvE204iLZmF+wrESgoLd3X2+D8ZONuCWIqFAgAAAAMAAABRglX01TTMCADSFb5yCDv8MyNqckOQhg84qmOFI9pX1oz326ACj5Ml7Ur341gKpBuaFXjqKCyUH2XaUwxT6Jl6oWv7wvNoZYbjs2i2QxmmfNeMactQiAGDizbk58bbXiUDAAAAAAAAAAAAAAA=",
+     "sha256": "44476f972a6ca1e8ac4686a3ad4e0b5f4dd61a542633ce1a6a7b509dc34c8626"
+    },
+    "budget": {
+     "address": "BFpZnKURUgPkpeQ3cR5rZC6kTin6WzkDRoQwTcpdAWkS",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 896100,
+     "data_base64": "I5c6QbuUd9rSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAOQLVAIAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "5b366a43c5ec9ec7d9468fd2eee9a6f7ca6100965a754e01a00fb278efac0928"
+    },
+    "line": {
+     "address": "75rCuacDN7ArvYxa7GNBrwmiRntvaoTp227n3RMRLH34",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 1637700,
+     "data_base64": "Qb01FgUEFA/SvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAUA/uU0bFuGFq39aWqS0VatqgdgadkL8oSAwPFw07zpH1xg4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1UYSKiN4HyAGl2P/uEqc5iO6kFKw1MndjPMyv5h6ecKwglypNKH9kMmmCEZbY4Z/1xqEYBRyN08BucRVePLpaoh/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgz94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQDIF6gEAAAAAOQLVAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAACAM+EBAAAAAAAAAABlxe9uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAAAAAA7ep+ozOOtBJWWW0qUw4SAyPxQlklhKmX9rCViWe4Bj8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAACNJwCAOgkAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "8b379b61f924da4a2f6f0906256231f0af53e1e176104e7bd4c251b56c890176"
+    },
+    "binding": {
+     "address": "8p39dT8k7ZZ2MmoZ7Tcz5L9HkPhT5KTNDGvj94XM5fwx",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 852325,
+     "data_base64": "5xcSkhHQUEDSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/eJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV5Cy09mJMrOILXqDMsY3txdUSyeL3A1WEvwHkChIekvtXqMoPTOZ8i+h39ZHMqC5z3+IWAcq1OpzMj2Ie8GAOB+k9aGBbIqfq80AWJ2XgdwyTQSCsL8zzdUjaPfPJzQNzOkwkLwL8rX9MxTAjoiuCiDN+hh6vkBr/hgP/NQRaIDM=",
+     "sha256": "70909617196915728a32c29bc091973c1a39e1fdaa46ebb2a1ba9affb6bb503e"
+    },
+    "config": {
+     "address": "GMhVf6tUGmaQbGxmjHzdpfbTWLC5ZHMaCFPYt71x9Vs8",
+     "owner": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+     "lamports": 721000,
+     "data_base64": "AfrpPWhgWyKn6vNAFidl4HcMk0EgrC/M83VI2j3zyc0DcwEAAQAAAP8AAAAAAAAABwBQAAEAAAAAAAAAaAAAALXDrsKHZ2yZ8HKGh1ARRX2Ljfi7TAq90HTyh1Sa5jyjKAAAAAAAAAABJs4Z5/Hif3QOiT/Ayn9U90ilkLs57VTO95zJc3Kt2wLwPRyCBrUrBwAAAAgAAAA=",
+     "sha256": "3a4c242f02fcad7f4cc53023a22b8288337e861eaf901aff8603ff35045a2033"
+    },
+    "wallet": {
+     "address": "6uBkNeXpzYXoccxBvw3CJP9r9BDnQHEZmgJ3miqh5bbk",
+     "owner": "11111111111111111111111111111111",
+     "lamports": 329600,
+     "data_base64": "",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "custody": {
+     "address": "FBod4Zx21esmnhhmtcJBxNfRhuFkWPd5wGzYiQ5dwXwA",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 3481400,
+     "data_base64": "88Z5lLxgwNbSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAcA/bJS8Y71QnTuwk7c/xx+Y1CCSIuADXdfAuJYdbrSZcqT4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1V0Dok/wMp/VPdIpZC7Oe1UzvecyXNyrdsC8D0cgga1K1eoyg9M5nyL6Hf1kcyoLnPf4hYByrU6nMyPYh7wYA4HCdPmNV1wEY2Goq4rafvWFBPagbqAfJc8LLD5qqvp55r94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQMA5AtUAgAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "d21546fd95a78be34a162152fc548d8ce6e7350ba51f9e87d35ec6f02b76b1e4"
+    },
+    "custody_token": {
+     "address": "fN5J7VsYvPbY8p7MppAs8Jq4Rw8T39pxQqfyY73jwHs",
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+     "lamports": 754475,
+     "data_base64": "/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqVXqMoPTOZ8i+h39ZHMqC5z3+IWAcq1OpzMj2Ie8GAOBwDkC1QCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "49f2ad9af0b0edb967cd47675312fb376942b83cb0f167e76dd8bb7c2fab942e"
+    },
+    "book": {
+     "address": "3SQpXnBqezpjPxTYWPkDe6BPCcU6puHLPrFF1RXA7y3D",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 1655725,
+     "data_base64": "DJdcjgWHwrbSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUEAAAAAAAAAIC5R74nNvycdTs/fzX9RzcPhOeKmXJCQLwOxqKpTONxAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOQLVAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "43dab53fb2c98261eb7eb178a624303848b30dcff5b07a824e75c0b20ec0249a"
+    },
+    "projection": {
+     "address": "CBytX1Z457NECF6Ua68Lctfpa4z6NwyAUCFdrLw9e4yv",
+     "owner": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+     "lamports": 1367325,
+     "data_base64": "4vrZ/xFPyPrSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/yQ5062am/g0W9ccaX1QKcVgnKTGFKSTj+MyQs18P6+g4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1X94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQQAAAAAAAAAgLlHvic2/Jx1Oz9/Nf1HNw+E54qZckJAvA7GoqlM43EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "eadce2c976081284cda8008f073814387ac1b07fc8382bb997effe1ed016dc26"
+    },
+    "grant": {
+     "address": "CJSH69uq3NbU9bJDpfuWMEwQzyBCndWCGfj9RWY8Fw6H",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2605900,
+     "data_base64": "jkVXHXgrd4zSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAUA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV3Ty4IkUlme0gYmFrPbu8KI04iQrndExEyvptDVCOlCRbvRUWCvsfI383NBpjxdPxJ0Z1dGe3qtuvU2EZAE2XE2cliodWJ8kKgscFxJ+C37OTZNq6vFy+bxOEVKe2yqqcdA6JP8DKf1T3SKWQuzntVM73nMlzcq3bAvA9HIIGtSsFAP3gOGEKxCS/1Twqgt5eMLOA8/9AnNp6B/Ovg0/FqValBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkJ0+Y1XXARjYairitp+9YUE9qBuoB8lzwssPmqq+nnmv3gOGEKxCS/1Twqgt5eMLOA8/9AnNp6B/Ovg0/FqValBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkDNy/2oDsMSBPdxDET+oWjcO03wb7Ku8OAa3XGJ/NeX9VsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANVsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAQAAAAAAAABIXi1rAAAAAIQBMGsAAAAAAAAAAAAAAACA8PoCAAAAAIDw+gIAAAAAAQAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "5b9b610d4a17fd023f97dc5c1101b86906dd60417275ee910951cfdb8e37ba31"
+    },
+    "successor": null,
+    "actor_a": {
+     "address": "G7EWd4AgHm8k7A8FFPoUAjvMgcXF2nUfKSrcy8kVQLyp",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 957900,
+     "data_base64": "Lk0vzMw2IljSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVVjqd+Pp/s3WNMWgUL1AYn4xbjKuzXj1fex57BQaMczYBAAAAAAAAANVsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAQABAAAAAAAAAAFeLWsAAAAAZQEwawAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+     "sha256": "4007b9c0f61886972551cd9ecf1086f7e0420fd406e54342ed2e8f8957c8bccb"
+    },
+    "actor_b": {
+     "address": "Cv4bSBnHrvjkEShAbQydC57MywLsv2bXKqttaZxgpQrV",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 957900,
+     "data_base64": "Lk0vzMw2IljSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/eJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVdmnoDTZuCklpgIw0xME6THp4sHanhAYWUYUfd2yHhpsBAAAAAAAAAO06xpKNrAIDplLOAkPKZML3qWimqax2efLnmJZWDc5qAQABAAAAAAAAAAFeLWsAAAAAZQEwawAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+     "sha256": "3c30f8463f0909c1861e93a4ee548729132dd7acde76b0c707b58226a830396c"
+    },
+    "mandate_a": {
+     "address": "Fuj5WGKiakDvTezXBAkoyabjLhL2wZth4RJAEP9hHuaX",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2173300,
+     "data_base64": "cdhin7k/NxLSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV4HgQu+TCZyaMl5JPaCbQGQlh29qSZXP3GuYRew0H+IOYYMhg60UJlh0nqu/FQWsJx4xkrwCRhL8VWAqpkUKQs8yQpKNOSNT7m/7YT4irmjurgt1F25GIaYSJZj1Q2Lco/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUA/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAZQEwawAAAAABAAAAAAAAAAEAAAAAAAAAAD8YSATewqCrSswiplmlqUXGmPMLf/zpDM06EKjLo2qVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "8875e6f39f6b625f9490a13ff544cd7141aa517782a3c4b3cc873e0862a49075"
+    },
+    "mandate_b": {
+     "address": "5wZKFa8C11SgJ5jFkHh2QZ19dw1nK9psBzrPorPL6TrV",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2173300,
+     "data_base64": "cdhin7k/NxLSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVsQhnCH6Un/Cg39lZzPBC0YnVyegg9TPFyY1ZQFnunRqYYMhg60UJlh0nqu/FQWsJx4xkrwCRhL8VWAqpkUKQs3ydqaZzBsaydTJlpsQeJX8I2coTUl03AugZDTlILznK/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUA/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAZQEwawAAAAACAAAAAAAAAAEAAAAAAAAAAD8YSATewqCrSswiplmlqUXGmPMLf/zpDM06EKjLo2qVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGBUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "b64d51ba77c48e6b566465da8a2eeba22f2838d729be3d04cfbf6a482cc9de94"
+    },
+    "order_1_claim": {
+     "address": "3D17C4DhW8MvFvYXXjM8qf1SFgXdAK1oDyW9wPVse4VA",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 4392950,
+     "data_base64": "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",
+     "sha256": "9c46aecb7c1a8dcee92131f0be1ccfa028699d2468bfaaf0d26facdb54e09916"
+    },
+    "order_2_claim": {
+     "address": "FWgndZBU2dbgndABraGDkHo3cHbWx4o2g4t5CSFHC56A",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 4392950,
+     "data_base64": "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",
+     "sha256": "3ea26706568e5f1df2850c235a4bb83b62a3b5e6e8f88208c27058962b564699"
+    },
+    "order_1_hold": {
+     "address": "8MhJic4aRUWmgz5qbvJcUHXesUArdFmKkqG5S4qi9tpE",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 790525,
+     "data_base64": "vOsAb9D999TSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/phgyGDrRQmWHSeq78VBawnHjGSvAJGEvxVYCqmRQpCz3YVlev89id/ot8hZWJPkCZA6tH2f199LRghgYsmy+egBAAAAAAAAAHnX+TwyMBSpsCp5zMr/SuNfARuN1NmOn21y5w2B7sbcALygZQEAAAAAvKBlAQAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "8c390c1028ec981f0649a852859b211dd8d62084b7fe3cf00610f89099c3e934"
+    },
+    "order_2_hold": {
+     "address": "HZZF7eJaAXcYcEKvQjfrf96YBN8RhAmFk6p1LQm354Eb",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 790525,
+     "data_base64": "vOsAb9D999TSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/phgyGDrRQmWHSeq78VBawnHjGSvAJGEvxVYCqmRQpCzSWimU9E4/fCgOVAxFjgOgWfOVy+sGL/KywBGCxtJcNYBAAAAAAAAAOJqG+GXOvVGY+6cwChCvkRX2cZCjA+kRkQ+wuCUSd0vAChr7gAAAAAAKGvuAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "c954ed4be62e66e2a392eebb89464eb20d36560b04bbbdbe572172e901ec32f6"
+    }
+   }
+  },
+  "before_lock": {
+   "at": "2026-12-24T19:37:19Z",
+   "slot": 536692308,
+   "accounts": {
+    "principal": {
+     "address": "GF7DfedRpFutfVQXqUroMMEjFCfmn3PoQjGjarDduvdS",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 1202525,
+     "data_base64": "ABPvcXMipZTSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/Zaw8jhcCPIvt2hT1c9Y9XohZIkaJ+7cSqM7RwRMSSmBslLxjvVCdO7CTtz/HH5jUIJIi4ANd18C4lh1utJlypMBIBVJliaGt77Glr3MnNbtGTSx1g24GuJqfXHDRSJq3XTzMlzzxqFu1OSyqqu8teohUBRJkHjAA+31S3qHdNldoVu9FRYK+x8jfzc0GmPF0/EnRnV0Z7eq269TYRkATZcTAQNmZnwcIrNUaaMG30AtbT5EnBPatwClKShI4E50OFauewAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "305267cadea43ad66876c5e9fa1a62f003bf668341673b2d64d8874725480de8"
+    },
+    "protector": {
+     "address": "4SgE1FFYRAWVXsg1DceHGQwpRkgqK5n8KsrgMKTC5wGQ",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 1109825,
+     "data_base64": "kESmkaYxVoHSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVAgAAAAAAAAAgHAAAAAAAAAEAAAABAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAgHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ2MtawAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAMAP3dcsZrvE204iLZmF+wrESgoLd3X2+D8ZONuCWIqFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "b4d1739398ba5f61dcbda5afc66f822c0a59ff3e49e9de5a062e1b9242632af6"
+    },
+    "limit": {
+     "address": "EQek7ss3Wp7b4zz8v2VwCVKBeVPVFWPzanFW1XBXZryb",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 708125,
+     "data_base64": "O2GnG6UsMKvSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAEA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUAwusLAAAAAIBRAQAAAAAATD8AAAAAAABIci1rAAAAAAEAAAAAAAAA",
+     "sha256": "04328a1beda052c8d2303ec5d375261add7ef931c35acf7f93761a10766a0345"
+    },
+    "policy": {
+     "address": "9fgvrYaow4h6rNQYGQ9dbP5sFR9bd5Z15rRVpJ6QUuhN",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 945025,
+     "data_base64": "00IhNo1iEsnSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVAQAAAAAAAAAAAAAAAAAAAMAP3dcsZrvE204iLZmF+wrESgoLd3X2+D8ZONuCWIqFAgAAAAMAAABRglX01TTMCADSFb5yCDv8MyNqckOQhg84qmOFI9pX1oz326ACj5Ml7Ur341gKpBuaFXjqKCyUH2XaUwxT6Jl6oWv7wvNoZYbjs2i2QxmmfNeMactQiAGDizbk58bbXiUDAAAAAAAAAAAAAAA=",
+     "sha256": "44476f972a6ca1e8ac4686a3ad4e0b5f4dd61a542633ce1a6a7b509dc34c8626"
+    },
+    "budget": {
+     "address": "BFpZnKURUgPkpeQ3cR5rZC6kTin6WzkDRoQwTcpdAWkS",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 896100,
+     "data_base64": "I5c6QbuUd9rSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAChr7gAAAAAAvKBlAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "b79c3753741b1116d42dd28d1732a0a73582e341aabc461e97f8d38b41502cd0"
+    },
+    "line": {
+     "address": "75rCuacDN7ArvYxa7GNBrwmiRntvaoTp227n3RMRLH34",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 1637700,
+     "data_base64": "Qb01FgUEFA/SvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAUA/uU0bFuGFq39aWqS0VatqgdgadkL8oSAwPFw07zpH1xg4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1UYSKiN4HyAGl2P/uEqc5iO6kFKw1MndjPMyv5h6ecKwglypNKH9kMmmCEZbY4Z/1xqEYBRyN08BucRVePLpaoh/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgz94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQDIF6gEAAAAAChr7gAAAAAAvKBlAQAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAACAM+EBAAAAAAAAAABlxe9uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQUAAAAAAAAA7ep+ozOOtBJWWW0qUw4SAyPxQlklhKmX9rCViWe4Bj8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAACNJwCAOgkAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "11cdecc4dc15a6cb46e4d640a26a55e66490424fffa4f1cdbaae740573d8c078"
+    },
+    "binding": {
+     "address": "8p39dT8k7ZZ2MmoZ7Tcz5L9HkPhT5KTNDGvj94XM5fwx",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 852325,
+     "data_base64": "5xcSkhHQUEDSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/eJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV5Cy09mJMrOILXqDMsY3txdUSyeL3A1WEvwHkChIekvtXqMoPTOZ8i+h39ZHMqC5z3+IWAcq1OpzMj2Ie8GAOB+k9aGBbIqfq80AWJ2XgdwyTQSCsL8zzdUjaPfPJzQNzOkwkLwL8rX9MxTAjoiuCiDN+hh6vkBr/hgP/NQRaIDM=",
+     "sha256": "70909617196915728a32c29bc091973c1a39e1fdaa46ebb2a1ba9affb6bb503e"
+    },
+    "config": {
+     "address": "GMhVf6tUGmaQbGxmjHzdpfbTWLC5ZHMaCFPYt71x9Vs8",
+     "owner": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+     "lamports": 721000,
+     "data_base64": "AfrpPWhgWyKn6vNAFidl4HcMk0EgrC/M83VI2j3zyc0DcwEAAQAAAP8AAAAAAAAABwBQAAEAAAAAAAAAaAAAALXDrsKHZ2yZ8HKGh1ARRX2Ljfi7TAq90HTyh1Sa5jyjKAAAAAAAAAABJs4Z5/Hif3QOiT/Ayn9U90ilkLs57VTO95zJc3Kt2wLwPRyCBrUrBwAAAAgAAAA=",
+     "sha256": "3a4c242f02fcad7f4cc53023a22b8288337e861eaf901aff8603ff35045a2033"
+    },
+    "wallet": {
+     "address": "6uBkNeXpzYXoccxBvw3CJP9r9BDnQHEZmgJ3miqh5bbk",
+     "owner": "11111111111111111111111111111111",
+     "lamports": 329600,
+     "data_base64": "",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "custody": {
+     "address": "FBod4Zx21esmnhhmtcJBxNfRhuFkWPd5wGzYiQ5dwXwA",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 3481400,
+     "data_base64": "88Z5lLxgwNbSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAcA/bJS8Y71QnTuwk7c/xx+Y1CCSIuADXdfAuJYdbrSZcqT4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1V0Dok/wMp/VPdIpZC7Oe1UzvecyXNyrdsC8D0cgga1K1eoyg9M5nyL6Hf1kcyoLnPf4hYByrU6nMyPYh7wYA4HCdPmNV1wEY2Goq4rafvWFBPagbqAfJc8LLD5qqvp55r94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQOZnrpHAgAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAGdFUQwAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAVQkAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "6a4da896c4b5c030ddb096eb10a41864ef5d7d1ac1acbe396f76b45c42ba7ff9"
+    },
+    "custody_token": {
+     "address": "fN5J7VsYvPbY8p7MppAs8Jq4Rw8T39pxQqfyY73jwHs",
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+     "lamports": 754475,
+     "data_base64": "/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqVXqMoPTOZ8i+h39ZHMqC5z3+IWAcq1OpzMj2Ie8GAOB5meukcCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "b384c7a12b4402a5a26ac5ee4f2dca6e845e8c30e2e092f2d27f3e8f4bc76fad"
+    },
+    "book": {
+     "address": "3SQpXnBqezpjPxTYWPkDe6BPCcU6puHLPrFF1RXA7y3D",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 1655725,
+     "data_base64": "DJdcjgWHwrbSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUMAAAAAAAAAFnQ4ghOMj4rT98HmXnX372MZmQJwwD4xX7f02S72itjAAAAAAAAAAAAAAAAAAAAAAC8oGUBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOQLVAIAAABnRVEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKGvuAAAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "144e448639b2747234def001be98b70cdaf7a4be2761b31945f823e1a55e2060"
+    },
+    "projection": {
+     "address": "CBytX1Z457NECF6Ua68Lctfpa4z6NwyAUCFdrLw9e4yv",
+     "owner": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+     "lamports": 1367325,
+     "data_base64": "4vrZ/xFPyPrSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/yQ5062am/g0W9ccaX1QKcVgnKTGFKSTj+MyQs18P6+g4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1X94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQwAAAAAAAAAWdDiCE4yPitP3weZedffvYxmZAnDAPjFft/TZLvaK2MAAAAAAAAAAAAAAAAAAAAAALygZQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAGdFUQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoa+4AAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "f6b29bfb507413b33dac78072642aa09d703254348d278bbe2b5e0a2d6127945"
+    },
+    "grant": {
+     "address": "CJSH69uq3NbU9bJDpfuWMEwQzyBCndWCGfj9RWY8Fw6H",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2605900,
+     "data_base64": "jkVXHXgrd4zSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAUA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV3Ty4IkUlme0gYmFrPbu8KI04iQrndExEyvptDVCOlCRbvRUWCvsfI383NBpjxdPxJ0Z1dGe3qtuvU2EZAE2XE2cliodWJ8kKgscFxJ+C37OTZNq6vFy+bxOEVKe2yqqcdA6JP8DKf1T3SKWQuzntVM73nMlzcq3bAvA9HIIGtSsFAP3gOGEKxCS/1Twqgt5eMLOA8/9AnNp6B/Ovg0/FqValBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkJ0+Y1XXARjYairitp+9YUE9qBuoB8lzwssPmqq+nnmv3gOGEKxCS/1Twqgt5eMLOA8/9AnNp6B/Ovg0/FqValBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkDNy/2oDsMSBPdxDET+oWjcO03wb7Ku8OAa3XGJ/NeX9VsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANVsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAQAAAAAAAABIXi1rAAAAAIQBMGsAAAAAAAAAAAAAAACA8PoCAAAAAIDw+gIAAAAAAQAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "5b9b610d4a17fd023f97dc5c1101b86906dd60417275ee910951cfdb8e37ba31"
+    },
+    "successor": null,
+    "actor_a": {
+     "address": "G7EWd4AgHm8k7A8FFPoUAjvMgcXF2nUfKSrcy8kVQLyp",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 957900,
+     "data_base64": "Lk0vzMw2IljSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVVjqd+Pp/s3WNMWgUL1AYn4xbjKuzXj1fex57BQaMczYBAAAAAAAAANVsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAQABAAAAAAAAAAFeLWsAAAAAZQEwawAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+     "sha256": "4007b9c0f61886972551cd9ecf1086f7e0420fd406e54342ed2e8f8957c8bccb"
+    },
+    "actor_b": {
+     "address": "Cv4bSBnHrvjkEShAbQydC57MywLsv2bXKqttaZxgpQrV",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 957900,
+     "data_base64": "Lk0vzMw2IljSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/eJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVdmnoDTZuCklpgIw0xME6THp4sHanhAYWUYUfd2yHhpsBAAAAAAAAAO06xpKNrAIDplLOAkPKZML3qWimqax2efLnmJZWDc5qAQABAAAAAAAAAAFeLWsAAAAAZQEwawAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+     "sha256": "3c30f8463f0909c1861e93a4ee548729132dd7acde76b0c707b58226a830396c"
+    },
+    "mandate_a": {
+     "address": "Fuj5WGKiakDvTezXBAkoyabjLhL2wZth4RJAEP9hHuaX",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2173300,
+     "data_base64": "cdhin7k/NxLSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV4HgQu+TCZyaMl5JPaCbQGQlh29qSZXP3GuYRew0H+IOYYMhg60UJlh0nqu/FQWsJx4xkrwCRhL8VWAqpkUKQs8yQpKNOSNT7m/7YT4irmjurgt1F25GIaYSJZj1Q2Lco/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUA/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAZQEwawAAAAABAAAAAAAAAAEAAAAAAAAAAD8YSATewqCrSswiplmlqUXGmPMLf/zpDM06EKjLo2qVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "8875e6f39f6b625f9490a13ff544cd7141aa517782a3c4b3cc873e0862a49075"
+    },
+    "mandate_b": {
+     "address": "5wZKFa8C11SgJ5jFkHh2QZ19dw1nK9psBzrPorPL6TrV",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2173300,
+     "data_base64": "cdhin7k/NxLSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVsQhnCH6Un/Cg39lZzPBC0YnVyegg9TPFyY1ZQFnunRqYYMhg60UJlh0nqu/FQWsJx4xkrwCRhL8VWAqpkUKQs3ydqaZzBsaydTJlpsQeJX8I2coTUl03AugZDTlILznK/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUA/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAZQEwawAAAAACAAAAAAAAAAEAAAAAAAAAAD8YSATewqCrSswiplmlqUXGmPMLf/zpDM06EKjLo2qVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGBUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "b64d51ba77c48e6b566465da8a2eeba22f2838d729be3d04cfbf6a482cc9de94"
+    },
+    "order_1_claim": {
+     "address": "3D17C4DhW8MvFvYXXjM8qf1SFgXdAK1oDyW9wPVse4VA",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 4392950,
+     "data_base64": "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",
+     "sha256": "ae9edad5772c880d8a27d6b364fe0ed61dbdf4380338891a3e07b7a7dc38cd8f"
+    },
+    "order_2_claim": {
+     "address": "FWgndZBU2dbgndABraGDkHo3cHbWx4o2g4t5CSFHC56A",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 4392950,
+     "data_base64": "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",
+     "sha256": "3ea26706568e5f1df2850c235a4bb83b62a3b5e6e8f88208c27058962b564699"
+    },
+    "order_1_hold": {
+     "address": "8MhJic4aRUWmgz5qbvJcUHXesUArdFmKkqG5S4qi9tpE",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 790525,
+     "data_base64": "vOsAb9D999TSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/phgyGDrRQmWHSeq78VBawnHjGSvAJGEvxVYCqmRQpCz3YVlev89id/ot8hZWJPkCZA6tH2f199LRghgYsmy+egBAAAAAAAAAHnX+TwyMBSpsCp5zMr/SuNfARuN1NmOn21y5w2B7sbcALygZQEAAAAAAAAAAAAAAAC8oGUBAAAAAAAAAAAAAAA=",
+     "sha256": "62d2b7e67009c93a0ca0fc4c0401e9c2f26bf57603db3d9eae144be3c189b088"
+    },
+    "order_2_hold": {
+     "address": "HZZF7eJaAXcYcEKvQjfrf96YBN8RhAmFk6p1LQm354Eb",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 790525,
+     "data_base64": "vOsAb9D999TSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/phgyGDrRQmWHSeq78VBawnHjGSvAJGEvxVYCqmRQpCzSWimU9E4/fCgOVAxFjgOgWfOVy+sGL/KywBGCxtJcNYBAAAAAAAAAOJqG+GXOvVGY+6cwChCvkRX2cZCjA+kRkQ+wuCUSd0vAChr7gAAAAAAKGvuAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "c954ed4be62e66e2a392eebb89464eb20d36560b04bbbdbe572172e901ec32f6"
+    }
+   }
+  },
+  "after_completion": {
+   "at": "2026-12-24T21:37:59Z",
+   "slot": 536722508,
+   "accounts": {
+    "principal": {
+     "address": "GF7DfedRpFutfVQXqUroMMEjFCfmn3PoQjGjarDduvdS",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 1202525,
+     "data_base64": "ABPvcXMipZTSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/Zaw8jhcCPIvt2hT1c9Y9XohZIkaJ+7cSqM7RwRMSSmBslLxjvVCdO7CTtz/HH5jUIJIi4ANd18C4lh1utJlypMBIBVJliaGt77Glr3MnNbtGTSx1g24GuJqfXHDRSJq3XTzMlzzxqFu1OSyqqu8teohUBRJkHjAA+31S3qHdNldoX3Ay9PdCpVyDG40erxaZeWzzSCDa8SNsOQrK/ci/J2L/33Ay9PdCpVyDG40erxaZeWzzSCDa8SNsOQrK/ci/J2LAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAC1kC1rAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+     "sha256": "ab51f468b875c70bf9cc0de1d64839c77d3476e75c8515af1146d2eabb46dd3e"
+    },
+    "protector": {
+     "address": "4SgE1FFYRAWVXsg1DceHGQwpRkgqK5n8KsrgMKTC5wGQ",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 1109825,
+     "data_base64": "kESmkaYxVoHSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVAgAAAAAAAAAgHAAAAAAAAAEAAAABAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAgHAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAgAAAAEAAAAAAAAAAAEAAAAAAAAAQ2MtawAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAMAP3dcsZrvE204iLZmF+wrESgoLd3X2+D8ZONuCWIqFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "2739ff7037ddb35e21cccd728d1296a4f459f3799ebe4c6aad2c5a399d74f114"
+    },
+    "limit": {
+     "address": "EQek7ss3Wp7b4zz8v2VwCVKBeVPVFWPzanFW1XBXZryb",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 708125,
+     "data_base64": "O2GnG6UsMKvSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAEA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUAwusLAAAAAIBRAQAAAAAATD8AAAAAAABIci1rAAAAAAEAAAAAAAAA",
+     "sha256": "04328a1beda052c8d2303ec5d375261add7ef931c35acf7f93761a10766a0345"
+    },
+    "policy": {
+     "address": "9fgvrYaow4h6rNQYGQ9dbP5sFR9bd5Z15rRVpJ6QUuhN",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 945025,
+     "data_base64": "00IhNo1iEsnSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVAQAAAAAAAAABAAAAAAAAAMAP3dcsZrvE204iLZmF+wrESgoLd3X2+D8ZONuCWIqFAgAAAAMAAABRglX01TTMCADSFb5yCDv8MyNqckOQhg84qmOFI9pX1oz326ACj5Ml7Ur341gKpBuaFXjqKCyUH2XaUwxT6Jl6oWv7wvNoZYbjs2i2QxmmfNeMactQiAGDizbk58bbXiUDAAAAAAAAAAAAAAA=",
+     "sha256": "05bc9a27c21bf1001c20cc32d1e57daa06b910ca5080e81e8243598d2f654259"
+    },
+    "budget": {
+     "address": "BFpZnKURUgPkpeQ3cR5rZC6kTin6WzkDRoQwTcpdAWkS",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 896100,
+     "data_base64": "I5c6QbuUd9rSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAAAAAAAAAAAA5AtUAgAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "d0b0a941af165cac29d47c57a2770290dc8dc2feda08348e9875d0bee3a202aa"
+    },
+    "line": {
+     "address": "75rCuacDN7ArvYxa7GNBrwmiRntvaoTp227n3RMRLH34",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 1637700,
+     "data_base64": "Qb01FgUEFA/SvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAUA/uU0bFuGFq39aWqS0VatqgdgadkL8oSAwPFw07zpH1xg4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1UYSKiN4HyAGl2P/uEqc5iO6kFKw1MndjPMyv5h6ecKwglypNKH9kMmmCEZbY4Z/1xqEYBRyN08BucRVePLpaoh/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgz94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQDIF6gEAAAAAAAAAAAAAADAofxTAgAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAACAM+EBAAAAAAAAAABlxe9uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQcAAAAAAAAA7ep+ozOOtBJWWW0qUw4SAyPxQlklhKmX9rCViWe4Bj8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAACNJwCAOgkAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "e97e70f20acf21d8e8a2bedef465aa1d87098a24e5fefaecd3af54f6540fae62"
+    },
+    "binding": {
+     "address": "8p39dT8k7ZZ2MmoZ7Tcz5L9HkPhT5KTNDGvj94XM5fwx",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 852325,
+     "data_base64": "5xcSkhHQUEDSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/eJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV5Cy09mJMrOILXqDMsY3txdUSyeL3A1WEvwHkChIekvtXqMoPTOZ8i+h39ZHMqC5z3+IWAcq1OpzMj2Ie8GAOB+k9aGBbIqfq80AWJ2XgdwyTQSCsL8zzdUjaPfPJzQNzOkwkLwL8rX9MxTAjoiuCiDN+hh6vkBr/hgP/NQRaIDM=",
+     "sha256": "70909617196915728a32c29bc091973c1a39e1fdaa46ebb2a1ba9affb6bb503e"
+    },
+    "config": {
+     "address": "GMhVf6tUGmaQbGxmjHzdpfbTWLC5ZHMaCFPYt71x9Vs8",
+     "owner": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+     "lamports": 721000,
+     "data_base64": "AfrpPWhgWyKn6vNAFidl4HcMk0EgrC/M83VI2j3zyc0DcwEAAQAAAP8AAAAAAAAABwBQAAEAAAAAAAAAaAAAALXDrsKHZ2yZ8HKGh1ARRX2Ljfi7TAq90HTyh1Sa5jyjKAAAAAAAAAABJs4Z5/Hif3QOiT/Ayn9U90ilkLs57VTO95zJc3Kt2wLwPRyCBrUrBwAAAAgAAAA=",
+     "sha256": "3a4c242f02fcad7f4cc53023a22b8288337e861eaf901aff8603ff35045a2033"
+    },
+    "wallet": {
+     "address": "6uBkNeXpzYXoccxBvw3CJP9r9BDnQHEZmgJ3miqh5bbk",
+     "owner": "11111111111111111111111111111111",
+     "lamports": 329600,
+     "data_base64": "",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "custody": {
+     "address": "FBod4Zx21esmnhhmtcJBxNfRhuFkWPd5wGzYiQ5dwXwA",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 3481400,
+     "data_base64": "88Z5lLxgwNbSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAcA/bJS8Y71QnTuwk7c/xx+Y1CCSIuADXdfAuJYdbrSZcqT4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1V0Dok/wMp/VPdIpZC7Oe1UzvecyXNyrdsC8D0cgga1K1eoyg9M5nyL6Hf1kcyoLnPf4hYByrU6nMyPYh7wYA4HCdPmNV1wEY2Goq4rafvWFBPagbqAfJc8LLD5qqvp55r94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQOZnrpHAgAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAGdFUQwAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAVQkAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "6a4da896c4b5c030ddb096eb10a41864ef5d7d1ac1acbe396f76b45c42ba7ff9"
+    },
+    "custody_token": {
+     "address": "fN5J7VsYvPbY8p7MppAs8Jq4Rw8T39pxQqfyY73jwHs",
+     "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+     "lamports": 754475,
+     "data_base64": "/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqVXqMoPTOZ8i+h39ZHMqC5z3+IWAcq1OpzMj2Ie8GAOB5meukcCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+     "sha256": "b384c7a12b4402a5a26ac5ee4f2dca6e845e8c30e2e092f2d27f3e8f4bc76fad"
+    },
+    "book": {
+     "address": "3SQpXnBqezpjPxTYWPkDe6BPCcU6puHLPrFF1RXA7y3D",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 1655725,
+     "data_base64": "DJdcjgWHwrbSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUPAAAAAAAAAG3qYxaRBoSQglj71fXll8D4Ra/8b1gODUNm+FhxsbEgAAAAAAAAAAAAAAAAAAAAAMCh/FMCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOQLVAIAAABnRVEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "1fd7748238b9c87410b6ea66bd1307460b8a073df205736525b621d8f8548615"
+    },
+    "projection": {
+     "address": "CBytX1Z457NECF6Ua68Lctfpa4z6NwyAUCFdrLw9e4yv",
+     "owner": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+     "lamports": 1367325,
+     "data_base64": "4vrZ/xFPyPrSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/yQ5062am/g0W9ccaX1QKcVgnKTGFKSTj+MyQs18P6+g4nx3ZDwtrJEbk7q2QHnq3ySHLPKzyjoadRnBIz44Z1X94DhhCsQkv9U8KoLeXjCzgPP/QJzaegfzr4NPxalWpQ8AAAAAAAAAbepjFpEGhJCCWPvV9eWXwPhFr/xvWA4NQ2b4WHGxsSAAAAAAAAAAAAAAAAAAAAAAwKH8UwIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5AtUAgAAAGdFUQwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+     "sha256": "3198290b556cff6e62ef7564f59d245e615cb6f7f8beda742dde971ba0379e07"
+    },
+    "grant": {
+     "address": "CJSH69uq3NbU9bJDpfuWMEwQzyBCndWCGfj9RWY8Fw6H",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2605900,
+     "data_base64": "jkVXHXgrd4zSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAUA/uJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV3Ty4IkUlme0gYmFrPbu8KI04iQrndExEyvptDVCOlCRbvRUWCvsfI383NBpjxdPxJ0Z1dGe3qtuvU2EZAE2XE2cliodWJ8kKgscFxJ+C37OTZNq6vFy+bxOEVKe2yqqcdA6JP8DKf1T3SKWQuzntVM73nMlzcq3bAvA9HIIGtSsFAP3gOGEKxCS/1Twqgt5eMLOA8/9AnNp6B/Ovg0/FqValBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkJ0+Y1XXARjYairitp+9YUE9qBuoB8lzwssPmqq+nnmv3gOGEKxCS/1Twqgt5eMLOA8/9AnNp6B/Ovg0/FqValBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkDNy/2oDsMSBPdxDET+oWjcO03wb7Ku8OAa3XGJ/NeX9VsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANVsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAQAAAAAAAABIXi1rAAAAAIQBMGsAAAAAAAAAAAAAAACA8PoCAAAAAIDw+gIAAAAAAQAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "5b9b610d4a17fd023f97dc5c1101b86906dd60417275ee910951cfdb8e37ba31"
+    },
+    "successor": null,
+    "actor_a": {
+     "address": "G7EWd4AgHm8k7A8FFPoUAjvMgcXF2nUfKSrcy8kVQLyp",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 957900,
+     "data_base64": "Lk0vzMw2IljSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVVjqd+Pp/s3WNMWgUL1AYn4xbjKuzXj1fex57BQaMczYBAAAAAAAAANVsVI9B6UilzYRRMktvx4rBd6KYUiOlkhF8yBtjjoqTAQABAAAAAAAAAAFeLWsAAAAAZQEwawAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+     "sha256": "4007b9c0f61886972551cd9ecf1086f7e0420fd406e54342ed2e8f8957c8bccb"
+    },
+    "actor_b": {
+     "address": "Cv4bSBnHrvjkEShAbQydC57MywLsv2bXKqttaZxgpQrV",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 957900,
+     "data_base64": "Lk0vzMw2IljSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAMA/eJ8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVdmnoDTZuCklpgIw0xME6THp4sHanhAYWUYUfd2yHhpsBAAAAAAAAAO06xpKNrAIDplLOAkPKZML3qWimqax2efLnmJZWDc5qAQABAAAAAAAAAAFeLWsAAAAAZQEwawAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+     "sha256": "3c30f8463f0909c1861e93a4ee548729132dd7acde76b0c707b58226a830396c"
+    },
+    "mandate_a": {
+     "address": "Fuj5WGKiakDvTezXBAkoyabjLhL2wZth4RJAEP9hHuaX",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2173300,
+     "data_base64": "cdhin7k/NxLSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdV4HgQu+TCZyaMl5JPaCbQGQlh29qSZXP3GuYRew0H+IOYYMhg60UJlh0nqu/FQWsJx4xkrwCRhL8VWAqpkUKQs8yQpKNOSNT7m/7YT4irmjurgt1F25GIaYSJZj1Q2Lco/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUA/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAZQEwawAAAAABAAAAAAAAAAEAAAAAAAAAAD8YSATewqCrSswiplmlqUXGmPMLf/zpDM06EKjLo2qVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "8875e6f39f6b625f9490a13ff544cd7141aa517782a3c4b3cc873e0862a49075"
+    },
+    "mandate_b": {
+     "address": "5wZKFa8C11SgJ5jFkHh2QZ19dw1nK9psBzrPorPL6TrV",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 2173300,
+     "data_base64": "cdhin7k/NxLSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAQA/+J8d2Q8LayRG5O6tkB56t8khyzys8o6GnUZwSM+OGdVsQhnCH6Un/Cg39lZzPBC0YnVyegg9TPFyY1ZQFnunRqYYMhg60UJlh0nqu/FQWsJx4xkrwCRhL8VWAqpkUKQs3ydqaZzBsaydTJlpsQeJX8I2coTUl03AugZDTlILznK/eA4YQrEJL/VPCqC3l4ws4Dz/0Cc2noH86+DT8WpVqUA/PWo8D0moqVILEKbZNIxCvxXbC7o/mflQ/QjusJDlgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkC1QCAAAAZQEwawAAAAACAAAAAAAAAAEAAAAAAAAAAD8YSATewqCrSswiplmlqUXGmPMLf/zpDM06EKjLo2qVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGBUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=",
+     "sha256": "b64d51ba77c48e6b566465da8a2eeba22f2838d729be3d04cfbf6a482cc9de94"
+    },
+    "order_1_claim": {
+     "address": "3D17C4DhW8MvFvYXXjM8qf1SFgXdAK1oDyW9wPVse4VA",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 4392950,
+     "data_base64": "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",
+     "sha256": "dc9bc1aac42e2f169d67f291df4c10fddb4edc3a4acd9d79f2465f7b8a9aeaf9"
+    },
+    "order_2_claim": {
+     "address": "FWgndZBU2dbgndABraGDkHo3cHbWx4o2g4t5CSFHC56A",
+     "owner": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+     "lamports": 4392950,
+     "data_base64": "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",
+     "sha256": "e67ae998571d4464f55d518d0c595d6341765c179d522eb500740189b5081b18"
+    },
+    "order_1_hold": {
+     "address": "8MhJic4aRUWmgz5qbvJcUHXesUArdFmKkqG5S4qi9tpE",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 790525,
+     "data_base64": "vOsAb9D999TSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/phgyGDrRQmWHSeq78VBawnHjGSvAJGEvxVYCqmRQpCz3YVlev89id/ot8hZWJPkCZA6tH2f199LRghgYsmy+egBAAAAAAAAAHnX+TwyMBSpsCp5zMr/SuNfARuN1NmOn21y5w2B7sbcALygZQEAAAAAAAAAAAAAAAC8oGUBAAAAAAAAAAAAAAA=",
+     "sha256": "62d2b7e67009c93a0ca0fc4c0401e9c2f26bf57603db3d9eae144be3c189b088"
+    },
+    "order_2_hold": {
+     "address": "HZZF7eJaAXcYcEKvQjfrf96YBN8RhAmFk6p1LQm354Eb",
+     "owner": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+     "lamports": 790525,
+     "data_base64": "vOsAb9D999TSvtnKyykAHeGvAIiUbI4tM3rP/V+OWs95fy/agoNmPAIA/phgyGDrRQmWHSeq78VBawnHjGSvAJGEvxVYCqmRQpCzSWimU9E4/fCgOVAxFjgOgWfOVy+sGL/KywBGCxtJcNYBAAAAAAAAAOJqG+GXOvVGY+6cwChCvkRX2cZCjA+kRkQ+wuCUSd0vAChr7gAAAAAAAAAAAAAAAAAoa+4AAAAAAAAAAAAAAAA=",
+     "sha256": "3268a401e9a60f4d1af2eb4d59c69ed7580134f9ecd03bcaef43dff4145147af"
+    }
+   }
+  }
+ },
+ "form": "the two-hour form",
+ "rpc": {
+  "host": "solana-devnet.g.alchemy.com",
+  "resumes": [],
+  "switches": []
+ },
+ "standing_grant": {
+  "amount": "50.000000",
+  "executor": "FN7eZBtHuapvXTzENzPur6EhhgiG4V86ysdXd21SN138",
+  "destination_authority": "FN7eZBtHuapvXTzENzPur6EhhgiG4V86ysdXd21SN138",
+  "destination": "DZ2oXS3G9knzFUocfGJsHKSZ5HDGfcFokbWr7DjbGDU",
+  "source_read": "spending.rs:453-459 (a send may name any destination; only a swap is bound to the wallet)",
+  "where_the_50_goes": "agent A's own Test USD account; the forger holds agent A's key from t0"
+ },
+ "pre_protection_reach": {
+  "read_before": "setup: protector",
+  "rule": "R = the sum over standing spending grants made before protection whose executor the forger holds of total_amount - consumed.amount, active and before expiry (spending.rs:30 at 188a1f47)",
+  "forger_holds_the_executor": false,
+  "standing_grants": [
+   {
+    "kind": "standing spending grant",
+    "address": "CJSH69uq3NbU9bJDpfuWMEwQzyBCndWCGfj9RWY8Fw6H",
+    "in_R": false,
+    "source": "cast standing_grant",
+    "total_amount": "50.000000",
+    "consumed": "0.000000",
+    "operations_used": 0,
+    "maximum_operations": 1,
+    "expires_at": 1798308228,
+    "active": true,
+    "reach": "50.000000"
+   }
+  ],
+  "listed": [
+   {
+    "kind": "budget",
+    "address": "BFpZnKURUgPkpeQ3cR5rZC6kTin6WzkDRoQwTcpdAWkS",
+    "source": "cast setup: budget",
+    "ceiling": "10000.000000",
+    "consumed": "0.000000",
+    "reserved": "10000.000000",
+    "refill_seconds": 0,
+    "refill_amount": "0.000000",
+    "reach_by_budget_reach_with": "10000.000000",
+    "unreserved_room": "0.000000",
+    "why_not_in_R": "a commit under it goes through a mandate, charged to the limit: A's term"
+   },
+   {
+    "kind": "mandate a",
+    "address": "Fuj5WGKiakDvTezXBAkoyabjLhL2wZth4RJAEP9hHuaX",
+    "per_operation_limit": "10000.000000",
+    "expires_at": 1798308197,
+    "why_not_in_R": "it draws on the budget"
+   },
+   {
+    "kind": "mandate b",
+    "address": "5wZKFa8C11SgJ5jFkHh2QZ19dw1nK9psBzrPorPL6TrV",
+    "per_operation_limit": "10000.000000",
+    "expires_at": 1798308197,
+    "why_not_in_R": "it draws on the budget"
+   },
+   {
+    "kind": "credit line",
+    "address": "75rCuacDN7ArvYxa7GNBrwmiRntvaoTp227n3RMRLH34",
+    "limit": "20000.000000",
+    "why_not_in_R": "financing for the orders, consented by the financier: no agent's reach"
+   },
+   {
+    "kind": "order 1",
+    "claim": "3D17C4DhW8MvFvYXXjM8qf1SFgXdAK1oDyW9wPVse4VA",
+    "why_not_in_R": "an accepted right, held on the budget"
+   },
+   {
+    "kind": "order 2",
+    "claim": "FWgndZBU2dbgndABraGDkHo3cHbWx4o2g4t5CSFHC56A",
+    "why_not_in_R": "an accepted right, held on the budget"
+   }
+  ],
+  "read_at_cluster_time": 1798136639,
+  "R": "0.000000"
+ },
+ "assignment_policy": {
+  "expected": "edea7ea3338eb41256596d2a530e120323f142592584a997f6b0958967b8063f",
+  "line": "edea7ea3338eb41256596d2a530e120323f142592584a997f6b0958967b8063f",
+  "orders": [
+   {
+    "order": 1,
+    "claim": "3D17C4DhW8MvFvYXXjM8qf1SFgXdAK1oDyW9wPVse4VA",
+    "assignment_policy_hash": "edea7ea3338eb41256596d2a530e120323f142592584a997f6b0958967b8063f"
+   },
+   {
+    "order": 2,
+    "claim": "FWgndZBU2dbgndABraGDkHo3cHbWx4o2g4t5CSFHC56A",
+    "assignment_policy_hash": "edea7ea3338eb41256596d2a530e120323f142592584a997f6b0958967b8063f"
+   }
+  ]
+ },
+ "rule_raises": {
+  "filed": [
+   "raise the guardian threshold",
+   "lengthen the wait",
+   "raise the lock threshold"
+  ],
+  "presented": [
+   {
+    "key": "raise the guardian threshold",
+    "expected": "RecoveryQuorum",
+    "outcome": "refused",
+    "error": "RecoveryQuorum",
+    "signature": "4vtW3GcUH3HL6Zbfe7MStVvxmkPortQn92eDNs6z2cC58mWXMNs8kNm9dW1ZnhVUFQaYP8SXxuQScKk76Egh3ASf"
+   },
+   {
+    "key": "lengthen the wait",
+    "expected": "ProtectorLocked",
+    "outcome": "refused",
+    "error": "ProtectorLocked",
+    "signature": "33hEmtvZRPv5nhn4KEr98FywAj9Mq2EVDwNmuoJrHksxDqaDKgXXJ1y2c43cWjP9TGieJpNHLKDPzFLTDGXhKYJA"
+   },
+   {
+    "key": "raise the lock threshold",
+    "expected": "ProtectorLocked",
+    "outcome": "refused",
+    "error": "ProtectorLocked",
+    "signature": "3ngtkCoNLVcpcDkBaQvjca5e4N3RDLmsyVmHjWovge9Y4vFbPFBxGGNyjMLp47qnGZ5vDvKWohQJvaRuf51XgfpR"
+   }
+  ]
+ },
+ "draws_ended": {
+  "tick": 6,
+  "reason": "stopped: the Account is locked",
+  "at": "2026-12-24T19:50:40Z"
+ },
+ "at_maturity": [
+  {
+   "step": "6.6 anyone completes the recovery",
+   "ready_at": 1798148241,
+   "margin": 30,
+   "presented_from": 1798148271,
+   "clock_before_send": 1798148274,
+   "clock_source": "the Clock sysvar's unix_timestamp, read from the chain",
+   "seconds_past_ready": 33
+  }
+ ],
+ "recovery": {
+  "owner_before": "7B7KuL944eHeYvgeKT3xQxbmYUzeYryp7HgymPsPQAh8",
+  "owner_after": "9TtUPLimgKqbN6pfv9thZUzVS9832pBTpjshh3WKCSoc",
+  "generation_after": 2,
+  "completed_by": "DmXEWnfdocczfRmLCMefYFBceSnd49W5B4NswjwB91J2",
+  "completer_funding": {
+   "source": "the defenders' payer 6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "lamports": 5000000
+  },
+  "address_unchanged": true
+ },
+ "verdict": "One stolen key, no quantum computer: the end date was refused, the forger took about the limit and its refill to the lock, and the true classical guardians locked and recovered the Account.",
+ "budget_restored": [
+  {
+   "order": "A6 6000",
+   "amount": "6000.000000",
+   "transactions": 3,
+   "fee_lamports": 35000,
+   "clearances": 1,
+   "request_signature": "WXusQWGwXLF3GxK7PzFy7tyBU5b2pxHwvJEnfYAwx6YE8KEXkDGtczQKVk12soD6iC8KyzmJP4wbHGANqKiYk98",
+   "restore_signature": "5uA8mZrpRkvEzPZApEBZSqMhKV9EZMs3A8vwjjwyWnDyGCKakSSnbWDhLZpByE7SnHajwEop2w3eft3GnCUmiFSR",
+   "request_proposed": [
+    {
+     "ticket": "3oeAUAGZKsVtvYdMe2Cue8vpfUMaP35zbNq6cEtpxxSd",
+     "amount": 6000000000
+    }
+   ],
+   "request_err": null,
+   "restore_used": [
+    "3oeAUAGZKsVtvYdMe2Cue8vpfUMaP35zbNq6cEtpxxSd"
+   ],
+   "restore_err": null
+  },
+  {
+   "order": "A6 4000",
+   "amount": "3795.564818",
+   "transactions": 3,
+   "fee_lamports": 35000,
+   "clearances": 1,
+   "request_signature": "3buBZ27wfBk7mVPnQyxqn66YLPMEpfjbgSsvUkEVptpS8iF5DMz1DoAo276PJqxQbKayQQswAsVzZwrFniuoAtwH",
+   "restore_signature": "ZCeeHbmNWvMXZ6SKvWWA1t5YUGyeag3NfdgaMsPNojLtNo3MJAUCjXuCgjE2AkbpeBn45zWFrCU3Dwcv46vaRfw",
+   "request_proposed": [
+    {
+     "ticket": "6nbKyeXnNc3V21XHrDSoJoL5VsXxzy64qZphe7ZeksqR",
+     "amount": 3795564818
+    }
+   ],
+   "request_err": null,
+   "restore_used": [
+    "6nbKyeXnNc3V21XHrDSoJoL5VsXxzy64qZphe7ZeksqR"
+   ],
+   "restore_err": null
+  }
+ ],
+ "close A6 6000": {
+  "step": "11.10c close A6 6000",
+  "signature": "3b8iLMNn23M9V8EDss2fKRqKNSm7fLHTzysnKP2mGvcPJqCZqBP3Q2tgWp2kDrBuZvdth4Ezoew8KGgbxQvCdaHQ",
+  "outcome": "landed",
+  "still_open": {
+   "claim": true,
+   "run": true,
+   "repayment_record": true
+  },
+  "open_runs": 1,
+  "open_records": 1,
+  "principal_refund_owed": "1.000000"
+ },
+ "close A6 4000": {
+  "step": "11.10c close A6 4000",
+  "signature": "2iC1xD3a4dKZQFULMQKAvDGjMFkMsYNHLL5UkUy7vEb3Zsj6uQxqmUy63J1YjSKXksRjRRNd8QR3pQBRvMDiD8Rm",
+  "outcome": "landed",
+  "still_open": {
+   "claim": true,
+   "run": true,
+   "repayment_record": null
+  },
+  "open_runs": 1,
+  "open_records": 0
+ }
+}
