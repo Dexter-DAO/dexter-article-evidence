@@ -2,7 +2,7 @@
 
 On December 24, 2026, Dexter ran a 9-hour, 38-minute post-quantum compromise test on public Solana devnet against fixed build `b96760ee` (reproduced byte for byte at `8e492d33`) with two-hour real waits (`7,200` seconds). A scripted forger held every classical key on each tested Account (or on Account 6 the owner's passkey alone) and no post-quantum key of any Account.
 
-Every request by the forged classical keys to raise spending limits, replace the owner key, or weaken guardian protection was refused, even when nobody answered for the entire waiting period. Per Account, of 10,000 Test USD deposited:
+On every Account that listed quantum-safe guardians, every request by the forged keys to raise its spending limit, replace its owner key or weaken its protection was refused, even when nobody answered. On the control without them, the same requests landed and it lost everything. Per Account, of 10,000 Test USD deposited:
 
 - `200.00` taken where nobody answered for the whole wait (`Account 8'`)
 - `282.08` taken where guardians came late after two waits (`Account 3'`)
