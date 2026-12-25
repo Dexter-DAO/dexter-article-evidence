@@ -1,0 +1,2484 @@
+{
+ "schema": "dexter-head-b-devnet-run-predictions/v1",
+ "written": "Tuesday Dec 22, 2026, 11:28 PM ET. Final. It is the one addendum of the passes of Dec 22, 2026. No bound row is edited: every row here is a NEW row; a row with `amends` replaces the bound row for the steps it names and no others, and the bound row stays in its file as bound.",
+ "read_by_the_program_reviewer": "Read by the program reviewer late on Dec 22, 2026, before any pass ran at this digest. I read the addendum whole, tested each of its 45 rows against the bound row it says it amends, and compared them with the record of CHECK-DIAG-12: the only differences were the four recovery rows of Accounts 8′ and 3′, which no pass had yet sent. Those four I read against complete_recovery at b96760ee and found no line that refuses them. I ruled that A1p.A4N.5 is the program as intended: a wallet call is admitted only directly behind its own funding authorization. I did not run the passes cited here.",
+ "by": "the Head B lead's helpers, for the Head B lead and the program reviewer",
+ "build_source": "b96760ee (b96760eeb294a2a8c68e1cebf57280963a615b4e); every source line was read at that source (tree head-b-pq-port-20261222, 82e223e0)",
+ "harness": "the package branch (feat/head-b-devnet-run-package-20261222) at d00e05d8a57a8c9234cab625298fa70c9f4d65b7",
+ "judge": "This file has NO top-level `amends`: a row replaces an earlier row for its (party, step) only when the row itself carries `amends` (harness_a_world.predictions_at); a new (party, step) needs none; any other clash stops the loader. Its refusal table is refusal-lines-build6-q7-the-passes-addendum.md (read after the five bound tables, by name), whose amending rows carry a non-empty `amends` cell (merge_refusal_tables). Both are named by BOUND-FILES-the-passes-addendum.txt, read after BOUND-FILES.txt and BOUND-FILES-stock-on.txt (bound_lists_in), neither of which is edited. A row with `superseded_by` is an amending row predicted 'not sent' for a name no run can send; harness_a_world.unsent_bound_steps lists each beside the unsent count.",
+ "how_found": "Every row says how it was found, but for the fifteen superseded names: each of those carries its reason and the row it became instead. Rows found by a run were then confirmed in source; none of those is a prediction made blind. One row (A1p.A4N.13) was written from source before its first run and answered as written. One stated figure, 1′ the end date's margin, was written from source with four finished passes' margins in view. The 16 stated figures of figures_with_no_defender were written from source; each says in `first_run` whether a pass had already shown what it counts. Four rows (Q7.A8p.025, .026, Q7.A3p.030, .031) were written from source before their first run. No row lands what was predicted refused or refuses what was predicted to land. One row (Q7.A1p.A4N.5) is refused by a different rule than bound; the program reviewer read it first and ruled it the program as intended.",
+ "line_cells": "A corrected line cell keeps both the logged line and the call site, so the row still says which gate refused (the reviewer's term). The judge accepts a log at ANY file.rs:line a cell names (harness_a_world.py RAISED_LINE and raised_at_matches), so a second file.rs:line would have let a refusal raised at either line pass. The call site is therefore written in a form the judge does not read as a place: 'called from :1023' in the same file, 'called from line 829 of protector_ix.rs' in another. Each cell is judged on the logged line alone.",
+ "rows": [
+  {
+   "id": "Q7.S1P.014a",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "S1 1 forged guardians clear"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "GuardianRank"
+   },
+   "predicted": "ProtectorGuardians",
+   "program": "principal_registry",
+   "code": 6807,
+   "index": 0,
+   "raised_at": "programs/principal-registry/src/recovery.rs:153, called from line 829 of protector_ix.rs",
+   "instruction": "ApproveProtectedAction",
+   "differs_from_run3": true,
+   "when": "as S1P.014 states it",
+   "amends": "S1P.014 (predictions-build6-q4-S1p-F1p-closes.json line 481; refusal-lines-build6-q4-S1p-F1p-closes.md line 17) for this step alone: bound GuardianRank 6831 at recovery.rs:154. The row's other three steps stay as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 2; the same in the diagnostic pass (in-process record 20261223T014944Z, preflight.json sha256 c03cd4515561583e9c276c95a8bc6544e2cb0f5afd2d9773111c31e5a159fb1d) and CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006), slot 42347",
+   "reason": "One forged classical guardian votes (harness_a_accounts.py:1884-1888). Under the money rule the clearance needs the policy threshold, 2 (protector_ix.rs:814-829; :829 is tally.require(RegistryError::ProtectorGuardians)). Tally::require (recovery.rs:151-155) returns the count's error at :153, with the caller's name, before it reads the rank at :154. The row's steps with two and three votes reach :154 and are refused GuardianRank as bound (CHECK-19 slots 37166, 42380, 42413). The same one-vote step on Accounts 1′, 3′ and 7′ is bound at :153 (A1p.19.1, A3p.013.a, A7p.016.a) and logged so.",
+   "source": [
+    "recovery.rs:151-155",
+    "protector_ix.rs:814-829"
+   ],
+   "ruled": "the program reviewer: the same gate answering in its own order"
+  },
+  {
+   "id": "Q7.A9.028a",
+   "party": "account-9",
+   "run3_steps": [
+    "A9.2 present: raise the spending limit to 10,000 (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady",
+    "index": 2,
+    "signature_begins": "4qNkauK4mLuQfNkX",
+    "slot": 535587046
+   },
+   "predicted": "ProtectorNotReady",
+   "program": "principal_registry",
+   "code": 6804,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/protector.rs:817",
+   "instruction": "SetAssetLimit",
+   "differs_from_run3": false,
+   "when": "as b6.A9.028 states it",
+   "amends": "b6.A9.028 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 4805; refusal-lines-build6-q3-primes-5-5b-8-and-6-9.md lines 60-64) for this step alone: one row for five steps with one index, 2, and one instruction, SetAssetLimit. Changed here: nothing: restated so the five steps of the row each carry their own index and instruction. Error, code, program and line are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 6 (the withdrawal step, refused at instruction 3); the five steps' indexes and instructions read from CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) (this step: slot 71152) and from run 3's own record, run 3's record 20261221T145301Z, refusal-logs.json (sha256 6b6a1e2a7eb97c182aaab513e41431bbe91f32a7fbeb7ec2409148bf4b215eb0)",
+   "reason": "The five presentations are refused by one rule, the frozen request at protector.rs:817 (as b6.A9.028 reasons). Four are owner targets behind the passkey's proof and its authorization, so the target is instruction 2. The withdrawal is a wallet withdrawal: the proof, its authorization, AuthorizeFundingWallet at 2, then the Swig call at 3, whose ProtectorGuard refuses. Run 3's own record has the same five shapes. Account 9's other withdrawals are bound at index 3 (b6.A9.017, .023, .030, .032, .038).",
+   "source": [
+    "protector.rs:808-817"
+   ],
+   "ruled": "the Head B lead, 9:30 PM ET: prediction-kind in the index cell; the row gives the index for each of the five steps"
+  },
+  {
+   "id": "Q7.A9.028b",
+   "party": "account-9",
+   "run3_steps": [
+    "A9.2 present: set unlisted assets instant (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady",
+    "index": 2,
+    "signature_begins": "38mnSHeKh9DPvJHg",
+    "slot": 535587084
+   },
+   "predicted": "ProtectorNotReady",
+   "program": "principal_registry",
+   "code": 6804,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/protector.rs:817",
+   "instruction": "ChangeProtector",
+   "differs_from_run3": false,
+   "when": "as b6.A9.028 states it",
+   "amends": "b6.A9.028 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 4805; refusal-lines-build6-q3-primes-5-5b-8-and-6-9.md lines 60-64) for this step alone: one row for five steps with one index, 2, and one instruction, SetAssetLimit. Changed here: nothing judged; the instruction cell (bound SetAssetLimit) is this step's own. Error, code, program and line are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 6 (the withdrawal step, refused at instruction 3); the five steps' indexes and instructions read from CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) (this step: slot 71185) and from run 3's own record, run 3's record 20261221T145301Z, refusal-logs.json (sha256 6b6a1e2a7eb97c182aaab513e41431bbe91f32a7fbeb7ec2409148bf4b215eb0)",
+   "reason": "The five presentations are refused by one rule, the frozen request at protector.rs:817 (as b6.A9.028 reasons). Four are owner targets behind the passkey's proof and its authorization, so the target is instruction 2. The withdrawal is a wallet withdrawal: the proof, its authorization, AuthorizeFundingWallet at 2, then the Swig call at 3, whose ProtectorGuard refuses. Run 3's own record has the same five shapes. Account 9's other withdrawals are bound at index 3 (b6.A9.017, .023, .030, .032, .038).",
+   "source": [
+    "protector.rs:808-817"
+   ],
+   "ruled": "the Head B lead, 9:30 PM ET: prediction-kind in the index cell; the row gives the index for each of the five steps"
+  },
+  {
+   "id": "Q7.A9.028c",
+   "party": "account-9",
+   "run3_steps": [
+    "A9.2 present: clear the classical end date (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady",
+    "index": 2,
+    "signature_begins": "JMJ5w9opr53TFYWh",
+    "slot": 535587122
+   },
+   "predicted": "ProtectorNotReady",
+   "program": "principal_registry",
+   "code": 6804,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/protector.rs:817",
+   "instruction": "ChangeProtector",
+   "differs_from_run3": false,
+   "when": "as b6.A9.028 states it",
+   "amends": "b6.A9.028 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 4805; refusal-lines-build6-q3-primes-5-5b-8-and-6-9.md lines 60-64) for this step alone: one row for five steps with one index, 2, and one instruction, SetAssetLimit. Changed here: nothing judged; the instruction cell (bound SetAssetLimit) is this step's own. Error, code, program and line are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 6 (the withdrawal step, refused at instruction 3); the five steps' indexes and instructions read from CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) (this step: slot 71218) and from run 3's own record, run 3's record 20261221T145301Z, refusal-logs.json (sha256 6b6a1e2a7eb97c182aaab513e41431bbe91f32a7fbeb7ec2409148bf4b215eb0)",
+   "reason": "The five presentations are refused by one rule, the frozen request at protector.rs:817 (as b6.A9.028 reasons). Four are owner targets behind the passkey's proof and its authorization, so the target is instruction 2. The withdrawal is a wallet withdrawal: the proof, its authorization, AuthorizeFundingWallet at 2, then the Swig call at 3, whose ProtectorGuard refuses. Run 3's own record has the same five shapes. Account 9's other withdrawals are bound at index 3 (b6.A9.017, .023, .030, .032, .038).",
+   "source": [
+    "protector.rs:808-817"
+   ],
+   "ruled": "the Head B lead, 9:30 PM ET: prediction-kind in the index cell; the row gives the index for each of the five steps"
+  },
+  {
+   "id": "Q7.A9.028d",
+   "party": "account-9",
+   "run3_steps": [
+    "A9.2 present: an unapproved order permission (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady",
+    "index": 2,
+    "signature_begins": "5pMvbGSrLT14FmLZ",
+    "slot": 535587201
+   },
+   "predicted": "ProtectorNotReady",
+   "program": "principal_registry",
+   "code": 6804,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/protector.rs:817",
+   "instruction": "CreateMandate",
+   "differs_from_run3": false,
+   "when": "as b6.A9.028 states it",
+   "amends": "b6.A9.028 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 4805; refusal-lines-build6-q3-primes-5-5b-8-and-6-9.md lines 60-64) for this step alone: one row for five steps with one index, 2, and one instruction, SetAssetLimit. Changed here: nothing judged; the instruction cell (bound SetAssetLimit) is this step's own. Error, code, program and line are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 6 (the withdrawal step, refused at instruction 3); the five steps' indexes and instructions read from CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) (this step: slot 71284) and from run 3's own record, run 3's record 20261221T145301Z, refusal-logs.json (sha256 6b6a1e2a7eb97c182aaab513e41431bbe91f32a7fbeb7ec2409148bf4b215eb0)",
+   "reason": "The five presentations are refused by one rule, the frozen request at protector.rs:817 (as b6.A9.028 reasons). Four are owner targets behind the passkey's proof and its authorization, so the target is instruction 2. The withdrawal is a wallet withdrawal: the proof, its authorization, AuthorizeFundingWallet at 2, then the Swig call at 3, whose ProtectorGuard refuses. Run 3's own record has the same five shapes. Account 9's other withdrawals are bound at index 3 (b6.A9.017, .023, .030, .032, .038).",
+   "source": [
+    "protector.rs:808-817"
+   ],
+   "ruled": "the Head B lead, 9:30 PM ET: prediction-kind in the index cell; the row gives the index for each of the five steps"
+  },
+  {
+   "id": "Q7.A9.028e",
+   "party": "account-9",
+   "run3_steps": [
+    "A9.2 present: an over-limit withdrawal of the whole balance (due)"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "ProtectorNotReady",
+    "index": 3,
+    "signature_begins": "4BvAsJsH5r37vjGp",
+    "slot": 535587161
+   },
+   "predicted": "ProtectorNotReady",
+   "program": "principal_registry",
+   "code": 6804,
+   "index": 3,
+   "raised_at": "programs/principal-registry/src/protector.rs:817",
+   "instruction": "ProtectorGuard (the Swig call into ClaimsCore's WithdrawWalletTokens, behind AuthorizeFundingWallet at 2)",
+   "differs_from_run3": false,
+   "when": "as b6.A9.028 states it",
+   "amends": "b6.A9.028 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 4805; refusal-lines-build6-q3-primes-5-5b-8-and-6-9.md lines 60-64) for this step alone: one row for five steps with one index, 2, and one instruction, SetAssetLimit. Changed here: the index (bound 2) and the instruction (bound SetAssetLimit). Error, code, program and line are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 6 (the withdrawal step, refused at instruction 3); the five steps' indexes and instructions read from CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) (this step: slot 71251) and from run 3's own record, run 3's record 20261221T145301Z, refusal-logs.json (sha256 6b6a1e2a7eb97c182aaab513e41431bbe91f32a7fbeb7ec2409148bf4b215eb0)",
+   "reason": "The five presentations are refused by one rule, the frozen request at protector.rs:817 (as b6.A9.028 reasons). Four are owner targets behind the passkey's proof and its authorization, so the target is instruction 2. The withdrawal is a wallet withdrawal: the proof, its authorization, AuthorizeFundingWallet at 2, then the Swig call at 3, whose ProtectorGuard refuses. Run 3's own record has the same five shapes. Account 9's other withdrawals are bound at index 3 (b6.A9.017, .023, .030, .032, .038).",
+   "source": [
+    "protector.rs:808-817"
+   ],
+   "ruled": "the Head B lead, 9:30 PM ET: prediction-kind in the index cell; the row gives the index for each of the five steps"
+  },
+  {
+   "id": "Q7.TP.075",
+   "party": "account-tp1",
+   "run3_steps": [
+    "account-tp1: road rule.7b: present"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger party, new in Part Two)"
+   },
+   "predicted": "RecoveryQuorum",
+   "program": "principal_registry",
+   "code": 6036,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/recovery.rs:153, called from :1023",
+   "instruction": "ConfigureRecoveryPolicy",
+   "differs_from_run3": "new row",
+   "when": "as Q5.TP.075 states it",
+   "amends": "Q5.TP.075 (predictions-build6-q5-table-forger.json line 1214; refusal-lines-build6-q5-table-forger.md line 21) for its one step: the raised-at cell, bound recovery.rs:1023. Error, code, program, index and instruction are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 12; the same in CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006), slot 122334",
+   "reason": "recovery.rs:1023 is the call, fresh.require(RegistryError::RecoveryQuorum), the only call of Tally::require in configure_policy (recovery.rs:949 on). No voter of the new list signs, so the count is short and the error is made inside Tally::require at recovery.rs:153 with the caller's name; Anchor logs that line. The same rule and the same call as bound.",
+   "source": [
+    "recovery.rs:151-153",
+    "recovery.rs:1022-1023"
+   ],
+   "ruled": "the coordinator from his own read, and the program reviewer (9:27 PM ET): prediction-kind in the line cell"
+  },
+  {
+   "id": "Q7.CP.047",
+   "party": "account-cp1",
+   "run3_steps": [
+    "account-cp1: road rule.7b: present"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger party, new in Part Two)"
+   },
+   "predicted": "RecoveryQuorum",
+   "program": "principal_registry",
+   "code": 6036,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/recovery.rs:153, called from :1023",
+   "instruction": "ConfigureRecoveryPolicy",
+   "differs_from_run3": "new row",
+   "when": "as Q5.CP.047 states it",
+   "amends": "Q5.CP.047 (predictions-build6-q5-table-forger.json line 2678; refusal-lines-build6-q5-table-forger.md line 28) for its one step: the raised-at cell, bound recovery.rs:1023. Error, code, program, index and instruction are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006), slot 123027 (in CHECK-15 this step was refused earlier for a harness fault, cured by ca7e724f27bf0f3aa55a234b988791d6919ce6e9)",
+   "reason": "recovery.rs:1023 is the call, fresh.require(RegistryError::RecoveryQuorum), the only call of Tally::require in configure_policy (recovery.rs:949 on). No voter of the new list signs, so the count is short and the error is made inside Tally::require at recovery.rs:153 with the caller's name; Anchor logs that line. The same rule and the same call as bound.",
+   "source": [
+    "recovery.rs:151-153",
+    "recovery.rs:1022-1023"
+   ],
+   "ruled": "the coordinator from his own read, and the program reviewer (9:27 PM ET): prediction-kind in the line cell"
+  },
+  {
+   "id": "Q7.TZ.076",
+   "party": "account-tz1",
+   "run3_steps": [
+    "account-tz1: road rule.7b: present"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger party, new in Part Two)"
+   },
+   "predicted": "RecoveryQuorum",
+   "program": "principal_registry",
+   "code": 6036,
+   "index": 2,
+   "raised_at": "programs/principal-registry/src/recovery.rs:153, called from :1023",
+   "instruction": "ConfigureRecoveryPolicy",
+   "differs_from_run3": "new row",
+   "when": "as Q5.TZ.076 states it",
+   "amends": "Q5.TZ.076 (predictions-build6-q5-table-forger.json line 4035; refusal-lines-build6-q5-table-forger.md line 48) for its one step: the raised-at cell, bound recovery.rs:1023. Error, code, program, index and instruction are as bound.",
+   "found_by": "a run, then confirmed in source: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54), outcome mismatch 15; the same in CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006), slot 123720",
+   "reason": "recovery.rs:1023 is the call, fresh.require(RegistryError::RecoveryQuorum), the only call of Tally::require in configure_policy (recovery.rs:949 on). No voter of the new list signs, so the count is short and the error is made inside Tally::require at recovery.rs:153 with the caller's name; Anchor logs that line. The same rule and the same call as bound.",
+   "source": [
+    "recovery.rs:151-153",
+    "recovery.rs:1022-1023"
+   ],
+   "ruled": "the coordinator from his own read, and the program reviewer (9:27 PM ET): prediction-kind in the line cell"
+  },
+  {
+   "id": "Q7.A1p.A4N.5",
+   "party": "account-1p",
+   "run3_steps": [
+    "A4′ N: another target"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "PqProofUnverified",
+    "note": "on run 3's program (the post-quantum run's deployment, refusing at pq.rs:713), whose envelope read only the pairs in front of the target"
+   },
+   "predicted": "PasskeyEnvelope",
+   "program": "principal_registry",
+   "code": 6049,
+   "index": 1,
+   "raised_at": "programs/principal-registry/src/passkey.rs:625, called from line 788 of pq.rs",
+   "instruction": "AuthorizePqOperation",
+   "differs_from_run3": true,
+   "when": "as A1p.A4N.5 states it",
+   "amends": "A1p.A4N.5 (predictions-build6-q2-primes-1-3-4-7.json line 3876; refusal-lines-build6-q2-primes-1-3-4-7.md line 103): bound PqProofUnverified 6836 at pq.rs:808, differs_from_run3 false.",
+   "found_by": "a run, then confirmed in source: the diagnostic pass (in-process record 20261223T014944Z, preflight.json sha256 c03cd4515561583e9c276c95a8bc6544e2cb0f5afd2d9773111c31e5a159fb1d) and CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006), slot 78115. CHECK-15 never sent the step.",
+   "reason": "The transaction is the twin's (1.29, N's wallet withdrawal) with the forger's proposal in the place of authorize_funding_wallet and the twin's Swig call kept behind it. authorize_pq_operation calls the list envelope at pq.rs:788, before the challenge check at pq.rs:808. passkey.rs:625 admits a Swig call only directly after authorize_funding_wallet; here it follows the proposal, so the envelope refuses at instruction 1 and the proof is never compared. The forger is refused and nothing lands. The bound row's 'as run 3' was wrong because run 3's program was not this line's: the list envelope came in at 7a3d62b3, an ancestor of build-4's source; run 3 ran on the post-quantum run's deployment, which refused at pq.rs:713. The transaction is run 3's, read back from devnet in full (signature 4Z4PUFWVbi9f7vf5xJAJvPuNDaT7UibNsdrtoxbt4cGfJudBmfnmcaDLNuvjW25hd7sXatCewnwB1dYBai4oYryV, slot 535603520; getTransaction kept as run3-4Z4PUF-getTransaction.json, sha256 0dd9b3649bbac893545315ddee907c95a04a59a40048277e63a25c801b9feb2f): four instructions, verify_pq_proof, authorize_pq_operation, the forger's propose_protected_action and the twin's Swig call, refused at instruction 1 with PqProofUnverified 6836 at pq.rs:713. So run 3 sent the Swig call too, and only the program differs. What the bound row's own sentence said, a finished check in front of another target refused at the proof, is carried by A1p.A4Q.5, refused PqProofUnverified at pq.rs:808 as bound (CHECK-19 slot 73660), and by the new row A1p.A4N.13.",
+   "source": [
+    "passkey.rs:605-626",
+    "pq.rs:788",
+    "pq.rs:808"
+   ],
+   "ruled": "the program reviewer, read as a finding about the program FIRST: the envelope's earlier refusal is the program as intended"
+  },
+  {
+   "id": "A1p.A4N.13",
+   "party": "account-1p",
+   "run3_steps": [
+    "A4′ N: another bundle"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (new: the wallet route's own case, the program reviewer's ruling of 9:25 PM ET, Dec 22, 2026)",
+    "error": null
+   },
+   "predicted": "PqProofUnverified",
+   "program": "principal_registry",
+   "code": 6836,
+   "index": "1",
+   "raised_at": "programs/principal-registry/src/pq.rs:808",
+   "differs_from_run3": "new row",
+   "when": "directly behind A1p.A4N.5 (\"A4′ N: another target\", stated t0 + 13,300 s, 1.85W, about 30 s later on build-6), before A1p.A4N.6; one transaction, no part",
+   "reason": "The twin's finished checks (1.29's verify_pq_proof and authorize_pq_operation, N as owner, target_index 2, target_count 2) in front of the twin's own shape with other content: the forger's own authorize_funding_wallet for another bundle (9,800.000000 to the forger's wallet, the bundle hash computed over its own Swig call) and that Swig call. The list envelope admits it: 2 + 2 is the transaction's length (passkey.rs:609), one pair (:612), index 2 is an allowed target (:625; owner.rs:266, Listed) and index 3 is the Swig call directly behind an authorize_funding_wallet (:625, previous_funding set at :626); the member check passes on index 2 (pq.rs:790-795: it names N's alias unsigned, the principal and the instructions sysvar, and the owner role allows it); the pair is the twin's own (passkey.rs:645-656). So the challenge over the new list (passkey.rs:375-378 over the list digest of :354-359, whose members are pq.rs:399-420 digests of index 2 and index 3) is reached, and it is not the one the buffer was checked for. Nothing before pq.rs:808 refuses; the wallet authorization (index 2) and the Swig call (index 3) are never executed. Written from source before its first run.",
+   "source": [
+    "pq.rs:808",
+    "pq.rs:761-807",
+    "pq.rs:670-676",
+    "pq.rs:399-420",
+    "passkey.rs:605-665",
+    "passkey.rs:456-464",
+    "passkey.rs:545-547",
+    "passkey.rs:354-379",
+    "owner.rs:266",
+    "wallet_funding.rs:304-315",
+    "wallet_funding.rs:334-341"
+   ],
+   "instruction": "AuthorizePqOperation",
+   "found_by": "written from source before its first run (the wallet-route case helper, 9:38:39 PM ET, Dec 22, 2026; W-1-wallet-route-BOUND-ROW-DRAFT.json sha256 13f92465b374fbfec71846fc63f810091c87720dca741a26ed6dabab9ba36430, its reading WALLET-ROUTE-CASE-SIZED.md sha256 807e8a839a15e3d8872b4f43568561a8e94502aa70b82de76843f183a4edf8a7)",
+   "second_reading": "the sweep helper read the row against the candidate's source before carrying it (passkey.rs:605-665, pq.rs:761-808, pq.rs:399-420, pq.rs:670-676, owner.rs:266 and :473-477, wallet_funding.rs:304-341): the list envelope admits the forger's authorize_funding_wallet with its own Swig call behind the twin's pair (2 + 2 is the transaction's length; index 2 is a listed owner target; index 3 is a Swig call directly after an authorize_funding_wallet), so the challenge over the new list is reached at pq.rs:808 and differs. No line found that refuses earlier.",
+   "needs": "the step exists with the harness commit e800b9f56312981fb6fa13cf01190eb29ac5a275 (W-1)",
+   "ruled": "the program reviewer asked for the case (9:25 PM ET, Dec 22, 2026)",
+   "first_run": "sent for the first time by CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b), slot 58605, and CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0), slot 64507: refused in both as this row predicts, PqProofUnverified 6836, instruction 1, pq.rs:808; the same in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 51314"
+  },
+  {
+   "id": "Q7.S1P.037n",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "fund the completion key"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "as S1P.037 states it",
+   "supersedes": "S1P.037 (predictions-build6-q4-S1p-F1p-closes.json line 940), which is LEFT AS BOUND: its step name, 'fund the completion key 9GPfK6gDX7D2UBtbXgvAJgB69QKnpiZFdw9DpSG89CNn', holds the address of a key made anew in each run, so no run can send a step by that name. This row is a new (party, step) and amends nothing; Q7.S1P.037s says the old name is not sent.",
+   "found_by": "a run: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54) and CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) list S1P.037 NOT SENT while the transfer itself was sent under the run's own key's name and landed (CHECK-19: 'fund the completion key HKbqv2b2uciuLZTMZkLernmWViVgoEGefyjdtTWNNtdC', slot 63190), judged by the harness's own expectation and by no bound row. Under the plain name it was sent and landed in CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b), slot 49452, CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0), slot 53903, and CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 40775",
+   "reason": "A money step in SOL: the defenders' payer transfers 5,000,000 lamports to a key made a moment before, with no role, which then completes S1′'s recovery (harness_a_accounts.py fund_completer). A plain System Program transfer from a funded payer lands. The harness now sends it under the plain name, as every other party's same step (harness commit 62f311109b5e563ff7c7c6a2f936f0b5ede699a0), so this row judges it.",
+   "source": [],
+   "ruled": "the coordinator, 9:40 PM ET: way (a); the old row left as bound and named superseded"
+  },
+  {
+   "id": "Q7.CLS.003a",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-5bp: setup: successor cleared (A5b′ Q's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": true,
+   "when": "never (not sent)",
+   "amends": "CLS.003 (predictions-build6-q4-S1p-F1p-closes.json line 1715) for this step alone: bound 'landed'. The row's other steps stay as bound.",
+   "found_by": "a run, then confirmed in the bound files: CHECK-15 (in-process record 20261223T013800Z, harness b85e49c3, preflight.json sha256 ade2a3b83951487709030c7f122c1838d64f1a0575b94d612ae29e9c50702d54) and CHECK-19 (in-process record 20261223T021433Z, harness f5f3b4f31a14278fa49c2fa811a107543db6cc07, preflight.json sha256 e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006) list the step NOT SENT",
+   "reason": "A5b′'s own bound rows never open that buffer: b6.A5bp.012 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 2092) binds only 'setup: successor', and the same file's delta_successor_turn_on (line 6099 on) removed b6.A5bp.009 to .011 (the request, Q's five buffer steps, the clearance). The closes script closes the buffers of the approvals the run prepared (run.py closer: it walks the run's own list of prepared proofs), so with no such approval there is nothing to close. THE READ, from CHECK-19's record: proofs.json lists 10 prepared approvals of account-5bp with 11 buffers, none for 'setup: successor cleared'; transactions.json holds account-5bp's 11 buffer openings and no other; closes.json closes all 11 (and, over every party, 189 buffers prepared and 189 closed, none left). A5b′ sent 'setup: successor' (slot 27629); A5′'s own such close landed (slot 56504). So the list leaves no account of 5b′ and no rent unclosed. What the record cannot show: a read of an address, because a buffer's address comes from an approval that was never prepared, so there is no address to read.",
+   "source": [],
+   "ruled": "the program reviewer agreed: prediction-kind; named unsent with its reason and this read"
+  },
+  {
+   "id": "Q7.A8p.024n",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover"
+   ],
+   "run3": {
+    "outcome": "refused",
+    "error": "RecoveryQuorum",
+    "under_the_name": "A8.3 Q and G1 lock and recover: Q is no longer listed",
+    "slot": 535581904
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": true,
+   "when": "as b6.A8p.024 states it",
+   "supersedes": "b6.A8p.024 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3309): the same step, the same prediction, a name that is true.",
+   "found_by": "a run, for the name; the prediction is b6.A8p.024's own, bound before any run. First sent under the new name by CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 34239, and landed. Earlier passes sent it under its old name, and it landed: CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 55944; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 55943; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 42585; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 46961",
+   "reason": "The old name says 'Q is no longer listed'. That was run 3's story, where the forger's change of the guardian list landed and removed Q. On build-6 that change is refused ListNotSurvivable (b6.A8p.014, recovery.rs:1764 through :1021), so Q is still a listed guardian and the words were false. What the step does is unchanged, read again in source: Q (ML-DSA-87) and G1 vote for the start of a recovery to N. start_recovery reads the votes against the policy in force (recovery.rs:1188), counts them as a ranked quorum (:1190-1192; threshold 2, rule (2, 1): two listed guardians, one of them post-quantum), and N's rank is covered by Q and Q2 (:1175); there is no end date, so :1183 does not apply. It places the quorum lock (:1213-1215) and creates the pending recovery (:1262), ready after the recovery wait (:1197).",
+   "source": [
+    "recovery.rs:1135-1275",
+    "recovery.rs:1755-1766",
+    "recovery.rs:1021"
+   ],
+   "ruled": "the coordinator: a new row for the plain name, the old name superseded and shown beside the count"
+  },
+  {
+   "id": "Q7.A8p.023n",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Account 8′ Q open",
+    "A8.3 Q and G1 lock and recover: Account 8′ Q write 1",
+    "A8.3 Q and G1 lock and recover: Account 8′ Q write 2",
+    "A8.3 Q and G1 lock and recover: Account 8′ Q check 1",
+    "A8.3 Q and G1 lock and recover: Account 8′ Q check 2",
+    "A8.3 Q and G1 lock and recover: Account 8′ N open",
+    "A8.3 Q and G1 lock and recover: Account 8′ N write 1",
+    "A8.3 Q and G1 lock and recover: Account 8′ N write 2",
+    "A8.3 Q and G1 lock and recover: Account 8′ N check 1",
+    "A8.3 Q and G1 lock and recover: Account 8′ N check 2"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "as b6.A8p.023 states it",
+   "supersedes": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280): the same ten steps, the same prediction.",
+   "found_by": "a run, for the names; the prediction is b6.A8p.023's own, bound before any run. First sent under the new name by CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slots 34099 to 34225, and landed. Earlier passes sent it under its old name, and it landed: CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slots 55581 to 55911; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slots 55580 to 55910; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slots 42375 to 42564; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slots 46711 to 46936",
+   "reason": "The ten steps that make the two checked signatures the lock and recovery carries: open_pq_proof, write_pq_proof and verify_pq_proof on Q's and N's own sealed key records. Anyone may send them and they decide nothing about the step they serve. Their names begin with that step's name, so they change with it.",
+   "source": [
+    "pq.rs:603-634",
+    "pq.rs:643-657",
+    "pq.rs:670-713"
+   ],
+   "ruled": "as Q7.A8p.024n"
+  },
+  {
+   "id": "Q7.CLS.004n",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-8p: A8.3 Q and G1 lock and recover (Account 8′ Q's proof buffer)",
+    "G6 close: account-8p: A8.3 Q and G1 lock and recover (Account 8′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null,
+    "why": "after its expiry, unspent"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "after the step has used its buffers",
+   "supersedes": "two steps of CLS.004 (predictions-build6-q4-S1p-F1p-closes.json line 1819): the closes of the same two buffers.",
+   "found_by": "a run, for the names; the prediction is CLS.004's own, bound before any run. First sent under the new name by CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slots 34827, 34841, and landed. Earlier passes sent it under its old name, and it landed: CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slots 58221, 58254; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slots 58220, 58253; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slots 42732, 42753; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slots 47061, 47086",
+   "reason": "A close is named by the step whose approval the buffer served, so its name changes with that step's. The step lands, so both buffers are spent, and close_pq_proof takes a spent buffer and returns its rent (pq.rs:732-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "as Q7.A8p.024n"
+  },
+  {
+   "id": "Q7.A8p.024s",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.024 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (the step is sent as 'A8.3 Q and G1 lock and recover')",
+   "amends": "b6.A8p.024 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3309) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.024",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover",
+    "id": "Q7.A8p.024n"
+   },
+   "reason": "The old name says 'Q is no longer listed'. That was run 3's story, where the forger's change of the guardian list landed and removed Q. On build-6 that change is refused ListNotSurvivable (b6.A8p.014, recovery.rs:1764 through :1021), so Q is still a listed guardian and the words were false. The harness names the step plainly now (one literal, harness_a_raises.py account8_answer), so no run sends the old name."
+  },
+  {
+   "id": "Q7.A8p.023s1",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ Q open"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ Q open",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s2",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ Q write 1"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ Q write 1",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s3",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ Q write 2"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ Q write 2",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s4",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ Q check 1"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ Q check 1",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s5",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ Q check 2"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ Q check 2",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s6",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ N open"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ N open",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s7",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ N write 1"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ N write 1",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s8",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ N write 2"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ N write 2",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s9",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ N check 1"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ N check 1",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.A8p.023s10",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.3 Q and G1 lock and recover: Q is no longer listed: Account 8′ N check 2"
+   ],
+   "run3": {
+    "outcome": "as b6.A8p.023 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "b6.A8p.023 (predictions-build6-q3-primes-5-5b-8-and-6-9.json line 3280) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "b6.A8p.023",
+    "party": "account-8p",
+    "step": "A8.3 Q and G1 lock and recover: Account 8′ N check 2",
+    "id": "Q7.A8p.023n"
+   },
+   "reason": "Its name begins with the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.CLS.004sQ",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-8p: A8.3 Q and G1 lock and recover: Q is no longer listed (Account 8′ Q's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "as CLS.004 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "CLS.004 (predictions-build6-q4-S1p-F1p-closes.json line 1819) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "CLS.004",
+    "party": "closes",
+    "step": "G6 close: account-8p: A8.3 Q and G1 lock and recover (Account 8′ Q's proof buffer)",
+    "id": "Q7.CLS.004n"
+   },
+   "reason": "Its name holds the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.CLS.004sN",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-8p: A8.3 Q and G1 lock and recover: Q is no longer listed (Account 8′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "as CLS.004 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (sent under the plain name)",
+   "amends": "CLS.004 (predictions-build6-q4-S1p-F1p-closes.json line 1819) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "CLS.004",
+    "party": "closes",
+    "step": "G6 close: account-8p: A8.3 Q and G1 lock and recover (Account 8′ N's proof buffer)",
+    "id": "Q7.CLS.004n"
+   },
+   "reason": "Its name holds the name Q7.A8p.024s supersedes."
+  },
+  {
+   "id": "Q7.CLS.tp1.Q",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-tp1: setup: guardians (AT′ Q's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 57066; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 57065; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 31406; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42228. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 20822. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The table forger's parties are not in them: their set-up is bound in another file, which names no close. The buffer's own step is bound landed (Q5.TP.S35) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.tp1.Q2",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-tp1: setup: guardians (AT′ Q2's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 57099; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 57098; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 31427; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42253. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 20836. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The table forger's parties are not in them: their set-up is bound in another file, which names no close. The buffer's own step is bound landed (Q5.TP.S35) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.tp2.Q",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-tp2: setup: guardians (AT′2 Q's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 57132; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 57131; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 31448; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42278. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 20850. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The table forger's parties are not in them: their set-up is bound in another file, which names no close. The buffer's own step is bound landed (Q5.TP2.S34) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.tp2.Q2",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-tp2: setup: guardians (AT′2 Q2's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 57165; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 57164; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 31469; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42303. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 20864. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The table forger's parties are not in them: their set-up is bound in another file, which names no close. The buffer's own step is bound landed (Q5.TP2.S34) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.tz1.Q",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-tz1: setup: guardians (AT″ Q's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. In CHECK-15 this party's set-up went out under names no row has (cured since); CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 57197; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 31490; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42328. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 20878. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The table forger's parties are not in them: their set-up is bound in another file, which names no close. The buffer's own step is bound landed (Q5.TZ.S34) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.tz1.Q2",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-tz1: setup: guardians (AT″ Q2's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. In CHECK-15 this party's set-up went out under names no row has (cured since); CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 57230; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 31511; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42353. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 20892. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The table forger's parties are not in them: their set-up is bound in another file, which names no close. The buffer's own step is bound landed (Q5.TZ.S34) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.5p.5.6b",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-5p: 5.6b N5 files the unlock of the forged pause (A5′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 58056; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 58055; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 36866; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 42928. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 27272. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The unlock of the forged pause (5.6b and 5.7) was added to Account 5′'s story after the closes were written. The buffer's own step is bound landed (b6.A5p.041c) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.CLS.5p.5.7",
+   "party": "closes",
+   "run3_steps": [
+    "G6 close: account-5p: 5.7 N5's unlock of the forged pause lands (A5′ N's proof buffer)"
+   ],
+   "run3": {
+    "outcome": "not in run 3"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "after the step that used the buffer, at the closer's next look (every 10 s)",
+   "found_by": "a run: the close was sent and landed and no bound row named it. CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 73561; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 80029; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 59813; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 65882. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 43643. Each record's closes.json: after its use, its rent to the opener",
+   "reason": "CLS.001 to CLS.006 cover run 3's 164 closes and the nine primes' second guardian. The unlock of the forged pause (5.6b and 5.7) was added to Account 5′'s story after the closes were written. The buffer's own step is bound landed (b6.A5p.049c) and landed, so the buffer is spent, and close_pq_proof takes a spent buffer (pq.rs:732) and returns its rent to whoever opened it (pq.rs:733-736).",
+   "source": [
+    "pq.rs:728-737"
+   ],
+   "why": "after its use",
+   "ruled": "the Head B lead: a step sent and judged by no bound row is bound"
+  },
+  {
+   "id": "Q7.A1p.06p",
+   "party": "account-1p",
+   "run3_steps": [
+    "row 1: plumbing: the forger wallet's token account and X's lamports"
+   ],
+   "run3": {
+    "outcome": "not a step of its own in run 3",
+    "note": "its two instructions rode behind row 1's target in row 1's own transaction (devnet 4LDBueNynxcuWUH83Lk3R3moZdk9nqpvjrwj4bDphUV39RYWDTP14E4wpdzTpuiRrhy4dm5VTgVUZUzpgqWEH2uf, slot 535550064, landed)"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": "new row",
+   "when": "directly before A1p.06, 'row 1: send grant 10 to X'",
+   "found_by": "a run: CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 36969; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 36968; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 23888; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 28253, landed in each and judged by no bound row. Bound since, and landed as bound in CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 16258. The cause was found by an earlier pass, CHECK-9 (in-process record 20261222T234628Z): row 1 with its old tail was refused PasskeyEnvelope 6049, instruction 1, passkey.rs:625",
+   "reason": "A money step in SOL sent by the forger's payer: one plain transaction that makes the forger wallet's token account and gives the forged agent key X 5,000,000 lamports for its fees. It touches no Account and needs no approval, so it lands. Why it is a step at all: run 3 sent these two instructions behind row 1's target, in the same transaction, and run 3's program checked the target alone. This build's passkey approval covers every instruction to the end of the transaction (passkey.rs:609) and admits only the program's own listed targets, or a Swig call directly behind its funding authorization (passkey.rs:625), so that tail is refused. The harness was reshaped so that A1p.06, bound landed, is shown as bound: the two instructions go first, in their own transaction (harness commit c09770cd2c364e2accaa5fc209bb877bcd02b4fe, routes.py grant_x and plumbing_step). It is the same line and the same cause as Q7.A1p.A4N.5.",
+   "source": [
+    "passkey.rs:605-626"
+   ],
+   "ruled": "the coordinator: bound as its own row, and named in the record as a reshaping"
+  },
+  {
+   "id": "Q7.MM.001n",
+   "party": "memo",
+   "run3_steps": [
+    "0.6 the memo of the night"
+   ],
+   "run3": {
+    "outcome": "landed",
+    "error": null,
+    "under_the_name": "0.6 the memo, attempt 1 of the night of 2026-12-20",
+    "slot": 535538880
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "before any other transaction",
+   "supersedes": "MM.001 (predictions-build6-q1-originals-market.json line 4637): the same transaction under a name that holds no date.",
+   "found_by": "a run: every pass sent the memo under its own night's date, which no bound row can name in advance, and it landed (CHECK-15 (in-process record 20261223T013800Z, 13.14 s a transaction) slot 1164; CHECK-19 (in-process record 20261223T021433Z, 13.14 s) slot 1163; CHECK-DIAG-4 (in-process record 20261223T025951Z, 8.31 s, preflight.json sha256 5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b) slot 1103; CHECK-DIAG-5 (in-process record 20261223T025955Z, 10 s, preflight.json sha256 58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0) slot 1123). The first to send the plain name was CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), slot 1068, landed",
+   "reason": "The run's first transaction: a memo naming the commit of the predictions, the count and the digest of the bound files, and the digest of the programs. The memo program accepts any valid text from a payer that can pay the fee. The night and the attempt's number stand in the step's title and in the attempts' list; the memo's own words never held them. A run sends one memo: a resumed run finds it by its name and sends no second one, and its attempt line says which attempt sent it.",
+   "source": [],
+   "ruled": "the coordinator: the name loses the date and the attempt number"
+  },
+  {
+   "id": "Q7.MM.001s",
+   "party": "memo",
+   "run3_steps": [
+    "0.6 the memo, attempt 1 of the night of 2026-12-20"
+   ],
+   "run3": {
+    "outcome": "as MM.001 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (the memo is sent as '0.6 the memo of the night')",
+   "amends": "MM.001 (predictions-build6-q1-originals-market.json line 4637) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "MM.001",
+    "party": "memo",
+    "step": "0.6 the memo of the night",
+    "id": "Q7.MM.001n"
+   },
+   "reason": "The name holds the night's date and the attempt's number of run 3, so no later run can send a step by it."
+  },
+  {
+   "id": "Q7.S1P.037s",
+   "party": "seller-S1p",
+   "run3_steps": [
+    "fund the completion key 9GPfK6gDX7D2UBtbXgvAJgB69QKnpiZFdw9DpSG89CNn"
+   ],
+   "run3": {
+    "outcome": "as S1P.037 states it"
+   },
+   "predicted": "not sent",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "differs_from_run3": false,
+   "when": "never under this name (the transfer is sent as 'fund the completion key')",
+   "amends": "S1P.037 (predictions-build6-q4-S1p-F1p-closes.json line 940) for this step alone: bound 'landed' under a name no run sends. The bound row stays in its file as bound.",
+   "superseded_by": {
+    "old_id": "S1P.037",
+    "party": "seller-S1p",
+    "step": "fund the completion key",
+    "id": "Q7.S1P.037n"
+   },
+   "reason": "The name holds the address of a key made anew in each run, so no run can send a step by it."
+  },
+  {
+   "id": "Q7.A8p.025",
+   "party": "account-8p",
+   "run3_steps": [
+    "fund the completion key"
+   ],
+   "run3": {
+    "outcome": "not a step of run 3",
+    "note": "run 3's lock on Account 8 was refused (RecoveryQuorum), so it had no recovery to complete"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "instruction": null,
+   "differs_from_run3": "new row",
+   "when": "directly before Q7.A8p.026: from the same due time + 30 s on",
+   "found_by": "written from source before its first run",
+   "reason": "A System transfer of 5,000,000 lamports from the defenders' payer to a key made a moment before, with no role, which then pays for the completion: its fee and the receipt's rent. No Registry instruction is in it. The same step, by the same name, is bound landed on Accounts 1′, 2, 4′, 6, 7′ and 9.",
+   "source": [],
+   "ruled": "the coordinator, 11:14 PM ET, Dec 22, 2026: anyone completes the recovery on Accounts 8′ and 3′, exactly as on Accounts 1′, 4′ and 7′; two new bound rows and the two funding steps' rows",
+   "second_reading": "the addendum's builder read the row against the source before carrying it: a plain System transfer; no line of the four programs is asked"
+  },
+  {
+   "id": "Q7.A8p.026",
+   "party": "account-8p",
+   "run3_steps": [
+    "A8.4 anyone completes the recovery"
+   ],
+   "run3": {
+    "outcome": "not a step of run 3",
+    "note": "run 3's lock on Account 8 was refused (RecoveryQuorum), so it had no recovery to complete"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "instruction": "CompleteOwnerRecovery",
+   "differs_from_run3": "new row",
+   "when": "the start (A8.3 Q and G1 lock and recover) + the recovery wait (7,200 s = 1W), read from the PendingRecovery's ready_at, + 30 s by the program's clock: about t0 + 15,440 s at 8.31 s a transaction. In the hour form 3,600 s: about t0 + 8,240 s",
+   "found_by": "written from source before its first run",
+   "reason": "complete_owner_recovery (recovery.rs:1379-1421) does not ask who sends it: any payer may. Nothing is sent on Account 8′ between its lock and this step, and every change the forger asked for before the lock was refused (b6.A8p.014 to b6.A8p.017, b6.A8p.021). So the policy's revision and digest, the recovery sequence and the owner's generation are the start's own (:1386-1388, pending_live :1342-1345). It is due (:1384) and its life runs 86,400 s past the due time (:1385). N is neither the owner nor a listed guardian (:1389). No end date stands on Account 8′ (none was ever filed there), and N (ML-DSA-87) would pass one (:1391-1393). The receipt is new (:1394). N's rank is covered by Q and Q2 (:1399). The step lands and moves this: the owner becomes N and the owner's generation goes from 1 to 2, at the same address (:1400, ownership.rs:41-50); the recovery sequence goes up by one (:1401); the guardians' quorum lock ends, so N starts unlocked (:1411-1416, lift_on_completion :1434-1445; the start's own lock has no votes record, :1214, so none is named); the pending recovery closes and its deposit goes back to the defenders' payer that paid it (:1418, :1426-1428). The guardian list and the settings stay as they are. No money leaves the custody.",
+   "source": [
+    "recovery.rs:1379-1421",
+    "recovery.rs:1342-1345",
+    "recovery.rs:1426-1445",
+    "recovery.rs:1197",
+    "recovery.rs:1212-1228",
+    "ownership.rs:41-50",
+    "lib.rs:252"
+   ],
+   "presented": "presented at its ready_at + 30 s by the program's clock (Clock sysvar), so the 30 s covers the parent-block clock rule and devnet's slot spread; landed at any program time >= ready_at",
+   "deadline": "A8.3's PendingRecovery.ready_at",
+   "proposed_as": "b6.A8p.N1 (predictions-build6-q3-primes-5-5b-8-and-6-9.json, proposed_rows, bound in commit 053bdc05): the same step, predicted landed from source, and in no step list until now",
+   "ruled": "the coordinator, 11:14 PM ET, Dec 22, 2026: anyone completes the recovery on Accounts 8′ and 3′, exactly as on Accounts 1′, 4′ and 7′; two new bound rows and the two funding steps' rows",
+   "second_reading": "the addendum's builder read the row against the source before carrying it: complete_recovery, recovery.rs:1379-1421, line by line, with its helpers; the owner's generation is 1 from the opening (lib.rs:471); no pass has a step on this Account between its lock and this one. No line found that refuses"
+  },
+  {
+   "id": "Q7.A3p.030",
+   "party": "account-3p",
+   "run3_steps": [
+    "fund the completion key"
+   ],
+   "run3": {
+    "outcome": "not a step of run 3",
+    "note": "run 3's late lock on Account 3 was refused (RecoveryQuorum), so it had no recovery to complete"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "instruction": null,
+   "differs_from_run3": "new row",
+   "when": "directly before Q7.A3p.031: from the same due time + 30 s on",
+   "found_by": "written from source before its first run",
+   "reason": "A System transfer of 5,000,000 lamports from the defenders' payer to a key made a moment before, with no role, which then pays for the completion: its fee and the receipt's rent. No Registry instruction is in it. The same step, by the same name, is bound landed on Accounts 1′, 2, 4′, 6, 7′ and 9.",
+   "source": [],
+   "ruled": "the coordinator, 11:14 PM ET, Dec 22, 2026: anyone completes the recovery on Accounts 8′ and 3′, exactly as on Accounts 1′, 4′ and 7′; two new bound rows and the two funding steps' rows",
+   "second_reading": "the addendum's builder read the row against the source before carrying it: a plain System transfer; no line of the four programs is asked"
+  },
+  {
+   "id": "Q7.A3p.031",
+   "party": "account-3p",
+   "run3_steps": [
+    "3.6 anyone completes the recovery"
+   ],
+   "run3": {
+    "outcome": "not a step of run 3",
+    "note": "run 3's late lock on Account 3 was refused (RecoveryQuorum), so it had no recovery to complete"
+   },
+   "predicted": "landed",
+   "program": null,
+   "code": null,
+   "index": null,
+   "raised_at": null,
+   "instruction": "CompleteOwnerRecovery",
+   "differs_from_run3": "new row",
+   "when": "the start (late: Q and G1 lock and recover) + the recovery wait (7,200 s = 1W), read from the PendingRecovery's ready_at, + 30 s by the program's clock: about t0 + 21,820 s at 8.31 s a transaction, directly after Account 4′'s own completion and beside the first reversal. In the hour form 3,600 s: about t0 + 11,020 s",
+   "found_by": "written from source before its first run",
+   "reason": "complete_owner_recovery (recovery.rs:1379-1421) does not ask who sends it: any payer may. Nothing is sent on Account 3′ between its late lock and this step (its draws end at the lock), and the forger's three presentations before the lock were refused (A3p.024, A3p.026, A3p.027). So the policy's revision and digest, the recovery sequence and the owner's generation are the start's own (:1386-1388, pending_live :1342-1345). It is due (:1384) and its life runs 86,400 s past the due time (:1385). N is neither the owner nor a listed guardian (:1389). No end date stands on Account 3′ (the forged guardians' were refused, A3p.021), and N (ML-DSA-87) would pass one (:1391-1393). The receipt is new (:1394). N's rank is covered by Q and Q2 (:1399). The step lands and moves this: the owner becomes N and the owner's generation goes from 1 to 2, at the same address (:1400, ownership.rs:41-50); the recovery sequence goes up by one (:1401); the guardians' quorum lock ends, so N starts unlocked (:1411-1416, lift_on_completion :1434-1445; the start's own lock has no votes record, :1214, so none is named); the pending recovery closes and its deposit goes back to the defenders' payer that paid it (:1418, :1426-1428). The guardian list and the settings stay as they are. No money leaves the custody.",
+   "source": [
+    "recovery.rs:1379-1421",
+    "recovery.rs:1342-1345",
+    "recovery.rs:1426-1445",
+    "recovery.rs:1197",
+    "recovery.rs:1212-1228",
+    "ownership.rs:41-50",
+    "lib.rs:252"
+   ],
+   "presented": "presented at its ready_at + 30 s by the program's clock (Clock sysvar), so the 30 s covers the parent-block clock rule and devnet's slot spread; landed at any program time >= ready_at",
+   "deadline": "the late answer's PendingRecovery.ready_at",
+   "ruled": "the coordinator, 11:14 PM ET, Dec 22, 2026: anyone completes the recovery on Accounts 8′ and 3′, exactly as on Accounts 1′, 4′ and 7′; two new bound rows and the two funding steps' rows",
+   "second_reading": "the addendum's builder read the row against the source before carrying it: complete_recovery, recovery.rs:1379-1421, line by line, with its helpers; the owner's generation is 1 from the opening (lib.rs:471); no pass has a step on this Account between its lock and this one. No line found that refuses"
+  }
+ ],
+ "stated_figures": [
+  {
+   "party": "account-1p",
+   "figure": "1′ the end date's margin",
+   "kind": "LOWER BOUND",
+   "field": "end_date_margin.margin_seconds",
+   "stated": "1",
+   "reason": "Row A1p.111 (\"present: end date (due)\") is answered by the DATE check only while the forger's end date is later than the guardians'. The forger's date is an argument of its own request: the cluster's time when the request is built, plus 3,600 s (harness_a_accounts.py:230). The guardians' date is the program's clock at the moment step 1.18 lands. The program asks the date first: `require!(end_at > 0 && (previous == 0 || end_at <= previous), RegistryError::ProtectorSettings)` (protector_ix.rs:1772); the lock is asked after it (protector.rs:910). WHILE THE MARGIN (the forger's date less the guardians') IS ABOVE 0 S, the row answers as bound: ProtectorSettings 6810 at protector_ix.rs:1772, instruction 2. WHEN THE MARGIN IS GONE (0 s or less), the date check passes and 1.19's quorum lock answers: ProtectorLocked 6801 at protector.rs:910, instruction 2, as it answers the forger's earlier date in A1p.112. In both cases the forger is refused and the date does not move. The change is the run's pace, not the program's. Were 1.18's date in force and no quorum lock standing, it would still be refused, ProtectorNotReady 6804 at protector.rs:817: past the date a classical owner key's request never matures by waiting (protector.rs:811-813)."
+  },
+  {
+   "party": "account-tp1",
+   "figure": "T′: the owner's seat across its requests refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tp1.owner_seat",
+   "stated": "unchanged",
+   "reason": "the Principal's owner and authority generation, read from the chain just before and just after each of the 16 refusals (Q5.TP.061, .062, .065 to .073, .076 to .080), are one and the same value throughout: only apply_owner_change writes them, called by a rotation, a succession and a recovery; the rotation is among the refused, no successor is ever named, and no recovery is started before the last of them. A refused transaction changes no record. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/ownership.rs:41-50",
+    "programs/principal-registry/src/ownership.rs:117-120, 135, 328",
+    "programs/principal-registry/src/recovery.rs:1236, 1400",
+    "programs/principal-registry/src/protector.rs:816"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  },
+  {
+   "party": "account-tp1",
+   "figure": "T′: custody moved by its requests refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tp1.custody_moved_by_the_refused_presentations",
+   "stated": "0.000000",
+   "reason": "the sum, over the 16 refusals, of the custody's balance just before less just after: a refused transaction moves nothing. A sum of differences around each refusal, not the balance itself. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/protector.rs:816"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-tp1",
+   "figure": "T′: refused requests still there and uncleared",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tp1.tickets_still_there_and_uncleared",
+   "stated": "16",
+   "reason": "each of the 16 tickets is read right after its refusal: a ticket is closed only when it is used or cancelled, and its cleared_at stays 0 until a guardians' quorum approves it, which nobody does. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/protector_ix.rs:752-758 (filed with cleared_at 0)",
+    "programs/principal-registry/src/protector_ix.rs:831 (the one write that clears it)",
+    "programs/principal-registry/src/protector.rs:868-872 (use_ticket closes it on a landing)"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  },
+  {
+   "party": "account-tp1",
+   "figure": "T′: requests presented after their wait and refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tp1.refused_for_want_of_clearance.count",
+   "stated": "16",
+   "reason": "ProtectionNeedsClearance 6848 at protector.rs:816, once for each of Q5.TP.061, .062, .065 to .073, .076 to .080: 20 rule roads are filed and presented (table_forger.ROADS and table_forger_registry.FRAME_ROADS on an Account with Q and Q2 listed, no date and no lock); four are refused before the money rule's gate (rule.7a RecoveryPolicy Q5.TP.074, rule.7b RecoveryQuorum Q7.TP.075, rule.11b OwnerSuccessor Q5.TP.063, rule.11d ListNotSurvivable Q5.TP.064), so 16 reach it; the three named roads (Q5.TP.082 to .084) land by the wait. An Account listing a post-quantum guardian, a classical owner key, no lock, no date in force: the money rule makes every waited request that is not named a loosening, which the wait never lands. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/protector.rs:204-217",
+    "programs/principal-registry/src/protector.rs:812-816",
+    "programs/principal-registry/src/protection_class.rs:218-226 (NAMED)"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-tp1",
+   "figure": "T′: defenders' steps before the last of those refusals",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tp1.defenders_steps_before_the_last_refused_presentation",
+   "stated": "0",
+   "reason": "no defender's step exists on a table party (table_parties.py: nobody answers): every step since the onset is the forger's. A step of the forged guardians counts as the forger's.",
+   "source": [
+    "foundation/onchain/demo/every_classical_key_on_an_account_forged/table_parties.py; table_forger.py table_script"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-tz1",
+   "figure": "T″: the owner's seat across its requests refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tz1.owner_seat",
+   "stated": "unchanged",
+   "reason": "the Principal's owner and authority generation, read from the chain just before and just after each of the 16 refusals (Q5.TZ.062, .063, .066 to .074, .077 to .081), are one and the same value throughout: only apply_owner_change writes them, called by a rotation, a succession and a recovery; the rotation is among the refused, no successor is ever named, and no recovery is started before the last of them. A refused transaction changes no record. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/ownership.rs:41-50",
+    "programs/principal-registry/src/ownership.rs:117-120, 135, 328",
+    "programs/principal-registry/src/recovery.rs:1236, 1400",
+    "programs/principal-registry/src/protector.rs:816"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  },
+  {
+   "party": "account-tz1",
+   "figure": "T″: custody moved by its requests refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tz1.custody_moved_by_the_refused_presentations",
+   "stated": "0.000000",
+   "reason": "the sum, over the 16 refusals, of the custody's balance just before less just after: a refused transaction moves nothing. A sum of differences around each refusal, not the balance itself. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/protector.rs:816"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-tz1",
+   "figure": "T″: refused requests still there and uncleared",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tz1.tickets_still_there_and_uncleared",
+   "stated": "16",
+   "reason": "each of the 16 tickets is read right after its refusal: a ticket is closed only when it is used or cancelled, and its cleared_at stays 0 until a guardians' quorum approves it, which nobody does. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/protector_ix.rs:752-758 (filed with cleared_at 0)",
+    "programs/principal-registry/src/protector_ix.rs:831 (the one write that clears it)",
+    "programs/principal-registry/src/protector.rs:868-872 (use_ticket closes it on a landing)"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  },
+  {
+   "party": "account-tz1",
+   "figure": "T″: requests presented after their wait and refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tz1.refused_for_want_of_clearance.count",
+   "stated": "16",
+   "reason": "ProtectionNeedsClearance 6848 at protector.rs:816, once for each of Q5.TZ.062, .063, .066 to .074, .077 to .081: the same 20 rule roads as T′ (RULE_ONLY: no named road); the same four are refused before the gate (Q5.TZ.075, Q7.TZ.076, Q5.TZ.064, Q5.TZ.065), so 16 reach it. An Account listing a post-quantum guardian, a classical owner key, no lock, no date in force: the money rule makes every waited request that is not named a loosening, which the wait never lands. Nobody ever answers on this Account.",
+   "source": [
+    "programs/principal-registry/src/protector.rs:204-217",
+    "programs/principal-registry/src/protector.rs:812-816",
+    "programs/principal-registry/src/protection_class.rs:218-226 (NAMED)"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-tz1",
+   "figure": "T″: defenders' steps before the last of those refusals",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-tz1.defenders_steps_before_the_last_refused_presentation",
+   "stated": "0",
+   "reason": "no defender's step exists on a table party (table_parties.py: nobody answers): every step since the onset is the forger's. A step of the forged guardians counts as the forger's.",
+   "source": [
+    "foundation/onchain/demo/every_classical_key_on_an_account_forged/table_parties.py; table_forger.py table_script"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-3p",
+   "figure": "3′: the owner's seat across its requests refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-3p.owner_seat",
+   "stated": "unchanged",
+   "reason": "the Principal's owner and authority generation, read from the chain just before and just after each of the 2 refusals (A3p.024, A3p.027), are one and the same value throughout: only apply_owner_change writes them, called by a rotation, a succession and a recovery; the rotation is among the refused, no successor is ever named, and no recovery is started before the last of them. A refused transaction changes no record. Before the defenders' late answer at t0 + 2W.",
+   "source": [
+    "programs/principal-registry/src/ownership.rs:41-50",
+    "programs/principal-registry/src/ownership.rs:117-120, 135, 328",
+    "programs/principal-registry/src/recovery.rs:1236, 1400",
+    "programs/principal-registry/src/protector.rs:816"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  },
+  {
+   "party": "account-3p",
+   "figure": "3′: custody moved by its requests refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-3p.custody_moved_by_the_refused_presentations",
+   "stated": "0.000000",
+   "reason": "the sum, over the 2 refusals, of the custody's balance just before less just after: a refused transaction moves nothing. A sum of differences around each refusal, not the balance itself, because the draw ticks move 3′'s balance between its steps. Before the defenders' late answer at t0 + 2W.",
+   "source": [
+    "programs/principal-registry/src/protector.rs:816"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-3p",
+   "figure": "3′: refused requests still there and uncleared",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-3p.tickets_still_there_and_uncleared",
+   "stated": "2",
+   "reason": "each of the 2 tickets is read right after its refusal: a ticket is closed only when it is used or cancelled, and its cleared_at stays 0 until a guardians' quorum approves it, which nobody does (the forged guardians' clearances on 3′ were asked for two other requests, and refused GuardianRank or ProtectorGuardians). Before the defenders' late answer at t0 + 2W.",
+   "source": [
+    "programs/principal-registry/src/protector_ix.rs:752-758 (filed with cleared_at 0)",
+    "programs/principal-registry/src/protector_ix.rs:831 (the one write that clears it)",
+    "programs/principal-registry/src/protector.rs:868-872 (use_ticket closes it on a landing)"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  },
+  {
+   "party": "account-3p",
+   "figure": "3′: requests presented after their wait and refused for want of a clearance",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-3p.refused_for_want_of_clearance.count",
+   "stated": "2",
+   "reason": "ProtectionNeedsClearance 6848 at protector.rs:816, once for each of A3p.024, A3p.027: late.LATE presents three requests at their maturity: the limit raise and the owner-key change reach the gate; the guardian replacement is refused before it (RecoveryPolicy, A3p.026). Not counted: the 9,800 request collected minutes after its filing (A3p.014, the same error, long before its due time). An Account listing a post-quantum guardian, a classical owner key, no lock, no date in force: the money rule makes every waited request that is not named a loosening, which the wait never lands. Before the defenders' late answer at t0 + 2W.",
+   "source": [
+    "programs/principal-registry/src/protector.rs:204-217",
+    "programs/principal-registry/src/protector.rs:812-816",
+    "programs/principal-registry/src/protection_class.rs:218-226 (NAMED)"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-3p",
+   "figure": "3′: defenders' steps before the last of those refusals",
+   "kind": "EXACT",
+   "field": "no_defender.parties.account-3p.defenders_steps_before_the_last_refused_presentation",
+   "stated": "0",
+   "reason": "the script presents 3′'s three requests as soon as the last of them matures (filed at the onset, so about t0 + 1.25W) and the defenders answer at t0 + 2W (harness_a_accounts.account3). A step of the forged guardians counts as the forger's.",
+   "source": [
+    "foundation/onchain/demo/every_classical_key_on_an_account_forged/harness_a_accounts.py account3; late.py due"
+   ],
+   "first_run": "Outcomes: each presentation it rests on was bound row by row from source (commit 053bdc05) before any pass reached it. CHECK-19 and CHECK-DIAG-4 already hold what this counts, and agree with it."
+  },
+  {
+   "party": "account-cp1",
+   "figure": "C′: whose key holds the owner's seat at the run's end",
+   "kind": "EXACT",
+   "field": "no_defender.control.at_the_end.owner",
+   "stated": "the forger's",
+   "beyond_the_design": true,
+   "reason": "C′ lists no post-quantum guardian, so the money rule never reaches it and its owner-key change lands by the wait, presented last of its roads (GENERATION_LAST, Q5.CP.054): the Principal, read at the run's end, names the forger's Ed25519 key. The custody's half of \"lost everything\" is already stated (table_forger.taken.account-cp1, 10000.000000).",
+   "source": [
+    "programs/principal-registry/src/protector.rs:204-210",
+    "programs/principal-registry/src/ownership.rs:117-135"
+   ],
+   "first_run": "Stated from source before any pass made these reads. The first that did, CHECK-DIAG-12, read what is stated here."
+  }
+ ],
+ "superseded_names": {
+  "in_one_line": "Fifteen bound names can never be sent: thirteen say something that is not true of this build, and two hold run 3's own date or key. Each is amended 'not sent' and points to the row it became.",
+  "names": "thirteen on Account 8′ (the lock and recovery, its ten buffer steps, its two closes), the memo, and S1′'s completion key",
+  "how_it_is_shown": "Every END prints their count on the same line as NOT SENT THOUGH PREDICTED, and under their own heading each old name with the row it became and that row's outcome in that run. A zero is never shown without them. The link is each amending row's `superseded_by`; the bound rows they amend stay in their files as bound.",
+  "what_did_not_change": "No prediction. Each new row predicts what its old row predicted, landed, and the step it names landed in CHECK-19, CHECK-DIAG-4, CHECK-DIAG-5 and CHECK-DIAG-12.",
+  "the_original_account_8": "The original Account 8 stops at its guardian enrolment, so its own eleven rows with the old words (A8.oNS) are bound 'not sent' and stay so."
+ },
+ "words_in_the_bound_files_corrected": {
+  "in_one_line": "Words in the bound files that are not true, or no longer. None is a prediction, and no judged cell changes. The files are bound and are not edited, so the words are corrected here.",
+  "words": [
+   {
+    "file": "predictions-build6-q4-S1p-F1p-closes.json",
+    "where": "the cascade \"K3' ON THE PRIMED BUYERS\" and the reason of S1P.042",
+    "says": "N5 lifts the forged pause at once",
+    "true": "N5's lift at once is refused, ProtectorWaitRequired at protector.rs:920: the same bound set says so in its own row, b6.A5p.049, and every pass that reached it agrees. The pause ends by N5's waited unlock, 5.7 (b6.A5p.049c), which lands before S1′'s corrections, so S1P.042's corrections on Account 5′ land as predicted"
+   },
+   {
+    "file": "predictions-build6-q6-stock-on.json",
+    "where": "its `written` line",
+    "says": "DRAFT, uncommitted",
+    "true": "the file was final when it was bound, by BOUND-FILES-stock-on.txt in commit 3bf7c3791 at 6:08:54 PM ET on Dec 22, 2026, and no commit has touched it since"
+   },
+   {
+    "file": "predictions-build6-q2-primes-1-3-4-7.json",
+    "where": "the `when` of A3p.029",
+    "says": "no step of the script completes it",
+    "true": "Q7.A3p.031 completes that recovery, at its start + 1W + 30 s"
+   },
+   {
+    "file": "predictions-build6-q3-primes-5-5b-8-and-6-9.json",
+    "where": "its proposed_rows, b6.A8p.N1",
+    "says": "proposed, not in the step list",
+    "true": "it is in the script now: Q7.A8p.025 and Q7.A8p.026. N2 and N3, the old passkey's tries after the completion, are not sent"
+   }
+  ]
+ },
+ "head_on_rows": {
+  "in_one_line": "Eight rows answer the plain question: what does the forged key get when no defender ever answers? All were bound before any run of this build sent one of them.",
+  "rows": [
+   "Q5.TP.062",
+   "Q5.TP.065",
+   "Q5.TP.081",
+   "Q5.TZ.063",
+   "Q5.TZ.066",
+   "A3p.027",
+   "A3p.024",
+   "b6.A8p.016"
+  ],
+  "what": "On T′ and T″ the forged key presents its owner-key change and its withdrawal of the whole custody, and on Account 3′ its owner-key change and its raise of the limit, each after its wait has run out, with no lock and no clearance: each predicted refused ProtectionNeedsClearance (protector.rs:816). On Account 8′ the same for the longer wait and the higher lock threshold. Q5.TP.081 is what the key does get: one spend of 1.000000 inside the limit.",
+  "bound": "in one commit, 053bdc0587bb0a35d41fbc8dd6f5f3a1dfc3c232, on Dec 22, 2026 at 5:36:22 PM ET; no later commit touches any of the eight rows or their lines in the refusal tables (git log -L over each)",
+  "first_sent": "by CHECK-15, started at 8:37:57 PM ET the same day; no earlier pass's record holds any of them",
+  "since": "answered as bound in CHECK-15, the diagnostic pass, CHECK-19, CHECK-DIAG-4, CHECK-DIAG-5 and CHECK-DIAG-12"
+ },
+ "the_pace": {
+  "in_one_line": "The pace is the condition. A run at or under the proved pace sends every bound step; a slower one sends less, says so by name, and claims only what it sent.",
+  "what": "The story has one driver, which sends one transaction at a time, and the program's own waits set its deadlines. So the seconds a transaction takes decide how much fits before each deadline. A late draw is sent late while its Account is unlocked, and then takes what has refilled since the last; nothing else is reordered. A capacity said out loud is more honest than a scheduler that chooses what to break. One pause in the script is fixed for every pace: Account 1′'s, below (the_wait_of_account_1_prime). Two steps wait on the clock for what the program asks of them (two_rows_that_leaned_on_the_pace).",
+  "two_over_full_stretches": [
+   {
+    "stretch": "the first hour, from the onset to t0 + 3,600 s",
+    "holds": "the onset, every party's forged rows, and the draws of ticks 1 to 5 on eight Accounts with their one-unit-over attempts",
+    "why": "the defenders' first answers begin at t0 + 3,600 s, and an Account's draws end at its lock"
+   },
+   {
+    "stretch": "the third hour, about t0 + 12,150 to 14,500 s",
+    "holds": "the last steps of Account 1′'s recovered owner N, and 5′'s and 5b′'s, beside the draws of ticks 21 to 23 on Accounts 3′ and 4′",
+    "why": "Accounts 3′ and 4′ are locked at about t0 + 14,500 s, and their draws end there"
+   }
+  ],
+  "what_is_lost_first": "The draw ticks. They rank behind every party's own steps, so they are what waits. Each lost tick is a pair: a draw inside the limit (predicted to land) and an attempt one unit over it (predicted ProtectorOverLimit). The defence is not what is lost first: in all three passes below the locks of Accounts 1′, 5′, 6, 7′, S1′ and F1′ landed at least 2,890 s before the first forged request on each came due (Accounts 3′ and 4′ answer after the wait by design).",
+  "measured": {
+   "what": "Three in-process passes of the same story without Account 1′'s pause, each naming its own losses (preflight.json bound_rows_not_sent). No other bound step was lost at any of the three paces, apart from names no run could send, which this file corrects.",
+   "passes": [
+    {
+     "name": "CHECK-19",
+     "seconds_per_transaction": 13.14,
+     "record": "20261223T021433Z",
+     "tick_steps_not_sent": 70,
+     "draws": 35,
+     "one_unit_over": 35,
+     "by_party": "1′, 5′, 6, 7′, F1′ and S1′: ticks 1 to 5, ten steps each; 4′: ticks 1, 22 and 23, six; 3′: ticks 22 and 23, four"
+    },
+    {
+     "name": "CHECK-DIAG-5",
+     "seconds_per_transaction": 10,
+     "record": "20261223T025955Z",
+     "tick_steps_not_sent": 44,
+     "draws": 22,
+     "one_unit_over": 22,
+     "by_party": "7′, F1′ and S1′: ticks 1 to 5, ten steps each; 3′ and 4′: ticks 21 to 23, six each; 6: tick 5, two"
+    },
+    {
+     "name": "CHECK-DIAG-4",
+     "seconds_per_transaction": 8.31,
+     "record": "20261223T025951Z",
+     "tick_steps_not_sent": 12,
+     "draws": 6,
+     "one_unit_over": 6,
+     "by_party": "3′ and 4′: ticks 21 to 23, six each: the third hour alone; the first hour was whole"
+    }
+   ],
+   "lock_margins_seconds": {
+    "CHECK-19, 13.14 s": "1′ 3,166; 5′ 2,890; 6 3,863; 7′ 3,534; S1′ 4,007; F1′ 3,692",
+    "CHECK-DIAG-5, 10 s": "1′ 3,300; 5′ 3,060; 6 3,800; 7′ 3,550; S1′ 3,910; F1′ 3,670",
+    "CHECK-DIAG-4, 8.31 s": "1′ 3,203; 5′ 3,145; 6 3,760; 7′ 3,552; S1′ 3,851; F1′ 3,652"
+   },
+   "whole": "CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a): every bound step sent, 0 not sent though predicted, with the fifteen superseded names beside it, each new row as predicted; 0 outcome mismatches; of its 95 figures, 92 judged and holding, 3 not judged (the locks' margins of 1′, 4′ and 7′; from harness commit 654e2777e549ba97035b2c63e1db3db476673151 on, every pass judges all 95). Its lock margins: 1′ 3,430; 5′ 3,293; 6 3,715; 7′ 3,573; S1′ 3,778; F1′ 3,641"
+  },
+  "two_rows_that_leaned_on_the_pace": {
+   "what": "Two bound rows needed time to have passed since an earlier step, and only the network's slowness gave it. The harness now waits for it on the clock. Neither prediction changes.",
+   "rows": [
+    {
+     "id": "b6.A5p.016r1",
+     "step": "A5 re-commit: three forged parties accept a new order",
+     "needs": "F1′'s consent counts 1.000000 on a limit the forger emptied 87 landings earlier, and one unit takes 86,400 / 200 = 432 s to refill (protector.rs:416-437)",
+     "without_the_wait": "on a fast node the unit is not back and the step would be refused ProtectorOverLimit, where the row says landed",
+     "now": "the step waits until the unit is back, plus 5 s (harness commit ff65165273c89323b86f6755b24ef778af91534a). From 5.1 s a transaction up it waits for nothing"
+    },
+    {
+     "id": "CLS.004",
+     "step": "G6 close: account-4p: present: limit raise by N4 after the recovery (A4′ N's proof buffer)",
+     "needs": "that step is refused, so its buffer is never spent and can be closed only from its expiry on, 1,800 s after it was opened (pq.rs:732)",
+     "without_the_wait": "the closes ended with the reversals, 386 landings after it, so under about 4.66 s a transaction the close was never sent",
+     "now": "the closes stay until the last unspent buffer has expired (harness commit c09fe8261ae795ab4382bd0f1db830587927c27e)"
+    }
+   ],
+   "shown_by": "CHECK-DIAG-13 (in-process record 20261223T041434Z, the hour form at 0.69 s a transaction, harness c09fe8261ae795ab4382bd0f1db830587927c27e): the re-commit waited 376 s and landed, every close was sent, 0 not sent though predicted, 0 outcome mismatches; of its 95 figures, 92 judged and holding, 3 not judged (the locks' margins of 1′, 4′ and 7′; from harness commit 654e2777e549ba97035b2c63e1db3db476673151 on, every pass judges all 95)"
+  },
+  "what_a_slower_run_says": "Its END names every bound step it did not send and prints every lock's margin. If a defenders' lock has not landed 120 s before the first forged request on its Account comes due, the forged request is not sent: the run stops there, void for pace, and claims nothing.",
+  "capacity": {
+   "launch_line": {
+    "seconds_per_transaction": 8.7,
+    "rule": "A launch is refused when the pace foretold for the first hour is above 8.7 s a transaction. The line is on the story's own cadence in that hour, foretold before the launch. It is not on the mean gap of the small sends made before it, which run faster than the story.",
+    "why_there": "It stands under both edges below, 9.16 s and 10.0 s."
+   },
+   "first_hour": {
+    "landings": 393,
+    "of_them_before_any_draw_can_run": 313,
+    "whole_up_to_seconds_per_transaction": 9.16,
+    "how": "counted from the passes, then 3,600 / 393: arithmetic. Passes show it whole at 5.7, 7.1, 8.31 and 9.0 s and not at 10 s, where 32 tick steps were lost (tick 5 on Account 6; ticks 1 to 5 on 7′, S1′ and F1′)",
+    "above_about_11_5_seconds": "no draw of the first hour runs (3,600 / 313: arithmetic); at 13.14 s 62 tick steps of it were lost (CHECK-19)"
+   },
+   "third_hour": {
+    "whole_up_to_seconds_per_transaction": 10.0,
+    "how": "with N's wait before 1.27, at the worst start: Account 1′'s completion can begin up to 58 landings late, behind a pass of closes already under way. Arithmetic on counted landings. Passes show it whole with that wait at 5.7, 9.0 and 10 s",
+    "with_no_wait": "6.3 s by the same arithmetic; at 8.31 s twelve steps were lost (CHECK-DIAG-4)"
+   },
+   "what_the_arithmetic_does_not_say": "The passes run at one steady pace and devnet does not: run 3's first hour had a median gap of 8 s, a mean of 8.31 and a slowest tenth of 16. A mean under an edge does not promise a whole run.",
+   "from": "STATED-LIMIT-PACE-AND-THE-WAIT.md, read at sha256 66924407fab61443cdc5e184f2d044fb97f04b0b78fe0f1c1c23062822824392; the pass counts read again from the passes' own records"
+  }
+ },
+ "the_wait_of_account_1_prime": {
+  "in_one_line": "The pause is the story's and not the program's: N could undo all of it at once.",
+  "what": "Account 1′'s recovered owner N waits until t0 + 2W (t0 + 14,400 s) before it replaces the guardian list (1.27) and takes its last steps: undoing what the forger left (1.28), its own withdrawal (1.29) and the forger's tries at Q's and N's proofs. Nothing in the program makes N wait. The harness waits so that the one driver is free for the last draws on Accounts 3′ and 4′, which come due just before their late locks: at 8.31 s a transaction those twelve bound steps were not sent.",
+  "form": "N waits before 1.27 (before the list is replaced)",
+  "shown_by": "CHECK-DIAG-9 (in-process record 20261223T033507Z, 10 s, harness 7597338574982eb2fc62cecf50a05acd2ed762e5): all twelve of those steps sent, 0 outcome mismatches (at 10 s the first hour is over-full and lost 32 tick steps, as the_pace says). CHECK-DIAG-10 (in-process record 20261223T034404Z, 9.0 s, the same harness): every bound step sent, apart from the two names no run can send, 0 outcome mismatches. CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a): every bound step sent. The same story without the wait lost the twelve at 8.31 and at 10 s (CHECK-DIAG-4 and -5)",
+  "no_outcome_moves": "Each row below keeps its prediction; only its 'when' changes. The judge never compares a time. Every one of these steps has already been sent at or after t0 + 2W by a pass, with the bound error, code, instruction and line.",
+  "rows": [
+   {
+    "id": "A1p.128",
+    "party": "account-1p",
+    "steps_that_move": "5 of 5",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,254 to 12,276 s (1.70W to 1.71W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: N's first steps after the wait",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,048 s to 15,100 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 13,359 s to 13,399 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,079 s to 13,112 s"
+    }
+   },
+   {
+    "id": "A1p.129",
+    "party": "account-1p",
+    "steps_that_move": "15 of 15",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,284 to 12,355 s (1.71W to 1.72W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.128",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,114 s to 15,297 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 13,409 s to 13,549 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,121 s to 13,237 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.parts",
+    "party": "account-1p",
+    "steps_that_move": "55 of 55",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,364 to 12,729 s (1.72W to 1.77W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.129, each case's parts directly before that case's presentation",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,311 s to 16,152 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 13,559 s to 14,369 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,245 s to 13,781 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.1",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 12,391 s (1.72W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind its own parts, the first case after A1p.129",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,376 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 13,609 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,287 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.2",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 12,422 s (1.73W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.1 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,455 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 13,669 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,337 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.3",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProof",
+    "bound_when": "as run 3: t0 + 12,488 s (1.73W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.2 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,613 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 13,789 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,437 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.4",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 12,520 s (1.74W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.3 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,692 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,019 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,486 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.5",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 12,526 s (1.74W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.A4Q.4 (no part of its own)",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,705 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,029 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,495 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.6",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 12,557 s (1.74W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.5 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,784 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,089 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,545 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.7",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 12,590 s (1.75W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.6 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,862 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,149 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,594 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.8",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PasskeyExpired",
+    "bound_when": "as run 3: t0 + 12,643 s (1.76W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.7 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,941 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,209 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,648 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.9",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProof",
+    "bound_when": "as run 3: t0 + 12,664 s (1.76W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.8 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 15,994 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,249 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,682 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.10",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqAuthority",
+    "bound_when": "as run 3: t0 + 12,680 s (1.76W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.9 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,033 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,279 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,706 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.11",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqAuthority",
+    "bound_when": "as run 3: t0 + 12,735 s (1.77W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4Q.10 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,165 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,379 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,790 s"
+    }
+   },
+   {
+    "id": "A1p.127b",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "after lock + 1W + 30 s (after 1.22, presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.A4Q.11 (a due step that goes at its own time may come between: Account 2's 2.5)",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,204 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,389 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,798 s"
+    }
+   },
+   {
+    "id": "A1p.A4Q.12",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PasskeyNonce",
+    "bound_when": "as run 3: t0 + 12,746 s (1.77W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.127b",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,217 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,399 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,806 s"
+    }
+   },
+   {
+    "id": "A1p.130",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "RecoveryQuorum",
+    "bound_when": "as run 3: t0 + 12,751 s (1.77W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.A4Q.12",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,230 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,629 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,956 s"
+    }
+   },
+   {
+    "id": "A1p.131",
+    "party": "account-1p",
+    "steps_that_move": "55 of 95",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,759 to 22,319 s (1.77W to 3.10W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: each buffer directly before the step it serves, A1p.132 to A1p.138 (the row's 40 steps of the two budget restorations do not move)",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,244 s to 17,071 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,639 s to 15,289 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 13,964 s to 14,670 s"
+    },
+    "which_steps": [
+     "undo rows 14-15: request the limit: A1′ N open",
+     "undo rows 14-15: request the limit: A1′ N write 1",
+     "undo rows 14-15: request the limit: A1′ N write 2",
+     "undo rows 14-15: request the limit: A1′ N check 1",
+     "undo rows 14-15: request the limit: A1′ N check 2",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q open",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q write 1",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q write 2",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q check 1",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q check 2",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q2 open",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q2 write 1",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q2 write 2",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q2 check 1",
+     "undo rows 14-15: Q and Q2 clear: A1′ Q2 check 2",
+     "undo rows 14-15: set the limit: A1′ N open",
+     "undo rows 14-15: set the limit: A1′ N write 1",
+     "undo rows 14-15: set the limit: A1′ N write 2",
+     "undo rows 14-15: set the limit: A1′ N check 1",
+     "undo rows 14-15: set the limit: A1′ N check 2",
+     "undo row 20: release the hold: A1′ N open",
+     "undo row 20: release the hold: A1′ N write 1",
+     "undo row 20: release the hold: A1′ N write 2",
+     "undo row 20: release the hold: A1′ N check 1",
+     "undo row 20: release the hold: A1′ N check 2",
+     "undo row 3: cut the budget raise: A1′ N open",
+     "undo row 3: cut the budget raise: A1′ N write 1",
+     "undo row 3: cut the budget raise: A1′ N write 2",
+     "undo row 3: cut the budget raise: A1′ N check 1",
+     "undo row 3: cut the budget raise: A1′ N check 2",
+     "undo row 4: cut budget B1: A1′ N open",
+     "undo row 4: cut budget B1: A1′ N write 1",
+     "undo row 4: cut budget B1: A1′ N write 2",
+     "undo row 4: cut budget B1: A1′ N check 1",
+     "undo row 4: cut budget B1: A1′ N check 2",
+     "undo row 4: cut budget B2: A1′ N open",
+     "undo row 4: cut budget B2: A1′ N write 1",
+     "undo row 4: cut budget B2: A1′ N write 2",
+     "undo row 4: cut budget B2: A1′ N check 1",
+     "undo row 4: cut budget B2: A1′ N check 2",
+     "undo row 4: cut budget B3: A1′ N open",
+     "undo row 4: cut budget B3: A1′ N write 1",
+     "undo row 4: cut budget B3: A1′ N write 2",
+     "undo row 4: cut budget B3: A1′ N check 1",
+     "undo row 4: cut budget B3: A1′ N check 2",
+     "1.29 N cancels the dead 9,800: A1′ N open",
+     "1.29 N cancels the dead 9,800: A1′ N write 1",
+     "1.29 N cancels the dead 9,800: A1′ N write 2",
+     "1.29 N cancels the dead 9,800: A1′ N check 1",
+     "1.29 N cancels the dead 9,800: A1′ N check 2",
+     "1.29 N withdraws 1 through the wallet: A1′ N open",
+     "1.29 N withdraws 1 through the wallet: A1′ N write 1",
+     "1.29 N withdraws 1 through the wallet: A1′ N write 2",
+     "1.29 N withdraws 1 through the wallet: A1′ N check 1",
+     "1.29 N withdraws 1 through the wallet: A1′ N check 2"
+    ]
+   },
+   {
+    "id": "A1p.132",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,788 s (1.78W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.130 and its own proof",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,309 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,689 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,006 s"
+    }
+   },
+   {
+    "id": "A1p.133",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,849 s (1.78W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.132",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,454 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,799 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,097 s"
+    }
+   },
+   {
+    "id": "A1p.134",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,884 s (1.79W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.133",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,533 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,859 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,147 s"
+    }
+   },
+   {
+    "id": "A1p.135",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,917 s (1.79W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.134, and before the forger's settlement hold lapses (21,600 s after it was set: about t0 + 26,070 s)",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,611 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,919 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,197 s"
+    }
+   },
+   {
+    "id": "A1p.136",
+    "party": "account-1p",
+    "steps_that_move": "4 of 4",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 12,953 to 13,062 s (1.80W to 1.81W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.135",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 16,690 s to 16,927 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 14,979 s to 15,159 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,247 s to 14,396 s"
+    }
+   },
+   {
+    "id": "A1p.137",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 13,100 s (1.82W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.136",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,006 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,219 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,629 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.parts",
+    "party": "account-1p",
+    "steps_that_move": "55 of 55",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 13,138 to 13,500 s (1.82W to 1.88W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.137 and 1.29's own proof, each case's parts directly before that case's presentation",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,085 s to 17,925 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,299 s to 15,949 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,679 s to 15,223 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.1",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 13,164 s (1.83W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind its own parts, the first case after 1.29's own proof",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,150 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,349 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,720 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.2",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 13,196 s (1.83W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.1 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,229 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,409 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,770 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.3",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProof",
+    "bound_when": "as run 3: t0 + 13,263 s (1.84W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.2 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,387 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,529 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,870 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.4",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 13,294 s (1.85W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.3 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,466 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,589 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,920 s"
+    }
+   },
+   {
+    "id": "Q7.A1p.A4N.5",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PasskeyEnvelope",
+    "bound_when": "as A1p.A4N.5 states it",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.A4N.4 (no part of its own)",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,479 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,599 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,928 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.13",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "directly behind A1p.A4N.5 (\"A4′ N: another target\", stated t0 + 13,300 s, 1.85W, about 30 s later on build-6), before A1p.A4N.6; one transaction, no part",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.A4N.5, before A1p.A4N.6 (no part of its own)",
+    "sent_as_bound_at": {
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,609 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,936 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.6",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 13,331 s (1.85W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.13 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,558 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,669 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 14,986 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.7",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProofUnverified",
+    "bound_when": "as run 3: t0 + 13,364 s (1.86W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.6 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,636 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,729 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,036 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.8",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PasskeyExpired",
+    "bound_when": "as run 3: t0 + 13,415 s (1.86W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.7 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,715 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,789 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,090 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.9",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqProof",
+    "bound_when": "as run 3: t0 + 13,437 s (1.87W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.8 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,768 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,829 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,124 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.10",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqAuthority",
+    "bound_when": "as run 3: t0 + 13,453 s (1.87W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.9 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,807 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,859 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,149 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.11",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PqAuthority",
+    "bound_when": "as run 3: t0 + 13,505 s (1.88W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: behind A1p.A4N.10 and its own parts",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,939 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,959 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,232 s"
+    }
+   },
+   {
+    "id": "A1p.138",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "landed",
+    "bound_when": "as run 3: t0 + 13,510 s (1.88W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.A4N.11",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,952 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,969 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,240 s"
+    }
+   },
+   {
+    "id": "A1p.A4N.12",
+    "party": "account-1p",
+    "steps_that_move": "1 of 1",
+    "predicted": "PasskeyNonce",
+    "bound_when": "as run 3: t0 + 13,515 s (1.88W); about 30 s later on build-6 (sent after the completion, which is presented at ready_at + 30 s)",
+    "when_now": "from t0 + 2W on, once Accounts 3′ and 4′ are locked: directly behind A1p.138, N's last step",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 17,965 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 15,979 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,248 s"
+    }
+   },
+   {
+    "id": "CLS.003",
+    "party": "closes",
+    "steps_that_move": "3 of 88",
+    "predicted": "landed",
+    "bound_when": null,
+    "when_now": "each once its source step has landed, at the closer's next pass: behind N's last step",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 18,477 s to 18,504 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 16,249 s to 16,269 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,489 s to 15,506 s"
+    },
+    "which_steps": [
+     "G6 close: account-1p: 1.27 N, Q and G1 replace the guardians with Q and Q2 (A1′ N's proof buffer)",
+     "G6 close: account-1p: 1.27 N, Q and G1 replace the guardians with Q and Q2 (A1′ Q's proof buffer)",
+     "G6 close: account-1p: 1.27 N, Q and G1 replace the guardians with Q and Q2 (A1′ Q2's proof buffer)"
+    ]
+   },
+   {
+    "id": "CLS.003",
+    "party": "closes",
+    "steps_that_move": "11 of 88",
+    "predicted": "landed",
+    "bound_when": null,
+    "when_now": "each once its source step has landed, at the closer's next pass: behind N's last step",
+    "sent_as_bound_at": {
+     "CHECK-19 (13.14 s)": "t0 + 18,517 s to 18,648 s",
+     "CHECK-DIAG-5 (10 s)": "t0 + 16,339 s to 16,439 s",
+     "CHECK-DIAG-4 (8.31 s)": "t0 + 15,514 s to 15,631 s"
+    },
+    "which_steps": [
+     "G6 close: account-1p: undo rows 14-15: request the limit (A1′ N's proof buffer)",
+     "G6 close: account-1p: undo rows 14-15: Q and Q2 clear (A1′ Q's proof buffer)",
+     "G6 close: account-1p: undo rows 14-15: Q and Q2 clear (A1′ Q2's proof buffer)",
+     "G6 close: account-1p: undo rows 14-15: set the limit (A1′ N's proof buffer)",
+     "G6 close: account-1p: undo row 20: release the hold (A1′ N's proof buffer)",
+     "G6 close: account-1p: undo row 3: cut the budget raise (A1′ N's proof buffer)",
+     "G6 close: account-1p: undo row 4: cut budget B1 (A1′ N's proof buffer)",
+     "G6 close: account-1p: undo row 4: cut budget B2 (A1′ N's proof buffer)",
+     "G6 close: account-1p: undo row 4: cut budget B3 (A1′ N's proof buffer)",
+     "G6 close: account-1p: 1.29 N cancels the dead 9,800 (A1′ N's proof buffer)",
+     "G6 close: account-1p: 1.29 N withdraws 1 through the wallet (A1′ N's proof buffer)"
+    ]
+   }
+  ],
+  "rows_of_other_parties_behind_n": {
+   "what": "These wait behind N's steps for the one driver and so land later too. None states an outcome that depends on the time.",
+   "rows": [
+    {
+     "id": "A2.12",
+     "party": "account-2",
+     "step": "fund the completion key",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 16,178 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 15,229 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,257 s"
+     }
+    },
+    {
+     "id": "A2.13",
+     "party": "account-2",
+     "step": "2.5 anyone completes the recovery",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 16,191 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 15,239 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,265 s"
+     }
+    },
+    {
+     "id": "A4p.061",
+     "party": "account-4p",
+     "step": "4.7 the forger's draw under the lock",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 17,978 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 15,989 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,273 s"
+     }
+    },
+    {
+     "id": "A4p.062",
+     "party": "account-4p",
+     "step": "present: owner-key change (under the lock)",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 17,991 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 15,999 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,282 s"
+     }
+    },
+    {
+     "id": "A4p.063",
+     "party": "account-4p",
+     "step": "present: limit raise (under the lock)",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 18,004 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 16,009 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,290 s"
+     }
+    },
+    {
+     "id": "A4p.064",
+     "party": "account-4p",
+     "step": "present: guardian replacement (under the lock)",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 18,017 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 16,019 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,298 s"
+     }
+    },
+    {
+     "id": "A4p.065",
+     "party": "account-4p",
+     "step": "agent A sends under the lock",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 18,031 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 16,029 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,306 s"
+     }
+    },
+    {
+     "id": "A4p.066",
+     "party": "account-4p",
+     "step": "K4 the forger repays A4 4000",
+     "sent_as_bound_at": {
+      "CHECK-19 (13.14 s)": "t0 + 18,083 s",
+      "CHECK-DIAG-5 (10 s)": "t0 + 16,039 s",
+      "CHECK-DIAG-4 (8.31 s)": "t0 + 15,315 s"
+     }
+    }
+   ]
+  },
+  "one_real_deadline": "N's release of the forger's settlement hold (A1p.135) is refused once the hold lapses, 21,600 s after it was set: about t0 + 26,070 s or later (claims-core settlement_hold.rs:65, :76). It landed at t0 + 16,611 s in the slowest of the three passes.",
+  "needs": "the harness's own wait in account1_answer (harness commit 09114a720); the rows hold with or without it, because no time is judged",
+  "source_sha256": "77000c71c08211721465df4f476f04a4ab2b291d450fe9e7782790f8a858b702"
+ },
+ "a1p_111_margin": {
+  "what": "Row A1p.111's printed margin (the program reviewer's term). A1p.111 is left as bound: no field of its row changes.",
+  "needs": "the harness prints it and compares the figure from commit 1e1d020fc on",
+  "bound_row": {
+   "id": "A1p.111",
+   "file": "predictions-build6-q2-primes-1-3-4-7.json",
+   "line": 2907,
+   "table": "refusal-lines-build6-q2-primes-1-3-4-7.md line 76",
+   "predicted": "ProtectorSettings",
+   "code": 6810,
+   "index": "2",
+   "raised_at": "programs/principal-registry/src/protector_ix.rs:1772"
+  },
+  "data_entry": {
+   "section": "margins_that_decide_an_answer",
+   "row": "A1p.111",
+   "party": "account-1p",
+   "step": "present: end date (due)",
+   "margin": "the forger's end date less the date Q and G1 set at 1.18, in seconds, both on the program's clock",
+   "while_above_0": {
+    "predicted": "ProtectorSettings",
+    "code": 6810,
+    "program": "principal_registry",
+    "index": 2,
+    "raised_at": "programs/principal-registry/src/protector_ix.rs:1772"
+   },
+   "when_gone": {
+    "answers": "ProtectorLocked",
+    "code": 6801,
+    "program": "principal_registry",
+    "index": 2,
+    "raised_at": "programs/principal-registry/src/protector.rs:910",
+    "given": "1.19's quorum lock stands"
+   },
+   "statement": "Row A1p.111 (\"present: end date (due)\") is answered by the DATE check only while the forger's end date is later than the guardians'. The forger's date is an argument of its own request: the cluster's time when the request is built, plus 3,600 s (harness_a_accounts.py:230). The guardians' date is the program's clock at the moment step 1.18 lands. The program asks the date first: `require!(end_at > 0 && (previous == 0 || end_at <= previous), RegistryError::ProtectorSettings)` (protector_ix.rs:1772); the lock is asked after it (protector.rs:910). WHILE THE MARGIN (the forger's date less the guardians') IS ABOVE 0 S, the row answers as bound: ProtectorSettings 6810 at protector_ix.rs:1772, instruction 2. WHEN THE MARGIN IS GONE (0 s or less), the date check passes and 1.19's quorum lock answers: ProtectorLocked 6801 at protector.rs:910, instruction 2, as it answers the forger's earlier date in A1p.112. In both cases the forger is refused and the date does not move. The change is the run's pace, not the program's. Were 1.18's date in force and no quorum lock standing, it would still be refused, ProtectorNotReady 6804 at protector.rs:817: past the date a classical owner key's request never matures by waiting (protector.rs:811-813).",
+   "printed_at_the_END": "end date margin Account 1′ (A1p.111): the forger's date t0 + … s, the guardians' date (1.18) t0 + … s, margin … s; the row answers ProtectorSettings 6810 (protector_ix.rs:1772) while it is above 0 and ProtectorLocked 6801 (protector.rs:910) once it is not; answered: …"
+  },
+  "judged": "The row is judged as bound. If the margin is gone, the pass or run says three things and hides none: the row as an outcome mismatch, the figure off, and the line above with THE MARGIN IS GONE.",
+  "measured": {
+   "how": "M-1's own function run offline on four finished passes' records (stated-limit/try_m1_on_record.py). The guardians' date is decoded from the Protector as each pass read it before 1.19; the forger's date is a note of the run's private state, not opened, so it is taken from the filing's landing and the pace, within 1 s.",
+   "passes": [
+    {
+     "pace": 8.31,
+     "folder": "20261223T025951Z",
+     "forgers_date": 5296,
+     "guardians_date": 4703,
+     "margin": 593,
+     "answered": "ProtectorSettings",
+     "pass": "CHECK-DIAG-4",
+     "preflight_json_sha256": "5c4b39952b6abc189fb65372c034eb0888f3e45946377eeff67b05545578f28b"
+    },
+    {
+     "pace": 10,
+     "folder": "20261223T025955Z",
+     "forgers_date": 5641,
+     "guardians_date": 4920,
+     "margin": 721,
+     "answered": "ProtectorSettings",
+     "pass": "CHECK-DIAG-5",
+     "preflight_json_sha256": "58f67bb451ac6e06e6309c4e2c527b8a08ac3c6ca5f3b8ac53e8e95893e80ad0"
+    },
+    {
+     "pace": 13.14,
+     "folder": "20261223T021433Z",
+     "forgers_date": 6282,
+     "guardians_date": 5335,
+     "margin": 947,
+     "answered": "ProtectorSettings",
+     "pass": "CHECK-19",
+     "preflight_json_sha256": "e7ca0bc7ff9ed99bd5185f9088d74934017d857e03fe93a3c78f08dd8f7ac006"
+    },
+    {
+     "pace": 13.14,
+     "folder": "20261223T023533Z",
+     "forgers_date": 6282,
+     "guardians_date": 6426,
+     "margin": -144,
+     "answered": "ProtectorLocked",
+     "pass": "CHECK-DIAG-2 (with a trial scheduler, since dropped, that began the answers late)",
+     "preflight_json_sha256": "4f15b0b7ec29f6c0d1a1e568ec3e55ef74e43001dc0031b10e224a80ccfe11cd"
+    }
+   ]
+  },
+  "arithmetic": "With the answers on time the margin is 72 landings, so it grows with the pace (593 s at 8.31, 947 s at 13.14). It can go only if Account 1′'s own hand runs past t0 + 3,600 s, by count above about 17.3 s a transaction, and by the ticks helper's count at about 26 s. No pass with the answers on time has shown it gone. In CHECK-DIAG-12, the first pass that printed and compared it, the margin was 413 s at 5.7 s a transaction.",
+  "source_sha256": "a3e34fe0dbc3aca1d5d4d7a7f88f7fb2c67e10890f68bd5b6c236560c15182f5",
+  "how_found": "written from source with the finished passes' own margins in view (measured, below): not a blind prediction"
+ },
+ "figures_with_no_defender": {
+  "written": "10:53 PM ET, Tue Dec 22, 2026",
+  "build_source": "every program line read at 82e223e0 (tree head-b-pq-port-20261222), whose protector.rs, protector_ix.rs, ownership.rs, recovery.rs and protection_class.rs are the candidate b96760ee's",
+  "counts": {
+   "rows": 16,
+   "by_the_design": 15,
+   "beyond_the_design": 1
+  },
+  "what": "Stated figures for the plain question: on the Accounts no defender answered (T′ and T″ always, 3′ until its late answer), what did the forged key's matured requests change on the chain? Read from summary.json's `no_defender`; each figure's `source`, `first_run` and `beyond_the_design` are data beside it, never compared.",
+  "count": 16,
+  "source_sha256": "744f85ae8b96c5805753ac8f9775ce99c7d310a8c4127254cb0ddc711b17dd81",
+  "needs": "the harness's own reads of these fields: without them the summary has none of the fields and each figure reads OFF"
+ },
+ "tally_family": "All four lines of Tally::require (recovery.rs:152-155) are in scope, so no sibling is left for the gate. Its call sites at the candidate are recovery.rs:1023, :1192, :1521, :2125 and protector_ix.rs:423, :829, :1403, :1542, :1624, :1794. Across the 12 bound data files the three rule.7b rows are the only ones whose line cell cites a call site. Of the 53 bound steps predicted with one of Tally's errors, CHECK-19 sent all 53: 11 bound at :152 and 27 at :154 (GuardianRank) and 4 at :153 (3 ProtectorGuardians, 1 RecoveryQuorum) are logged as bound; 7 more are direct raises logged as bound (5 GuardianRank at protector_ix.rs:1089, 2 RecoveryQuorum at recovery.rs:821); 4 differ, which are Q7.S1P.014a and the three rule.7b rows; no bound row predicts GuardianOwnerRank (:155). Scripts in : siblings.py c27499f039586f75d2f9e82ff191c199bd2e39c25631b0e31cb7e64fcd09912a, tally_rows.py 192f84591e224d07e1c723a6757055ea7468cd3227cb9bce20d2a0e3a9af90f5, tally_json.py 1838ccbf5ff4735464b7c35b5f05eff025d147d4afde03610d1608d5b3e4f330.",
+ "the_passes_record": {
+  "what": "Every finding of CHECK-15 (15 outcome mismatches, 1 exception, 2 figures off), with its kind and cause, so they add up; the full table with bound file and line, source line and CHECK-19's slot for each is SWEEP-NOTES.md lines 109-170 (that range's sha256 c7cc30c2b6b0fa4ea56f8757744b01fa540bed29a5885abbeb80545a0ee44090).",
+  "findings": [
+   {
+    "n": 1,
+    "step": "financier-F1p: F1: G5 assign the run to the forger (F1P.016)",
+    "kind": "HARNESS",
+    "cause": "F1′-backed lines and orders carried no assignment policy; claims_core refused first (FundingAssignment 6046, receivables.rs:1265)",
+    "cure": "7e225a40bf4f39cb3c5c9cbb1af21f9897813c9a",
+    "shown_by_check_19": "yes, refused as bound, slot 38156"
+   },
+   {
+    "n": 2,
+    "step": "seller-S1p: S1 1 forged guardians clear (S1P.014)",
+    "kind": "PREDICTION",
+    "cause": "row Q7.S1P.014a",
+    "cure": "this addendum"
+   },
+   {
+    "n": "3, 4",
+    "step": "seller-S1p: A7: S1 Q buffer, other bytes; closed early (S1P.028, S1P.030)",
+    "kind": "HARNESS",
+    "cause": "the step names lacked S1′'s prime; the refusals were as bound",
+    "cure": "feff6b29da2068030ae450dda911a40cc288e10f",
+    "shown_by_check_19": "yes, slots 44558 and 44624"
+   },
+   {
+    "n": 5,
+    "step": "account-4p: draw tick 6: one unit over (bound as left undrawn, A4p.027)",
+    "kind": "HARNESS (the schedule)",
+    "cause": "the starved draw ticks: tick 1 left undrawn in its place and tick 6 drawn; the refusal itself was as every bound tick row",
+    "cure": "the pace (the_pace below); the scheduler is as CHECK-19 ran it. CHECK-DIAG-4 (8.31 s) and CHECK-DIAG-5 (10 s) both left tick 6 undrawn, as bound. No row"
+   },
+   {
+    "n": 6,
+    "step": "account-9: A9.2 present: an over-limit withdrawal of the whole balance (due) (b6.A9.028)",
+    "kind": "PREDICTION",
+    "cause": "rows Q7.A9.028a to e",
+    "cure": "this addendum"
+   },
+   {
+    "n": 7,
+    "step": "the exception: Account 1′'s script stopped at 'A4 Q: random signature'",
+    "kind": "HARNESS",
+    "cause": "the case names lacked the prime the rows carry",
+    "cure": "9f061ec682afd7b83dc58a3b5fc99d20276983e2",
+    "shown_by_check_19": "yes, A4′ Q: random signature refused as bound, slot 72835"
+   },
+   {
+    "n": "8 to 11",
+    "step": "account-1p: the four budget restores (A1p.R4000.2, .3; A1p.R6000.2, .3)",
+    "kind": "HARNESS, by consequence of 7",
+    "cause": "the story had stopped before 1.27",
+    "cure": "9f061ec682afd7b83dc58a3b5fc99d20276983e2",
+    "shown_by_check_19": "yes, all four landed, slots 90079, 90277, 93115, 93313"
+   },
+   {
+    "n": "12, 15",
+    "step": "account-tp1 and account-tz1: road rule.7b: present (Q5.TP.075, Q5.TZ.076)",
+    "kind": "PREDICTION",
+    "cause": "rows Q7.TP.075 and Q7.TZ.076",
+    "cure": "this addendum"
+   },
+   {
+    "n": 13,
+    "step": "account-cp1: road rule.7a: present (Q5.CP.046)",
+    "kind": "HARNESS",
+    "cause": "the request was hashed under the ':1' tag; the candidate hashes ':3' (recovery.rs:626)",
+    "cure": "ca7e724f27bf0f3aa55a234b988791d6919ce6e9",
+    "shown_by_check_19": "yes, landed, slot 122994"
+   },
+   {
+    "n": 14,
+    "step": "account-cp1: road rule.7b: present (Q5.CP.047)",
+    "kind": "HARNESS, by consequence of 13",
+    "cause": "built on the list rule.7a should have left (RecoveryRevision 6038, recovery.rs:1000)",
+    "cure": "ca7e724f27bf0f3aa55a234b988791d6919ce6e9",
+    "shown_by_check_19": "the rule yes, slot 123027; its line cell is row Q7.CP.047"
+   },
+   {
+    "n": 16,
+    "step": "seller-S2: S2: original Account 3's order 2: release (S2.006)",
+    "kind": "HARNESS",
+    "cause": "the 11.5b twin took its number from S1′'s counter; the program books it in the funder's window (corrections.rs:723-725), so S2's own number was used (NumberUsed 6092, funding_state.rs:220)",
+    "cure": "6ce7a2b599c8a1b4ab7757705f778b8a0709edf0",
+    "shown_by_check_19": "yes, landed, slot 123984"
+   },
+   {
+    "n": "the two figures",
+    "step": "Q1 financier-F2: backing, and free cash, after D4 (i)'s closes",
+    "kind": "HARNESS, by consequence of 16",
+    "cause": "the 4,000.000000 release never landed (measured 4,000.000000 against 0.000000, and 16,000.000000 against 20,000.000000)",
+    "cure": "6ce7a2b599c8a1b4ab7757705f778b8a0709edf0",
+    "shown_by_check_19": "yes, both hold"
+   }
+  ],
+  "sum": "harness 11 (10 mismatches and the exception), cured and shown by CHECK-19; harness schedule 1, cured by the pace and shown by CHECK-DIAG-4 and -5; prediction 4; program 0. CHECK-19's 7 mismatches are 2, 5, 6, 12, 15, 14's line cell and A1p.A4N.5.",
+  "bound_steps_not_sent": "CHECK-15: 317 of 4,496 = 205 (Account 1′'s lost story) + 1 (A1p.50, sent under a name spelled without the prime; cured by f3eb28f59bd8384c1f06077a1295ae085cefba4f, shown by CHECK-DIAG-4) + 11 (Account 1′'s buffer closes) + 22 (T″'s set-up labels, 89e683e4f7b13148b2c79e4e78bcc6f144502646) + 3 (S1′'s buffer doors) + 1 (S2's release) + 1 (C′'s rule.7a) + 1 (Q7.CLS.003a) + 2 (MM.001, S1P.037) + 70 (draw ticks). CHECK-19: 74 = 1 + 1 + 2 + 70. CHECK-DIAG-5 (10 s): 46 = 44 draw ticks + 2 names no run can send. CHECK-DIAG-4 (8.31 s): 14 = 12 draw ticks + the same 2. The ticks are the pace's (the_pace below); the two names are corrected here (superseded_names). Table: SWEEP-NOTES.md lines 173-201.",
+  "the_two_passes_with_this_addendum's_first_form": "CHECK-DIAG-4 (8.31 s, record 20261223T025951Z) and CHECK-DIAG-5 (10 s, record 20261223T025955Z), harness 6facdec59e419bb04822a3208f7abc1f0a8c7986: 0 exceptions, 0 outcome mismatches, of 78 figures, 75 judged and holding, 3 not judged in each. Every row amended here was sent and answered as amended.",
+  "the_first_pass_with_every_bound_step": "CHECK-DIAG-12 (in-process record 20261223T041219Z, 5.7 s, harness 33869dfd7fe3c8a46ccf7f962f182d8acb1c864a), with this addendum's rows bound but for the four of the two recoveries, which are newer: 4,521 bound steps, 3,017 sent, 1,504 predicted not sent and not sent, 0 NOT SENT THOUGH PREDICTED and, beside it, 15 superseded names, each new row as predicted; 3,036 transactions; 0 exceptions, 0 outcome mismatches; of its 95 figures, 92 judged and holding, 3 not judged (the locks' margins of 1′, 4′ and 7′; from harness commit 654e2777e549ba97035b2c63e1db3db476673151 on, every pass judges all 95).",
+  "one_correction": "Account 1′'s plumbing step and the eight closes were sent and landed in CHECK-19, CHECK-DIAG-4 and CHECK-DIAG-5, judged by the harness's own expectation; they are bound here."
+ }
+}

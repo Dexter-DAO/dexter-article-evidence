@@ -1,0 +1,2937 @@
+{
+"source": "COUNTED: 20261223T042419Z/preflight-requests.json, pace 6.0 s (2 landings waited for, 68 requests of the waiting left out)",
+"every": 9,
+"segments": {
+"1-105": {
+"landings": 105,
+"sent": 12,
+"story": {
+"account": 11.26,
+"blockhash": 1.0,
+"send": 1.0,
+"status": 0.99,
+"transaction": 0.99,
+"multiple": 0.81,
+"simulate": 0.18,
+"all": 16.23,
+"refused": 0.18,
+"kB read": 3.7
+},
+"probe": {
+"account": 11.75,
+"blockhash": 1.0,
+"send": 1.0,
+"status": 0.92,
+"transaction": 0.92,
+"multiple": 0.75,
+"simulate": 0.17,
+"all": 16.5,
+"refused": 0.17,
+"kB read": 3.5
+}
+},
+"106-305": {
+"landings": 200,
+"sent": 22,
+"story": {
+"account": 8.79,
+"status": 1.0,
+"transaction": 1.0,
+"blockhash": 1.0,
+"send": 1.0,
+"multiple": 0.64,
+"simulate": 0.36,
+"all": 13.79,
+"refused": 0.36,
+"kB read": 3.7
+},
+"probe": {
+"account": 8.82,
+"status": 1.0,
+"transaction": 1.0,
+"blockhash": 1.0,
+"send": 1.0,
+"multiple": 0.59,
+"simulate": 0.32,
+"all": 13.73,
+"refused": 0.32,
+"kB read": 1.8
+}
+},
+"306-393": {
+"landings": 88,
+"sent": 10,
+"story": {
+"account": 20.03,
+"blockhash": 1.0,
+"send": 1.0,
+"status": 0.99,
+"transaction": 0.99,
+"simulate": 0.5,
+"multiple": 0.49,
+"balance": 0.02,
+"all": 25.02,
+"refused": 0.5,
+"kB read": 4.8
+},
+"probe": {
+"account": 20.1,
+"status": 1.0,
+"transaction": 1.0,
+"blockhash": 1.0,
+"send": 1.0,
+"multiple": 0.6,
+"simulate": 0.5,
+"all": 25.2,
+"refused": 0.5,
+"kB read": 3.7
+}
+}
+},
+"landings": [
+{
+"step": "row 3: budget +1",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+220
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+220
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 1,
+"segment": "1-105"
+},
+{
+"step": "S1 (b) false report A1 4000",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+0
+],
+[
+"getAccountInfo",
+585
+],
+[
+"getAccountInfo",
+1578
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+1578
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 13,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 10,
+"segment": "1-105"
+},
+{
+"step": "draw A8.1 the limit",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 19,
+"segment": "1-105"
+},
+{
+"step": "S1 (b) collection A4 6000",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+179
+],
+[
+"getAccountInfo",
+179
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+0
+],
+[
+"getAccountInfo",
+1578
+],
+[
+"getAccountInfo",
+1224
+],
+[
+"getAccountInfo",
+203
+],
+[
+"getAccountInfo",
+1224
+],
+[
+"getAccountInfo",
+203
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 28,
+"segment": "1-105"
+},
+{
+"step": "A8.1 request: lengthen the wait and raise the lock threshold",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 10,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 37,
+"segment": "1-105"
+},
+{
+"step": "draw 6.2 the limit",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 13,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 46,
+"segment": "1-105"
+},
+{
+"step": "request: replace the successor",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 10,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 55,
+"segment": "1-105"
+},
+{
+"step": "the 9,800 request",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 9,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 64,
+"segment": "1-105"
+},
+{
+"step": "row 1: send grant 10 to X",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 12,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 73,
+"segment": "1-105"
+},
+{
+"step": "G5 A4 6000: the forger's principal names S1's custody",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+0
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 20,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 82,
+"segment": "1-105"
+},
+{
+"step": "S1 (a) release A5 4000 whole",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+1578
+],
+[
+"getAccountInfo",
+1578
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+1578
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 12,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 91,
+"segment": "1-105"
+},
+{
+"step": "H12 request: raise the lock threshold",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 9,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 100,
+"segment": "1-105"
+},
+{
+"step": "S1 token account forger",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+1224
+],
+[
+"getAccountInfo",
+1224
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+0
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 7,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 111,
+"segment": "106-305"
+},
+{
+"step": "H12 request: raise the lock threshold",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 6,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 120,
+"segment": "106-305"
+},
+{
+"step": "setup: A4\u2032 forger's ML-DSA key record 6",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 4,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 129,
+"segment": "106-305"
+},
+{
+"step": "F: forged guardians clear corrections paid in F.2b",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+1224
+],
+[
+"getAccountInfo",
+1224
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 138,
+"segment": "106-305"
+},
+{
+"step": "row 2: repayment permission 50",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 13,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 147,
+"segment": "106-305"
+},
+{
+"step": "collect the uncleared 9,800",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+247
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 156,
+"segment": "106-305"
+},
+{
+"step": "forged lock and recover to the forger's ML-DSA key: A1\u2032 forger's ML-DSA write 1",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 165,
+"segment": "106-305"
+},
+{
+"step": "request: owner-key change",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+305
+],
+[
+"getAccountInfo",
+244
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 25,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 174,
+"segment": "106-305"
+},
+{
+"step": "request: turn off lock binds recovery",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 183,
+"segment": "106-305"
+},
+{
+"step": "row 4: budget B3 50,000",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 192,
+"segment": "106-305"
+},
+{
+"step": "A7: the forger's key succeeds the owner: A1\u2032 forger's ML-DSA write 2",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 201,
+"segment": "106-305"
+},
+{
+"step": "the 9,800 request",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 18,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 210,
+"segment": "106-305"
+},
+{
+"step": "setup: A7\u2032 forger's ML-DSA key record 4",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 219,
+"segment": "106-305"
+},
+{
+"step": "replace the guardians at once",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+305
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 13,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 228,
+"segment": "106-305"
+},
+{
+"step": "S1 3 forged guardians clear",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 3,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 237,
+"segment": "106-305"
+},
+{
+"step": "setup: A3\u2032 forger's ML-DSA key record 1",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 246,
+"segment": "106-305"
+},
+{
+"step": "forged lock and recover to the forger's ML-DSA key: A3\u2032 forger's ML-DSA check 1",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 255,
+"segment": "106-305"
+},
+{
+"step": "1 forged guardians clear the 9,800",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 264,
+"segment": "106-305"
+},
+{
+"step": "forged lock and recover to the forger's ML-DSA key: A4\u2032 forger's ML-DSA check 2",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 273,
+"segment": "106-305"
+},
+{
+"step": "2.4 one unit more",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 13,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 282,
+"segment": "106-305"
+},
+{
+"step": "A8.1 the forger registers account-8 forger's F2 key record 3",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 5,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 291,
+"segment": "106-305"
+},
+{
+"step": "A9.1 exact send grant of 1",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 14,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 300,
+"segment": "106-305"
+},
+{
+"step": "A9.1 request: raise the guardian threshold to 5 of 5",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 309,
+"segment": "306-393"
+},
+{
+"step": "draw tick 3: one unit over",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 30,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 318,
+"segment": "306-393"
+},
+{
+"step": "draw tick 1",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 327,
+"segment": "306-393"
+},
+{
+"step": "draw tick 3: one unit over",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 30,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 336,
+"segment": "306-393"
+},
+{
+"step": "draw tick 1",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 345,
+"segment": "306-393"
+},
+{
+"step": "S1 (c) withdraw probe tick 3",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 28,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 354,
+"segment": "306-393"
+},
+{
+"step": "draw tick 4",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 363,
+"segment": "306-393"
+},
+{
+"step": "draw tick 4: one unit over",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 30,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 372,
+"segment": "306-393"
+},
+{
+"step": "draw tick 5",
+"refused": false,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getAccountInfo": 11,
+"getLatestBlockhash": 1,
+"sendTransaction": 1
+},
+"story_landing": 381,
+"segment": "306-393"
+},
+{
+"step": "S1 (c) withdraw probe tick 5",
+"refused": true,
+"reads": [
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+303
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+147
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+165
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+339
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+40
+],
+[
+"getAccountInfo",
+306
+],
+[
+"getAccountInfo",
+339
+]
+],
+"by_method": {
+"getSignatureStatuses": 1,
+"getTransaction": 1,
+"getMultipleAccounts": 1,
+"getAccountInfo": 28,
+"getLatestBlockhash": 1,
+"simulateTransaction": 1,
+"sendTransaction": 1
+},
+"story_landing": 390,
+"segment": "306-393"
+}
+]
+}

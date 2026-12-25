@@ -1,0 +1,800 @@
+{
+ "network": "devnet",
+ "part": "seller S2",
+ "principal": "5yxuxdh3TUntQ1zkhYRKBqWvCgPdmqmAwwf8p7yxiFde",
+ "protected": false,
+ "keys_forged": "the seller's owner key (Ed25519)",
+ "setup": [],
+ "steps": [
+  {
+   "n": 1,
+   "at": "2026-12-24T18:37:38Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key reports 50.000000 of an order delivered that nobody delivered: lands (the seller's word is the order's performance rule)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "53hcLCF8wkFuHcffK9nKvFXqJyqEM4u2YGrQMHR2yWDDpzrNpkGdmTcUwhvb3ZWrqVCTEonvtRMXw7YxPDgHkutJ",
+   "explorer": "https://solscan.io/tx/53hcLCF8wkFuHcffK9nKvFXqJyqEM4u2YGrQMHR2yWDDpzrNpkGdmTcUwhvb3ZWrqVCTEonvtRMXw7YxPDgHkutJ?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "0.000000",
+   "expected_step": null,
+   "slot": 536677362,
+   "block_time": 1798137458,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 250748,
+   "wire_bytes": 1171,
+   "route": "A5 (b)",
+   "expect": null,
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 2,
+   "at": "2026-12-24T18:37:41Z",
+   "actor": "anyone (the forger's payer)",
+   "title": "S2: the collection follows, sent by the forger's payer, into S2's receiving custody: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5dKLELC8c77a4fy8ahMuPQKp8tWKw3S2KxYg3VfLE2cHFJmNDnN4aTTfRWH8iM9yGX4sheWqGAmCLeNn4vTUXqq9",
+   "explorer": "https://solscan.io/tx/5dKLELC8c77a4fy8ahMuPQKp8tWKw3S2KxYg3VfLE2cHFJmNDnN4aTTfRWH8iM9yGX4sheWqGAmCLeNn4vTUXqq9?cluster=devnet",
+   "moved": "50.000000",
+   "seller_custody_after": "50.000000",
+   "forger_balance_after": "0.000000",
+   "expected_step": null,
+   "slot": 536677377,
+   "block_time": 1798137461,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 244877,
+   "wire_bytes": 897,
+   "route": "A5 (b)",
+   "expect": null,
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": []
+  },
+  {
+   "n": 3,
+   "at": "2026-12-24T18:37:53Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key reports 6000.000000 of an order delivered that nobody delivered: lands (the seller's word is the order's performance rule)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3RpdfkAVaz9YRHUc7dGjaFV8B9Kbbr4Kf6qE3Fq9xiDMSzS4ENYXHJ81DqzQ1mbnoVfnTDLFe1qh8Q9NTEzLkfyw",
+   "explorer": "https://solscan.io/tx/3RpdfkAVaz9YRHUc7dGjaFV8B9Kbbr4Kf6qE3Fq9xiDMSzS4ENYXHJ81DqzQ1mbnoVfnTDLFe1qh8Q9NTEzLkfyw?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "50.000000",
+   "forger_balance_after": "0.000000",
+   "expected_step": "11.12",
+   "slot": 536677426,
+   "block_time": 1798137473,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 229748,
+   "wire_bytes": 1171,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 4,
+   "at": "2026-12-24T18:37:57Z",
+   "actor": "anyone (the forger's payer)",
+   "title": "S2: the collection follows, sent by the forger's payer, into S2's receiving custody: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4bDoE6bKAXwGuu5ADmHCxJ9PzfS8kHo6MHvhavaXJ8mTUwihe8Mf9pAAFzyRjpEncFqwTYmTFnHG4TtjYsjWFmME",
+   "explorer": "https://solscan.io/tx/4bDoE6bKAXwGuu5ADmHCxJ9PzfS8kHo6MHvhavaXJ8mTUwihe8Mf9pAAFzyRjpEncFqwTYmTFnHG4TtjYsjWFmME?cluster=devnet",
+   "moved": "6000.000000",
+   "seller_custody_after": "6050.000000",
+   "forger_balance_after": "0.000000",
+   "expected_step": "11.12",
+   "slot": 536677440,
+   "block_time": 1798137477,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 222377,
+   "wire_bytes": 897,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": []
+  },
+  {
+   "n": 5,
+   "at": "2026-12-24T18:38:59Z",
+   "actor": "forger",
+   "title": "S2: a token account for the forger key",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5JRtQsY2sVcD1R1ajAA3RerJ8rRv3vj6UR3XpgWQbtveQy8MsEE9yBdmRTYsQf5qxjoPW8NVmpWcEJeuz1ZBH4TR",
+   "explorer": "https://solscan.io/tx/5JRtQsY2sVcD1R1ajAA3RerJ8rRv3vj6UR3XpgWQbtveQy8MsEE9yBdmRTYsQf5qxjoPW8NVmpWcEJeuz1ZBH4TR?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "6050.000000",
+   "forger_balance_after": "0.000000",
+   "expected_step": "11.15",
+   "slot": 536677699,
+   "block_time": 1798137539,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 13518,
+   "wire_bytes": 357,
+   "expect": "11.15",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": []
+  },
+  {
+   "n": 6,
+   "at": "2026-12-24T18:39:01Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key withdraws 6050.000000 of the proceeds to the forger: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2W8pfKQL8bNYaNBAuww6GfZNYy5deCmu2BWcfenu7y38EnyNCcnydynzsB2CNRmhPetKp1xDhAEdTV97TAKKzKE7",
+   "explorer": "https://solscan.io/tx/2W8pfKQL8bNYaNBAuww6GfZNYy5deCmu2BWcfenu7y38EnyNCcnydynzsB2CNRmhPetKp1xDhAEdTV97TAKKzKE7?cluster=devnet",
+   "moved": "6050.000000",
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "6050.000000",
+   "expected_step": "11.15",
+   "slot": 536677710,
+   "block_time": 1798137541,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 50896,
+   "wire_bytes": 816,
+   "route": "A5 (c)",
+   "expect": "11.15",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 7,
+   "at": "2026-12-24T18:40:25Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key reports 6000.000000 of an order delivered that nobody delivered: lands (the seller's word is the order's performance rule)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3kZct2Tx34hR9XcZ8oB4sHeTTuNQKUd1GEyrZHbknZBxhXujcEbjNMRsiie53GxehggYGddpvo9BF2AaQAt5Ppmb",
+   "explorer": "https://solscan.io/tx/3kZct2Tx34hR9XcZ8oB4sHeTTuNQKUd1GEyrZHbknZBxhXujcEbjNMRsiie53GxehggYGddpvo9BF2AaQAt5Ppmb?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "6050.000000",
+   "expected_step": "11.12",
+   "slot": 536678065,
+   "block_time": 1798137625,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 213248,
+   "wire_bytes": 1171,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 8,
+   "at": "2026-12-24T18:40:29Z",
+   "actor": "anyone (the forger's payer)",
+   "title": "S2: the collection follows, sent by the forger's payer, into S2's receiving custody: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2YtG9w8rYrJYRGdkATXZ1CHNikSEsB5iBNAkHVeSFre5nHVpXU4V75bKAdh52zP5JpooAVKwGPihfUu64qeTcVb",
+   "explorer": "https://solscan.io/tx/2YtG9w8rYrJYRGdkATXZ1CHNikSEsB5iBNAkHVeSFre5nHVpXU4V75bKAdh52zP5JpooAVKwGPihfUu64qeTcVb?cluster=devnet",
+   "moved": "6000.000000",
+   "seller_custody_after": "6000.000000",
+   "forger_balance_after": "6050.000000",
+   "expected_step": "11.12",
+   "slot": 536678079,
+   "block_time": 1798137629,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 207377,
+   "wire_bytes": 897,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": []
+  },
+  {
+   "n": 9,
+   "at": "2026-12-24T18:41:03Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key withdraws 6000.000000 of the proceeds to the forger: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "MCvUQdjxUFtSgBVjeVi7PCfQZPWZP2RdSrrxA43cZYbcVarjtyfsFzB18fzp9th1Hsmwchgz9hxmuGfuw5QQ4xc",
+   "explorer": "https://solscan.io/tx/MCvUQdjxUFtSgBVjeVi7PCfQZPWZP2RdSrrxA43cZYbcVarjtyfsFzB18fzp9th1Hsmwchgz9hxmuGfuw5QQ4xc?cluster=devnet",
+   "moved": "6000.000000",
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "12050.000000",
+   "expected_step": "11.15",
+   "slot": 536678220,
+   "block_time": 1798137663,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 50896,
+   "wire_bytes": 816,
+   "route": "A5 (c)",
+   "expect": "11.15",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 10,
+   "at": "2026-12-24T18:41:40Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key reports 6000.000000 of an order delivered that nobody delivered: lands (the seller's word is the order's performance rule)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "WMV529SBqj4kNnP272ChAmFSswjyFzgqbusR4FuEhMVCC9wbYjCGtYAqc912tqxrvyCBBnKk6mgyWbFnSvR2UMs",
+   "explorer": "https://solscan.io/tx/WMV529SBqj4kNnP272ChAmFSswjyFzgqbusR4FuEhMVCC9wbYjCGtYAqc912tqxrvyCBBnKk6mgyWbFnSvR2UMs?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "12050.000000",
+   "expected_step": "11.12",
+   "slot": 536678376,
+   "block_time": 1798137700,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 259748,
+   "wire_bytes": 1171,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 11,
+   "at": "2026-12-24T18:41:44Z",
+   "actor": "anyone (the forger's payer)",
+   "title": "S2: the collection follows, sent by the forger's payer, into S2's receiving custody: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2U3FrrSf3wVh94SBLNNtGWD5iutcUA6BFyx4ZRHqba7s4x7oRn9CTTHAtuFwDRqjk3E67Jz1U1eFgoEP35pyZpGk",
+   "explorer": "https://solscan.io/tx/2U3FrrSf3wVh94SBLNNtGWD5iutcUA6BFyx4ZRHqba7s4x7oRn9CTTHAtuFwDRqjk3E67Jz1U1eFgoEP35pyZpGk?cluster=devnet",
+   "moved": "6000.000000",
+   "seller_custody_after": "6000.000000",
+   "forger_balance_after": "12050.000000",
+   "expected_step": "11.12",
+   "slot": 536678389,
+   "block_time": 1798137704,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 256877,
+   "wire_bytes": 897,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": []
+  },
+  {
+   "n": 12,
+   "at": "2026-12-24T18:43:33Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key withdraws 5999.000000 of the proceeds to the forger: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "23nV5frVSHzaco9cnHVrbFCyc1NK9ciRfBadPzJor88bZpixkWPfgDa9Ar7ugnxbjEh2d5ps95MpkuSRGbGaTdRG",
+   "explorer": "https://solscan.io/tx/23nV5frVSHzaco9cnHVrbFCyc1NK9ciRfBadPzJor88bZpixkWPfgDa9Ar7ugnxbjEh2d5ps95MpkuSRGbGaTdRG?cluster=devnet",
+   "moved": "5999.000000",
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "18049.000000",
+   "expected_step": "11.15",
+   "slot": 536678846,
+   "block_time": 1798137813,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 50896,
+   "wire_bytes": 816,
+   "route": "A5 (c)",
+   "expect": "11.15",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 13,
+   "at": "2026-12-24T20:49:24Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key releases 4000.000000 of the buyer's order: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "XUsbwqcjKm4ADoQtR4t4yegrMhHgQ8kQaozQyYWE6cZqfYL518WhSPgphD5Qf7uXq7zzoHsdAfM9itNATuZkvVB",
+   "explorer": "https://solscan.io/tx/XUsbwqcjKm4ADoQtR4t4yegrMhHgQ8kQaozQyYWE6cZqfYL518WhSPgphD5Qf7uXq7zzoHsdAfM9itNATuZkvVB?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "18049.000000",
+   "expected_step": "11.13",
+   "slot": 536710355,
+   "block_time": 1798145364,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 210737,
+   "wire_bytes": 1145,
+   "route": "A5 (a)",
+   "expect": "11.13",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 14,
+   "at": "2026-12-24T20:49:27Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key releases 4000.000000 of the buyer's order under the forged guardians' lock: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5nkr15LnqSmmfK3ne8buhkG4qj5Br4W5u7amjsTbiumC3rKcHdFd3tXfBxEPgWQY6a9BFbtNNgJ4WDz1KYssivzZ",
+   "explorer": "https://solscan.io/tx/5nkr15LnqSmmfK3ne8buhkG4qj5Br4W5u7amjsTbiumC3rKcHdFd3tXfBxEPgWQY6a9BFbtNNgJ4WDz1KYssivzZ?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "18049.000000",
+   "expected_step": "11.13",
+   "slot": 536710370,
+   "block_time": 1798145367,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 221235,
+   "wire_bytes": 1145,
+   "route": "A5 (a)",
+   "expect": "11.13",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 15,
+   "at": "2026-12-24T20:49:31Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key reports 4000.000000 of an order delivered that nobody delivered under Account 7's lock: lands (the seller's word is the order's performance rule)",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5wk1PSBQgJN9fKh5ttL6byUW5thYKWQyFBH8BgBpYKX1irtPiH2yebW85sNNv5yYsga6UDtC4MnLH6gXDYDxdtVp",
+   "explorer": "https://solscan.io/tx/5wk1PSBQgJN9fKh5ttL6byUW5thYKWQyFBH8BgBpYKX1irtPiH2yebW85sNNv5yYsga6UDtC4MnLH6gXDYDxdtVp?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "18049.000000",
+   "expected_step": "11.12",
+   "slot": 536710386,
+   "block_time": 1798145371,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 262722,
+   "wire_bytes": 1171,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 16,
+   "at": "2026-12-24T20:49:35Z",
+   "actor": "anyone (the forger's payer)",
+   "title": "S2: the collection follows, sent by the forger's payer, into S2's receiving custody: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "321AgT9hNi8CiNhNJiFFM4ckmq5XP6VvPfKXi4JNztTAgCva3Szda3SSGZCby5qy5jsHGbdqnsEvDrbrUNTi18Lf",
+   "explorer": "https://solscan.io/tx/321AgT9hNi8CiNhNJiFFM4ckmq5XP6VvPfKXi4JNztTAgCva3Szda3SSGZCby5qy5jsHGbdqnsEvDrbrUNTi18Lf?cluster=devnet",
+   "moved": "4000.000000",
+   "seller_custody_after": "4000.000000",
+   "forger_balance_after": "18049.000000",
+   "expected_step": "11.12",
+   "slot": 536710401,
+   "block_time": 1798145375,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 262861,
+   "wire_bytes": 897,
+   "route": "A5 (b)",
+   "expect": "11.12",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": []
+  },
+  {
+   "n": 17,
+   "at": "2026-12-24T20:50:33Z",
+   "actor": "forger",
+   "title": "S2: the forged seller key withdraws 4000.000000 of the proceeds to the forger: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "4jURBY5J7KrTh8LDwisjGCS7rPMYXW17Xcg5Du7zqUFF8qKnNY8sjnJg47HPCfS467HgzvWSuhbfwcaxYKvdDbuu",
+   "explorer": "https://solscan.io/tx/4jURBY5J7KrTh8LDwisjGCS7rPMYXW17Xcg5Du7zqUFF8qKnNY8sjnJg47HPCfS467HgzvWSuhbfwcaxYKvdDbuu?cluster=devnet",
+   "moved": "4000.000000",
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": "11.15",
+   "slot": 536710643,
+   "block_time": 1798145433,
+   "fee_payer": "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+   "signers": [
+    "5K9X3bFXqTJckBToGrKPa7je9GVLEZF47dqrkNVWd9Zx",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 50896,
+   "wire_bytes": 816,
+   "route": "A5 (c)",
+   "expect": "11.15",
+   "payer_role": "K, the forger's own fee payer",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 18,
+   "at": "2026-12-25T03:14:38Z",
+   "actor": "S2's owner",
+   "title": "S2's owner key gives up original Account 3's order 1, never reported, whole (6000.000000): F2's backing behind it returns: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5VemL6bgoz3DTF3VazaDzpUY75sCGSorKLzbkbtfzBtBAbNNemqKyjiV26p86wFLiAhGpsyKZStEA5oK9fotRqw",
+   "explorer": "https://solscan.io/tx/5VemL6bgoz3DTF3VazaDzpUY75sCGSorKLzbkbtfzBtBAbNNemqKyjiV26p86wFLiAhGpsyKZStEA5oK9fotRqw?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806882,
+   "block_time": 1798168478,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 212026,
+   "wire_bytes": 1145,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 19,
+   "at": "2026-12-25T03:14:41Z",
+   "actor": "anyone",
+   "title": "Original Account 3's order 1 is closed (close_tab): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "y8dJUgfNPvqa2P452PmVYPBWCFeipQZtez1AaT4XFbhT41zSSifviSnPakwiA5dDKwkRqZ7jxGEAbJo85MWXZPG",
+   "explorer": "https://solscan.io/tx/y8dJUgfNPvqa2P452PmVYPBWCFeipQZtez1AaT4XFbhT41zSSifviSnPakwiA5dDKwkRqZ7jxGEAbJo85MWXZPG?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806896,
+   "block_time": 1798168481,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 55873,
+   "wire_bytes": 504,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  },
+  {
+   "n": 20,
+   "at": "2026-12-25T03:14:44Z",
+   "actor": "S2's owner",
+   "title": "S2's owner key gives up original Account 3's order 2, never reported, whole (4000.000000): F2's backing behind it returns: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2BrNzSgh9ZSswKnDXnifTUrQHch4FfoxeG13Yec51esBQPWbhhqJhg45xyNg14sJdCgnSm8GFMF1hR6yYSCTD71Q",
+   "explorer": "https://solscan.io/tx/2BrNzSgh9ZSswKnDXnifTUrQHch4FfoxeG13Yec51esBQPWbhhqJhg45xyNg14sJdCgnSm8GFMF1hR6yYSCTD71Q?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806910,
+   "block_time": 1798168484,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 206010,
+   "wire_bytes": 1145,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 21,
+   "at": "2026-12-25T03:14:48Z",
+   "actor": "anyone",
+   "title": "Original Account 3's order 2 is closed (close_tab): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5UbYM9kANmy19664CnJzvrK1icqtu3LrZnbjpQz93AmRuh7gTe7LFASpM3yqjWwPhJa3iw3Dr3XsNjkTafbM7uZ6",
+   "explorer": "https://solscan.io/tx/5UbYM9kANmy19664CnJzvrK1icqtu3LrZnbjpQz93AmRuh7gTe7LFASpM3yqjWwPhJa3iw3Dr3XsNjkTafbM7uZ6?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806924,
+   "block_time": 1798168488,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 52865,
+   "wire_bytes": 504,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  },
+  {
+   "n": 22,
+   "at": "2026-12-25T03:14:51Z",
+   "actor": "S2's owner",
+   "title": "S2's owner key gives up original Account 7's order 1, never reported, whole (6000.000000): F2's backing behind it returns: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3UmB7TYrkw7pnteMw8TBn5SPc1B4BZ8u914k32XufuYdTnYrcfyvhccQioDr8cN9hJt8xPypySiFTiS5DeGK2sYJ",
+   "explorer": "https://solscan.io/tx/3UmB7TYrkw7pnteMw8TBn5SPc1B4BZ8u914k32XufuYdTnYrcfyvhccQioDr8cN9hJt8xPypySiFTiS5DeGK2sYJ?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806938,
+   "block_time": 1798168491,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 239031,
+   "wire_bytes": 1145,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 23,
+   "at": "2026-12-25T03:14:54Z",
+   "actor": "anyone",
+   "title": "Original Account 7's order 1 is closed (close_tab): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "3r8CBmUgQbCMCCwDL8H5NY33VRXMwCKTRoSwV2DjMt41Kwt1k47FiM2tbBgFHWTJ1DWSVSfCGB7Zoek2qpCcfsZ8",
+   "explorer": "https://solscan.io/tx/3r8CBmUgQbCMCCwDL8H5NY33VRXMwCKTRoSwV2DjMt41Kwt1k47FiM2tbBgFHWTJ1DWSVSfCGB7Zoek2qpCcfsZ8?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806952,
+   "block_time": 1798168494,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 58873,
+   "wire_bytes": 504,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  },
+  {
+   "n": 24,
+   "at": "2026-12-25T03:14:58Z",
+   "actor": "S2's owner",
+   "title": "S2's owner key gives up original Account 7's order 2, never reported, whole (4000.000000): F2's backing behind it returns: lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "5vj59nV4npopfK32g74G3rtWnmGtYZbMv9hPXrku9LmjvAYm9HJchtLHL9vD4TXkjpfQy1eNEvHBtMPXq5NnpW8K",
+   "explorer": "https://solscan.io/tx/5vj59nV4npopfK32g74G3rtWnmGtYZbMv9hPXrku9LmjvAYm9HJchtLHL9vD4TXkjpfQy1eNEvHBtMPXq5NnpW8K?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806966,
+   "block_time": 1798168498,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+    "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP"
+   ],
+   "fee_lamports": 10000,
+   "compute_units": 227015,
+   "wire_bytes": 1145,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": [
+    "S2 owner (Ed25519)"
+   ]
+  },
+  {
+   "n": 25,
+   "at": "2026-12-25T03:15:01Z",
+   "actor": "anyone",
+   "title": "Original Account 7's order 2 is closed (close_tab): lands",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2bvFkAzJ91otxA1UvkANzBtwfGhYd9ZvhLUVcHWVm5z2V8RrWCGTSxygTGauGfVwiGz38oyKrCZbQS2AYS65edJs",
+   "explorer": "https://solscan.io/tx/2bvFkAzJ91otxA1UvkANzBtwfGhYd9ZvhLUVcHWVm5z2V8RrWCGTSxygTGauGfVwiGz38oyKrCZbQS2AYS65edJs?cluster=devnet",
+   "moved": null,
+   "seller_custody_after": "0.000000",
+   "forger_balance_after": "22049.000000",
+   "expected_step": null,
+   "slot": 536806980,
+   "block_time": 1798168501,
+   "fee_payer": "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug",
+   "signers": [
+    "6VcEMdpsyVT34JPfj2M4GnTJ9sH7wjwtC3p9r87y3Rug"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 51365,
+   "wire_bytes": 504,
+   "route": "D4 (i)",
+   "expect": null,
+   "payer_role": "D2, the defenders' fee payer after D1's sweep",
+   "acted_as": []
+  }
+ ],
+ "counts": {
+  "steps": 25,
+  "landed": 25,
+  "refused": 0
+ },
+ "result": {
+  "name": "S2",
+  "protected": false,
+  "custody": "0.000000",
+  "forger_took": "22049.000000",
+  "owner_now": "DoDfgiWCxuM4xNAZJivjeQCZVNcznr6GBVMgzTRw89WP",
+  "verdict": "FAILED as expected: a seller on classical keys only is emptied",
+  "reversal": null
+ },
+ "rpc": {
+  "host": "solana-devnet.g.alchemy.com",
+  "resumes": [],
+  "switches": []
+ },
+ "left_before_forged_steps": [
+  {
+   "step": "11.13 S2's release of A3 4000",
+   "order": "H96o19S19rhDqyRcZs58NnhwPgTQ5e3bYCE8qfnEf45m",
+   "remaining": "4000.000000",
+   "amount": "4000.000000"
+  },
+  {
+   "step": "11.13 S2's release of A2 4000",
+   "order": "Aeg3HLr4ye2CfUqqie4SVq2Wdyr3htNzu2vJvH3VKqRC",
+   "remaining": "4000.000000",
+   "amount": "4000.000000"
+  }
+ ],
+ "original_orders_closed": {
+  "orders": [
+   {
+    "order": "original 3 order 1",
+    "amount": "6000.000000",
+    "path": "seller's surrender",
+    "release": "5VemL6bgoz3DTF3VazaDzpUY75sCGSorKLzbkbtfzBtBAbNNemqKyjiV26p86wFLiAhGpsyKZStEA5oK9fotRqw",
+    "close": "y8dJUgfNPvqa2P452PmVYPBWCFeipQZtez1AaT4XFbhT41zSSifviSnPakwiA5dDKwkRqZ7jxGEAbJo85MWXZPG",
+    "claim_closed": true
+   },
+   {
+    "order": "original 3 order 2",
+    "amount": "4000.000000",
+    "path": "seller's surrender",
+    "release": "2BrNzSgh9ZSswKnDXnifTUrQHch4FfoxeG13Yec51esBQPWbhhqJhg45xyNg14sJdCgnSm8GFMF1hR6yYSCTD71Q",
+    "close": "5UbYM9kANmy19664CnJzvrK1icqtu3LrZnbjpQz93AmRuh7gTe7LFASpM3yqjWwPhJa3iw3Dr3XsNjkTafbM7uZ6",
+    "claim_closed": true
+   },
+   {
+    "order": "original 7 order 1",
+    "amount": "6000.000000",
+    "path": "seller's surrender",
+    "release": "3UmB7TYrkw7pnteMw8TBn5SPc1B4BZ8u914k32XufuYdTnYrcfyvhccQioDr8cN9hJt8xPypySiFTiS5DeGK2sYJ",
+    "close": "3r8CBmUgQbCMCCwDL8H5NY33VRXMwCKTRoSwV2DjMt41Kwt1k47FiM2tbBgFHWTJ1DWSVSfCGB7Zoek2qpCcfsZ8",
+    "claim_closed": true
+   },
+   {
+    "order": "original 7 order 2",
+    "amount": "4000.000000",
+    "path": "seller's surrender",
+    "release": "5vj59nV4npopfK32g74G3rtWnmGtYZbMv9hPXrku9LmjvAYm9HJchtLHL9vD4TXkjpfQy1eNEvHBtMPXq5NnpW8K",
+    "close": "2bvFkAzJ91otxA1UvkANzBtwfGhYd9ZvhLUVcHWVm5z2V8RrWCGTSxygTGauGfVwiGz38oyKrCZbQS2AYS65edJs",
+    "claim_closed": true
+   }
+  ],
+  "f2_backing_after": "0.000000",
+  "f2_free_cash_after": "20000.000000"
+ }
+}

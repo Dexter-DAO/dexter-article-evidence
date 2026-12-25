@@ -1,0 +1,115 @@
+{
+ "before_the_memo": {
+  "mode": "public",
+  "at": "20261224T174509Z",
+  "results": {
+   "memo-line.txt": {
+    "file": "memo-line.txt",
+    "sha256": "2e7f512537d1d82a6c0afa19a77a5a5f590baf482f9a75fe084897465276b1f0",
+    "mode": "public",
+    "authority": "http://timestamp.digicert.com",
+    "user_agent": "client/1.0",
+    "request": {
+     "attempt": 1,
+     "http": "200",
+     "error": null,
+     "at": "20261224T174506Z"
+    },
+    "status": "Granted.",
+    "time": "Dec 24 17:45:05 2026 GMT",
+    "serial": "0xB8027FC6B44D3BFB94350C33AFEAA5CF",
+    "verified": true,
+    "verifications": [
+     {
+      "against": "data",
+      "ok": true,
+      "output": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from 'memo-line.txt.certs.pem' with subject '/C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1' is not a CA cert"
+     },
+     {
+      "against": "queryfile",
+      "ok": true,
+      "output": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from 'memo-line.txt.certs.pem' with subject '/C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1' is not a CA cert"
+     }
+    ],
+    "opentimestamps": {
+     "submitted": true,
+     "at": "20261224T174507Z",
+     "output": "Submitting to remote calendar https://a.pool.opentimestamps.org\nSubmitting to remote calendar https://b.pool.opentimestamps.org\nSubmitting to remote calendar https://a.pool.eternitywall.com\nSubmitting to remote calendar https://ots.btc.catallaxy.com"
+    }
+   },
+   "expectations-manifest.txt": {
+    "file": "expectations-manifest.txt",
+    "sha256": "afc2c890571e3ed5e53d6237cd75d2a3d5f6ed429281752d956121cd604a948e",
+    "mode": "public",
+    "authority": "http://timestamp.digicert.com",
+    "user_agent": "client/1.0",
+    "request": {
+     "attempt": 1,
+     "http": "200",
+     "error": null,
+     "at": "20261224T174507Z"
+    },
+    "status": "Granted.",
+    "time": "Dec 24 17:45:07 2026 GMT",
+    "serial": "0xF06CCD622392D3B13D219E1734FEA64A",
+    "verified": true,
+    "verifications": [
+     {
+      "against": "data",
+      "ok": true,
+      "output": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from 'expectations-manifest.txt.certs.pem' with subject '/C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1' is not a CA cert"
+     },
+     {
+      "against": "queryfile",
+      "ok": true,
+      "output": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from 'expectations-manifest.txt.certs.pem' with subject '/C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1' is not a CA cert"
+     }
+    ],
+    "opentimestamps": {
+     "submitted": true,
+     "at": "20261224T174509Z",
+     "output": "Submitting to remote calendar https://a.pool.opentimestamps.org\nSubmitting to remote calendar https://b.pool.opentimestamps.org\nSubmitting to remote calendar https://a.pool.eternitywall.com\nSubmitting to remote calendar https://ots.btc.catallaxy.com"
+    }
+   }
+  }
+ },
+ "the_record": {
+  "mode": "public",
+  "at": "20261225T032326Z",
+  "files": 65,
+  "result": {
+   "file": "record-manifest.txt",
+   "sha256": "7b02186a882c751b3f4c4bb40adcd50217c851119e0fd1b55be0ebe101e7919b",
+   "mode": "public",
+   "authority": "http://timestamp.digicert.com",
+   "user_agent": "client/1.0",
+   "request": {
+    "attempt": 1,
+    "http": "200",
+    "error": null,
+    "at": "20261225T032325Z"
+   },
+   "status": "Granted.",
+   "time": "Dec 25 03:23:25 2026 GMT",
+   "serial": "0x28775A194294231DFD761BF2DBB0B220",
+   "verified": true,
+   "verifications": [
+    {
+     "against": "data",
+     "ok": true,
+     "output": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from 'record-manifest.txt.certs.pem' with subject '/C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1' is not a CA cert"
+    },
+    {
+     "against": "queryfile",
+     "ok": true,
+     "output": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from 'record-manifest.txt.certs.pem' with subject '/C=US/O=DigiCert, Inc./CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1' is not a CA cert"
+    }
+   ],
+   "opentimestamps": {
+    "submitted": true,
+    "at": "20261225T032326Z",
+    "output": "Submitting to remote calendar https://a.pool.opentimestamps.org\nSubmitting to remote calendar https://b.pool.opentimestamps.org\nSubmitting to remote calendar https://a.pool.eternitywall.com\nSubmitting to remote calendar https://ots.btc.catallaxy.com"
+   }
+  }
+ }
+}

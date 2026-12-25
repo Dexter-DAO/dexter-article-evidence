@@ -1,0 +1,69 @@
+{
+ "network": "devnet",
+ "part": "payers",
+ "setup": [
+  {
+   "n": 1,
+   "at": "2026-12-24T18:30:13Z",
+   "actor": "defenders",
+   "title": "D1 funds D2 with 3.000 SOL",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2ERDVL9ZdryYLUev98DTzbGe1cVhzaT8nsmEu6gcK84n4fU8zMPLjreMS25LgtWp3LLhp7UnCmwR6wx3mh6mUEch",
+   "moved": null,
+   "expected_step": "S6",
+   "explorer": "https://solscan.io/tx/2ERDVL9ZdryYLUev98DTzbGe1cVhzaT8nsmEu6gcK84n4fU8zMPLjreMS25LgtWp3LLhp7UnCmwR6wx3mh6mUEch?cluster=devnet",
+   "slot": 536675503,
+   "block_time": 1798137013,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 150,
+   "wire_bytes": 236,
+   "expect": "S6",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  },
+  {
+   "n": 2,
+   "at": "2026-12-24T18:30:14Z",
+   "actor": "defenders",
+   "title": "D1 funds K with 4.643 SOL",
+   "outcome": "landed",
+   "error": null,
+   "signature": "2yJxS8bk2RCmafjn5dhgSB9tbj8cToHaBW6irN6MrLoviVdsTCDqLU1Zivh2D5iHB89HgvWjMtUKA4KfBneCsiV5",
+   "moved": null,
+   "expected_step": "S6",
+   "explorer": "https://solscan.io/tx/2yJxS8bk2RCmafjn5dhgSB9tbj8cToHaBW6irN6MrLoviVdsTCDqLU1Zivh2D5iHB89HgvWjMtUKA4KfBneCsiV5?cluster=devnet",
+   "slot": 536675510,
+   "block_time": 1798137014,
+   "fee_payer": "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d",
+   "signers": [
+    "FBfQYTCWqHkA3xSZNqWgdiTWT5am2vZWs95tHuhqud5d"
+   ],
+   "fee_lamports": 5000,
+   "compute_units": 150,
+   "wire_bytes": 236,
+   "expect": "S6",
+   "payer_role": "D1, the defenders' first fee payer (memo, setup; swept by the forger at 1.17)",
+   "acted_as": []
+  }
+ ],
+ "steps": [],
+ "counts": {
+  "setup": 2,
+  "steps": 0,
+  "landed": 0,
+  "refused": 0
+ },
+ "rpc": {
+  "host": "solana-devnet.g.alchemy.com",
+  "resumes": [],
+  "switches": []
+ },
+ "not_funded": [
+  "D3"
+ ]
+}

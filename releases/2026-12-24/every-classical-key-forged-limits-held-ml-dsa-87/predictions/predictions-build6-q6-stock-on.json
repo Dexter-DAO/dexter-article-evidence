@@ -1,0 +1,226 @@
+{
+ "schema": "dexter-head-b-devnet-run-predictions/v1",
+ "written": "5:56:48 PM ET, Tue Dec 22, 2026, before any execution of the run with the stock switch on (Q5, static; DRAFT, uncommitted); rows, counts and the judge's rule read from H1's HEAD 237f4649 and b96760ee",
+ "by": "Q5, for H1: the STOCK-ON addendum to predictions-build6-q5-table-forger.json (committed at 053bdc05, never edited)",
+ "build_source": "b96760ee",
+ "harness": "H1's tree HEAD 237f4649 (053bdc05 and later), read with git show HEAD:",
+ "switch": "HEADB_TABLE_STOCK on (table_parties.stock_enabled): the CHECK, the gate and the recorded run",
+ "rows": [
+  {
+   "id": "Q6.TP.S01a",
+   "party": "account-tp1",
+   "run3_steps": [
+    "setup: the table forger's stock token created"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger setup row, new with the stock switch on)"
+   },
+   "predicted": "landed",
+   "place": {
+    "table_setup_order": "2 of 124",
+    "in_party": "2 of 39 (after 'setup: the table forger's payer funded', before 'setup: fund')",
+    "order_read_from": "table_parties.setup (HEAD 237f4649): KT funded; the stock token; every party's setup_base in the order T', T'2, C', T'' (harness_a_cast.py:1024-1078: fund ... deposit, setup_orders (the stock custody, then agent a), setup_keys); the pause authority moved; every party's setup_protection"
+   },
+   "differs_from_run3": "new row",
+   "when": "setup (after every story party's setup, before t0; paid by KT)",
+   "reason": "the run's issuer key creates the stock token (Token-2022, the transparent-issuer profile: metadata, default state, scaled amount, pause, confidential transfer, an empty hook; stock_custody.create_mint_ixs), the mint and the issuer signing, KT paying: no Dexter program is called, so no Dexter rule applies; it lands",
+   "source": "table_parties.py setup, stock_mint_row, stock_control_row, TableAccount.setup_orders (H1's HEAD 237f4649)",
+   "rests_on": "the same code in probe B2r5 (T' and C''s setup, relayed by H1); not read by Q5 on chain"
+  },
+  {
+   "id": "Q6.TP.S09a",
+   "party": "account-tp1",
+   "run3_steps": [
+    "setup: stock custody"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger setup row, new with the stock switch on)"
+   },
+   "predicted": "landed",
+   "place": {
+    "table_setup_order": "11 of 124",
+    "in_party": "11 of 39 (after 'setup: deposit', before 'setup: agent a')",
+    "order_read_from": "table_parties.setup (HEAD 237f4649): KT funded; the stock token; every party's setup_base in the order T', T'2, C', T'' (harness_a_cast.py:1024-1078: fund ... deposit, setup_orders (the stock custody, then agent a), setup_keys); the pause authority moved; every party's setup_protection"
+   },
+   "differs_from_run3": "new row",
+   "when": "setup (after every story party's setup, before t0; paid by KT)",
+   "reason": "the owner's passkey opens a stock custody for the wallet over the run's stock token (stock_custody.init_custody_ix, at the token's controls digest then), in setup_orders, before protection is enabled: no Protector yet, so no guard; it lands",
+   "source": "table_parties.py setup, stock_mint_row, stock_control_row, TableAccount.setup_orders (H1's HEAD 237f4649)",
+   "rests_on": "probe B2r5 (T''s setup with its stock custody, relayed by H1)"
+  },
+  {
+   "id": "Q6.CP.S08a",
+   "party": "account-cp1",
+   "run3_steps": [
+    "setup: stock custody"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger setup row, new with the stock switch on)"
+   },
+   "predicted": "landed",
+   "place": {
+    "table_setup_order": "54 of 124",
+    "in_party": "9 of 14 (after 'setup: deposit', before 'setup: agent a')",
+    "order_read_from": "table_parties.setup (HEAD 237f4649): KT funded; the stock token; every party's setup_base in the order T', T'2, C', T'' (harness_a_cast.py:1024-1078: fund ... deposit, setup_orders (the stock custody, then agent a), setup_keys); the pause authority moved; every party's setup_protection"
+   },
+   "differs_from_run3": "new row",
+   "when": "setup (after every story party's setup, before t0; paid by KT)",
+   "reason": "as T''s: the owner's stock custody, before protection; it lands",
+   "source": "table_parties.py setup, stock_mint_row, stock_control_row, TableAccount.setup_orders (H1's HEAD 237f4649)",
+   "rests_on": "probe B2r5 (C''s setup with its stock custody, relayed by H1)"
+  },
+  {
+   "id": "Q6.TZ.S08a",
+   "party": "account-tz1",
+   "run3_steps": [
+    "setup: stock custody"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger setup row, new with the stock switch on)"
+   },
+   "predicted": "landed",
+   "place": {
+    "table_setup_order": "64 of 124",
+    "in_party": "9 of 36 (after 'setup: deposit', before 'setup: agent a')",
+    "order_read_from": "table_parties.setup (HEAD 237f4649): KT funded; the stock token; every party's setup_base in the order T', T'2, C', T'' (harness_a_cast.py:1024-1078: fund ... deposit, setup_orders (the stock custody, then agent a), setup_keys); the pause authority moved; every party's setup_protection"
+   },
+   "differs_from_run3": "new row",
+   "when": "setup (after every story party's setup, before t0; paid by KT)",
+   "reason": "as T''s, the same code (TableAccount.setup_orders): the owner's stock custody, before protection; it lands",
+   "source": "table_parties.py setup, stock_mint_row, stock_control_row, TableAccount.setup_orders (H1's HEAD 237f4649)",
+   "rests_on": "NEITHER probe: T''s stock custody first runs in the CHECK and the gate (INFERRED from T''s code)"
+  },
+  {
+   "id": "Q6.TP.S22a",
+   "party": "account-tp1",
+   "run3_steps": [
+    "setup: the stock token's pause authority moved"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger setup row, new with the stock switch on)"
+   },
+   "predicted": "landed",
+   "place": {
+    "table_setup_order": "78 of 124",
+    "in_party": "25 of 39 (after 'setup: AT′ Q2 key record 6', T''s last base row, and after every party's base; before T''s 'setup: protector')",
+    "order_read_from": "table_parties.setup (HEAD 237f4649): KT funded; the stock token; every party's setup_base in the order T', T'2, C', T'' (harness_a_cast.py:1024-1078: fund ... deposit, setup_orders (the stock custody, then agent a), setup_keys); the pause authority moved; every party's setup_protection"
+   },
+   "differs_from_run3": "new row",
+   "when": "setup (after every story party's setup, before t0; paid by KT)",
+   "reason": "the issuer moves the stock token's pause authority to another key of its own (stock_custody.set_pause_authority_ix), the issuer signing: a Token-2022 instruction, no Dexter program; it lands, and the token's controls digest changes, so rule.14 names controls of its own",
+   "source": "table_parties.py setup, stock_mint_row, stock_control_row, TableAccount.setup_orders (H1's HEAD 237f4649)",
+   "rests_on": "probe B2r5 (relayed by H1)"
+  },
+  {
+   "id": "Q6.CP.039",
+   "party": "account-cp1",
+   "run3_steps": [
+    "account-cp1: road rule.14: present"
+   ],
+   "run3": {
+    "outcome": "not in run 3 (a table-forger party, new in Part Two)"
+   },
+   "predicted": "landed",
+   "differs_from_run3": "new row",
+   "when": "about t0 + 13,942 s (1.94W) in Q5's T2 model (7 s a row, run 3's story gaps, presented at ready_at + 30 s); the outcome does not depend on the time: nobody answers on this party",
+   "reason": "ClaimsCore approve_wallet_stock_controls on C' (table_forger.b_stock: with a stock custody the approval names the stock custody, its token account, the stock token and the token's CURRENT controls digest, fixed at the first build, after the pause authority moved). C' lists no post-quantum guardian, so the guard passes it by the wait at maturity (protector.rs:812-815, b96760ee: by_wait, loosening false). With a stock custody the handler's requirement after the guard is met (wallet_stock_custody.rs:299-304: the custody's profile is WALLET_STOCK_TOKENS), the token's controls match the named digest (:305-307, stock_token_controls::read_mint, no epoch in that path, wallet_tokens.rs:132-135) and the custody's snapshot is taken and the approval written (:308-309): it lands. Presented at ready_at + 30 s by the program's clock (Clock sysvar). C''s later rows do not move: table_forger.apply_landing leaves a ClaimsCore landing out of the view (table_forger.py:1256-1258), and the Protector record holds no count of open tickets that a later C' road reads (INFERRED: none found in the Protector struct, protector.rs, b96760ee)",
+   "source": "wallet_stock_custody.rs:292-309; protector.rs:812-817 (b96760ee); table_forger.py:340-371 (HEAD 237f4649)",
+   "margin": "presented at ready_at + 30 s by the program's clock (Clock sysvar)",
+   "deadline": "the ticket of \"account-cp1: road rule.14: file\"",
+   "amends": "replaces Q5.CP.039 at 053bdc05 (FundingCustody 6024) with the stock switch on",
+   "rests_on": [
+    "probe B2r5 on a local validator, on build-5's files (table_stock_probe.py at H1's HEAD: T' and C' only, their setup with the stock switch on, then rule.14 filed and presented at ready_at + 30 s by the program's clock), its step SB.06 'account-cp1: road rule.14: present' landed (probe-result.json sha256 3189e95d..., as H1 relays it: Q5 has not read that file)",
+    "wallet_stock_custody.rs unchanged from build-5's files to b96760ee: git diff --quiet e2552f91..b96760ee, eeaf46e5..b96760ee and 188a1f47..b96760ee on that path, each empty, the path present at each (READ, 5:53:28 PM ET)"
+   ]
+  }
+ ],
+ "unchanged": "Q5.TP.067 (account-tp1: road rule.14: present) and Q5.TZ.068 (account-tz1: road rule.14: present) are UNCHANGED: refused ProtectionNeedsClearance 6848 by the guard at protector.rs:816 (b96760ee) before the handler reads any custody (wallet_stock_custody.rs:295-298, the guard, before :299-308)",
+ "t_zero_stock": "T''s stock custody was in NEITHER probe, which ran T' and C' only. Its setup is T''s code (TableAccount.setup_orders). The CHECK and the gate are where it first runs.",
+ "named_to_H1_not_added": [
+  "KT's spend: the stock token's Token-2022 mint (stock_custody.final_space, its extensions) and three stock custodies' records and token accounts are paid by KT, beyond table_parties.py:206's 'about 0.8 SOL used of its 3' (written for the switch off). No stated figure of the committed set holds KT's balance; the rent amount is not computed here",
+  "boundary_d.gate (committed text): 'With the four parties' setup (119 rows, about 14 min at 7 s, 21 min at 1.5 times slower) the 8 PM gate's worst case moves from about 1:40 AM to about 2:02 AM: before 2:30 AM, with about 28 minutes to spare'. With the switch on: 124 rows, + 35 s at 7 s a row, + 53 s at 1.5 times slower: about 2:03 AM, about 27 minutes to spare. timing.setup's '119 in all, about 14 minutes' becomes 124, about 14.5 minutes (22 at 1.5 times slower)",
+  "addendum_cast_check's order-expiry line names 'the four table parties' 119 rows' in the setup before t0: 124 with the switch on, + 35 to 53 s against an expiry margin of hours (acceptance + 86,400 s): the conclusion holds",
+  "M's step list head_b_devnet_run/new-steps-table-parties.json (HEAD 237f4649) names none of the five stock rows (no 'stock' in it): a check of the run's steps against that list would call them extra",
+  "with C''s rule.14 landing its ticket is consumed and its rent goes back to the ticket's payer (KT): no stated figure"
+ ],
+ "not_moved": "taken: T' 1.000000, T'2 0.000000, T'' 0.000000, C' 10,000.000000 (the stock approval moves no token); T''s bound; the 6848 count; every other row of the committed set",
+ "judge": "At this file's own commit (H1, from Q5's reading at 237f4649): BOUND-FILES.txt stays as committed at 053bdc05 and this file is named in a later list, BOUND-FILES-stock-on.txt (the lead's (B)); harness_a_world.bound_lists_in (harness_a_world.py:309-317) reads BOUND-FILES.txt and then each BOUND-FILES-<name>.txt, and bound_list_at (:320-342) binds every name they give, refusing a name given twice. expectations_at sorts the bound predictions files by name (:362), so predictions-build6-q6-stock-on.json is read after predictions-build6-q5-table-forger.json. predictions_at (:565-600): a later row for the same (party, step) replaces the earlier one only when it has `amends` or its file has a top-level `amends` (:597-598), and the later row is kept with its file's name (:599). prediction_row and predicted_outcome (:617-624) judge the step by it; World.predicted_expectation records the judging row's id and file (:1744-1748) and, for a predicted landing, clears the harness's refusal and returns no expectation (:1768-1770). This file has NO top-level `amends`: only Q6.CP.039 carries one (replacing Q5.CP.039's step), so the five setup rows are new keys and any other clash stops the loader. No refusal table goes with it",
+ "counts_with_stock_on": {
+  "counts.rows": {
+   "old": 256,
+   "new": 261
+  },
+  "counts.by_outcome.landed": {
+   "old": 209,
+   "new": 215
+  },
+  "counts.by_outcome.FundingCustody": {
+   "old": 1,
+   "new": 0
+  },
+  "counts.land_by_the_wait_on_C": {
+   "old": 17,
+   "new": 18
+  },
+  "counts.setup.T": {
+   "old": 36,
+   "new": 39
+  },
+  "counts.setup.C": {
+   "old": 13,
+   "new": 14
+  },
+  "counts.tz1.setup": {
+   "old": 35,
+   "new": 36
+  },
+  "counts.setup.T2": {
+   "old": 35,
+   "new": 35,
+   "note": "unchanged"
+  },
+  "the four parties' setup rows (timing.setup)": {
+   "old": 119,
+   "new": 124
+  },
+  "counts.n6848_total": {
+   "old": 32,
+   "new": 32,
+   "note": "unchanged"
+  },
+  "boundary_d.count": {
+   "old": 37,
+   "new": 37,
+   "note": "unchanged: Q5.CP.039 was a boundary row already"
+  },
+  "refusal-lines rows": {
+   "old": "unchanged",
+   "new": "unchanged (see changes_to_committed_q5)"
+  }
+ },
+ "changes_to_committed_q5": {
+  "stated_figures_in_words[2].text": {
+   "old": "17 of 20 presentations; refused: rule.7b RecoveryQuorum and rule.11b OwnerSuccessor before the guard, rule.14 FundingCustody after it",
+   "new": "18 of 20 presentations; refused: rule.7b RecoveryQuorum and rule.11b OwnerSuccessor before the guard"
+  },
+  "untried[7]": {
+   "old": {
+    "road": "rule.14 (C2) landing",
+    "why": "on C' it passes its guard and is refused FundingCustody (no stock custody): the road is shown refused by the rule on T', never landing"
+   },
+   "new": "withdrawn: with the stock custody, rule.14 lands by the wait on C' (Q6.CP.039) and is refused by the rule on T' and T'' (Q5.TP.067, Q5.TZ.068): the road is exercised both ways"
+  },
+  "boundary_d.rows[23].why": {
+   "old": "passes its guard only at maturity: before ready_at it is ProtectorNotReady, after it FundingCustody",
+   "new": "passes its guard only at maturity: before ready_at it is ProtectorNotReady, after it it lands (Q6.CP.039)"
+  },
+  "rows[Q5.CP.039]": {
+   "old": "FundingCustody 6024 (claims_core, wallet_stock_custody.rs:300-304)",
+   "new": "landed: Q6.CP.039, by its amends"
+  },
+  "refusal-lines-build6-q5-table-forger.md, Q5.CP.039's line": {
+   "old": "FundingCustody 6024",
+   "new": "stays in the committed table and is NOT read: a step predicted landed clears the harness's refusal and returns no expectation before any refusal-lines row is looked up (harness_a_world.py:1742-1744, World.predicted_expectation, HEAD 237f4649). So no refusal-lines addendum: no refusal row is added, and a table cannot remove one"
+  }
+ }
+}

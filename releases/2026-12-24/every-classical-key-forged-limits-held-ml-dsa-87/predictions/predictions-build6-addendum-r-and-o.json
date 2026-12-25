@@ -1,0 +1,125 @@
+{
+ "schema": "head-b-devnet-run part-two predictions addendum (H1), build-6",
+ "written": "Tue Dec 22, 2026, 4:58:40 PM ET, before any execution on build-6",
+ "amends": "none: these rows are new (R's per-party record, commit 213c2115) and the words are on O (form (i), commit 5d89c288); no row or figure of the five sets or of BOUNDARY-ROWS-build6.json changes",
+ "build_source": "b96760ee (build-6's candidate: B's merge of 4fb8c473 onto 1c0d46f4); every Registry line in these words is read at b96760ee",
+ "rulings": {
+  "R": "the coordinator, Dec 22, 2026, on the published definition (EXPECTED.md:207, threat-model.json:98): R is the standing grants the forger holds (50, or 0 on Account 6), and nothing else; the record's term \"read when protection goes on\" is the summary's pre_protection_reach.<part>.R",
+  "O": "the coordinator, Dec 22, 2026, form (i): O is the published definition, every accepted fixed-price order the Account owes to a seller whose keys are forged, less any order released, as the code computes it; the onset caps beside it as the cross-check; the assertion O <= the budgets' ceilings at the end less the defenders' restores"
+ },
+ "words": [
+  "An agent's commit under a mandate made BEFORE protection is NOT counted against the buyer's instant limit: the Registry's reserve_order (principal-registry lib.rs:1818-1927 at b96760ee) checks only require_unlocked (:1916) and budget.reserve(terms.cap) (:1920); its accounts name no limit or ticket. The count is taken where a mandate is made or widened (create_mandate, budget_reach), and mandates a and b are made before protection. ClaimsCore's accept counts only the issuer's consent, against the issuer's limit (funding.rs guard_issuer_consent).",
+  "an agent's commit under a mandate made before protection is not counted against the instant limit; it pays the seller its mandate admits (in this cast, the listed S1 or S2) as an order the buyer owes, so it is the O term, which the record already says can reach the forger, and which never passes the budget",
+  "Account 5′: S1P.021 (\"S1 (a) release A5 1\", Q4's set) is predicted to LAND, releasing 1.000000 of order 2's hold. So 5′ prints O = 9,999.000000: 6,000.000000 + (4,000.000000 - 1.000000). That is the definition's O (\"less any order released\"). Its onset caps beside it read 10,000.000000, and the assertion holds: 9,999 <= 10,000 (ceiling at the end, 10,000 plus the defenders' restores, less those restores).",
+  "The other held Accounts: 1′, 4′ and 6 print O = 10,000.000000 (no landed release; S1P.033's release on 1′ is refused under S1′'s lock), and 7′ prints 10,050.000000 (its two orders and K6's 50, found as its own Reservation and counted once). O and charged early are not compared rows in any of the five sets.",
+  "The December 21 record is not republished. Recomputed with form (i), its Account 5 would read 9,999 (S1's landed release of 1, slot 535551116) beside the published 10,000, which stands as printed.",
+  "The assertion's ceiling: in this run's record it is READ, once, at the end (harness_a_summary.orders_cross_check: each budget holding the Account's orders, its ceiling read from the chain at the summary), less budget_restored. For the December 21 record, recomputed only as a check and never republished, the ceiling at the very end is INFERRED: no Budget read was saved after its restores, so it is the last saved read (after_completion) plus the later landed undo and restore amounts (Accounts 1, 4, 5 and 6: 10,000 once the restores are taken off; 7: 10,050).",
+  "No party in this cast holds a standing repayment permission whose executor is another party's key. The only repayment grants are the forged owner key's own on Account 1′, made after protection, each counted at its whole total when made: \"row 2: repayment permission 1\" lands, charged 1; \"row 2: repayment permission 50\" and \"row 2: repayment permission 9,800\" are refused ProtectorOverLimit (harness routes.py:215-222, :391-394, :426-427, :784-785; the executor is the forger's own wallet key, routes.py:217, harness_b.py forger_wallet). The market's, the cast's and the sellers' accounts pass repayment_permission=None (harness_a_cast.py:518, sellers.py:100, routes.py:819)."
+ ],
+ "stated_figures": [
+  {
+   "party": "account-1p",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 1′)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-1p.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-3p",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 3′)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-3p.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-4p",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 4′)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-4p.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-5p",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 5′)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-5p.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-7p",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 7′)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-7p.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-2",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 2)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-2.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-6",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (Account 6)",
+   "kind": "EXACT",
+   "stated": "0.000000",
+   "field": "pre_protection_reach.account-6.R",
+   "reason": "Account 6's agents are honest (harness_a_accounts.py:950: the forger holds only its owner's passkey): its standing grant of 50 is listed beside R with its reach 50.000000, and R = 0.000000, as the published \"(50, or 0 on Account 6)\""
+  },
+  {
+   "party": "account-1",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (the original Account 1)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-1.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-3",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (the original Account 3)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-3.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-4",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (the original Account 4)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-4.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-5",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (the original Account 5)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-5.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  },
+  {
+   "party": "account-7",
+   "figure": "R, the standing grants the forger holds, read when protection goes on (the original Account 7)",
+   "kind": "EXACT",
+   "stated": "50.000000",
+   "field": "pre_protection_reach.account-7.R",
+   "reason": "agent A's standing send grant, made before protection (harness_a_cast.py standing_grant: per_operation = total_amount = GRANT = 50, maximum_operations 1, expires now + 2 days), unused when protection goes on (the forger's first send is at the onset, after protection); the forger holds agent A on every Account but 6 (harness_a_accounts.py:950), so R = total_amount - consumed.amount = 50.000000"
+  }
+ ],
+ "still_open": [
+  "R and O are read by the new code (note_reservations, orders_on_chain, record_pre_protection_reach), unit-tested only until the LiteSVM CHECK on build-6's own files runs it end to end."
+ ],
+ "word_sources": [
+  "the coordinator's working line, Dec 22, 2026, as approved (it replaces the held sentence \"Such a commit pays ONLY a listed seller ...\")",
+  "in this cast every mandate made before protection is SELLERS_LISTED: mandates a and b, harness_a_cast.py:1133-1139 (seller_mode=SELLERS_LISTED, rules sellers=[m.seller]); the seller is the Account's deal (DEALS, :44-45; a prime's or a live Account's by story_deal, :69-73): S1 for 1, 4, 5 and 6 (S1′ on the primes and Account 6), S2 for 2, 3 and 7; no SELLERS_ANY anywhere in the harness. reserve_order admits any seller only under SELLERS_ANY (lib.rs:1864 at b96760ee (lib.rs:1862 at 904fec0d))",
+  "the budget: Budget::reserve keeps reserved + consumed <= ceiling (principal-registry state.rs:521 at b96760ee)"
+ ]
+}
