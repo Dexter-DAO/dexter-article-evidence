@@ -428,6 +428,25 @@
     },
     {
       "topic": "Independent authority and account continuity",
+      "result": "Every classical key on an Account forged at once: the long quantum devnet run (devnet, December 24, 2026). Over 9 hours and 38 minutes with two-hour real waits (7,200 seconds) against fixed build b96760ee on public Solana devnet, a scripted forger held every classical key of each tested Account (or on Account 6 the owner's passkey alone) and no post-quantum key of any Account. Each protected Account lists two quantum-safe ML-DSA-87 guardians (Account 9 lists three, and build b96760ee refuses a single-post-quantum-guardian setup for a classical owner). Per Account, of 10,000 Test USD: 200.00 where nobody answered for the whole wait (Account 8'); 282.08 where guardians came late after two waits (Account 3'); 0.00 with the instant limit at zero (Account 9); 206.65 to 281.18 across Accounts 1', 4', 5', 6 and 7' (200-a-day instant limit); and 10,000.00 on the control with no quantum-safe guardian (Account 2). Every request by the forged keys to raise spending limits, replace the owner key, or weaken protection was refused. All 3,021 finalized transactions (2,618 landed, 403 refused), all 95 pre-stated figures, and all 137 rows of the table-driven forger matched DigiCert-stamped pre-run predictions, and the 65-file record is end-stamped by DigiCert RFC 3161 with OpenTimestamps submitted. Limits: classical attacker model (no post-quantum, upgrade, or validator keys; Swig remains upgradeable under its own authority), Test USD devnet token, single-script custody, software passkey stand-ins, pre-mainnet unaudited upgradeable programs, and four reversed orders kept 1 Test USD each in refund escrow because this run did not send the refund-close instructions.",
+      "execution": "Solana devnet; Dec 24, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "PENDING_LONG_RUN_GUIDE_PATH"
+        },
+        {
+          "label": "record",
+          "path": "PENDING_LONG_RUN_PATH/README.md"
+        },
+        {
+          "label": "claims",
+          "path": "CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Independent authority and account continuity",
       "result": "Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026). On public Solana devnet a scripted forger held every classical key of each tested Account, or on Account 6 the owner's passkey alone, and no post-quantum key of any Account; every owner and guardian post-quantum key was ML-DSA-87. The Account prepared for the post-quantum switch lost 0 of 10,000 Test USD, and two of its ML-DSA-87 guardians recovered it to a new ML-DSA-87 owner at the same address. On Accounts 1, 4, 5, 6 and 7 what the forger drew stayed within the bound the record computes for it: 2.06% to 2.81% of each Account's 10,000 Test USD. All 2,278 step transactions came out as the predictions said, 1,949 landing and 329 refused, and all 120 figures stated before the run were met. DigiCert stamped those predictions before the run's first step, and a Python script in the record re-checks it offline.",
       "execution": "Solana devnet; Dec 21, 2026",
       "references": [
@@ -787,6 +806,21 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 24: Every classical key on an Account forged at once, the long quantum devnet run (Solana devnet, December 24, 2026)",
+      "title": "Every classical key on an Account forged at once: the long quantum devnet run (devnet, December 24, 2026)",
+      "description": "Over 9 hours and 38 minutes with two-hour real waits (7,200 seconds) against fixed build b96760ee on public Solana devnet, a scripted forger held every classical key of each tested Account (or on Account 6 the owner's passkey alone) and no post-quantum key of any Account. Each protected Account lists two quantum-safe ML-DSA-87 guardians (Account 9 lists three, and build b96760ee refuses a single-post-quantum-guardian setup for a classical owner). Per Account, of 10,000 Test USD: 200.00 where nobody answered (Account 8'); 282.08 where guardians came late after two waits (Account 3'); 0.00 with the limit at zero (Account 9); 206.65 to 281.18 across Accounts 1', 4', 5', 6 and 7'; and 10,000.00 on the control with no quantum-safe guardian (Account 2). Every request by the forged keys to raise spending limits, replace the owner key, or weaken protection was refused. All 3,021 finalized transactions (2,618 landed, 403 refused), all 95 pre-stated figures, and all 137 rows of the table-driven forger matched DigiCert-stamped pre-run predictions, and the 65-file record is end-stamped by DigiCert RFC 3161 with OpenTimestamps submitted.",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "PENDING_LONG_RUN_GUIDE_PATH"
+        },
+        {
+          "label": "record",
+          "path": "PENDING_LONG_RUN_PATH/README.md"
+        }
+      ]
+    },
     {
       "group": "December 24 — Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted (off-chain test, December 24, 2026)",
       "title": "Critical information sealed against an attacker who holds every classical key, with readers' and approvers' devices that take only the record the gatekeeper server accepted (off-chain test, December 24, 2026)",
