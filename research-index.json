@@ -2,11 +2,11 @@
   "schema": "dexter-research-evidence-catalog/v1",
   "description": "Research-wide discovery index. Paths are relative to the repository root unless absolute. Results and environments summarize the retained records; release guides and manifests remain authoritative.",
   "latest_release": {
-    "date": "2026-12-24",
-    "guide": "releases/2026-12-24/README.md",
-    "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-24/dexter-article-evidence-2026-12-24.zip",
-    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-24/SHA256SUMS",
-    "archive_covers": "2026-12-24"
+    "date": "2026-12-29",
+    "guide": "releases/2026-12-29/README.md",
+    "archive": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-29/dexter-article-evidence-2026-12-29.zip",
+    "checksum": "https://github.com/Dexter-DAO/dexter-article-evidence/releases/download/2026-12-29/SHA256SUMS",
+    "archive_covers": "2026-12-29"
   },
   "article_catalog": "articles/index.json",
   "research_areas": [
@@ -18,6 +18,48 @@
     "Sealed information: confidentiality after every classical key is forged"
   ],
   "results": [
+    {
+      "topic": "Public-network Account verification",
+      "result": "An agent placed an order inside its owner's limit, with the whole amount set aside behind it: here a lender's money; an order paid from the buyer's own money has no lender. One transaction bound the permission, the money and the seller's acceptance, and the same order was refused with any one of them wrong. The seller was paid by a key with no part in the order. On a running bill, the owner stopped the agent in one transaction. The seller can still bill what it had billed plus the small amount both sides agreed on, for a short time, and not one unit more. 174 transactions, 163 landed, 11 refused on purpose.",
+      "execution": "Solana devnet; Dec 29, 2026",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-29/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-29/order-and-running-bills/README.md"
+        },
+        {
+          "label": "checker",
+          "path": "releases/2026-12-29/order-and-running-bills/verify_order_and_bills.py"
+        },
+        {
+          "label": "claims",
+          "path": "CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "topic": "Economic organization and independent financing",
+      "result": "The same chain came out the same on the programs of December 29: admitted with 1,300,000, refused with 1,299,999, in the suites' in-process chain.",
+      "execution": "Local SVM; Dec 29, 2026",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-29/linked-orders-again/README.md"
+        },
+        {
+          "label": "check",
+          "path": "releases/2026-12-29/linked-orders-again/check_admission.py"
+        },
+        {
+          "label": "December 3 record",
+          "path": "releases/2026-12-03/linked-orders/README.md"
+        }
+      ]
+    },
     {
       "topic": "Economic organization and independent financing",
       "result": "A lender collects what it is owed from a borrower that has the money and stops paying. A borrower held 1,230,000 and owed 903,287 on a credit line secured in full by its own wallet, the security posted when the loan was made. Its withdrawal of one unit of the held money was refused. One second after the line's 30 days to pay and 7 days of grace had run, the lender declared the default and collected all 903,287 in a transaction carrying only its own signature; the borrower kept the 326,713 above its debt. On a line secured at half the lender collected 451,644 and 451,643 stayed owed; on an unsecured line the collection took nothing. Four traces, 326 transactions, 17 refused. It is the borrower of the December 1 non-payment record.",
@@ -814,6 +856,48 @@
     }
   ],
   "collections": [
+    {
+      "group": "December 29: An order and two running bills on Dexter Account (Solana devnet, December 29, 2026)",
+      "title": "An order and two running bills on Dexter Account (Solana devnet, December 29, 2026)",
+      "description": "An agent placed an order inside its owner's limit, with the whole amount set aside behind it: here a lender's money; an order paid from the buyer's own money has no lender. One transaction bound the permission, the money and the seller's acceptance, and the same order was refused with any one of them wrong. The seller was paid by a key with no part in the order. On a running bill, the owner stopped the agent in one transaction. The seller can still bill what it had billed plus the small amount both sides agreed on, for a short time, and not one unit more. 174 transactions, 163 landed, 11 refused on purpose. Limits: one script held every key; the programs are upgradeable; no outside audit.",
+      "references": [
+        {
+          "label": "Reader's guide",
+          "path": "releases/2026-12-29/README.md"
+        },
+        {
+          "label": "record",
+          "path": "releases/2026-12-29/order-and-running-bills/README.md"
+        },
+        {
+          "label": "checker",
+          "path": "releases/2026-12-29/order-and-running-bills/verify_order_and_bills.py"
+        },
+        {
+          "label": "claims",
+          "path": "CLAIMS.md"
+        }
+      ]
+    },
+    {
+      "group": "December 29: A supply chain backed with less capital, on the programs of December 29, 2026",
+      "title": "A supply chain backed with less capital, on the programs of December 29, 2026",
+      "description": "The same chain came out the same on the programs of December 29: admitted with 1,300,000, refused with 1,299,999, in the suites' in-process chain.",
+      "references": [
+        {
+          "label": "record",
+          "path": "releases/2026-12-29/linked-orders-again/README.md"
+        },
+        {
+          "label": "check",
+          "path": "releases/2026-12-29/linked-orders-again/check_admission.py"
+        },
+        {
+          "label": "December 3 record",
+          "path": "releases/2026-12-03/linked-orders/README.md"
+        }
+      ]
+    },
     {
       "group": "December 24: Every classical key on an Account forged at once, the long quantum devnet run (Solana devnet, December 24, 2026)",
       "title": "Every classical key on an Account forged at once: the long quantum devnet run (devnet, December 24, 2026)",
