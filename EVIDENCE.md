@@ -13,7 +13,7 @@ The release guides contain the detailed records. The research index connects all
 
 <a id="featured-evidence--december-1-2026"></a>
 
-[The lender's remedy](releases/2026-12-05/lender-remedy/README.md) · [A chain backed with less capital](releases/2026-12-03/linked-orders/README.md) · [Credit repaid from income](releases/2026-12-03/repayment-from-income/README.md) · [Three-level enterprise](releases/2026-12-01/README.md) · [Non-payment](releases/2026-12-01/non-payment/README.md) · [One account buying and selling](releases/2026-11-18/both-sides/README.md)
+[The lender's remedy](releases/2026-12-05/lender-remedy/README.md) · [A chain backed with less capital](releases/2026-12-03/linked-orders/README.md) ([again, December 29](releases/2026-12-29/linked-orders-again/README.md)) · [Credit repaid from income](releases/2026-12-03/repayment-from-income/README.md) · [Three-level enterprise](releases/2026-12-01/README.md) · [Non-payment](releases/2026-12-01/non-payment/README.md) · [One account buying and selling](releases/2026-11-18/both-sides/README.md)
 
 ## Capital ownership and backing
 
@@ -23,7 +23,7 @@ The release guides contain the detailed records. The research index connects all
 
 <a id="account-foundations"></a>
 
-[Three-way commitment](releases/2026-11-18/README.md) · [Named delivery signer](releases/2026-11-18/named-signer/README.md) · [Delivery rules](releases/2026-11-18/delivery-rules/README.md) · [Early settlement](releases/2026-11-18/early-settlement/README.md) · [Receipt book and replay protection](releases/2026-11-19/tab-receipt-book/README.md) · [End-to-end purchase](excerpts/records.md#one-purchase-from-admission-to-collection)
+[An order and two running bills, devnet, December 29](releases/2026-12-29/order-and-running-bills/README.md) · [Three-way commitment](releases/2026-11-18/README.md) · [Named delivery signer](releases/2026-11-18/named-signer/README.md) · [Delivery rules](releases/2026-11-18/delivery-rules/README.md) · [Early settlement](releases/2026-11-18/early-settlement/README.md) · [Receipt book and replay protection](releases/2026-11-19/tab-receipt-book/README.md) · [End-to-end purchase](excerpts/records.md#one-purchase-from-admission-to-collection)
 
 ## Independent authority and account continuity
 
@@ -31,7 +31,7 @@ The release guides contain the detailed records. The research index connects all
 
 ## Public-network Account verification
 
-[Every classical key on an Account forged at once: the long quantum devnet run (devnet, December 24, 2026)](releases/2026-12-24/every-classical-key-forged-limits-held-ml-dsa-87/README.md) · [Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)](releases/2026-12-21/every-classical-key-forged-ml-dsa-87/README.md) · [Every classical key forged at once, post-quantum devnet, December 14-15](releases/2026-12-15/every-classical-key-forged/README.md) · [Every passkey forged at once, on devnet, December 9](releases/2026-12-09/every-passkey-forged/README.md) · [Fail small, three hours on devnet, December 6](releases/2026-12-06/fail-small/README.md) · [Fail-small on devnet, December 5](releases/2026-12-05/fail-small/README.md) · [November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
+[An order and two running bills (devnet, December 29, 2026)](releases/2026-12-29/order-and-running-bills/README.md) · [Every classical key on an Account forged at once: the long quantum devnet run (devnet, December 24, 2026)](releases/2026-12-24/every-classical-key-forged-limits-held-ml-dsa-87/README.md) · [Every classical key on an Account forged at once: the ML-DSA-87 follow-up run (devnet, December 21, 2026)](releases/2026-12-21/every-classical-key-forged-ml-dsa-87/README.md) · [Every classical key forged at once, post-quantum devnet, December 14-15](releases/2026-12-15/every-classical-key-forged/README.md) · [Every passkey forged at once, on devnet, December 9](releases/2026-12-09/every-passkey-forged/README.md) · [Fail small, three hours on devnet, December 6](releases/2026-12-06/fail-small/README.md) · [Fail-small on devnet, December 5](releases/2026-12-05/fail-small/README.md) · [November 18 devnet](releases/2026-11-18/devnet/README.md) · [November 19 devnet](releases/2026-11-19/devnet/README.md) · [October 30 mainnet Vault record](excerpts/records.md#the-oct-30-mainnet-record)
 
 ## Sealed information: confidentiality after every classical key is forged
 
@@ -56,7 +56,7 @@ Filings with two regulators, two Internet-Drafts on the IETF datatracker, a draf
 <a id="november-18--commitments-authority-and-backing"></a>
 <a id="earlier-records-and-related-research"></a>
 
-[All fourteen release guides, November 6 to December 24, 2026](README.md#evidence-library) · [Record excerpts](excerpts/records.md) · [World Chain bridge](https://github.com/Dexter-DAO/world-chain-bridge) (separate research repository)
+[All fifteen release guides, November 6 to December 29, 2026](README.md#evidence-library) · [Record excerpts](excerpts/records.md) · [World Chain bridge](https://github.com/Dexter-DAO/world-chain-bridge) (separate research repository)
 
 ## Articles
 
@@ -64,4 +64,4 @@ Filings with two regulators, two Internet-Drafts on the IETF datatracker, a draf
 
 ## Check them yourself
 
-[The 30-second check of both December 24 records and the December 24 offline archive](README.md#check-them-yourself) · [December 24 long quantum devnet run](releases/2026-12-24/every-classical-key-forged-limits-held-ml-dsa-87/README.md) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)
+[The 30-second check of both December 24 records, the December 29 record and the offline archive](README.md#check-them-yourself) · [December 24 long quantum devnet run](releases/2026-12-24/every-classical-key-forged-limits-held-ml-dsa-87/README.md) · [License for the two December 21 verification scripts](LICENSE-VERIFIERS)

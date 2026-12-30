@@ -1,6 +1,6 @@
 # Claims and the Records That Test Them
 
-This is the current claims map, kept at the top of the repository. It holds sixteen claims and was last extended on December 24, 2026, when claim 16 was added. The dated copies in the December 1, December 3 and December 5 release folders point here.
+This is the current claims map, kept at the top of the repository. It holds sixteen claims and was last extended on December 24, 2026, when claim 16 was added. The records of December 29 stand under claims 1, 2, 3, 5 and 12. The dated copies in the December 1, December 3 and December 5 release folders point here.
 
 This page is for a reader who wants to challenge the architecture, not take it on trust. Each entry gives one claim in a form that can fail, the record that tests it, the conventional way to get the same result, and what would show the claim to be false. Every record under claims 1 to 15 names its source revision and carries each signed transaction, the program's log and the account state before and after. The three-level record and the non-payment record can be run again with the [test harness](releases/2026-12-01/harness/README.md). Each December 3 record carries a checker that recomputes its figures from the recorded transactions, and the December 5 and December 6 fail-small records' checkers read their transactions back from Solana devnet. The three sealed-information records under claim 16 are off chain and have no transactions: each carries the expectations fixed before its run, every step with its result, a script that compares the two, and a list of the record's hashes under an outside timestamp.
 
@@ -9,14 +9,14 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 ## 1. A Commitment Needs Three Things at Once, and the Program Refuses It When Any One Is Missing
 
 - Claim: one transaction checks the owner's permission for the exact terms, the money behind the order, and the seller's acceptance. With one fact wrong, nothing is recorded and nothing is held.
-- Record: [three-way commit](releases/2026-11-18/README.md), local, 1 acceptance and 23 refusals (8 permission, 5 money, 10 seller and terms); [devnet, November 19](releases/2026-11-19/devnet/README.md), 74 transactions, 62 accepted and 12 refused.
+- Record: [three-way commit](releases/2026-11-18/README.md), local, 1 acceptance and 23 refusals (8 permission, 5 money, 10 seller and terms); [devnet, November 19](releases/2026-11-19/devnet/README.md), 74 transactions, 62 accepted and 12 refused; [devnet, December 29](releases/2026-12-29/order-and-running-bills/README.md): the same order refused with the money one unit short, one unit over the agent's limit, and at a price the seller had not accepted, then accepted with all three right.
 - Conventional alternative: a purchase order, a credit approval and an acceptance are three documents in three systems, reconciled afterwards. A card authorization checks the cardholder's limit at the issuer and records no terms.
 - It would be false if: any of the 23 altered orders were accepted, or a refused order left a changed account. Each refusal in the trace is followed by a byte comparison of every account the transaction could write.
 
 ## 2. The Seller's Claim Is Funded and Collects Without Anyone's Cooperation
 
 - Claim: once an order is accepted, what the seller earns is paid from money already reserved for it, to the address fixed in the order, by a transaction anyone may send.
-- Record: [commit record](releases/2026-11-18/README.md): a key with no role collected the seller's 60,000 and eight altered collections were refused. [Revocation](releases/2026-11-18/revocation/README.md): collection of 160,000 after the buyer revoked its agent.
+- Record: [commit record](releases/2026-11-18/README.md): a key with no role collected the seller's 60,000 and eight altered collections were refused. [Revocation](releases/2026-11-18/revocation/README.md): collection of 160,000 after the buyer revoked its agent. [Devnet, December 29](releases/2026-12-29/order-and-running-bills/README.md): a key with no part in the order sent the seller its pay, and sending it to another address was refused.
 - Conventional alternative: escrow (a third party holds the buyer's money), a letter of credit (a bank substitutes its own promise and examines documents), or trade credit (the seller carries the risk).
 - It would be false if: collection needed a signature from the buyer, the agent, the lender or Dexter, or could be sent to another address or for another amount.
 - Outside the programs: the claim is paid in a token, and a token whose issuer can freeze accounts can be frozen by that issuer. A program can be changed by whoever holds its upgrade authority; on Solana devnet that is the key that deployed these programs, which Dexter holds. No transaction in any record needed Dexter's signature.
@@ -24,7 +24,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 ## 3. A Lender Backs an Order From Its Own Account, and Promised Money Cannot Be Promised Twice
 
 - Claim: the capital behind an order can come from a party other than the buyer, stay in that party's own wallet until the seller earns it, and be counted once.
-- Record: [shared reserve](releases/2026-11-18/shared-reserve/README.md): two sellers backed from one lender wallet of 150,000; the order that would overdraw it was refused; the lender could withdraw unused backing only after the seller released it. [Devnet, November 18](releases/2026-11-18/devnet/README.md): a lender withdrawal one unit over its free cash refused on chain.
+- Record: [shared reserve](releases/2026-11-18/shared-reserve/README.md): two sellers backed from one lender wallet of 150,000; the order that would overdraw it was refused; the lender could withdraw unused backing only after the seller released it. [Devnet, November 18](releases/2026-11-18/devnet/README.md): a lender withdrawal one unit over its free cash refused on chain; the same on [December 29](releases/2026-12-29/order-and-running-bills/README.md).
 - Conventional alternative: the lender wires money to the buyer, who then controls it; or the lender issues a guarantee and manages its own exposure off the buyer's books.
 - It would be false if: one unit of a lender's cash backed two open orders, or the lender withdrew cash promised to an open order.
 
@@ -39,7 +39,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 ## 5. Accepted Commitments Outlast the Agent, the Operator and the Owner's Keys
 
 - Claim: revoking or replacing an agent, or recovering the owner's keys, stops new orders by the old key and leaves accepted orders, the money behind them and the seller's claim unchanged.
-- Record: [revocation](releases/2026-11-18/revocation/README.md); [both sides](releases/2026-11-18/both-sides/README.md): two orders byte-identical across an agent change and an owner-key change; [November 6 recovery and billing records](releases/2026-11-06/README.md).
+- Record: [revocation](releases/2026-11-18/revocation/README.md); [both sides](releases/2026-11-18/both-sides/README.md): two orders byte-identical across an agent change and an owner-key change; [November 6 recovery and billing records](releases/2026-11-06/README.md); [devnet, December 29](releases/2026-12-29/order-and-running-bills/README.md): the owner stopped the agent on a running bill. The seller can still bill what it had billed plus the small amount both sides agreed on, for a short time, and not one unit more.
 - Conventional alternative: obligations follow the legal entity, and operational access follows the employee or the vendor; replacing a vendor that holds the payment credential usually means reissuing it.
 - It would be false if: an order record changed when the agent or owner key changed, or a revoked key could place a new order.
 
@@ -90,7 +90,7 @@ Environments are stated per record. "Local" means the compiled programs in a loc
 ## 12. A Supply Chain Is Backed With Less Capital Than Its Orders Add Up To
 
 - Claim: when a business's purchases are linked to the sale that pays for them, the lender's wallet sets aside 1,300,000 for the chain of claim 8, where the same orders unlinked need 2,050,000, and no seller's claim is weaker for it: in two separately written models of the rule every seller is paid in full on every path.
-- Record: [linked orders](releases/2026-12-03/linked-orders/README.md), local: the six orders admitted on the compiled programs at 1,300,000 and refused one unit under it at both places it can fail; unlinked, refused at 2,049,999 and admitted at 2,050,000; the first payments through the chain; fourteen traces, 1,731 transactions, 63 refused. Two separately written models of the rule find the most that can leave the wallet is exactly 1,300,000.
+- Record: [linked orders](releases/2026-12-03/linked-orders/README.md), local: the six orders admitted on the compiled programs at 1,300,000 and refused one unit under it at both places it can fail; unlinked, refused at 2,049,999 and admitted at 2,050,000; the first payments through the chain; fourteen traces, 1,731 transactions, 63 refused. Two separately written models of the rule find the most that can leave the wallet is exactly 1,300,000. [The same chain on the programs of December 29](releases/2026-12-29/linked-orders-again/README.md), local: admitted at 1,300,000 and refused one unit under it.
 - Conventional alternative: each level borrows against its own balance sheet, or one firm owns every level and finances the whole.
 - It would be false if: the chain were admitted with less than 1,300,000 held, or either model found a sequence of deliveries and payments that leaves the wallet short.
 - Scope of the record: admission and the first payments on the compiled programs; payment through to the end of a linked chain is covered by the models.

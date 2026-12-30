@@ -1,0 +1,3670 @@
+{
+ "schema": "dexter-devnet-run-2-least-tail/v1",
+ "status": "passed",
+ "failure": null,
+ "sources": {
+  "final_tree": "(a folder on the machine that ran it)",
+  "final_tree_tip": "7746d55d1",
+  "frozen_build": "dcdf2c0d0",
+  "frozen_sha256": {
+   "principal_registry": "a3c5752fcaac380df1c8bc187fafa6d047d02ac81c525efff6661115433cdab9",
+   "claims_core": "1fe0537030c4e2c42a44c3bd65cd4f877f78ff65f7a438d0c513cd73326cd055",
+   "pool_issuer": "8c31f0faea0bda979243b19a7e780727937968976bca40a54d3adf5f1176a53a",
+   "delivery_rules": "f1a0787e1ab90690a8dc3d94ce05d6eb7c942ecc0438667aef7bb510c75806fb",
+   "swig": "536ca747a38d2f50b82422c4b5eabd6eb75473bdb1c16797bdac5825e56a3405"
+  },
+  "imported_unchanged": [
+   "public_rpc_sequence.py",
+   "standing_commit.py",
+   "tally_fixture.py",
+   "tab_closes.py",
+   "financing_fixture.py",
+   "financing_commercial.py"
+  ],
+  "wrapper": {
+   "path": "tab_runs.py",
+   "sha256": "09c660390823c68e7fff1c4a577bd5e5d288f8f6836dd459236ea443784ed796"
+  },
+  "order_one": {
+   "path": "order_one.py",
+   "sha256": "e3f8337947f2f9eff6ce4a65dba1b85c25767a629a8de0d1cbff6c37b075ed05"
+  },
+  "road_common": {
+   "path": "road_common.py",
+   "sha256": "07f3f82838a9f8373da23d24ae65294646c0358172ca67bececdf0a4cbb045d4"
+  }
+ },
+ "cluster": {
+  "name": "devnet",
+  "genesis_hash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "endpoint": "https://api.devnet.solana.com",
+  "node_version": "4.5.2",
+  "feature_set": 3542326233,
+  "slot_start": 538490283,
+  "slot_end": 538491801
+ },
+ "revenue_terms": {
+  "address": "FepeXPuARCgySnA1m3aiNQiLRYw6XPLLyzhYxGAoCwy6",
+  "bytes": 695,
+  "lamports": 2119225,
+  "sha256": "6381a153b377ef4b5566bcdbd5cf24ce17463cf5c6d663c11e140dea29e23ec6",
+  "version": 2,
+  "revenue_principal": "H99gUqH24VPnPZBga83VBGbMuhbWHmdtYyyY2m8QJJ5U",
+  "revenue_wallet": "8aKxFgspPkmfCX98eGmNRn6F3XZ91GvqSfJ2RxsAXSyQ",
+  "interest_share_min_bps": 1000,
+  "seller_fee_default_bps": 100,
+  "tab_fee_max_bps": 300,
+  "sponsor_margin_bps": 0,
+  "swap_fee_bps": 75,
+  "swap_fee_max_bps": 100,
+  "cash_mint_count": 1,
+  "cash_mints": [
+   "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"
+  ],
+  "sponsor_rent_address": "11111111111111111111111111111111",
+  "changes": 1,
+  "changed_at": 1797973568
+ },
+ "fee_route": {
+  "name": "protocol",
+  "principal": "H99gUqH24VPnPZBga83VBGbMuhbWHmdtYyyY2m8QJJ5U",
+  "wallet": "8aKxFgspPkmfCX98eGmNRn6F3XZ91GvqSfJ2RxsAXSyQ",
+  "custody": "CKWphgms58uDq8Bfbxwr1PekZtKM7u9FjnaUeqZE7hXj",
+  "custody_token": "3T3W45Fb52V93KTnbXaqHbQ7i55gpaw1WxycxjtPF4UE",
+  "book": "8ToGvrw1hC7K39LWRmgcD1Vnr17EfrZPkyKzc33Y9uXr",
+  "projection": "5rDkXnEGawdNUtPHfLin1PGaAjsGV2a7rDpXRpkwJ3Ai",
+  "generation": "None",
+  "accounted_cash": "1200",
+  "token_amount": "1200",
+  "custody_version": "7",
+  "payout_destination": "True"
+ },
+ "carve_guard": {
+  "transactions_checked": 55,
+  "instructions_checked": 60,
+  "forbidden_instructions": [
+   "principal_registry.amend_allowance",
+   "principal_registry.create_sub_permission",
+   "principal_registry.prove_narrowing",
+   "principal_registry.reaffirm_sub_permission",
+   "principal_registry.rebind_sub_permission",
+   "principal_registry.reclaim_allotments",
+   "principal_registry.refill_allotment",
+   "principal_registry.return_allotments",
+   "principal_registry.revoke_sub_permission",
+   "principal_registry.set_budget_refill",
+   "principal_registry.settle_allotment",
+   "principal_registry.top_up_allotment"
+  ],
+  "forbidden_found": 0
+ },
+ "scenario": {
+  "mode": "least-tail",
+  "token": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+  "lender_cash": 2000,
+  "tab_cap": 1000,
+  "tab_life": 900,
+  "grace": 60,
+  "usdc_needed": 2000,
+  "seller_rate_bps": 100,
+  "tail": 500,
+  "min_tail": 100,
+  "below": 99,
+  "usdc": 2000,
+  "lamports": 100000000,
+  "stop_at": null,
+  "past_grace_wait_seconds": null,
+  "tab_fee": null
+ },
+ "times": {
+  "started_at": "2026-12-29T19:17:36Z",
+  "ended_at": "2026-12-29T19:23:39Z",
+  "cluster_time_start": 1798571855,
+  "cluster_time_end": 1798572220,
+  "invocations": [
+   {
+    "started_at": "2026-12-29T19:17:25Z",
+    "status": "passed",
+    "sweep_only": false,
+    "ended_at": "2026-12-29T19:23:38Z",
+    "wall_seconds": 373.4,
+    "sent": 55,
+    "already_on_chain": 0,
+    "adopted_from_chain": 0,
+    "rpc": {
+     "http_requests": 484,
+     "by_method": {
+      "getAccountInfo": 66,
+      "getBalance": 6,
+      "getGenesisHash": 1,
+      "getLatestBlockhash": 55,
+      "getMultipleAccounts": 93,
+      "getSignatureStatuses": 91,
+      "getSlot": 1,
+      "getTransaction": 113,
+      "getVersion": 1,
+      "sendTransaction": 55,
+      "simulateTransaction": 2
+     },
+     "rate_limited_responses": 3,
+     "retries": 3,
+     "minimum_interval_seconds": 0.55,
+     "final_interval_seconds": 1.074,
+     "seconds_waited_for_spacing": 260.6
+    }
+   }
+  ],
+  "wall_seconds_all_invocations": 373.4
+ },
+ "programs": {
+  "principal_registry": {
+   "program_id": "DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS",
+   "sha256_on_chain": "a3c5752fcaac380df1c8bc187fafa6d047d02ac81c525efff6661115433cdab9",
+   "bytes_on_chain": 3197184,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "is_frozen_build": true
+  },
+  "claims_core": {
+   "program_id": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+   "sha256_on_chain": "1fe0537030c4e2c42a44c3bd65cd4f877f78ff65f7a438d0c513cd73326cd055",
+   "bytes_on_chain": 5596480,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "is_frozen_build": true
+  },
+  "pool_issuer": {
+   "program_id": "DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x",
+   "sha256_on_chain": "8c31f0faea0bda979243b19a7e780727937968976bca40a54d3adf5f1176a53a",
+   "bytes_on_chain": 198400,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "is_frozen_build": true
+  },
+  "swig": {
+   "program_id": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+   "sha256_on_chain": "536ca747a38d2f50b82422c4b5eabd6eb75473bdb1c16797bdac5825e56a3405",
+   "bytes_on_chain": 485680,
+   "upgrade_authority": "yRtJa2jbNRv5KR7qKTi4ZFQ1GGjbkyPHra5C7G4NtPb",
+   "is_frozen_build": true
+  },
+  "delivery_rules": {
+   "program_id": "DEXdeLmbdmRi1V8XHUGzNCFYcTEZQdkpy9jywRRu8CVt",
+   "sha256_on_chain": "f1a0787e1ab90690a8dc3d94ce05d6eb7c942ecc0438667aef7bb510c75806fb",
+   "bytes_on_chain": 272224,
+   "upgrade_authority": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+   "is_frozen_build": true
+  }
+ },
+ "run": {
+  "salt_file": "run2.salt",
+  "salt_sha256": "95c3b0c5ee30a107e72ac51bf6bc07419c06a193b23d4739f8d333a38e6bb226",
+  "journal": "run2.salt.journal.json",
+  "public_keys": {
+   "payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "agent": "6NJav5tRQFkmKDe9QsPYpwkcdv448mYGFX7rrtZ8ZkQY",
+   "billing_key": "677MgcxQdsB98biBdx3PxzmZ4KQedN8C61tBdDEShTyJ",
+   "meter_key": "AAtpxX4sFN6ALRQdVbKkhTbispiBr9qeSmVhHXtnfs6a",
+   "buyer_owner": "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL",
+   "credit_issuer_owner": "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ",
+   "lender_owner": "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY",
+   "seller_owner": "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+  },
+  "addresses": {
+   "budget": "12SbJpQtTcDEvGZHDH4ntK4YuYZnfBHD85F3vbyfpDNs",
+   "budget_carve_record_never_created": "DzK2MSncVQXnLAShULtXDksCzmHdQSLrxXpUStFhCJMD",
+   "permission": "E6iazRytGpZf7ocXSHPBuhgMKHsVZHKpHqrAgGpExWg7",
+   "tab": "FiuyTvDdkeJ5dmz1uzVghGjHZrM8TUsBfupFRY138rNi",
+   "hold": "HCixXA4fWQMnAA843WZzfaXgVcNerC98gdxVzJ2ohqcC",
+   "tally_book": "DVfyJ6kZMkKt8MLR9i5a2167XBSNDcYXS2MiSgA3TABe",
+   "offer": "E44TjPhWFMeUdQosWzTTYjtYbZwcrXNEjq2zYdNWPW6b",
+   "offer_link": "Ep3LyVFFrswFpc74pz5dMjVtB6GF6Gr2TTGHUT8qoGUK",
+   "draw": "GS8WojMZCFQEZfpBvyYngoJ2z1nMM5VCpxqhDDVU8kg5",
+   "counter_key": "4FVegVC2fkTy8LCu36jpD8oDbgzt65ch8Kd4g3chnRLb",
+   "stop_mark": "HYxbzw3yhpCU9e5BW1v8EkMTdcgmonLX7hFwjrajq2ff",
+   "segment_0": "FHib41Zekxy2xwhhqE6rRqVQytJsWyNqNbhrXgp742TW",
+   "repayment_record": "DfQ7At7PMor81fY2ZVhFmifve45rh3sBxPFEazx1Hg78",
+   "standing_terms": "9rQ22hmPcqkQksLMY9pxWvPekfyK4os2JPRfzG1pBUon",
+   "billing_authority": "5u1RcHGsY5gfiwRUGmY5Xkr6SPiSysg6KjzP76U2V19B",
+   "meter_ceilings": "E1LE9KnQxCiu7Dtr3QzF9M8GwitXy8hyDp4v7oppjuVb",
+   "price_list": "4MazRw1K5zb3xTyPWejNB8hFLzKTSwJxy99Lq7jUWUJ1",
+   "seller_fee_agreement": "BzkRHt4d4cpufgutpWsPnWVJ3APNw2TGLKgwTv6ccuDh",
+   "standing_line": "7EPt8BVFREPSE6Hj3zfyfv1B1K6mqWfPRRne42caBNfu",
+   "facility": "G3xRg3LXX5FEG8UJVRcJ8q4GAYiRSPxgekwpMyqmLXay",
+   "seller_receiving_custody": "A95k5V9LuiUZg7DbhCawi98F3qCxMaeJyTqz2pKBJdHc",
+   "seller_receiving_token": "5mDPNgH6zTcnZn2dXKx2haokrCDZV8ijv5oEyR4eR36c",
+   "lender_wallet": "7vTH6RLaG9LYWvyiFTj2xDmEc62ntYkPDTmUvNVbJpt",
+   "lender_cash_record": "H34kZZCBU9pUWZHN7AWNbfhAXAcQ4HGD2Nw3jcZ6cjbA",
+   "buyer_principal": "5s396oZwAghPDTbuXU7cE864ZfiPTMKLKzJvSDWb9qfK",
+   "credit_issuer_principal": "CbFe3AMxUYfuE9iuB8JFR8S61HUuoheUpmfFLZYAaYCr",
+   "lender_principal": "7G6RQG6L5uYh84UjsRZLKMjU6pJofysuC4ffoU4Wrnfn",
+   "seller_principal": "7WrWZJQpHsTbBxKibPdAMx3vgA4Dxvdx2yxRX4G2VLyn"
+  }
+ },
+ "transport": {
+  "version": 1,
+  "packet_limit": 4096,
+  "compute_unit_limit": 1400000,
+  "loaded_accounts_data_size_limit": 67108864,
+  "priority_fee": 0,
+  "heap_size": null,
+  "blockhash_commitment": "finalized",
+  "confirmation": "confirmed, then one finalized pass over every signature",
+  "maximum_accounts_per_transaction": 64
+ },
+ "payer": {
+  "address": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+  "start_lamports": 100000000,
+  "lamports_before_sweep": 62446525,
+  "end_lamports": 0,
+  "spent_by_the_run_lamports": 37553475,
+  "spent_by_the_run_sol": 0.037553475,
+  "of_which_transaction_fees_lamports": 440000,
+  "of_which_account_deposits_lamports": 37113475,
+  "peak_draw_lamports": 59472450,
+  "peak_draw_sol": 0.05947245,
+  "payer_changes_by_phase": {
+   "setup": -47521400,
+   "the offer": -2618175,
+   "the buyer's limit below the least tail": -20000,
+   "the buyer's limit at the least tail": -9302875,
+   "the Tab ends": -10000,
+   "closes": 21918975,
+   "sweep": -62446525
+  },
+  "usdc_start": 2000,
+  "usdc_before_sweep": 0,
+  "usdc_end": null
+ },
+ "sweep": {
+  "to": "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB",
+  "to_usdc_account": "3KhqAoPYPUiJVTRJu6pVAyHTLhC5brgEBSFPudK8KXGE",
+  "steps": [
+   {
+    "name": "SWEEP: the run payer returns its remaining USDC to the devnet payer's USDC account",
+    "signature": "2jjKSpqUTbAcS55PhxaU3ks9w5tCAqPoME4scavMN42vEEKBvWvmUDwnVRYFXNW8kFKPMcvhT4QebjVfKhbQbVzo",
+    "outcome": "success",
+    "lamport_deltas": {
+     "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -5000
+    }
+   },
+   {
+    "name": "SWEEP: the run payer closes its emptied USDC account; its deposit goes to the devnet payer",
+    "signature": "2x47cSiLi8B418HnGJRNdA1ixPVAX6f7roptkiKA1hGieT8yPxmwqxMiaVjqLLJbu9bS4gmc4DQ1kKbY57gseQzK",
+    "outcome": "success",
+    "lamport_deltas": {
+     "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -5000,
+     "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB": 754475,
+     "Hh8ejmkbWUS9D2EMNHnSdqmppL7XSF1BEapPnx8GjzQc": -754475
+    }
+   },
+   {
+    "name": "SWEEP: the run payer returns every lamport it holds, less this transaction's fee, to the devnet payer",
+    "signature": "41QBvzYbqHVRtvAtd9bxtg8WVfBTqE3j8mU4NTVSLmtY5RfJxyCGjDsp7Q5YSoBbHXKB9x1PWHUA1dewaPt19KQr",
+    "outcome": "success",
+    "lamport_deltas": {
+     "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -62436525,
+     "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB": 62431525
+    }
+   }
+  ],
+  "destination_lamports_gained_in_the_sweep": 63186000,
+  "usdc_returned": 0
+ },
+ "rpc": {
+  "this_invocation": {
+   "http_requests": 484,
+   "by_method": {
+    "getAccountInfo": 66,
+    "getBalance": 6,
+    "getGenesisHash": 1,
+    "getLatestBlockhash": 55,
+    "getMultipleAccounts": 93,
+    "getSignatureStatuses": 91,
+    "getSlot": 1,
+    "getTransaction": 113,
+    "getVersion": 1,
+    "sendTransaction": 55,
+    "simulateTransaction": 2
+   },
+   "rate_limited_responses": 3,
+   "retries": 3,
+   "minimum_interval_seconds": 0.55,
+   "final_interval_seconds": 1.074,
+   "seconds_waited_for_spacing": 260.6
+  },
+  "http_requests_all_invocations": 484
+ },
+ "counts": {
+  "transactions": 55,
+  "succeeded": 53,
+  "refused_on_chain": 2,
+  "sent_this_invocation": 55,
+  "already_on_chain_this_invocation": 0,
+  "adopted_from_chain_this_invocation": 0,
+  "largest_transaction_bytes": 2759,
+  "most_accounts_in_one_transaction": 54,
+  "assertions": 36
+ },
+ "journal_rebuilt_from_chain": false,
+ "final_figures": {
+  "closed": {
+   "tab": "FiuyTvDdkeJ5dmz1uzVghGjHZrM8TUsBfupFRY138rNi",
+   "hold": "HCixXA4fWQMnAA843WZzfaXgVcNerC98gdxVzJ2ohqcC",
+   "tally_book": "DVfyJ6kZMkKt8MLR9i5a2167XBSNDcYXS2MiSgA3TABe",
+   "offer_link": "Ep3LyVFFrswFpc74pz5dMjVtB6GF6Gr2TTGHUT8qoGUK",
+   "draw": "GS8WojMZCFQEZfpBvyYngoJ2z1nMM5VCpxqhDDVU8kg5",
+   "counter_key": "4FVegVC2fkTy8LCu36jpD8oDbgzt65ch8Kd4g3chnRLb",
+   "stop_mark": "HYxbzw3yhpCU9e5BW1v8EkMTdcgmonLX7hFwjrajq2ff",
+   "segment_0": "FHib41Zekxy2xwhhqE6rRqVQytJsWyNqNbhrXgp742TW",
+   "repayment_record": "DfQ7At7PMor81fY2ZVhFmifve45rh3sBxPFEazx1Hg78",
+   "offer": "E44TjPhWFMeUdQosWzTTYjtYbZwcrXNEjq2zYdNWPW6b",
+   "standing_terms": "9rQ22hmPcqkQksLMY9pxWvPekfyK4os2JPRfzG1pBUon",
+   "billing_authority": "5u1RcHGsY5gfiwRUGmY5Xkr6SPiSysg6KjzP76U2V19B",
+   "meter_ceilings": "E1LE9KnQxCiu7Dtr3QzF9M8GwitXy8hyDp4v7oppjuVb",
+   "standing_line": "7EPt8BVFREPSE6Hj3zfyfv1B1K6mqWfPRRne42caBNfu",
+   "facility": "G3xRg3LXX5FEG8UJVRcJ8q4GAYiRSPxgekwpMyqmLXay",
+   "facility_authority": "A6chRDXD142j4nod134mSEE41fb7mYHAF6C291ZKJDNk",
+   "company_owner_token_account": "9jCnypMXbqxbtCnX4WbgPyUjDwv5DEF34gpbVjY6xCWU",
+   "issuer_owner_token_account": "EugrL2cLFcy6A8MtZqtaw73zDMBGrGTfN141wmhiamtn",
+   "financier_owner_token_account": "GSdWsCafquMX6cgfQ1wofKuKAmRppeGSttWNJGXKTFmR",
+   "supplier_owner_token_account": "FwHkixt22cTx1hD3ZFYNcP64kfAB62NCAARtF88sVf2M"
+  },
+  "lender": {
+   "wallet": 2000,
+   "accounted": 2000,
+   "promised": 0,
+   "free": 2000
+  },
+  "budget": {
+   "reserved": 0,
+   "consumed": 0
+  },
+  "earned": 0,
+  "fee": null
+ },
+ "cases": [
+  {
+   "name": "register the buyer as a principal",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2LUgMPpk1b5arx3LTSSsxGRwgBUbVJ2XtmLnxWBPqByMbT7WKFy2Pi3gwP3KUNwfrR7BgoQewFjASka6AZLUfXN7",
+   "slot": 538490293,
+   "block_time": 1798571858,
+   "err": null,
+   "compute_units": 11350,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 5,
+   "wire_bytes": 459,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -1212525,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1212525,
+    "5s396oZwAghPDTbuXU7cE864ZfiPTMKLKzJvSDWb9qfK": 1202525
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreatePrincipal",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 11350 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2LUgMPpk1b5arx3LTSSsxGRwgBUbVJ2XtmLnxWBPqByMbT7WKFy2Pi3gwP3KUNwfrR7BgoQewFjASka6AZLUfXN7?cluster=devnet"
+  },
+  {
+   "name": "open the buyer's financial book",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "Pb1qPzutUUn8E5TEkoptSs7WxE3tiQENNMKC3fHUEBMMskJQ2ThgPXmVj8vrRtwH3hbsJKhLY8qPBVNLf7HNDQL",
+   "slot": 538490308,
+   "block_time": 1798571862,
+   "err": null,
+   "compute_units": 10555,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 330,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1660725,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1660725,
+    "33cqkNssQJmk36kvhmd4DLdQHUAmBrjkXMs6YZALgTPW": 1655725
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: InitializeFinanceBook",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 10555 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/Pb1qPzutUUn8E5TEkoptSs7WxE3tiQENNMKC3fHUEBMMskJQ2ThgPXmVj8vrRtwH3hbsJKhLY8qPBVNLf7HNDQL?cluster=devnet"
+  },
+  {
+   "name": "open the buyer's Pool projection",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "SNZbgNZVXTHL1Dzij1pjmeJLxhf7R7uDGUtejGZiVJ9pnNcFYuVkjZKwWzv23xYf7jpsYdynxb2RdxvWCDd1fpF",
+   "slot": 538490324,
+   "block_time": 1798571866,
+   "err": null,
+   "compute_units": 11732,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 298,
+   "top_level_instructions": [
+    "pool_issuer"
+   ],
+   "payer_lamports_delta": -1372325,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1372325,
+    "9h9T9iPWV4nZhpzH9u2u3WFEajxVMPqnpSR1hvnSWFPs": 1367325
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [1]",
+    "Program log: Instruction: InitializeFinancialProjection",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 11732 of 1400000 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/SNZbgNZVXTHL1Dzij1pjmeJLxhf7R7uDGUtejGZiVJ9pnNcFYuVkjZKwWzv23xYf7jpsYdynxb2RdxvWCDd1fpF?cluster=devnet"
+  },
+  {
+   "name": "create the buyer owner's token account",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "55qBYKAcMyKa3AtdwXyFtJJGr4zqdauScKwLsbUToFU2185NrUdoZ6bTKZnqPe5jx2PfNXkAB22Gy1LLwBoUy8LJ",
+   "slot": 538490384,
+   "block_time": 1798571880,
+   "err": null,
+   "compute_units": 13518,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 357,
+   "top_level_instructions": [
+    "associated_token"
+   ],
+   "payer_lamports_delta": -759475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -759475,
+    "9jCnypMXbqxbtCnX4WbgPyUjDwv5DEF34gpbVjY6xCWU": 754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+    "Program log: CreateIdempotent",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1394571 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1389482 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1387019 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13518 of 1400000 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/55qBYKAcMyKa3AtdwXyFtJJGr4zqdauScKwLsbUToFU2185NrUdoZ6bTKZnqPe5jx2PfNXkAB22Gy1LLwBoUy8LJ?cluster=devnet"
+  },
+  {
+   "name": "register the credit issuer as a principal",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "rrrj6MPrxziwepttE8aLvwh4TBBeiKJqvmPhL5MvVHBRd7TWqv8nswvfy7tpLVHQjEYupbQkBqKkR46YL8oh7Zh",
+   "slot": 538490403,
+   "block_time": 1798571885,
+   "err": null,
+   "compute_units": 12850,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 5,
+   "wire_bytes": 459,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -1212525,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1212525,
+    "CbFe3AMxUYfuE9iuB8JFR8S61HUuoheUpmfFLZYAaYCr": 1202525
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreatePrincipal",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 12850 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/rrrj6MPrxziwepttE8aLvwh4TBBeiKJqvmPhL5MvVHBRd7TWqv8nswvfy7tpLVHQjEYupbQkBqKkR46YL8oh7Zh?cluster=devnet"
+  },
+  {
+   "name": "open the credit issuer's financial book",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "NWzQfJxWwoq7wYygVhDcWFagaKCwF6Aq4oeyKsP5d2yfFBAiGxafyGqLMnhHZAkh6zc1yvCtKFepnTwXocyQD9E",
+   "slot": 538490421,
+   "block_time": 1798571889,
+   "err": null,
+   "compute_units": 10555,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 330,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1660725,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1660725,
+    "9Rf6ebcascVc8VMCmCBPFoKe5HHm8BHRNUTpqmR8gJgU": 1655725
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: InitializeFinanceBook",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 10555 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/NWzQfJxWwoq7wYygVhDcWFagaKCwF6Aq4oeyKsP5d2yfFBAiGxafyGqLMnhHZAkh6zc1yvCtKFepnTwXocyQD9E?cluster=devnet"
+  },
+  {
+   "name": "open the credit issuer's Pool projection",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "45oi3Eea2m4dX98S857cSRYWATscbz4UNxoQAdc1tbe5pirPkK59Mdv1dC9yEeEbZW5YEoJSayYrP1pcRPb7p3ZE",
+   "slot": 538490440,
+   "block_time": 1798571893,
+   "err": null,
+   "compute_units": 11732,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 298,
+   "top_level_instructions": [
+    "pool_issuer"
+   ],
+   "payer_lamports_delta": -1372325,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1372325,
+    "BdRBJQLPFwFX51cMo23wijFKVHtSvu93XN4nxjHFg6tW": 1367325
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [1]",
+    "Program log: Instruction: InitializeFinancialProjection",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 11732 of 1400000 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/45oi3Eea2m4dX98S857cSRYWATscbz4UNxoQAdc1tbe5pirPkK59Mdv1dC9yEeEbZW5YEoJSayYrP1pcRPb7p3ZE?cluster=devnet"
+  },
+  {
+   "name": "create the credit issuer owner's token account",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "54NHTpU1CRfLXzvvKoGwwxYzU8jF2qvVSUmPwPniTe8Sgjvn2nnfHuPhVjJrUeRmDDWaAUHShJgTWwjqPMSpj4Vk",
+   "slot": 538490460,
+   "block_time": 1798571898,
+   "err": null,
+   "compute_units": 16518,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 357,
+   "top_level_instructions": [
+    "associated_token"
+   ],
+   "payer_lamports_delta": -759475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -759475,
+    "EugrL2cLFcy6A8MtZqtaw73zDMBGrGTfN141wmhiamtn": 754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+    "Program log: CreateIdempotent",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1391571 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1386482 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1384019 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 16518 of 1400000 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/54NHTpU1CRfLXzvvKoGwwxYzU8jF2qvVSUmPwPniTe8Sgjvn2nnfHuPhVjJrUeRmDDWaAUHShJgTWwjqPMSpj4Vk?cluster=devnet"
+  },
+  {
+   "name": "register the lender as a principal",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "144Z3Fmu7ypHTejLoA7RGmLbMkWeLVbfnsjkv5ZXrA5nyFxX3exfjdmpZRfkmCjp8x2x32PuXNKLckgoAPJVSYE",
+   "slot": 538490480,
+   "block_time": 1798571903,
+   "err": null,
+   "compute_units": 12850,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY"
+   ],
+   "account_count": 5,
+   "wire_bytes": 459,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -1212525,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1212525,
+    "7G6RQG6L5uYh84UjsRZLKMjU6pJofysuC4ffoU4Wrnfn": 1202525
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreatePrincipal",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 12850 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/144Z3Fmu7ypHTejLoA7RGmLbMkWeLVbfnsjkv5ZXrA5nyFxX3exfjdmpZRfkmCjp8x2x32PuXNKLckgoAPJVSYE?cluster=devnet"
+  },
+  {
+   "name": "open the lender's financial book",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "59qGJyLJNYre5QSWSwZEECX8tuYsEpzHmnPyLZLVzsCUzTbUStpNksFPCn9y2aDDBqkYWoU9KmkzF3Vi6B2tby16",
+   "slot": 538490500,
+   "block_time": 1798571908,
+   "err": null,
+   "compute_units": 10555,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 330,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1660725,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1660725,
+    "2qyBiEfN3XzyoDCgp4Q5jN7sypwcFhSkZbpXuKW3ZpRW": 1655725
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: InitializeFinanceBook",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 10555 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/59qGJyLJNYre5QSWSwZEECX8tuYsEpzHmnPyLZLVzsCUzTbUStpNksFPCn9y2aDDBqkYWoU9KmkzF3Vi6B2tby16?cluster=devnet"
+  },
+  {
+   "name": "open the lender's Pool projection",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2CahNaG7CW3dbYE8KteUEKwsVzD8Ur3Zr4cqqRPaPNrH3a1172jN84Eh2YKg53wzmaD9L6ztBYYoFVseMhMRF9fX",
+   "slot": 538490520,
+   "block_time": 1798571913,
+   "err": null,
+   "compute_units": 11732,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 298,
+   "top_level_instructions": [
+    "pool_issuer"
+   ],
+   "payer_lamports_delta": -1372325,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1372325,
+    "GuYRFkZG5c3JY5XpFoTmKfg3NnoTBzwo1HzwXov746vS": 1367325
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [1]",
+    "Program log: Instruction: InitializeFinancialProjection",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 11732 of 1400000 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2CahNaG7CW3dbYE8KteUEKwsVzD8Ur3Zr4cqqRPaPNrH3a1172jN84Eh2YKg53wzmaD9L6ztBYYoFVseMhMRF9fX?cluster=devnet"
+  },
+  {
+   "name": "create the lender owner's token account",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "128re2h4n5PbLxQsRdTNaPZRXKnGYJozhnL2c34eK1gGSRLcYWjjqC3JG6KNTFrZ3u5P2LLyRnNWvaYJgRCwtdFN",
+   "slot": 538490537,
+   "block_time": 1798571917,
+   "err": null,
+   "compute_units": 13518,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 357,
+   "top_level_instructions": [
+    "associated_token"
+   ],
+   "payer_lamports_delta": -759475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -759475,
+    "GSdWsCafquMX6cgfQ1wofKuKAmRppeGSttWNJGXKTFmR": 754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+    "Program log: CreateIdempotent",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1394571 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1389482 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1387019 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13518 of 1400000 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/128re2h4n5PbLxQsRdTNaPZRXKnGYJozhnL2c34eK1gGSRLcYWjjqC3JG6KNTFrZ3u5P2LLyRnNWvaYJgRCwtdFN?cluster=devnet"
+  },
+  {
+   "name": "register the seller as a principal",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2vf5QiHRT71VjWoqKZg3AJFMPqrRuh7UyesjN3V5X1m78LFM1M1F9XuTeysZri39BiwRd9uAefXbvMaFXpzuWMca",
+   "slot": 538490555,
+   "block_time": 1798571921,
+   "err": null,
+   "compute_units": 11350,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 5,
+   "wire_bytes": 459,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -1212525,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1212525,
+    "7WrWZJQpHsTbBxKibPdAMx3vgA4Dxvdx2yxRX4G2VLyn": 1202525
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreatePrincipal",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 11350 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2vf5QiHRT71VjWoqKZg3AJFMPqrRuh7UyesjN3V5X1m78LFM1M1F9XuTeysZri39BiwRd9uAefXbvMaFXpzuWMca?cluster=devnet"
+  },
+  {
+   "name": "open the seller's financial book",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2AL4feGCNAWSjqBGyz74R1rQf72iuSwMSD4bCTR4JaN8VC2NQWC14yq8Wq4KY3DDddKuopCbKySVKMXVLGHCwuBH",
+   "slot": 538490572,
+   "block_time": 1798571925,
+   "err": null,
+   "compute_units": 12055,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 330,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1660725,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1660725,
+    "FNV7qFGsUjWHKEA8sdN4RBeN9AeMHwtqoXkq5Qn7df9B": 1655725
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: InitializeFinanceBook",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 12055 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2AL4feGCNAWSjqBGyz74R1rQf72iuSwMSD4bCTR4JaN8VC2NQWC14yq8Wq4KY3DDddKuopCbKySVKMXVLGHCwuBH?cluster=devnet"
+  },
+  {
+   "name": "open the seller's Pool projection",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "5pjainmUeAFKuz18zu7ut3HCh7m8J2bPphA1ZNMX2AkitNZHayQMj1KmgKM4LNRbvva9yemw9DPrpThTt1bhc313",
+   "slot": 538490589,
+   "block_time": 1798571929,
+   "err": null,
+   "compute_units": 14732,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 298,
+   "top_level_instructions": [
+    "pool_issuer"
+   ],
+   "payer_lamports_delta": -1372325,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1372325,
+    "4nqRrR12BhPsbQP7onP7CdS2Ex8bqH5iR3mqRoPBVM4U": 1367325
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [1]",
+    "Program log: Instruction: InitializeFinancialProjection",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 14732 of 1400000 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/5pjainmUeAFKuz18zu7ut3HCh7m8J2bPphA1ZNMX2AkitNZHayQMj1KmgKM4LNRbvva9yemw9DPrpThTt1bhc313?cluster=devnet"
+  },
+  {
+   "name": "create the seller owner's token account",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "5EhTERV8Td2QzmVXn1MfLwqf9pJDJSd5yGnL4ryCnx4YPUqW63sUHkzix2hiVcCnMdBqPKvPogdWAMVXfzBoAu5G",
+   "slot": 538490606,
+   "block_time": 1798571933,
+   "err": null,
+   "compute_units": 13518,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 357,
+   "top_level_instructions": [
+    "associated_token"
+   ],
+   "payer_lamports_delta": -759475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -759475,
+    "FwHkixt22cTx1hD3ZFYNcP64kfAB62NCAARtF88sVf2M": 754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+    "Program log: CreateIdempotent",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1394571 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1389482 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1387019 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13518 of 1400000 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/5EhTERV8Td2QzmVXn1MfLwqf9pJDJSd5yGnL4ryCnx4YPUqW63sUHkzix2hiVcCnMdBqPKvPogdWAMVXfzBoAu5G?cluster=devnet"
+  },
+  {
+   "name": "buyer's owner sets the budget to 500,000",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "41Kuoddsd9tkFx8o5e5qMP3rgwNA3owds67yRbKX9AF1r7Jq2e5HmhZbYEX47tCa5Y2uhaZ2MLfT4A5XJBYRQ4U9",
+   "slot": 538490627,
+   "block_time": 1798571938,
+   "err": null,
+   "compute_units": 19032,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 6,
+   "wire_bytes": 468,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -906100,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -906100,
+    "12SbJpQtTcDEvGZHDH4ntK4YuYZnfBHD85F3vbyfpDNs": 896100
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreateBudget",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 19032 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/41Kuoddsd9tkFx8o5e5qMP3rgwNA3owds67yRbKX9AF1r7Jq2e5HmhZbYEX47tCa5Y2uhaZ2MLfT4A5XJBYRQ4U9?cluster=devnet"
+  },
+  {
+   "name": "buyer's owner enrolls agent 1",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "58hEHGgRcgL4i6YcwZM8gb9VCdUL1M1xvLzLVcZuu5zpvoyBf3S3G7sBuo51PaYEc21GNCeD4ahbvYX7KfJxp6Lb",
+   "slot": 538490644,
+   "block_time": 1798571942,
+   "err": null,
+   "compute_units": 25244,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 9,
+   "wire_bytes": 579,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -1768725,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1768725,
+    "7urU3gH4Cdau6XY1LoS4kBngXu68qtLta84azTGZgnJo": 800825,
+    "9e2hyBzVKqvNPzTh1D7MnNve7ZVufyPjKWkpaHePRa81": 957900
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreateActor",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [2]",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 473 of 1377404 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 25244 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/58hEHGgRcgL4i6YcwZM8gb9VCdUL1M1xvLzLVcZuu5zpvoyBf3S3G7sBuo51PaYEc21GNCeD4ahbvYX7KfJxp6Lb?cluster=devnet"
+  },
+  {
+   "name": "the seller's owner opens its receiving custody (the offer's payout)",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2xPAC6FDVENYJPWVYZ2osAPaCyQxrmsxVN9Q6chgD1mFbtJNJpxnSknon9XC4VLMEnM9YEnyerEFAwigNixN2y7p",
+   "slot": 538490664,
+   "block_time": 1798571947,
+   "err": null,
+   "compute_units": 51266,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 11,
+   "wire_bytes": 601,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -2342950,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -2342950,
+    "5mDPNgH6zTcnZn2dXKx2haokrCDZV8ijv5oEyR4eR36c": 754475,
+    "A95k5V9LuiUZg7DbhCawi98F3qCxMaeJyTqz2pKBJdHc": 1578475
+   },
+   "events": [
+    "ReceivingOperation"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: OpenReceivingCustody",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+    "Program log: Create",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1378129 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [3]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1373040 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1370577 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 15010 of 1385050 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1350597 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 51266 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2xPAC6FDVENYJPWVYZ2osAPaCyQxrmsxVN9Q6chgD1mFbtJNJpxnSknon9XC4VLMEnM9YEnyerEFAwigNixN2y7p?cluster=devnet"
+  },
+  {
+   "name": "create the credit issuer wallet's token account",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3cVLYq3pLwqVBB8g6RfS1waEfTCwiuNQq9Qkm2rcevWbWhuWBh2jCcJXW3iHdLqFhK6PAy8Pqhn8hCbxDWFYob64",
+   "slot": 538490682,
+   "block_time": 1798571951,
+   "err": null,
+   "compute_units": 13518,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 357,
+   "top_level_instructions": [
+    "associated_token"
+   ],
+   "payer_lamports_delta": -759475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -759475,
+    "2Hs5Vj1M2S3WWUEJ8yXzoFftF7i7abYxF3DVgQdSFTKr": 754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+    "Program log: CreateIdempotent",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1394571 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1389482 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1387019 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13518 of 1400000 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3cVLYq3pLwqVBB8g6RfS1waEfTCwiuNQq9Qkm2rcevWbWhuWBh2jCcJXW3iHdLqFhK6PAy8Pqhn8hCbxDWFYob64?cluster=devnet"
+  },
+  {
+   "name": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4fXSgPNqv3SsRvzrNPKeuKGLKX98LA46ZJBYRfe3my3V8cNpQPFpJ5C1GkKutGki7LixgKFWoPbgyRW9mQUWxU21",
+   "slot": 538490702,
+   "block_time": 1798571956,
+   "err": null,
+   "compute_units": 72130,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 14,
+   "wire_bytes": 743,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -3491400,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -3491400,
+    "71jo4WZhJYZjPit5oLJUdYSMmN85hRMSBjrXFYD4JLqs": 3481400
+   },
+   "events": [
+    "RecordOperation"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CreateFinancierCustody",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [2]",
+    "Program log: Instruction: ProjectFinancingBatch",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 12543 of 1355196 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1334636 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 72130 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4fXSgPNqv3SsRvzrNPKeuKGLKX98LA46ZJBYRfe3my3V8cNpQPFpJ5C1GkKutGki7LixgKFWoPbgyRW9mQUWxU21?cluster=devnet"
+  },
+  {
+   "name": "create the lender's Swig wallet and bind it to the lender's principal",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2Zac19BBegeeNhwiGNb7xGMWimKWYXXA9X5efyQ7YMVAeNTG1qmgMbsYacyHPQsUe4vQc4SVkSBp9R3ncTFrmdnF",
+   "slot": 538490725,
+   "block_time": 1798571962,
+   "err": null,
+   "compute_units": 42295,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY"
+   ],
+   "account_count": 11,
+   "wire_bytes": 739,
+   "top_level_instructions": [
+    "swig",
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -1912925,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1912925,
+    "7vTH6RLaG9LYWvyiFTj2xDmEc62ntYkPDTmUvNVbJpt": 329600,
+    "9AdfFdMdghgDwA7VNQgGE9ctfsYh4AAdnRtnafb9C7Za": 852325,
+    "FTSMAPAn19LiTCXYNNErgksmtPivGpCgFkz4ThyH3q9A": 721000
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB invoke [1]",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB consumed 9675 of 1400000 compute units",
+    "Program swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: BindFundingWallet",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 32620 of 1390325 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2Zac19BBegeeNhwiGNb7xGMWimKWYXXA9X5efyQ7YMVAeNTG1qmgMbsYacyHPQsUe4vQc4SVkSBp9R3ncTFrmdnF?cluster=devnet"
+  },
+  {
+   "name": "create the lender wallet's token account",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2Uhc8yLsykMpgvDmn9Um9QEiGP3fGK3v3jf1ptUhkReYsJmMwxcFzmiGjvXpGyDU7rwe2GfXjNujdw84eC6Byth8",
+   "slot": 538490745,
+   "block_time": 1798571966,
+   "err": null,
+   "compute_units": 16518,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 357,
+   "top_level_instructions": [
+    "associated_token"
+   ],
+   "payer_lamports_delta": -759475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -759475,
+    "Go8A9T8NaJbZY4KVeqsQc8M3wZWNPiCdByCssbzyUGka": 754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+    "Program log: CreateIdempotent",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1391571 compute units",
+    "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: Initialize the associated token account",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1386482 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1384019 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 16518 of 1400000 compute units",
+    "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2Uhc8yLsykMpgvDmn9Um9QEiGP3fGK3v3jf1ptUhkReYsJmMwxcFzmiGjvXpGyDU7rwe2GfXjNujdw84eC6Byth8?cluster=devnet"
+  },
+  {
+   "name": "put 2,000 tokens in the lender's wallet",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "58XbfQrW1fvEWxZfQYy7ixZoApiWtxiLskAPUANQrUa7o2aXYaRjFPkwGFi7hUF4zC3Qg5uSsqRSSncmSiK9UsZ7",
+   "slot": 538490763,
+   "block_time": 1798571971,
+   "err": null,
+   "compute_units": 105,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 300,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": -5000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -5000
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/58XbfQrW1fvEWxZfQYy7ixZoApiWtxiLskAPUANQrUa7o2aXYaRjFPkwGFi7hUF4zC3Qg5uSsqRSSncmSiK9UsZ7?cluster=devnet"
+  },
+  {
+   "name": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3huGwd8bfrViHKgEz1c9xn1dDRbXXn5KaqLxbuxjhZKjhp5dqeoMLQCpcg11sTk54ZR29GSSHKZNr1ftpPdRcaui",
+   "slot": 538490783,
+   "block_time": 1798571975,
+   "err": null,
+   "compute_units": 79662,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY"
+   ],
+   "account_count": 16,
+   "wire_bytes": 807,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -3491400,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -3491400,
+    "H34kZZCBU9pUWZHN7AWNbfhAXAcQ4HGD2Nw3jcZ6cjbA": 3481400
+   },
+   "events": [
+    "RecordOperation"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CreateFinancierCustody",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [2]",
+    "Program log: Instruction: ProjectFinancingBatch",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 12543 of 1347720 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1327160 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 79662 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3huGwd8bfrViHKgEz1c9xn1dDRbXXn5KaqLxbuxjhZKjhp5dqeoMLQCpcg11sTk54ZR29GSSHKZNr1ftpPdRcaui?cluster=devnet"
+  },
+  {
+   "name": "the seller's owner approves its seller fee agreement (aggregate cap 100)",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "5KCtJWekCV2Wwwx9zpVQYViYwgDiNJ7P5aKZd46su6qa8N1UGRRtkmQPFe4Thc2vFShDj81WjkDeKSDWWZZt1CbK",
+   "slot": 538490803,
+   "block_time": 1798571980,
+   "err": null,
+   "compute_units": 20973,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 7,
+   "wire_bytes": 476,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1027125,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1027125,
+    "BzkRHt4d4cpufgutpWsPnWVJ3APNw2TGLKgwTv6ccuDh": 1017125
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: OpenSellerFeeAgreement",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 20973 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/5KCtJWekCV2Wwwx9zpVQYViYwgDiNJ7P5aKZd46su6qa8N1UGRRtkmQPFe4Thc2vFShDj81WjkDeKSDWWZZt1CbK?cluster=devnet"
+  },
+  {
+   "name": "lender's owner and credit issuer's owner open the lender's facility (limit 500,000)",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "5uFAavbzL7qehUsnYJACHH2WjmuzTCDYBHjfUcL1MmCE812dTmhAcQCNYWaMfvvwQBq9yRyYevYzrwFALRBxbKzN",
+   "slot": 538490820,
+   "block_time": 1798571984,
+   "err": null,
+   "compute_units": 76971,
+   "fee_lamports": 15000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 3,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 16,
+   "wire_bytes": 991,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -2296450,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -2296450,
+    "A6chRDXD142j4nod134mSEE41fb7mYHAF6C291ZKJDNk": 708125,
+    "G3xRg3LXX5FEG8UJVRcJ8q4GAYiRSPxgekwpMyqmLXay": 1573325
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: OpenFundingFacility",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 76971 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/5uFAavbzL7qehUsnYJACHH2WjmuzTCDYBHjfUcL1MmCE812dTmhAcQCNYWaMfvvwQBq9yRyYevYzrwFALRBxbKzN?cluster=devnet"
+  },
+  {
+   "name": "the buyer's owner and the issuer's owner open the buyer's standing line under the facility",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2M3sdSJG7sNiuVRqgh764KcdATiHwmmYmj8ZEfvrV5YnCfgJ7RdKLRQS3SjhSqT7T5zrPqTPxwkT8T9x9myPcr6q",
+   "slot": 538490839,
+   "block_time": 1798571989,
+   "err": null,
+   "compute_units": 49774,
+   "fee_lamports": 15000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 3,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 12,
+   "wire_bytes": 851,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1652700,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1652700,
+    "7EPt8BVFREPSE6Hj3zfyfv1B1K6mqWfPRRne42caBNfu": 1637700
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: OpenCustomerCreditLine",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 49774 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2M3sdSJG7sNiuVRqgh764KcdATiHwmmYmj8ZEfvrV5YnCfgJ7RdKLRQS3SjhSqT7T5zrPqTPxwkT8T9x9myPcr6q?cluster=devnet"
+  },
+  {
+   "name": "buyer's owner permits agent 1: this seller, this lender facility, per-order limit 100,000",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "5P1Ugc9bLQFXtGwrriBeWDGRbr5XzDRwAsN25CyVY52MyYx7mTXRx9YWiuGdvdheVy3GcjPyfDE2eime6HRo6ey2",
+   "slot": 538490868,
+   "block_time": 1798571996,
+   "err": null,
+   "compute_units": 48455,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 13,
+   "wire_bytes": 792,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -2809025,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -2809025,
+    "8K1V3DkKggBvMfPnN2o8RH5vjhaw8WDhpfpM6rWDXKDj": 625725,
+    "E6iazRytGpZf7ocXSHPBuhgMKHsVZHKpHqrAgGpExWg7": 2173300
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: CreateMandate",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 48455 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/5P1Ugc9bLQFXtGwrriBeWDGRbr5XzDRwAsN25CyVY52MyYx7mTXRx9YWiuGdvdheVy3GcjPyfDE2eime6HRo6ey2?cluster=devnet"
+  },
+  {
+   "name": "the seller's owner posts its one-meter price list (1 per unit), sealed",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "22WmxuiAqp32pRen1pZze7ZAzHnAFrRhZWjPWydDgiaUnk4cGvx13NPD8z9ggkFs8KPXTGe7jyG5zkAMbAwxHKM7",
+   "slot": 538490888,
+   "block_time": 1798572000,
+   "err": null,
+   "compute_units": 20129,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 7,
+   "wire_bytes": 549,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1042575,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1042575,
+    "4MazRw1K5zb3xTyPWejNB8hFLzKTSwJxy99Lq7jUWUJ1": 1032575
+   },
+   "events": [
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: PostPriceList",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1381660 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 20129 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/22WmxuiAqp32pRen1pZze7ZAzHnAFrRhZWjPWydDgiaUnk4cGvx13NPD8z9ggkFs8KPXTGe7jyG5zkAMbAwxHKM7?cluster=devnet"
+  },
+  {
+   "name": "the seller's owner sets its billing key",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3m8nEUkageYaohLdmS7idWqiGVz5WYCvuqRfpoCAoG5SNhf7pL2CqvhTZDE8PQkzbiHNxNUyQuCTKsdkx9r986tG",
+   "slot": 538490908,
+   "block_time": 1798572005,
+   "err": null,
+   "compute_units": 36141,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 12,
+   "wire_bytes": 676,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -821125,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -821125,
+    "5u1RcHGsY5gfiwRUGmY5Xkr6SPiSysg6KjzP76U2V19B": 811125
+   },
+   "events": [
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: SetBillingAuthority",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1365390 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 36141 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3m8nEUkageYaohLdmS7idWqiGVz5WYCvuqRfpoCAoG5SNhf7pL2CqvhTZDE8PQkzbiHNxNUyQuCTKsdkx9r986tG?cluster=devnet"
+  },
+  {
+   "name": "the issuer's owner posts its meter ceilings for the seller's meter, sealed",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4Wwwvbsavncry72219m15N11rqVujwJXQ5D39VKRt1gWg2rB8yMXYwCXMVU9sbYBJ5X6BGyoDUomzLiU8NjF4X7M",
+   "slot": 538490928,
+   "block_time": 1798572010,
+   "err": null,
+   "compute_units": 19560,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 7,
+   "wire_bytes": 525,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -947300,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -947300,
+    "E1LE9KnQxCiu7Dtr3QzF9M8GwitXy8hyDp4v7oppjuVb": 937300
+   },
+   "events": [
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: PostMeterCeilings",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1381970 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 19560 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4Wwwvbsavncry72219m15N11rqVujwJXQ5D39VKRt1gWg2rB8yMXYwCXMVU9sbYBJ5X6BGyoDUomzLiU8NjF4X7M?cluster=devnet"
+  },
+  {
+   "name": "the issuer's owner posts standing terms for the facility, admitting the seller's Running Tabs",
+   "phase": "setup",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "ZchKbQ6TBueDFZbpSipR3CuFquV9NNVn7jicp52joBMAwMoWjAmK4J3Xp5GezQJBkEhgFCN1tNr4chkgZSA5pzm",
+   "slot": 538490951,
+   "block_time": 1798572015,
+   "err": null,
+   "compute_units": 45877,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 13,
+   "wire_bytes": 827,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -1467450,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -1467450,
+    "9rQ22hmPcqkQksLMY9pxWvPekfyK4os2JPRfzG1pBUon": 1457450
+   },
+   "events": [
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: PostStandingTerms",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1356437 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 45877 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/ZchKbQ6TBueDFZbpSipR3CuFquV9NNVn7jicp52joBMAwMoWjAmK4J3Xp5GezQJBkEhgFCN1tNr4chkgZSA5pzm?cluster=devnet"
+  },
+  {
+   "name": "OFFER REFUSED: an offer whose least tail (501) is above its own tail (500) (OfferInvalid)",
+   "phase": "the offer",
+   "expect": "refuse",
+   "outcome": "failed",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3kHRvou1aPjrN8q1h3VdkvdkvwJtMxLS8UVam9NvesNLTJymKhWj2X3yk1TG4CJJK9cXDHpn1vbpxaEWSwqPMGsQ",
+   "slot": 538490980,
+   "block_time": 1798572022,
+   "err": {
+    "InstructionError": [
+     0,
+     {
+      "Custom": 6506
+     }
+    ]
+   },
+   "error": {
+    "err": {
+     "InstructionError": [
+      0,
+      {
+       "Custom": 6506
+      }
+     ]
+    },
+    "instruction_index": 0,
+    "custom_code": 6506,
+    "raising_program_id": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+    "raising_program": "claims_core",
+    "failed_frames": [
+     "claims_core"
+    ],
+    "error_name": "OfferInvalid",
+    "anchor_error": {
+     "origin": "thrown in programs/claims-core/src/standing.rs:1151",
+     "name": "OfferInvalid",
+     "number": 6506,
+     "message": "Invalid standing offer: its terms, its payout destination, or not the seller's offer."
+    }
+   },
+   "expected_refusal": {
+    "program": "claims_core",
+    "program_id": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+    "name": "OfferInvalid",
+    "code": 6506,
+    "instruction_index": 0
+   },
+   "simulated_before_send": {
+    "err": {
+     "InstructionError": [
+      0,
+      {
+       "Custom": 6506
+      }
+     ]
+    },
+    "units": 46924
+   },
+   "compute_units": 46924,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 13,
+   "wire_bytes": 1344,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -10000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -10000
+   },
+   "figures_before": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "figures_after": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: PostStandingOffer",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: AnchorError thrown in programs/claims-core/src/standing.rs:1151. Error Code: OfferInvalid. Error Number: 6506. Error Message: Invalid standing offer: its terms, its payout destination, or not the seller's offer.",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 46924 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu failed: custom program error: 0x196a"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3kHRvou1aPjrN8q1h3VdkvdkvwJtMxLS8UVam9NvesNLTJymKhWj2X3yk1TG4CJJK9cXDHpn1vbpxaEWSwqPMGsQ?cluster=devnet"
+  },
+  {
+   "name": "OFFER POSTED: the seller's owner posts an offer of a 500 tail that accepts no less than 100 (grace 60 s)",
+   "phase": "the offer",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4g4KVeW75bC3D5RajwMYd18yQgasEUpnpwJAAEoLmf1UZVoz1NHoCFq6qFMVDL96dp7WGqcAWXdtZAVwqDXKCUp4",
+   "slot": 538491004,
+   "block_time": 1798572028,
+   "err": null,
+   "compute_units": 42183,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 13,
+   "wire_bytes": 1344,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -2608175,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -2608175,
+    "E44TjPhWFMeUdQosWzTTYjtYbZwcrXNEjq2zYdNWPW6b": 2598175
+   },
+   "events": [
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: PostStandingOffer",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1361495 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 42183 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4g4KVeW75bC3D5RajwMYd18yQgasEUpnpwJAAEoLmf1UZVoz1NHoCFq6qFMVDL96dp7WGqcAWXdtZAVwqDXKCUp4?cluster=devnet"
+  },
+  {
+   "name": "the buyer's owner sets its permission's tail limit to 99",
+   "phase": "the buyer's limit below the least tail",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "SvcHZH95fSy6cxoMoQJtE3Nn4oTFoyEfNDKA3RFF4pPDYiQ33mKofbX8pmXb4HM4hnNtmAVv1benqYz6HVYTrYT",
+   "slot": 538491021,
+   "block_time": 1798572032,
+   "err": null,
+   "compute_units": 16529,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 9,
+   "wire_bytes": 526,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -10000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -10000
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: SetMandateCeilings",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 16529 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/SvcHZH95fSy6cxoMoQJtE3Nn4oTFoyEfNDKA3RFF4pPDYiQ33mKofbX8pmXb4HM4hnNtmAVv1benqYz6HVYTrYT?cluster=devnet"
+  },
+  {
+   "name": "COMMIT REFUSED: a Running Tab under the offer, which the buyer's tail limit of 99 would leave with less tail than the 100 its seller accepts (OfferTailBelowMinimum)",
+   "phase": "the buyer's limit below the least tail",
+   "expect": "refuse",
+   "outcome": "failed",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3k6BM7BrpHAiRgiKLitBSGCZM57ogANWmby4EzP5myF1yYDd5jergyoW8bvjVum6fwwvCf8a8J2RSvcuNC2e7PX6",
+   "slot": 538491046,
+   "block_time": 1798572038,
+   "err": {
+    "InstructionError": [
+     0,
+     {
+      "Custom": 7470
+     }
+    ]
+   },
+   "error": {
+    "err": {
+     "InstructionError": [
+      0,
+      {
+       "Custom": 7470
+      }
+     ]
+    },
+    "instruction_index": 0,
+    "custom_code": 7470,
+    "raising_program_id": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+    "raising_program": "claims_core",
+    "failed_frames": [
+     "claims_core"
+    ],
+    "error_name": "OfferTailBelowMinimum",
+    "anchor_error": {
+     "origin": "thrown in programs/claims-core/src/running_tab_commit.rs:611",
+     "name": "OfferTailBelowMinimum",
+     "number": 7470,
+     "message": "The buyer's tail limit gives this Running Tab less tail than its seller's offer accepts: the buyer raises its limit, or the order goes by another offer."
+    }
+   },
+   "expected_refusal": {
+    "program": "claims_core",
+    "program_id": "DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu",
+    "name": "OfferTailBelowMinimum",
+    "code": 7470,
+    "instruction_index": 0
+   },
+   "simulated_before_send": {
+    "err": {
+     "InstructionError": [
+      0,
+      {
+       "Custom": 7470
+      }
+     ]
+    },
+    "units": 85970
+   },
+   "compute_units": 85970,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "6NJav5tRQFkmKDe9QsPYpwkcdv448mYGFX7rrtZ8ZkQY"
+   ],
+   "account_count": 54,
+   "wire_bytes": 2759,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -10000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -10000
+   },
+   "figures_before": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "figures_after": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: AcceptRunningTab",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program log: The least tail this seller accepts: 100; the tail the buyer's limit gives: 99",
+    "Program log: AnchorError thrown in programs/claims-core/src/running_tab_commit.rs:611. Error Code: OfferTailBelowMinimum. Error Number: 7470. Error Message: The buyer's tail limit gives this Running Tab less tail than its seller's offer accepts: the buyer raises its limit, or the order goes by another offer.",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 85970 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu failed: custom program error: 0x1d2e"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3k6BM7BrpHAiRgiKLitBSGCZM57ogANWmby4EzP5myF1yYDd5jergyoW8bvjVum6fwwvCf8a8J2RSvcuNC2e7PX6?cluster=devnet"
+  },
+  {
+   "name": "the buyer's owner raises its permission's tail limit to 100",
+   "phase": "the buyer's limit at the least tail",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "65eKn9rsYtoaaNDT8i4mZuT2Fc2N3nzKpiM6fSSkBfuhkXoivuGLjrK5QocPk75NJs36PjT2cZ1AB3debhyjQ3Gh",
+   "slot": 538491069,
+   "block_time": 1798572044,
+   "err": null,
+   "compute_units": 21671,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 9,
+   "wire_bytes": 526,
+   "top_level_instructions": [
+    "principal_registry"
+   ],
+   "payer_lamports_delta": -10000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -10000
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [1]",
+    "Program log: Instruction: SetMandateCeilings",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 21671 of 1400000 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/65eKn9rsYtoaaNDT8i4mZuT2Fc2N3nzKpiM6fSSkBfuhkXoivuGLjrK5QocPk75NJs36PjT2cZ1AB3debhyjQ3Gh?cluster=devnet"
+  },
+  {
+   "name": "COMMIT ACCEPTED: the same buyer's Running Tab under the offer, its tail 100, the least its seller accepts; the agent's signature alone",
+   "phase": "the buyer's limit at the least tail",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4qgH8ePDoy6har5wa1ripsmGhgZMkbsYAZQ4DjoBGe3pNZQ3AaLcsTLArYpyoLNfkEpPVrhuhDcx1iYN9pHfi4qy",
+   "slot": 538491092,
+   "block_time": 1798572049,
+   "err": null,
+   "compute_units": 430225,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "6NJav5tRQFkmKDe9QsPYpwkcdv448mYGFX7rrtZ8ZkQY"
+   ],
+   "account_count": 54,
+   "wire_bytes": 2759,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -9292875,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -9292875,
+    "4FVegVC2fkTy8LCu36jpD8oDbgzt65ch8Kd4g3chnRLb": 803400,
+    "DVfyJ6kZMkKt8MLR9i5a2167XBSNDcYXS2MiSgA3TABe": 1797350,
+    "Ep3LyVFFrswFpc74pz5dMjVtB6GF6Gr2TTGHUT8qoGUK": 831725,
+    "FiuyTvDdkeJ5dmz1uzVghGjHZrM8TUsBfupFRY138rNi": 4392950,
+    "GS8WojMZCFQEZfpBvyYngoJ2z1nMM5VCpxqhDDVU8kg5": 666925,
+    "HCixXA4fWQMnAA843WZzfaXgVcNerC98gdxVzJ2ohqcC": 790525
+   },
+   "events": [
+    "TabCommitted"
+   ],
+   "figures_before": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "figures_after": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 1000,
+    "lender_free_cash": 1000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 1000,
+    "budget_used": 0,
+    "order": {
+     "remaining": 1000,
+     "payable": 0,
+     "paid": 0,
+     "debt": 0,
+     "repaid": 0,
+     "released": 0
+    },
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: AcceptRunningTab",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [2]",
+    "Program log: Instruction: ReserveRunningTab",
+    "Program 11111111111111111111111111111111 invoke [3]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 46732 of 1244440 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [2]",
+    "Program log: Instruction: ProjectFinancingBatch",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 55088 of 1112327 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1031904 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program 11111111111111111111111111111111 invoke [2]",
+    "Program 11111111111111111111111111111111 success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 430225 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4qgH8ePDoy6har5wa1ripsmGhgZMkbsYAZQ4DjoBGe3pNZQ3AaLcsTLArYpyoLNfkEpPVrhuhDcx1iYN9pHfi4qy?cluster=devnet"
+  },
+  {
+   "name": "TAB ENDED: the seller's billing key ends the Running Tab, nothing billed",
+   "phase": "the Tab ends",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "aMQyBjnGRK4qLWXcXvkFqp7JXnsEb49fCmNHZXnX9VhsyKnrzJP3XrTMuT2sTiJq6Q2wZgHs23kZAV3JmvR78qM",
+   "slot": 538491112,
+   "block_time": 1798572054,
+   "err": null,
+   "compute_units": 286622,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "677MgcxQdsB98biBdx3PxzmZ4KQedN8C61tBdDEShTyJ"
+   ],
+   "account_count": 31,
+   "wire_bytes": 1229,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": -10000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -10000
+   },
+   "events": [
+    "RunningTabEnded"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: EndRunningTabBySeller",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [2]",
+    "Program log: Instruction: Release",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 19491 of 1300267 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x invoke [2]",
+    "Program log: Instruction: ProjectFinancingBatch",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x consumed 55077 of 1189723 compute units",
+    "Program DEXissgoPzcY4bDsGfyKjy1bMxh3VFZ8yDChjjLrLg6x success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1131335 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 286622 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/aMQyBjnGRK4qLWXcXvkFqp7JXnsEb49fCmNHZXnX9VhsyKnrzJP3XrTMuT2sTiJq6Q2wZgHs23kZAV3JmvR78qM?cluster=devnet"
+  },
+  {
+   "name": "CLOSES: anyone closes the Tab's offer link once it can no longer earn (its unused fee capacity back)",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3fJjAVH9qYF4MHvEhVMXQjAZnLMfzxMA8My5wnymSiBT7JE9hyEXZeJUH46TCfdDoTmb5vycY6i8EEDq1s2qyQTC",
+   "slot": 538491127,
+   "block_time": 1798572057,
+   "err": null,
+   "compute_units": 35105,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 7,
+   "wire_bytes": 365,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": 826725,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 826725,
+    "Ep3LyVFFrswFpc74pz5dMjVtB6GF6Gr2TTGHUT8qoGUK": -831725
+   },
+   "events": [
+    "SellerFeeReturned"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseOfferLink",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1371028 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 35105 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3fJjAVH9qYF4MHvEhVMXQjAZnLMfzxMA8My5wnymSiBT7JE9hyEXZeJUH46TCfdDoTmb5vycY6i8EEDq1s2qyQTC?cluster=devnet"
+  },
+  {
+   "name": "CLOSES: the Tab, its hold and its tally book; deposits back to their payers",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "39TrEFz5h6Xw6P6xYX2q6Ls775dm1dKun1TGBEBcCBp9cc6papKPhdAEymL81egzbZJDx2JSwFyNSa3q93m61sMk",
+   "slot": 538491144,
+   "block_time": 1798572062,
+   "err": null,
+   "compute_units": 68581,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 11,
+   "wire_bytes": 504,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": 6975825,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 6975825,
+    "DVfyJ6kZMkKt8MLR9i5a2167XBSNDcYXS2MiSgA3TABe": -1797350,
+    "FiuyTvDdkeJ5dmz1uzVghGjHZrM8TUsBfupFRY138rNi": -4392950,
+    "HCixXA4fWQMnAA843WZzfaXgVcNerC98gdxVzJ2ohqcC": -790525
+   },
+   "events": [
+    "TabClosed"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseTab",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS invoke [2]",
+    "Program log: Instruction: CloseHold",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS consumed 17328 of 1355985 compute units",
+    "Program DEXregFGwJM4LsVAPeWf7pQm4JBNbZxijTRQzrxk1SQS success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1336148 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 68581 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/39TrEFz5h6Xw6P6xYX2q6Ls775dm1dKun1TGBEBcCBp9cc6papKPhdAEymL81egzbZJDx2JSwFyNSa3q93m61sMk?cluster=devnet"
+  },
+  {
+   "name": "CLOSES: the Tab's counter key record and the buyer's draw record",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4DJ2mkboxSKk2NXPejYkKSvHytjEKTXHSLhqagbPcASZtWLhxfnkQCe5PFTw5vZhZHjppYEPVzFVQPuJgvi2rFJP",
+   "slot": 538491168,
+   "block_time": 1798572067,
+   "err": null,
+   "compute_units": 7953,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 5,
+   "wire_bytes": 312,
+   "top_level_instructions": [
+    "claims_core",
+    "claims_core"
+   ],
+   "payer_lamports_delta": 1465325,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 1465325,
+    "4FVegVC2fkTy8LCu36jpD8oDbgzt65ch8Kd4g3chnRLb": -803400,
+    "GS8WojMZCFQEZfpBvyYngoJ2z1nMM5VCpxqhDDVU8kg5": -666925
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseKeyRecord",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 4387 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseOfferDraw",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 3566 of 1395613 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4DJ2mkboxSKk2NXPejYkKSvHytjEKTXHSLhqagbPcASZtWLhxfnkQCe5PFTw5vZhZHjppYEPVzFVQPuJgvi2rFJP?cluster=devnet"
+  },
+  {
+   "name": "CLOSES: the seller's owner withdraws its offer and closes it",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2Ewuz2beWDQXuWb3C8S2mVc5uFAGsjxbJw1DNeGLQgSoJFMinq9pnpayCx9yysagDHMffTZ8XoxQeZ9sL98N4JJe",
+   "slot": 538491191,
+   "block_time": 1798572073,
+   "err": null,
+   "compute_units": 30611,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 9,
+   "wire_bytes": 536,
+   "top_level_instructions": [
+    "claims_core",
+    "claims_core"
+   ],
+   "payer_lamports_delta": 2588175,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 2588175,
+    "E44TjPhWFMeUdQosWzTTYjtYbZwcrXNEjq2zYdNWPW6b": -2598175
+   },
+   "events": [
+    "StandingRecordChanged",
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: WithdrawStandingOffer",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1385859 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 17615 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseStandingOffer",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1370215 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 12996 of 1382385 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2Ewuz2beWDQXuWb3C8S2mVc5uFAGsjxbJw1DNeGLQgSoJFMinq9pnpayCx9yysagDHMffTZ8XoxQeZ9sL98N4JJe?cluster=devnet"
+  },
+  {
+   "name": "CLOSES: the issuer's owner withdraws its standing terms and closes them, and closes its meter ceilings",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "5vfUbErHDyGSAv8ndRQnuokHqsG6hn88TvtBqkC4CnX3eVehhzsNhETUXJ3YtARZ8Y3rswHwPrXEj9KBM6rcv8fX",
+   "slot": 538491208,
+   "block_time": 1798572077,
+   "err": null,
+   "compute_units": 47096,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 11,
+   "wire_bytes": 628,
+   "top_level_instructions": [
+    "claims_core",
+    "claims_core",
+    "claims_core"
+   ],
+   "payer_lamports_delta": 2384750,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 2384750,
+    "9rQ22hmPcqkQksLMY9pxWvPekfyK4os2JPRfzG1pBUon": -1457450,
+    "E1LE9KnQxCiu7Dtr3QzF9M8GwitXy8hyDp4v7oppjuVb": -937300
+   },
+   "events": [
+    "StandingRecordChanged",
+    "StandingRecordChanged",
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: WithdrawStandingTerms",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1383509 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 18668 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseStandingTerms",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1365744 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 16455 of 1381332 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseMeterCeilings",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1353698 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 11973 of 1364877 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/5vfUbErHDyGSAv8ndRQnuokHqsG6hn88TvtBqkC4CnX3eVehhzsNhETUXJ3YtARZ8Y3rswHwPrXEj9KBM6rcv8fX?cluster=devnet"
+  },
+  {
+   "name": "CLOSES: the seller's owner closes its billing authority",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "65VjzAofN1PqEVjJEsJrk6UZsMrZqE8n3qeJJzYJ9HLffsGfAYmXxioVrogtehHgoq7o1opLREcojA5Qj9GmFMDi",
+   "slot": 538491225,
+   "block_time": 1798572081,
+   "err": null,
+   "compute_units": 11540,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 6,
+   "wire_bytes": 404,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": 801125,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 801125,
+    "5u1RcHGsY5gfiwRUGmY5Xkr6SPiSysg6KjzP76U2V19B": -811125
+   },
+   "events": [
+    "StandingRecordChanged"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseBillingAuthority",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1389286 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 11540 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/65VjzAofN1PqEVjJEsJrk6UZsMrZqE8n3qeJJzYJ9HLffsGfAYmXxioVrogtehHgoq7o1opLREcojA5Qj9GmFMDi?cluster=devnet"
+  },
+  {
+   "name": "CREDIT LINE CLOSED: the buyer's owner closes the buyer's standing line, which holds nothing",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "26teYw8B9zN1qcNSCbLjbCJQZupRPY71qvHSBTjHd8kwo8UEPyKa2kLz3g8aWAmpky5HRtuP3WzRA6kq6RTYxAiu",
+   "slot": 538491242,
+   "block_time": 1798572085,
+   "err": null,
+   "compute_units": 20622,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 7,
+   "wire_bytes": 438,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": 1627700,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 1627700,
+    "7EPt8BVFREPSE6Hj3zfyfv1B1K6mqWfPRRne42caBNfu": -1637700
+   },
+   "events": [
+    "CreditLineClosed"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseCustomerCreditLine",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1385901 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 20622 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/26teYw8B9zN1qcNSCbLjbCJQZupRPY71qvHSBTjHd8kwo8UEPyKa2kLz3g8aWAmpky5HRtuP3WzRA6kq6RTYxAiu?cluster=devnet"
+  },
+  {
+   "name": "FACILITY CLOSED: the lender's owner closes the lender's facility with its facility authority",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "yH8onDaCeVM58rX73oQ1ZSLjXyq5C26B9qbrvXo9wLk4PshQnopb3khEw6kE7y3CKsWK5ei4VAFjScqedzoK4u3",
+   "slot": 538491259,
+   "block_time": 1798572089,
+   "err": null,
+   "compute_units": 28397,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY"
+   ],
+   "account_count": 8,
+   "wire_bytes": 471,
+   "top_level_instructions": [
+    "claims_core"
+   ],
+   "payer_lamports_delta": 2271450,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 2271450,
+    "A6chRDXD142j4nod134mSEE41fb7mYHAF6C291ZKJDNk": -708125,
+    "G3xRg3LXX5FEG8UJVRcJ8q4GAYiRSPxgekwpMyqmLXay": -1573325
+   },
+   "events": [
+    "FundingFacilityClosed"
+   ],
+   "problems": [],
+   "logs": [
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [1]",
+    "Program log: Instruction: CloseFundingFacility",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu invoke [2]",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 487 of 1378214 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu consumed 28397 of 1400000 compute units",
+    "Program DEXcor9xYbiaSyvdEjKprMZuJFwe3MdgwW5kVzUiHdtu success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/yH8onDaCeVM58rX73oQ1ZSLjXyq5C26B9qbrvXo9wLk4PshQnopb3khEw6kE7y3CKsWK5ei4VAFjScqedzoK4u3?cluster=devnet"
+  },
+  {
+   "name": "the lender's owner closes its empty token account; its deposit returns to the payer",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4uBgQcrC8L5PfKUFQGZKqDSVVBFWsUkn1vrSyapjfi9RR5igiB53h8iVJdhhMJUvsPSTfFbsQvhbxbs9pSa7ffEG",
+   "slot": 538491276,
+   "block_time": 1798572093,
+   "err": null,
+   "compute_units": 118,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY"
+   ],
+   "account_count": 4,
+   "wire_bytes": 322,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": 744475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 744475,
+    "GSdWsCafquMX6cgfQ1wofKuKAmRppeGSttWNJGXKTFmR": -754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4uBgQcrC8L5PfKUFQGZKqDSVVBFWsUkn1vrSyapjfi9RR5igiB53h8iVJdhhMJUvsPSTfFbsQvhbxbs9pSa7ffEG?cluster=devnet"
+  },
+  {
+   "name": "the buyer's owner closes its empty token account; its deposit returns to the payer",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3kdWBfMx1s8bsAnRnBwVhLMfSitd5Tym22Ne2QfTYxHxW8Jpwjw6W3Fewsdfx2xghjcVJbcTgnkiCf5NEYKsGi2B",
+   "slot": 538491296,
+   "block_time": 1798572098,
+   "err": null,
+   "compute_units": 118,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "5n6mwHvyXEpMBffASJ351WdUt2dgzQjnD2VQsSvY8tcL"
+   ],
+   "account_count": 4,
+   "wire_bytes": 322,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": 744475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 744475,
+    "9jCnypMXbqxbtCnX4WbgPyUjDwv5DEF34gpbVjY6xCWU": -754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3kdWBfMx1s8bsAnRnBwVhLMfSitd5Tym22Ne2QfTYxHxW8Jpwjw6W3Fewsdfx2xghjcVJbcTgnkiCf5NEYKsGi2B?cluster=devnet"
+  },
+  {
+   "name": "the credit issuer's owner closes its empty token account; its deposit returns to the payer",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "4NdXk6scDx4HWLqLSRLpShoCQeMw3kqmi88QdJVHpfEkzD138xQ3eEUgWP3acenP62nrTaGYebb5dv66eE98CBWd",
+   "slot": 538491316,
+   "block_time": 1798572103,
+   "err": null,
+   "compute_units": 118,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ"
+   ],
+   "account_count": 4,
+   "wire_bytes": 322,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": 744475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 744475,
+    "EugrL2cLFcy6A8MtZqtaw73zDMBGrGTfN141wmhiamtn": -754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/4NdXk6scDx4HWLqLSRLpShoCQeMw3kqmi88QdJVHpfEkzD138xQ3eEUgWP3acenP62nrTaGYebb5dv66eE98CBWd?cluster=devnet"
+  },
+  {
+   "name": "the seller's owner closes its empty token account; its deposit returns to the payer",
+   "phase": "closes",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "3K86VvjYBDg2hP6HVgF3g2ZAgezxK1iJEBmzC7x4Hghwx6CCWnzSGHM8zthwS2L2yxRGX3RJnqA4DrS9XPsfHdBK",
+   "slot": 538491336,
+   "block_time": 1798572108,
+   "err": null,
+   "compute_units": 118,
+   "fee_lamports": 10000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 2,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+    "CqYwvUR3MVQKJSXPzaVt3o1e1aUNHoUioFYuwfyjFekR"
+   ],
+   "account_count": 4,
+   "wire_bytes": 322,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": 744475,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": 744475,
+    "FwHkixt22cTx1hD3ZFYNcP64kfAB62NCAARtF88sVf2M": -754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/3K86VvjYBDg2hP6HVgF3g2ZAgezxK1iJEBmzC7x4Hghwx6CCWnzSGHM8zthwS2L2yxRGX3RJnqA4DrS9XPsfHdBK?cluster=devnet"
+  },
+  {
+   "name": "SWEEP: the run payer returns its remaining USDC to the devnet payer's USDC account",
+   "phase": "sweep",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2jjKSpqUTbAcS55PhxaU3ks9w5tCAqPoME4scavMN42vEEKBvWvmUDwnVRYFXNW8kFKPMcvhT4QebjVfKhbQbVzo",
+   "slot": 538491431,
+   "block_time": 1798572131,
+   "err": null,
+   "compute_units": 94,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 4,
+   "wire_bytes": 266,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": -5000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -5000
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 94 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2jjKSpqUTbAcS55PhxaU3ks9w5tCAqPoME4scavMN42vEEKBvWvmUDwnVRYFXNW8kFKPMcvhT4QebjVfKhbQbVzo?cluster=devnet"
+  },
+  {
+   "name": "SWEEP: the run payer closes its emptied USDC account; its deposit goes to the devnet payer",
+   "phase": "sweep",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "2x47cSiLi8B418HnGJRNdA1ixPVAX6f7roptkiKA1hGieT8yPxmwqxMiaVjqLLJbu9bS4gmc4DQ1kKbY57gseQzK",
+   "slot": 538491451,
+   "block_time": 1798572135,
+   "err": null,
+   "compute_units": 118,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 4,
+   "wire_bytes": 258,
+   "top_level_instructions": [
+    "spl_token"
+   ],
+   "payer_lamports_delta": -5000,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -5000,
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB": 754475,
+    "Hh8ejmkbWUS9D2EMNHnSdqmppL7XSF1BEapPnx8GjzQc": -754475
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 118 of 1400000 compute units",
+    "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/2x47cSiLi8B418HnGJRNdA1ixPVAX6f7roptkiKA1hGieT8yPxmwqxMiaVjqLLJbu9bS4gmc4DQ1kKbY57gseQzK?cluster=devnet"
+  },
+  {
+   "name": "SWEEP: the run payer returns every lamport it holds, less this transaction's fee, to the devnet payer",
+   "phase": "sweep",
+   "expect": "success",
+   "outcome": "success",
+   "passed": true,
+   "finalized": true,
+   "read_back_at_finality": "identical",
+   "signature": "41QBvzYbqHVRtvAtd9bxtg8WVfBTqE3j8mU4NTVSLmtY5RfJxyCGjDsp7Q5YSoBbHXKB9x1PWHUA1dewaPt19KQr",
+   "slot": 538491469,
+   "block_time": 1798572140,
+   "err": null,
+   "compute_units": 150,
+   "fee_lamports": 5000,
+   "fee_payer": "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP",
+   "signature_count": 1,
+   "signer_keys": [
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "account_count": 3,
+   "wire_bytes": 236,
+   "top_level_instructions": [
+    "system"
+   ],
+   "payer_lamports_delta": -62436525,
+   "lamport_deltas": {
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP": -62436525,
+    "FpD1YKCetiW6JamQNQRNRbASCFdR2iZX4BPAmea3MmKB": 62431525
+   },
+   "events": [],
+   "problems": [],
+   "logs": [
+    "Program 11111111111111111111111111111111 invoke [1]",
+    "Program 11111111111111111111111111111111 success"
+   ],
+   "explorer": "https://explorer.solana.com/tx/41QBvzYbqHVRtvAtd9bxtg8WVfBTqE3j8mU4NTVSLmtY5RfJxyCGjDsp7Q5YSoBbHXKB9x1PWHUA1dewaPt19KQr?cluster=devnet"
+  }
+ ],
+ "assertions": [
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "credit issuer's owner opens the cash record for its wallet (0 allocated): book frontier",
+   "actual": 1,
+   "expected": 1,
+   "passed": true
+  },
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "credit issuer's owner opens the cash record for its wallet (0 allocated): book amounts",
+   "actual": {
+    "unused_supplier": 0,
+    "unpaid_supplier": 0,
+    "customer_principal": 0,
+    "owned_principal": 0,
+    "funding_reserved": 0,
+    "facility_assets": 0,
+    "facility_debt": 0,
+    "interest_owed": 0,
+    "interest_owned": 0,
+    "cash_received": 0,
+    "cash_sent": 0,
+    "seller_fees": 0,
+    "protocol_interest": 0,
+    "lender_interest": 0,
+    "sponsor_reimbursement": 0,
+    "sponsor_margin": 0,
+    "customer_reserved": 0,
+    "credit_charge_exposure": 0,
+    "seller_fee_refunds": 0,
+    "capital_allocated": 0,
+    "supplier_committed": 0,
+    "supplier_receivable": 0,
+    "seller_fees_paid": 0,
+    "seller_fee_credits_received": 0
+   },
+   "expected": {
+    "unused_supplier": 0,
+    "unpaid_supplier": 0,
+    "customer_principal": 0,
+    "owned_principal": 0,
+    "funding_reserved": 0,
+    "facility_assets": 0,
+    "facility_debt": 0,
+    "interest_owed": 0,
+    "interest_owned": 0,
+    "cash_received": 0,
+    "cash_sent": 0,
+    "seller_fees": 0,
+    "protocol_interest": 0,
+    "lender_interest": 0,
+    "sponsor_reimbursement": 0,
+    "sponsor_margin": 0,
+    "customer_reserved": 0,
+    "credit_charge_exposure": 0,
+    "seller_fee_refunds": 0,
+    "capital_allocated": 0,
+    "supplier_committed": 0,
+    "supplier_receivable": 0,
+    "seller_fees_paid": 0,
+    "seller_fee_credits_received": 0
+   },
+   "passed": true
+  },
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "credit issuer's owner opens the cash record for its wallet (0 allocated): book hash",
+   "actual": "3c684890f3c2a85dbefad96d9ad64798f86187c65c674ace5bce9226964a891a",
+   "expected": "3c684890f3c2a85dbefad96d9ad64798f86187c65c674ace5bce9226964a891a",
+   "passed": true
+  },
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "issuer initial allocation has no invented transfer",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "issuer initial allocation preserves actual approving owner",
+   "actual": "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ",
+   "expected": "EfepvthNAQTjczbEAQp97dYN7X11J6MCvgGkKMX3grRJ",
+   "passed": true
+  },
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "issuer initial allocation preserves current owner generation",
+   "actual": 1,
+   "expected": 1,
+   "passed": true
+  },
+  {
+   "step": "credit issuer's owner opens the cash record for its wallet (0 allocated)",
+   "name": "issuer allocated custody cash",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "create the lender's Swig wallet and bind it to the lender's principal",
+   "name": "complete single ProgramExec graph bytes",
+   "actual": 152,
+   "expected": 152,
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "lender's owner opens the cash record for its wallet (2,000 allocated): book frontier",
+   "actual": 1,
+   "expected": 1,
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "lender's owner opens the cash record for its wallet (2,000 allocated): book amounts",
+   "actual": {
+    "unused_supplier": 0,
+    "unpaid_supplier": 0,
+    "customer_principal": 0,
+    "owned_principal": 0,
+    "funding_reserved": 0,
+    "facility_assets": 0,
+    "facility_debt": 0,
+    "interest_owed": 0,
+    "interest_owned": 0,
+    "cash_received": 0,
+    "cash_sent": 0,
+    "seller_fees": 0,
+    "protocol_interest": 0,
+    "lender_interest": 0,
+    "sponsor_reimbursement": 0,
+    "sponsor_margin": 0,
+    "customer_reserved": 0,
+    "credit_charge_exposure": 0,
+    "seller_fee_refunds": 0,
+    "capital_allocated": 2000,
+    "supplier_committed": 0,
+    "supplier_receivable": 0,
+    "seller_fees_paid": 0,
+    "seller_fee_credits_received": 0
+   },
+   "expected": {
+    "unused_supplier": 0,
+    "unpaid_supplier": 0,
+    "customer_principal": 0,
+    "owned_principal": 0,
+    "funding_reserved": 0,
+    "facility_assets": 0,
+    "facility_debt": 0,
+    "interest_owed": 0,
+    "interest_owned": 0,
+    "cash_received": 0,
+    "cash_sent": 0,
+    "seller_fees": 0,
+    "protocol_interest": 0,
+    "lender_interest": 0,
+    "sponsor_reimbursement": 0,
+    "sponsor_margin": 0,
+    "customer_reserved": 0,
+    "credit_charge_exposure": 0,
+    "seller_fee_refunds": 0,
+    "capital_allocated": 2000,
+    "supplier_committed": 0,
+    "supplier_receivable": 0,
+    "seller_fees_paid": 0,
+    "seller_fee_credits_received": 0
+   },
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "lender's owner opens the cash record for its wallet (2,000 allocated): book hash",
+   "actual": "9bc6b295c14e2d2ee9d6c25b632c156cf44195f7ec50c4e344732ba22ef56314",
+   "expected": "9bc6b295c14e2d2ee9d6c25b632c156cf44195f7ec50c4e344732ba22ef56314",
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "financier initial allocation has no invented transfer",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "financier initial allocation preserves actual approving owner",
+   "actual": "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY",
+   "expected": "3of3WrBZbjuk1hWWzJhFzacVZvoAMDG8GqkWra25HCdY",
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "financier initial allocation preserves current owner generation",
+   "actual": 1,
+   "expected": 1,
+   "passed": true
+  },
+  {
+   "step": "lender's owner opens the cash record for its wallet (2,000 allocated)",
+   "name": "financier allocated custody cash",
+   "actual": 2000,
+   "expected": 2000,
+   "passed": true
+  },
+  {
+   "step": "OFFER REFUSED: an offer whose least tail (501) is above its own tail (500) (OfferInvalid)",
+   "name": "OFFER REFUSED: an offer whose least tail (501) is above its own tail (500) (OfferInvalid): every figure read is unchanged",
+   "actual": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "expected": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "passed": true
+  },
+  {
+   "step": "OFFER REFUSED: an offer whose least tail (501) is above its own tail (500) (OfferInvalid)",
+   "name": "the refused offer wrote nothing",
+   "actual": null,
+   "expected": null,
+   "passed": true
+  },
+  {
+   "step": "OFFER POSTED: the seller's owner posts an offer of a 500 tail that accepts no less than 100 (grace 60 s)",
+   "name": "the offer states its tail, its least tail and its grace",
+   "actual": [
+    500,
+    100,
+    60
+   ],
+   "expected": [
+    500,
+    100,
+    60
+   ],
+   "passed": true
+  },
+  {
+   "step": "COMMIT REFUSED: a Running Tab under the offer, which the buyer's tail limit of 99 would leave with less tail than the 100 its seller accepts (OfferTailBelowMinimum)",
+   "name": "COMMIT REFUSED: a Running Tab under the offer, which the buyer's tail limit of 99 would leave with less tail than the 100 its seller accepts (OfferTailBelowMinimum): every figure read is unchanged",
+   "actual": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "expected": {
+    "lender_wallet_tokens": 2000,
+    "lender_cash_on_record": 2000,
+    "lender_promised": 0,
+    "lender_free_cash": 2000,
+    "lender_owner_tokens": 0,
+    "seller_tokens": 0,
+    "seller_receiving_tokens": 0,
+    "buyer_tokens": 0,
+    "issuer_owner_tokens": 0,
+    "issuer_cash_tokens": 0,
+    "collector_tokens": 0,
+    "budget_held": 0,
+    "budget_used": 0,
+    "order": null,
+    "dexter_fee_tokens": 1200,
+    "dexter_fee_cash_on_record": 1200
+   },
+   "passed": true
+  },
+  {
+   "step": "COMMIT REFUSED: a Running Tab under the offer, which the buyer's tail limit of 99 would leave with less tail than the 100 its seller accepts (OfferTailBelowMinimum)",
+   "name": "the refusal's log line states the least tail the seller accepts and the tail the buyer's limit gives, word for word",
+   "actual": [
+    "Program log: The least tail this seller accepts: 100; the tail the buyer's limit gives: 99"
+   ],
+   "expected": [
+    "Program log: The least tail this seller accepts: 100; the tail the buyer's limit gives: 99"
+   ],
+   "passed": true
+  },
+  {
+   "step": "COMMIT REFUSED: a Running Tab under the offer, which the buyer's tail limit of 99 would leave with less tail than the 100 its seller accepts (OfferTailBelowMinimum)",
+   "name": "the refused commit wrote no Tab and no book",
+   "actual": [
+    null,
+    null
+   ],
+   "expected": [
+    null,
+    null
+   ],
+   "passed": true
+  },
+  {
+   "step": "COMMIT ACCEPTED: the same buyer's Running Tab under the offer, its tail 100, the least its seller accepts; the agent's signature alone",
+   "name": "COMMIT ACCEPTED: the same buyer's Running Tab under the offer, its tail 100, the least its seller accepts; the agent's signature alone: order_remaining",
+   "actual": 1000,
+   "expected": 1000,
+   "passed": true
+  },
+  {
+   "step": "COMMIT ACCEPTED: the same buyer's Running Tab under the offer, its tail 100, the least its seller accepts; the agent's signature alone",
+   "name": "the Tab's book carries the tail its buyer's limit gives, the least its seller accepts, and the offer's grace, offer and billing authority",
+   "actual": [
+    100,
+    60,
+    "E44TjPhWFMeUdQosWzTTYjtYbZwcrXNEjq2zYdNWPW6b",
+    "5u1RcHGsY5gfiwRUGmY5Xkr6SPiSysg6KjzP76U2V19B"
+   ],
+   "expected": [
+    100,
+    60,
+    "E44TjPhWFMeUdQosWzTTYjtYbZwcrXNEjq2zYdNWPW6b",
+    "5u1RcHGsY5gfiwRUGmY5Xkr6SPiSysg6KjzP76U2V19B"
+   ],
+   "passed": true
+  },
+  {
+   "step": "COMMIT ACCEPTED: the same buyer's Running Tab under the offer, its tail 100, the least its seller accepts; the agent's signature alone",
+   "name": "the commit is signed by the agent alone (and the payer)",
+   "actual": [
+    "6NJav5tRQFkmKDe9QsPYpwkcdv448mYGFX7rrtZ8ZkQY",
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "expected": [
+    "6NJav5tRQFkmKDe9QsPYpwkcdv448mYGFX7rrtZ8ZkQY",
+    "uWuRxeese94VXzimxbcvV77eEw38o9mc2GcXTiyCYiP"
+   ],
+   "passed": true
+  },
+  {
+   "step": "TAB ENDED: the seller's billing key ends the Running Tab, nothing billed",
+   "name": "the Tab is ended by the seller's billing key (RunningTabEnded.ended_by END_BY_SELLER_KEY, 2)",
+   "actual": [
+    2
+   ],
+   "expected": [
+    2
+   ],
+   "passed": true
+  },
+  {
+   "step": "CLOSES: the Tab, its hold and its tally book; deposits back to their payers",
+   "name": "CLOSES: the Tab, its hold and its tally book; deposits back to their payers: every one is gone",
+   "actual": [
+    null,
+    null,
+    null
+   ],
+   "expected": [
+    null,
+    null,
+    null
+   ],
+   "passed": true
+  },
+  {
+   "step": "CLOSES: the Tab's counter key record and the buyer's draw record",
+   "name": "CLOSES: the Tab's counter key record and the buyer's draw record: every one is gone",
+   "actual": [
+    null,
+    null
+   ],
+   "expected": [
+    null,
+    null
+   ],
+   "passed": true
+  },
+  {
+   "step": "FACILITY CLOSED: the lender's owner closes the lender's facility with its facility authority",
+   "name": "the lender's owner's token account is empty before its close",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "the lender's owner closes its empty token account; its deposit returns to the payer",
+   "name": "the buyer's owner's token account is empty before its close",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "the buyer's owner closes its empty token account; its deposit returns to the payer",
+   "name": "the credit issuer's owner's token account is empty before its close",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "the credit issuer's owner closes its empty token account; its deposit returns to the payer",
+   "name": "the seller's owner's token account is empty before its close",
+   "actual": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "step": "final state",
+   "name": "final: the Tab and every record of its life, the standing offer and terms, the billing authority, the meter ceilings, the line, the facility and the owners' token accounts are closed",
+   "actual": {
+    "tab": true,
+    "hold": true,
+    "tally_book": true,
+    "offer_link": true,
+    "draw": true,
+    "counter_key": true,
+    "stop_mark": true,
+    "segment_0": true,
+    "repayment_record": true,
+    "offer": true,
+    "standing_terms": true,
+    "billing_authority": true,
+    "meter_ceilings": true,
+    "standing_line": true,
+    "facility": true,
+    "facility_authority": true,
+    "company_owner_token_account": true,
+    "issuer_owner_token_account": true,
+    "financier_owner_token_account": true,
+    "supplier_owner_token_account": true
+   },
+   "expected": {
+    "tab": true,
+    "hold": true,
+    "tally_book": true,
+    "offer_link": true,
+    "draw": true,
+    "counter_key": true,
+    "stop_mark": true,
+    "segment_0": true,
+    "repayment_record": true,
+    "offer": true,
+    "standing_terms": true,
+    "billing_authority": true,
+    "meter_ceilings": true,
+    "standing_line": true,
+    "facility": true,
+    "facility_authority": true,
+    "company_owner_token_account": true,
+    "issuer_owner_token_account": true,
+    "financier_owner_token_account": true,
+    "supplier_owner_token_account": true
+   },
+   "passed": true
+  },
+  {
+   "step": "final state",
+   "name": "final: the budget has no carve record (nothing in this run carves)",
+   "actual": null,
+   "expected": null,
+   "passed": true
+  },
+  {
+   "step": "final state",
+   "name": "final: the lender's wallet holds all its cash, none promised",
+   "actual": [
+    2000,
+    2000,
+    0,
+    2000
+   ],
+   "expected": [
+    2000,
+    2000,
+    0,
+    2000
+   ],
+   "passed": true
+  },
+  {
+   "step": "final state",
+   "name": "final: the budget holds nothing; it used what the Tab earned",
+   "actual": [
+    0,
+    0
+   ],
+   "expected": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "step": "sweep read back",
+   "name": "sweep read back: the run payer holds no lamports and no USDC account",
+   "actual": [
+    0,
+    null
+   ],
+   "expected": [
+    0,
+    null
+   ],
+   "passed": true
+  }
+ ]
+}
